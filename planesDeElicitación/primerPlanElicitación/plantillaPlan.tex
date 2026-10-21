@@ -1,0 +1,265 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- CONFIGURACIÓN GENERAL ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[margin=2.5cm,headheight=24pt]{geometry}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+
+% --- TABLAS, LISTAS Y ESTILO ---
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage[table]{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{mdframed}
+\usepackage[
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    citecolor=primary,
+    pdftitle={Plan de Elicitación de Requisitos},
+    pdfauthor={Ahmed Yamil García Ibáñez, Germán Uriel Marcial Carrasco, Emilio Brito Zeferino},
+]{hyperref}
+
+% --- COLORES ---
+\definecolor{primary}{RGB}{31,78,121}
+\definecolor{secondary}{RGB}{89,89,89}
+\definecolor{lightbg}{RGB}{245,247,250}
+\definecolor{tablebg}{RGB}{232,239,247}
+
+% --- CONFIGURACIÓN DE TABLAS ---
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.25}
+
+% --- ENCABEZADOS Y PIES ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\scriptsize\textcolor{secondary}{Plan de Elicitación de Requisitos}}
+\fancyhead[R]{\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% --- ESTILO DE TÍTULOS ---
+\titleformat{\section}
+  {\color{primary}\normalfont\Large\bfseries}
+  {\thesection}{1em}{}
+  [\color{primary}\titlerule]
+\titleformat{\subsection}
+  {\color{primary}\normalfont\large\bfseries}
+  {\thesubsection}{1em}{}
+\setlist[itemize]{noitemsep,topsep=3pt,parsep=2pt}
+\setlist[enumerate]{noitemsep,topsep=3pt,parsep=2pt}
+
+\begin{document}
+
+% --- PORTADA ---
+\begin{titlepage}
+    \centering
+    \vspace*{1.5cm}
+    {\Huge\bfseries\color{primary} Plan de Elicitación de Requisitos\par}
+    \vspace{0.6cm}
+    {\Large\color{secondary}Sistema de Apoyo al Procedimiento de Ajustes Razonables Currículares\par}
+    \vspace{1.2cm}
+    \rule{\linewidth}{1.5pt}
+    \vspace{1cm}
+
+    \begin{mdframed}[
+        backgroundcolor=lightbg,
+        linecolor=primary,
+        linewidth=1pt,
+        roundcorner=5pt,
+        innerleftmargin=15pt,
+        innerrightmargin=15pt,
+        innertopmargin=12pt,
+        innerbottommargin=12pt
+    ]
+        \textbf{\large Propósito del documento}\\[0.25cm]
+        Este documento organiza las actividades necesarias para descubrir,
+        analizar y validar los requisitos del proyecto. .
+    \end{mdframed}
+
+    \vfill
+    \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}l X@{}}
+        \textbf{Proyecto:} & Sistema de Apoyo al Procedimiento de Ajustes Razonables Currículares \\
+        \textbf{Versión:} & [1.0] \\
+        \textbf{Responsables:} &Emilio Brito Zeferino \\ &Ahmed Yamil García Ibáñez \\ &German Uriel Marcial Carrasco\\
+        \textbf{Fecha:} & \today
+    \end{tabularx}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\section{Información general}
+\subsection{Objetivos del plan}
+El presente plan define las actividades iniciales de elicitación enfocadas en el análisis documental del Reglamento para la Inclusión de Personas con Discapacidad de la Universidad Veracruzana y el portal del CENDHIU/PUEI, además de la entrevista con \textit{Product Champions y Expertos en la materia}, para conocer los procesos actuales, la visión que ellos tienes del software que se llevara a cabo y las necesidades de los usuarios.
+
+El propósito de esta primera fase es establecer las bases funcionales y normativas del proyecto mediante los siguientes objetivos específicos:
+
+\begin{itemize}
+    \item Extraer y estructurar el catálogo inicial de Reglas de Negocio (RN) a nivel atómico para garantizar el cumplimiento normativo institucional.
+    \item Identificar y definir la terminología clave del dominio en un glosario del proyecto.
+    \item Identificar a los actores preliminares involucrados en el proceso de solicitud y atención de Ajustes Razonables.
+    \item Formular y documentar un conjunto estructurado de preguntas (P-nn) sobre los vacíos operativos del reglamento, las cuales guiarán las futuras sesiones de entrevistas con los involucrados.
+\end{itemize}
+
+\subsection{Alcance}
+Este plan rige exclusivamente la fase de descubrimiento normativo y preparación para la elicitación directa.
+
+\vspace{0.3cm}
+\textbf{Incluye:}
+\begin{itemize}
+    \item Revisión exhaustiva del \textit{Reglamento para la Inclusión de Personas con Discapacidad de la UV} y de la información pública del portal del PUEI/CENDHIU.
+    \item Extracción y documentación de políticas institucionales para conformar el catálogo preliminar de Reglas de Negocio (RN).
+    \item Identificación de los actores normativos (roles) involucrados explícitamente en el trámite de Ajustes Razonables.
+    \item Realización de entrevistas con \textit{Product Champions y Expertos en la materia} para resolver dudas y obtener información detallada sobre los procesos actuales.
+    \item Construcción del glosario con la terminología especializada del dominio.
+    \item Formulación de preguntas pendientes (P-nn) para evidenciar vacíos operativos entre el reglamento y la práctica diaria.
+\end{itemize}
+
+\vspace{0.3cm}
+\textbf{No incluye:}
+\begin{itemize}
+    \item Especificación detallada de requisitos funcionales, descripciones completas de Casos de Uso (CU) o Historias de Usuario (HU), ya que su redacción final depende de las respuestas a las preguntas pendientes.
+    \item Diseño de interfaces gráficas de usuario (pantallas, botones, clics), diseño de bases de datos o decisiones de arquitectura de software.
+    \item Definición de requisitos no funcionales técnicos (ej. rendimiento, capacidad de servidores), los cuales se explorarán en etapas posteriores.
+\end{itemize}
+
+\section{Interesados y estrategia de elicitación}
+\begin{tabularx}{\textwidth}{Y Y Y}
+    \toprule
+    \rowcolor{tablebg}
+    \textbf{Grupo interesado / Fuente} & \textbf{Técnica seleccionada} & \textbf{Propósito} \\
+    \midrule
+    Normativa UV (Reglamento y PUEI) & Análisis de documentos & Entender el contexto del proyecto \\
+    Product Champions & Entrevista & Aclarar procesos y actvidades que se realizan \\
+    Expertos en la materia & Entrevista & Identificar necesidades, puntos de dolor y procesos actuales \\
+    \bottomrule
+\end{tabularx}
+
+\section{Participantes y roles}
+\begin{tabularx}{\textwidth}{Y Y Y}
+    \toprule
+    \rowcolor{tablebg}
+    \textbf{Participante} & \textbf{Rol} & \textbf{Responsabilidad} \\
+    \midrule
+    {Ahmed Yamil García Ibáñez} & Analista de Negocio & Liderar el proceso integral del desarrollo de requisitos \\
+    {Germán Uriel Marcial Carrasco} & Facilitador Neutral & Planificar y coordinar las actividades de elicitación \\
+    {Emilio Brito Zeferino} & Escritor & Registrar decisiones y hallazgos \\
+    {Mtro. Juan Carlos Pérez Arriaga} & \textit{Product Champion} & Representar a los usuarios clave y los interesados del software \\
+    {Lic. Marbella Velasco Hernández} & \textit{Product Champion} & Representar a los usuarios clave y los interesados del software \\
+    {Sra. Fabiola Narayani Guzmán Figueroa} & Experto en la materia & Proveer conocimiento profundo sobre el dominio, procesos actuales y reglas de negocio aplicables. \\
+    {Sra. Naomi Sánchez Chiquito} & Experto en la materia & Proveer conocimiento profundo sobre el dominio, procesos actuales y reglas de negocio aplicables. \\
+    {Dr. Jorge Octavio Ocharán Hernández} & Responsable de aprobación & Validar los entregables \\
+    \bottomrule
+\end{tabularx}
+
+\section{Calendario y entregables}
+\begin{tabularx}{\textwidth}{Y Y Y Y}
+    \toprule
+    \rowcolor{tablebg}
+    \textbf{Actividad} & \textbf{Fecha} & \textbf{Participantes} & \textbf{Entregables} \\   
+    \midrule
+    Fase 1: Análisis Documental & 19 de octubre de 2026 & Equipo de desarrollo & Documentación sobre el análisis del Reglamento Institucional \\
+    Fase 2: Preparación de Entrevistas & 20 de octubre de 2026 & Equipo de desarrollo & Guía de entrevista basada en las preguntas pendientes (P-nn) \\
+    Fase 3: Sesión con Product Champions y Expertos en la materia& 21 de octubre de 2026 & Facilitador y Escribano & Respuestas documentadas, identificación de Actores y objetivos \\
+    \bottomrule
+\end{tabularx}
+
+\section{Preguntas de Elicitación para la Entrevista}
+Como resultado del análisis documental preliminar del \textit{Reglamento para la Inclusión de Personas con Discapacidad de la UV} y del portal del CENDHIU/PUEI, se han identificado puntos críticos que requieren una mayor claridad. Las siguientes preguntas estructuradas guiarán la sesión de entrevista con los actores clave:
+
+\vspace{0.3cm}
+\begin{tabularx}{\textwidth}{@{} p{1.2cm} Y p{3.2cm} p{3.2cm} @{}}
+    \toprule
+    \rowcolor{tablebg}
+    \textbf{ID} & \textbf{Pregunta de Elicitación} & \textbf{Origen / Contexto} & \textbf{Dirigido a} \\
+    \midrule
+    \textbf{P-01} & ¿De qué maneras se identifica o solicita hoy que un estudiante requiere ajustes razonables y qué documentos o requisitos debe presentar para iniciar el trámite? & \dots & \dots \\
+    \midrule
+    \textbf{P-02} & ¿Cuál es el objetivo de implementar el sistema para las personas que necesiten el uso de estos ajustes razonables? & \dots & \dots \\
+    \midrule
+    \textbf{P-03} & Una vez que se recibe la solicitud de un estudiante, ¿podría describirme paso a paso qué actividades se realizan desde ese primer contacto hasta que los ajustes quedan formalmente notificados a su facultad y profesores? & \dots & \dots \\
+    \midrule
+    \textbf{P-04} & Durante la valoración del estudiante, ¿Qué criterios, entrevistas o información académica toman en cuenta para determinar exactamente qué ajustes razonables necesita en sus Experiencias Educativas y quién valida que sean viables? & \dots & \dots \\
+    \midrule
+    \textbf{P-05} & ¿Qué áreas y roles intervienen desde que se solicita el ajuste hasta que se aplica en el aula y cuál es la responsabilidad exacta de cada uno? & \dots & \dots \\
+    \midrule
+    \textbf{P-06} & ¿Qué medios, formatos o herramientas utilizan hoy para registrar, comunicar y dar seguimiento a estos acuerdos, y cómo se actualiza el proceso cuando el estudiante cambia de Experiencias Educativas y de profesores al siguiente semestre? & \dots & \dots \\
+    \midrule
+    \textbf{P-07} & En la forma en que llevan este proceso hoy en día, ¿Cuáles son los tres principales obstáculos, retrasos o problemas a los que se enfrentan con mayor frecuencia? & \dots & \dots \\
+    \midrule
+    \textbf{P-08} & ¿Qué sucede cuando algo sale del curso normal; por ejemplo, si al estudiante le falta documentación médica, si solicita un ajuste a mitad del semestre, o si un profesor no aplica o desconoce los ajustes recomendados? & \dots & \dots \\
+    \midrule
+    \textbf{P-09} & Dado que se maneja información médica y diagnósticos confidenciales, ¿Qué información específica sí debe conocer el profesor o tutor para aplicar el ajuste y qué datos clínicos deben mantenerse estrictamente restringidos? & \dots & \dots \\
+    \bottomrule
+\end{tabularx}
+\vspace{0.3cm}
+
+\subsection{Criterios para el registro durante la entrevista}
+Durante la sesión de entrevista, el escribano deberá registrar:
+\begin{itemize}
+    \item La respuesta textual o acuerdo alcanzado para cada pregunta \texttt{P-nn}.
+    \item Si la respuesta genera una nueva Regla de Negocio implícita, se le asignará un identificador provisional (\texttt{RN-NEW-nn}).
+    \item Si la respuesta aclara el flujo de trabajo, se utilizará como base para la construcción formal de los Casos de Uso (\texttt{CU-nn}).
+\end{itemize}
+
+\section{Preparación y ejecución de las sesiones}
+\subsection{Actividades previas}
+\begin{enumerate}
+    \item Confirmar objetivo, alcance, participantes y duración.
+    \item Revisar la documentación disponible: [documentos o sistemas].
+    \item Preparar la agenda, preguntas guía y material de trabajo.
+    \item Distribuir la agenda y los objetivos con antelación.
+\end{enumerate}
+
+\subsection{Registro de resultados}
+En cada sesión se deben registrar las decisiones, requisitos identificados,
+supuestos, restricciones, dudas y acciones pendientes. El responsable del
+registro será \textit{Germán Uriel Marcial Carrasco} y el repositorio oficial será [ubicación].
+
+\section{Validación y trazabilidad}
+\begin{tabularx}{\textwidth}{Y Y Y Y}
+    \toprule
+    \rowcolor{tablebg}
+    \textbf{ID} & \textbf{Hallazgo (Regla, Pregunta o Requisito)} & \textbf{Fuente} & \textbf{Estado} \\
+    \midrule
+    RN-AJU-01 & [Enunciado atómico de la regla de negocio] & Reglamento UV, Art. X & Validado \\
+    P-01 & ¿Quién es el encargado de autorizar el ajuste razonable? & Análisis documental & Pendiente de entrevista \\
+    CU-01 & [Nombre del caso de uso a nivel objetivo] & Entrevista CENDHIU & Pendiente de validación \\
+    \bottomrule
+\end{tabularx}
+
+\section{Riesgos, supuestos y acciones}
+\begin{tabularx}{\textwidth}{Y Y Y Y}
+    \toprule
+    \rowcolor{tablebg}
+    \textbf{Tipo} & \textbf{Descripción} & \textbf{Impacto} & \textbf{Mitigación} \\
+    \midrule
+    Riesgo & [Disponibilidad limitada de interesados] & [Alto/Medio/Bajo] &
+    [Acción preventiva] \\
+    Supuesto & [Supuesto del proyecto] & [Consecuencia si no se cumple] &
+    [Cómo comprobarlo] \\
+    \bottomrule
+\end{tabularx}
+
+\section{Aprobación}
+La aprobación confirma que el alcance, las técnicas, los participantes y los
+entregables descritos en este plan son adecuados para iniciar la elicitación.
+
+\vspace{1cm}
+\begin{tabularx}{\textwidth}{X X}
+    \textbf{Elaboró:} Ahmed Yamil García Ibáñez & \textbf{Fecha:} \today \\[1.2cm]
+    \textbf{Revisó:} Germán Uriel Marcial Carrasco & \textbf{Fecha:} \today \\[1.2cm]
+    \textbf{Revisó:} Emilio Birto Zeferino & \textbf{Fecha:} \today \\[1.2cm]
+    \textbf{Aprobó:} Dr. Jorge Octavio Ocharán Hernándéz & \textbf{Fecha:} \today \\
+\end{tabularx}
+
+\end{document}
