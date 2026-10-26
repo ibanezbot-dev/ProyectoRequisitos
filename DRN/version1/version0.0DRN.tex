@@ -1,0 +1,517 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- PAQUETES DE CONFIGURACIÓN Y TIPOGRAFÍA ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[margin=2.5cm,headheight=24pt]{geometry}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+
+% --- PAQUETES GRÁFICOS, DIAGRAMAS Y TABLAS ---
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{mdframed}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, trees}
+
+% --- CONFIGURACIÓN DE COLORES CORPORATIVOS ---
+\definecolor{primary}{RGB}{31, 78, 121}      % Azul Corporativo Principal
+\definecolor{secondary}{RGB}{89, 89, 89}     % Gris Oscuro
+\definecolor{accent}{RGB}{192, 0, 0}         % Rojo Énfasis
+\definecolor{lightbg}{RGB}{245, 247, 250}    % Fondo Claro para Cajas de Instrucción
+\definecolor{boxborder}{RGB}{180, 200, 220}  % Borde Caja Instrucción
+\definecolor{tablebg}{RGB}{235, 242, 250}    % Fondo Encabezados Tablas
+
+% --- ENLACES Y METADATOS ---
+\usepackage[
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    citecolor=primary,
+    pdftitle={DRN - Sistema de Apoyo al Procedimiento de Ajustes Razonables Currículares},
+    pdfauthor={Ahmed Yamil García Ibáñez},
+]{hyperref}
+
+% --- CONFIGURACIÓN DE ENCABEZADOS Y PIES DE PÁGINA ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\parbox[b]{0.45\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Negocio}}}
+\fancyhead[R]{\parbox[b]{0.50\textwidth}{\raggedleft\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% --- ESTILO DE TÍTULOS ---
+\titleformat{\section}
+  {\color{primary}\normalfont\Large\bfseries}
+  {\thesection}{1em}{}
+  [\color{primary}\titlerule]
+
+\titleformat{\subsection}
+  {\color{primary}\normalfont\large\bfseries}
+  {\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+  {\color{secondary}\normalfont\bfseries}
+  {\thesubsubsection}{1em}{}
+
+\setlist[itemize]{noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
+\setlist[enumerate]{noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
+
+% --- CAJA DE INSTRUCCIONES / GUÍA PARA EL USUARIO ---
+\newmdenv[
+    backgroundcolor=lightbg,
+    linecolor=boxborder,
+    linewidth=0.8pt,
+    roundcorner=4pt,
+    innerleftmargin=12pt,
+    innerrightmargin=12pt,
+    innertopmargin=8pt,
+    innerbottommargin=8pt
+]{instruccion}
+
+\begin{document}
+
+% =========================================================================
+% PORTADA DEL DOCUMENTO
+% =========================================================================
+\begin{titlepage}
+    \centering
+    \vspace*{0.5cm}
+    {\huge \bfseries \color{primary} Documento de Requisitos de Negocio}\\[0.4cm]
+    \rule{\linewidth}{1.8pt}\\[0.8cm]
+    
+    {\LARGE \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Currículares}}\\[0.4cm]
+    {\large \textit{Plantilla inicial}}\\[1.5cm]
+
+
+    
+    \vfill
+    
+    \begin{tabular}{ll}
+        \textbf{Organización / Cliente:} & [Nombre de la Empresa, Facultad o Dependencia] \\
+        \textbf{Patrocinador Ejecutivo (Sponsor):} & [Nombre y Cargo del Patrocinador] \\
+        \textbf{Analista de Negocio (Lead BA):} & [Nombre del Analista de Negocio] \\
+        \textbf{Líder Técnico / Arquitecto:} & [Nombre del Líder de Desarrollo / Arquitecto] \\
+        \textbf{Fecha de Emisión:} & \today \\
+        \textbf{Estado del Documento:} & [Borrador / En Revisión / Aprobado (Línea Base)] \\
+    \end{tabular}
+    
+    \vspace*{0.5cm}
+\end{titlepage}
+
+% =========================================================================
+% HISTORIAL DE REVISIONES Y CONTROL DE CAMBIOS
+% =========================================================================
+\section*{Control de Revisiones y Cambios}
+\addcontentsline{toc}{section}{Control de Revisiones y Cambios}
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{c c X c}
+\toprule
+\rowcolor{tablebg}
+\textbf{Versión} & \textbf{Fecha} & \textbf{Descripción del Cambio / Resumen de Modificaciones} & \textbf{Autor} \\
+\midrule
+0.1 & [Fecha] & Borrador inicial para revisión interna con el equipo de análisis. & [Nombre BA] \\
+0.2 & [Fecha] & Incorporación de comentarios del Patrocinador en objetivos y métricas. & [Nombre BA] \\
+1.0 & [Fecha] & Versión final aprobada para establecer la línea base del proyecto. & [Nombre BA / Sponsor] \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\newpage
+\tableofcontents
+\newpage
+
+% =========================================================================
+% 1. REQUISITOS DE NEGOCIO
+% =========================================================================
+\section{Requisitos de Negocio}
+
+Los requisitos de negocio definen el contexto estratégico, el problema a resolver y los beneficios cuantificables que la organización espera alcanzar al desarrollar la solución. Representan la cúspide de la cadena de trazabilidad de requisitos.
+
+\subsection{Antecedentes}
+
+\begin{instruccion}
+    \textbf{Pauta de redacción:} Resuma la historia, el contexto y los motivos que impulsaron el inicio del proyecto. Describa cómo opera actualmente el negocio (proceso \textit{as-is}), qué limitaciones o cuellos de botella existen (ej. registros manuales en papel, sistemas desconectados) y qué evento o decisión institucional desencadenó esta iniciativa.
+\end{instruccion}
+
+[Redacte aquí los antecedentes del proyecto. Por ejemplo: \textit{"Actualmente, el departamento de Recursos Audiovisuales gestiona el préstamo de más de 120 proyectores y equipos de cómputo mediante libretas físicas de papel. Esta modalidad genera pérdida recurrente de control sobre la tenencia de los activos, devoluciones tardías que afectan a las clases subsiguientes e incertidumbre sobre la disponibilidad real del inventario..."}]
+
+\subsection{Oportunidad de Negocio}
+
+\begin{instruccion}
+    \textbf{Pauta de redacción:} Para un sistema corporativo interno, describa el problema de negocio exacto que se está resolviendo o el proceso que se mejorará, así como el entorno en que operará. Para un producto comercial, describa el nicho de mercado, la ventaja competitiva y por qué la solución será atractiva frente a alternativas existentes.
+\end{instruccion}
+
+[Describa aquí la oportunidad o justificación del problema. Por ejemplo: \textit{"La automatización del ciclo de vida del préstamo permitirá erradicar la falta de disponibilidad de equipos para profesores, garantizando la trazabilidad en tiempo real y generando datos históricos confiables para orientar las compras de equipamiento del próximo ciclo presupuestal..."}]
+
+\subsection{Objetivos de Negocio}
+
+\begin{instruccion}
+    \textbf{Pauta de redacción:} Enuncie las metas concretas, cuantificables y verificables del negocio (financieras y no financieras). Evite formulaciones vagas como \textit{"mejorar la experiencia del usuario"}. Utilice indicadores con metas numéricas y plazos claros.
+\end{instruccion}
+
+\begin{table}[H]
+\centering
+\caption{Objetivos de Negocio del Proyecto}
+\small
+\begin{tabularx}{\textwidth}{c X}
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Enunciado del Objetivo de Negocio}\\
+\midrule
+\textbf{ON-01} & Conocer en todo momento la ubicación y tenencia de cada equipo. \\
+\textbf{ON-02} & Reducir la tasa de devoluciones tardías durante el semestre. \\
+\textbf{ON-03} & Optimizar el presupuesto anual de adquisición de equipamiento. \\
+\textbf{ON-04} & [Enunciado del objetivo específico 4] \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Métricas de Éxito}
+
+\begin{instruccion}
+    \textbf{Pauta de redacción:} Defina los indicadores clave de rendimiento (\textit{KPIs}) que permitirán evaluar si el proyecto está alcanzando sus objetivos. Combine métricas tempranas / intermedias (\textit{leading indicators}) con métricas finales de resultado (\textit{lagging indicators}).
+\end{instruccion}
+
+\begin{table}[H]
+\centering
+\caption{Métricas de Éxito}
+\small
+\begin{tabularx}{\textwidth}{c X c c X}
+\toprule
+\rowcolor{tablebg}
+\textbf{ID Obj.} & \textbf{Indicador de Éxito (KPI)} & \textbf{Línea Base} & \textbf{Meta Esperada} & \textbf{Método de Medición} \\
+\midrule
+\textbf{OB-01} & Porcentaje de discrepancias en inventario físico vs. sistema. & 35\% de extravíos & $<$ 1\% discrepancia & Auditoría quincenal de almacén. \\
+\textbf{OB-02} & Incidencias registradas de devoluciones fuera de hora. & 140 casos/mes & $\le$ 70 casos/mes & Reporte de auditoría del sistema. \\
+\textbf{OB-03} & Horas hombre invertidas en conciliación de inventarios. & 25 horas/semana & $\le$ 3 horas/semana & Registro operativo semanal. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Declaración de Visión del Producto}
+
+\begin{instruccion}
+    \textbf{Pauta de redacción:} Redacte una visión concisa y equilibrada utilizando la plantilla estándar de palabras clave de Geoffrey Moore (\textit{Crossing the Chasm}):
+\end{instruccion}
+
+\begin{mdframed}[backgroundcolor=lightbg, linecolor=primary, linewidth=1pt, roundcorner=4pt]
+\small
+\begin{description}[leftmargin=!, labelwidth=3.2cm]
+    \item[\textbf{Para:}] [Clientes / usuarios objetivo que tienen la necesidad o problema]
+    \item[\textbf{Que:}] [Declaración de la necesidad, insatisfacción u oportunidad de negocio]
+    \item[\textbf{El / La:}] [Nombre oficial del producto o sistema propuesto]
+    \item[\textbf{Es un / una:}] [Categoría del producto o tipo de sistema informático]
+    \item[\textbf{Que:}] [Capacidades esenciales, beneficios primarios y valor que entrega]
+    \item[\textbf{A diferencia de:}] [Alternativa actual, proceso manual o sistema legado competidor]
+    \item[\textbf{Nuestro producto:}] [Diferenciación principal y ventaja competitiva de la solución]
+\end{description}
+\end{mdframed}
+
+\textbf{Ejemplo Redactado:}
+\textit{«\textbf{Para} los profesores y el personal de Recursos Audiovisuales \textbf{que} requieren apartar, prestar y devolver equipos audiovisuales para actividades académicas, \textbf{el} Sistema de Gestión de Préstamos Audiovisuales \textbf{es una} aplicación web corporativa \textbf{que} automatiza el control de inventario en tiempo real, registra la tenencia de cada activo y gestiona las penalizaciones por retraso. \textbf{A diferencia del} registro manual actual en libretas de papel, \textbf{nuestro producto} garantiza la disponibilidad inmediata de información, bloquea solicitudes automáticas ante suspensiones y genera reportes de uso para la toma de decisiones institucionales.»}
+
+\subsection{Riesgos de Negocio}
+
+\begin{instruccion}
+    \textbf{Pauta de redacción:} Identifique los riesgos que podrían impedir obtener los beneficios esperados del negocio (factores de adopción cultural, rechazo de usuarios, fallos de conectividad, obsolescencia tecnológica o riesgos regulatorios).
+\end{instruccion}
+
+\begin{table}[H]
+\centering
+\caption{Matriz de Riesgos de Negocio y Estrategias de Mitigación}
+\small
+\begin{tabularx}{\textwidth}{c X c c X}
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Descripción del Riesgo de Negocio} & \textbf{Prob.} & \textbf{Imp.} & \textbf{Estrategia de Mitigación} \\
+\midrule
+\textbf{RI-01} & Resistencia al cambio del personal operativo acostumbrado a la libreta de papel. & Media & Alto & Capacitación temprana y participación de un \textit{Product Champion} en el diseño. \\
+\textbf{RI-02} & Incumplimiento de la regla de penalización por falta de respaldo normativo formal. & Baja & Alto & Validación jurídica previa y aprobación del reglamento por parte de Dirección. \\
+\textbf{RI-03} & Retrasos en la adquisición de hardware de lectura (ej. lectores ópticos). & Media & Medio & Permitir captura manual por código alfanumérico como alternativa de contingencia. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Supuestos y Dependencias de Negocio}
+
+\begin{table}[H]
+\centering
+\caption{Supuestos y Dependencias de Negocio}
+\small
+\begin{tabularx}{\textwidth}{c X}
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Descripción} \\
+\midrule
+\textbf{SU-01} & Se asume que cada aula cuenta con conectividad a la red institucional para validar reservas. \\
+\textbf{SU-02} & Se asume que todos los profesores cuentan con credencial institucional vigente y cuenta de correo oficial. \\
+\textbf{DE-01} & Disponibilidad del servicio web del sistema central de personal docente para autenticación. \\
+\textbf{DE-02} & Publicación oficial del catálogo actualizado de inventario por parte de la Jefatura. \\
+    \bottomrule
+\end{tabularx}
+\end{table}
+
+% =========================================================================
+% 2. ALCANCE Y LIMITACIONES DEL PROYECTO
+% =========================================================================
+\section{Alcance y Limitaciones}
+
+El alcance delimita la frontera de la solución propuesta. Establece explícitamente qué responsabilidades y capacidades pertenecerán al sistema y cuáles quedarán excluidas para evitar la corrupción del alcance (\textit{scope creep}).
+
+\subsection{Características Principales}
+
+\begin{instruccion} 
+    \textbf{Pauta de redacción:} Liste las capacidades de alto nivel del producto. Una característica (\textit{feature}) es un conjunto de capacidades relacionadas lógicamente que proporcionan valor al usuario. Se recomienda estructurarlas en forma de \textbf{Árbol de Características} (\textit{Feature Tree}) en tres niveles: Nivel 1 (Área funcional), Nivel 2 (Sub-capacidad) y Nivel 3 (Detalle operativo).
+\end{instruccion}
+
+\begin{table}[H]
+\centering
+\caption{Características Principales del Producto}
+\small
+\begin{tabularx}{\textwidth}{c X}
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Características Principales}\\
+\midrule
+\textbf{CAR-01} & Conocer en todo momento la ubicación y tenencia de cada equipo. \\
+\textbf{CAR-02} & Reducir la tasa de devoluciones tardías durante el semestre. \\
+\textbf{CAR-03} & Optimizar el presupuesto anual de adquisición de equipamiento. \\
+\textbf{CAR-04} & [Enunciado del objetivo específico 4] \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Alcance de la Versión Inicial}
+
+\begin{instruccion}
+    \textbf{Pauta de redacción:} Detalle el subconjunto de características que integrarán el Producto Mínimo Viable (\textit{MVP}) para la primera entrega a producción. Esto asegura entregar valor inmediato al negocio y validar la solución en campo.
+\end{instruccion}
+
+\begin{table}[H]
+\centering
+\caption{Alcance de la Versión Inicial}
+\small
+\begin{tabularx}{\textwidth}{c X}
+\toprule
+\rowcolor{tablebg}
+\textbf{Caracterísitca} & \textbf{Lanzamiento 1}\\
+\midrule
+\textbf{CAR-01} & Conocer en todo momento la ubicación y tenencia de cada equipo. \\
+\textbf{CAR-02} & Reducir la tasa de devoluciones tardías durante el semestre. \\
+\textbf{CAR-03} & Optimizar el presupuesto anual de adquisición de equipamiento. \\
+\textbf{CAR-04} & [Enunciado del objetivo específico 4] \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Alcance de Versiones Posteriores}
+
+\begin{table}[H]
+\centering
+\caption{Alcance de la Versión Inicial}
+\small
+\begin{tabularx}{\textwidth}{c X X}
+\toprule
+\rowcolor{tablebg}
+\textbf{Característica} & \textbf{Lanzamiento 2} & \textbf{Lanzamiento 3} \\
+\midrule
+\textbf{CAR-01} & Conocer en todo momento la ubicación y tenencia de cada equipo. & \\
+\textbf{CAR-02} & Reducir la tasa de devoluciones tardías durante el semestre. & Implementación completa \\
+\textbf{CAR-03} & Optimizar el presupuesto anual de adquisición de equipamiento. & \\
+\textbf{CAR-04} & [Enunciado del objetivo específico 4] & \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Limitaciones y Exclusiones}
+
+\begin{instruccion}
+    \textbf{Pauta de redacción:} Indique explícitamente lo que el producto \textbf{NO} hará. Señalar las exclusiones previene expectativas infundadas de los interesados y frena solicitudes fuera de alcance.
+\end{instruccion}
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{c X}
+\textbf{LI-01} & Conocer en todo momento la ubicación y tenencia de cada equipo. \\
+\textbf{LI-02} & Reducir la tasa de devoluciones tardías durante el semestre. \\
+\textbf{LI-03} & Optimizar el presupuesto anual de adquisición de equipamiento. \\
+\textbf{LI-04} & [Enunciado del objetivo específico 4] \\
+\end{tabularx}
+\end{table}
+
+%%\subsection{Modelos de Representación del Alcance}
+
+%%\subsubsection{Diagrama de Contexto del Sistema}
+
+%%El diagrama de contexto delimita el límite de la solución informática identificando los actores o entidades externas (\textit{terminadores}) que intercambian datos con el sistema central.
+
+%%\begin{figure}[H]
+%%\centering
+%%\begin{tikzpicture}[
+    %%box/.style={rectangle, draw=primary, fill=lightbg, rounded corners=3pt, font=\scriptsize\bfseries, minimum width=2.6cm, minimum height=1.1cm, align=center},
+    %%system/.style={circle, draw=primary, fill=tablebg, font=\small\bfseries, minimum size=3.2cm, align=center, line width=1.2pt},
+    %%flow/.style={-{Latex[length=2.5mm]}, draw=primary, thick, font=\tiny}
+%%]
+% Nodo central
+%%\node[system] (sys) {Sistema de\\Gestión de\\Préstamos};
+
+% Terminadores externos
+%%\node[box, above=2.2cm of sys] (prof) {Profesor\\(Usuario Externo)};
+%%\node[box, left=3.0cm of sys] (oper) {Encargado de Préstamos\\(Operador Ventanilla)};
+%%\node[box, right=3.0cm of sys] (maint) {Proveedor de Mantenimiento\\(Actor Externo)};
+%%\node[box, below=2.2cm of sys] (dir) {Dirección de Facultad\\(Interesado Consultivo)};
+
+% Flujos de datos
+%%\draw[flow] (prof.south west) -- node[left] {Solicitud de reserva} (sys.north west);
+%%\draw[flow] (sys.north east) -- node[right] {Confirmación / Saldo de faltas} (prof.south east);
+
+%%\draw[flow] (oper.10) -- node[above] {Registro préstamo / daño} (sys.170);
+%%\draw[flow] (sys.190) -- node[below] {Datos de validación} (oper.350);
+
+%%\draw[flow] (sys.10) -- node[above] {Notificación de avería} (maint.170);
+%%\draw[flow] (maint.190) -- node[below] {Confirmación reparación} (sys.350);
+
+%%\draw[flow] (sys.south) -- node[right] {Reporte de uso y compras} (dir.north);
+%%\end{tikzpicture}
+%%\caption{Diagrama de Contexto del Sistema (Delimitación del Alcance Operativo)}
+%%\end{figure}
+
+%%\subsubsection{Lista de Eventos del Dominio}
+
+%%\begin{table}[H]
+%%\centering
+%%\caption{Lista de Eventos del Negocio que Desencadenan Interacción con el Sistema}
+%%\small
+%%\begin{tabularx}{\textwidth}{c X c X}
+%%\toprule
+%%\rowcolor{tablebg}
+%%\textbf{ID Evento} & \textbf{Descripción del Evento} & \textbf{Tipo de Evento} & \textbf{Respuesta del Sistema / Caso de Uso} \\
+%%\midrule
+%%\textbf{EV-01} & Un profesor solicita un equipo para su clase. & Negocio & Consulta disponibilidad y registra reserva. \\
+%%\textbf{EV-02} & Se realiza la entrega física en ventanilla. & Negocio & Cambia estado del equipo a "En Préstamo". \\
+%%\textbf{EV-03} & Se devuelve un equipo prestado. & Negocio & Registra retorno y evalúa condición física. \\
+%%\textbf{EV-04} & Se cumple la hora límite del día sin devolución. & Temporal & Marca préstamo como tardío e incrementa faltas. \\
+%%\textbf{EV-05} & Fin de semestre lectivo para planificación anual. & Temporal & Genera estadísticas consolidadas de uso y deterioro. \\
+%%\bottomrule
+%%\end{tabularx}
+%%\end{table}
+
+% =========================================================================
+% 3. CONTEXTO DE NEGOCIO
+% =========================================================================
+\section{Contexto de Negocio}
+
+\subsection{Perfiles de Interesados y Clases de Usuarios}
+
+\begin{table}[H]
+\centering
+\caption{Matriz de Caracterización de Interesados del Proyecto}
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries}l X c X}
+\toprule
+\rowcolor{tablebg}
+Interesado & Beneficio / Valor Esperado & Actitud & Características de Interés / Restricciones \\
+\midrule
+Profesorado & Certeza de contar con equipo audiovisual funcional para sus clases. & Favorable & Exigen rapidez en ventanilla ($<$ 1 minuto por trámite). \\
+\addlinespace
+Encargado de Préstamos & Eliminación de libretas de papel y respaldo automatizado ante reclamos. & Altamente Favorable & Requiere interfaz clara, intuitiva y lectura rápida de códigos. \\
+\addlinespace
+Jefatura de Recursos & Control estricto del inventario y aplicación imparcial del reglamento. & Favorable & Requiere alertas de retrasos y tableros de control. \\
+\addlinespace
+Dirección de Facultad & Justificación basada en evidencia para las adquisiciones presupuestales. & Favorable & Interés exclusivo en métricas agregadas y reducción de costos. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Prioridades del Proyecto}
+
+\begin{instruccion}
+    \textbf{Pauta de redacción:} Para permitir una toma de decisiones ágil ante imprevistos, los interesados deben negociar las prioridades del proyecto a través de las 5 dimensiones estándar (Wiegers, 2007):
+    \begin{itemize}
+        \item \textbf{Conductor (Driver):} La dimensión más crítica de éxito; debe cumplirse estrictamente.
+        \item \textbf{Restricción (Constraint):} Un límite preestablecido dentro del cual el equipo debe operar.
+        \item \textbf{Grado de Libertad (Degree of Freedom):} Dimensión flexible donde el equipo puede hacer ajustes.
+    \end{itemize}
+\end{instruccion}
+
+\begin{table}[H]
+\centering
+\caption{Matriz de Prioridades y Dimensiones del Proyecto}
+\small
+\begin{tabularx}{\textwidth}{l c X}
+\toprule
+\rowcolor{tablebg}
+\textbf{Dimensión} & \textbf{Clasificación} & \textbf{Justificación y Parámetros Negociados} \\
+\midrule
+\textbf{Cronograma (Schedule)} & \textbf{Conductor (Driver)} & Debe estar operando al 100\% el día de inicio del nuevo semestre lectivo. \\
+\addlinespace
+\textbf{Calidad (Quality)} & \textbf{Restricción (Constraint)} & Ningún préstamo puede cerrarse con datos inconsistentes ni pérdida de trazabilidad. \\
+\addlinespace
+\textbf{Alcance (Scope)} & \textbf{Grado de Libertad} & Las funciones secundarias (ej. reportes predictivos) pueden diferirse a la versión 2.0. \\
+\addlinespace
+\textbf{Costo (Cost)} & \textbf{Restricción (Constraint)} & No se cuenta con presupuesto extraordinario; debe construirse con recursos propios. \\
+\addlinespace
+\textbf{Personal (Staff)} & \textbf{Grado de Libertad} & Se puede incorporar apoyo de prestadores de servicio social para captura de catálogo. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Consideraciones de Despliegue}
+
+\begin{itemize}
+    \item \textbf{Migración y Carga de Datos:} Levantamiento físico del inventario para etiquetado y carga inicial del catálogo de equipos antes de la puesta en marcha.
+    \item \textbf{Capacitación y Transición:} Taller práctico de 2 horas con los operadores de ventanilla una semana antes del inicio del semestre.
+    \item \textbf{Coexistencia y Contingencia:} Durante los primeros 5 días hábiles se mantendrá un respaldo en libreta física para registrar operaciones en caso de cortes de fluido eléctrico o fallas de red.
+\end{itemize}
+
+% =========================================================================
+% 4. APROBACIONES Y COMPROMISO FORMAL (SIGN-OFF)
+% =========================================================================
+%%\section{Aprobación y Compromiso de la Línea Base (Sign-off)}
+
+%%Las firmas a continuación certifican la revisión, acuerdo y aprobación formal del presente Documento de Requisitos de Negocio. Representan el compromiso de que los objetivos, alcance y limitaciones aquí definidos constituyen la base oficial para el desarrollo del software.
+
+%%\vspace{1.0cm}
+
+%%\begin{table}[H]
+%%\centering
+%%\begin{tabularx}{\textwidth}{X X}
+%%\toprule
+%%\textbf{Por el Cliente / Patrocinador:} & \textbf{Por el Equipo de Análisis / Proyecto:} \\
+%%\midrule
+%%\vspace{1.5cm} & \vspace{1.5cm} \\
+%%\cline{1-1} \cline{2-2}
+%%\textbf{Firma:} \underline{\hspace{4cm}} & \textbf{Firma:} \underline{\hspace{4cm}} \\
+%%\textbf{Nombre:} [Nombre del Patrocinador] & \textbf{Nombre:} [Nombre del Analista Líder] \\
+%%\textbf{Cargo:} Patrocinador Ejecutivo & \textbf{Cargo:} Analista de Negocio Líder \\
+%%\textbf{Fecha:} \underline{\hspace{3cm}} & \textbf{Fecha:} \underline{\hspace{3cm}} \\
+%%\vspace{1.0cm} & \vspace{1.0cm} \\
+%%\cline{1-1} \cline{2-2}
+%%\textbf{Firma:} \underline{\hspace{4cm}} & \textbf{Firma:} \underline{\hspace{4cm}} \\
+%%\textbf{Nombre:} [Nombre del Líder Técnico] & \textbf{Nombre:} [Nombre del Product Champion] \\
+%%\textbf{Cargo:} Líder Técnico / Arquitecto & \textbf{Cargo:} Representante de Usuarios Clave \\
+%%\textbf{Fecha:} \underline{\hspace{3cm}} & \textbf{Fecha:} \underline{\hspace{3cm}} \\
+%%\bottomrule
+%%\end{tabularx}
+%%\end{table}
+
+\end{document}

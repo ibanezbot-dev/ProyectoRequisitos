@@ -1,0 +1,18 @@
+\contentsline {section}{Control de Revisiones y Cambios}{1}{Doc-Start}%
+\contentsline {section}{\numberline {1}Requisitos de Negocio}{3}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Antecedentes}{3}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Oportunidad de Negocio}{3}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Objetivos de Negocio}{3}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Métricas de Éxito}{3}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Declaración de Visión del Producto}{4}{subsection.1.5}%
+\contentsline {subsection}{\numberline {1.6}Riesgos de Negocio}{4}{subsection.1.6}%
+\contentsline {subsection}{\numberline {1.7}Supuestos y Dependencias de Negocio}{5}{subsection.1.7}%
+\contentsline {section}{\numberline {2}Alcance y Limitaciones}{5}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Características Principales}{5}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Alcance de la Versión Inicial}{5}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Alcance de Versiones Posteriores}{6}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Limitaciones y Exclusiones}{6}{subsection.2.4}%
+\contentsline {section}{\numberline {3}Contexto de Negocio}{6}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Perfiles de Interesados y Clases de Usuarios}{7}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Prioridades del Proyecto}{7}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Consideraciones de Despliegue}{8}{subsection.3.3}%
