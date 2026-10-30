@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1792991995.12648 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/version0.0DRN.tex" "version0.0DRN.pdf" "version0.0DRN" 1792991996.05683 0
+["pdflatex"] 1793333585.45924 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/version0.0DRN.tex" "version0.0DRN.pdf" "version0.0DRN" 1793333586.44232 0
   "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1791771930 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1774489468 13333487 93dcce76164bd62c47fa034c6e15b1c0 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -192,11 +192,11 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1790507212 2294 840ca847edaf2be963de3005b9031aad ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
-  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/version0.0DRN.tex" 1792991994 25503 2a6f851963f60d4989ca6c159b1afcc5 ""
-  "version0.0DRN.aux" 1792991995 3938 fd46e4b13a6443515d25ed9bd2553ef2 "pdflatex"
-  "version0.0DRN.out" 1792991995 3445 15777d08617672dc079a44075c303376 "pdflatex"
-  "version0.0DRN.tex" 1792991994 25503 2a6f851963f60d4989ca6c159b1afcc5 ""
-  "version0.0DRN.toc" 1792991995 1601 86405a76734b478a5e3970dd58bdc261 "pdflatex"
+  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/version0.0DRN.tex" 1793333584 25544 20c702b73d55a23476f0ba6868676373 ""
+  "version0.0DRN.aux" 1793333586 4156 ec665a9eb2f3ecbdac8a4c1c31ff3f15 "pdflatex"
+  "version0.0DRN.out" 1793333586 3617 efba604684decc8b43073baff17f5d17 "pdflatex"
+  "version0.0DRN.tex" 1793333584 25544 20c702b73d55a23476f0ba6868676373 ""
+  "version0.0DRN.toc" 1793333586 1737 b7eb018a55fe20eb44533ccc612c4e9e "pdflatex"
   (generated)
   "version0.0DRN.aux"
   "version0.0DRN.log"

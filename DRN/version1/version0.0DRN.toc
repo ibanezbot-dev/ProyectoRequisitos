@@ -16,3 +16,5 @@
 \contentsline {subsection}{\numberline {3.1}Perfiles de Interesados y Clases de Usuarios}{7}{subsection.3.1}%
 \contentsline {subsection}{\numberline {3.2}Prioridades del Proyecto}{7}{subsection.3.2}%
 \contentsline {subsection}{\numberline {3.3}Consideraciones de Despliegue}{8}{subsection.3.3}%
+\contentsline {section}{\numberline {4}Anexos}{8}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Glosario}{8}{subsection.4.1}%
