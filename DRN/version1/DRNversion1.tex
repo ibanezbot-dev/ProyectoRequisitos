@@ -1,6 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 
 % --- PAQUETES DE CONFIGURACIÓN Y TIPOGRAFÍA ---
+\usepackage[spanish, es-nodecimaldot]{babel}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{amssymb}
@@ -26,6 +27,7 @@
 \usepackage{float}
 \usepackage{tikz}
 \usetikzlibrary{shapes.geometric, arrows.meta, positioning, trees}
+\setlength{\emergencystretch}{3em}
 
 % --- CONFIGURACIÓN DE COLORES CORPORATIVOS ---
 \definecolor{primary}{RGB}{31, 78, 121}      % Azul Corporativo Principal
@@ -84,6 +86,7 @@
 ]{instruccion}
 
 \begin{document}
+\hypersetup{pageanchor=false}
 
 % =========================================================================
 % PORTADA DEL DOCUMENTO
@@ -114,6 +117,7 @@
     
     \vspace*{0.5cm}
 \end{titlepage}
+\hypersetup{pageanchor=true}
 
 % =========================================================================
 % HISTORIAL DE REVISIONES Y CONTROL DE CAMBIOS
@@ -129,9 +133,9 @@
 \rowcolor{tablebg}
 \textbf{Versión} & \textbf{Fecha} & \textbf{Descripción del Cambio} & \textbf{Tarea} & \textbf{Responsable} & \textbf{Revisor} \\
 \midrule
-0.1 & [Fecha] & Borrador inicial para revisión interna con el equipo de análisis. & [Nombre BA] \\
-0.2 & [Fecha] & Incorporación de comentarios del Patrocinador en objetivos y métricas. & [Nombre BA] \\
-1.0 & [Fecha] & Versión final aprobada para establecer la línea base del proyecto. & [Nombre BA] \\
+0.1 & [Fecha] & Borrador inicial para revisión interna con el equipo de análisis. & [Tarea] & [Responsable] & [Revisor] \\
+0.2 & [Fecha] & Incorporación de comentarios del Patrocinador en objetivos y métricas. & [Tarea] & [Responsable] & [Revisor] \\
+1.0 & [Fecha] & Versión final aprobada para establecer la línea base del proyecto. & [Tarea] & [Responsable] & [Revisor] \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -195,7 +199,7 @@ Los requisitos de negocio definen el contexto estratégico, el problema a resolv
 \centering
 \caption{Métricas de Éxito}
 \small
-\begin{tabularx}{\textwidth}{c X c c X}
+\begin{tabularx}{\textwidth}{c >{\raggedright\arraybackslash}X c c >{\raggedright\arraybackslash}X}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID Obj.} & \textbf{Indicador de Éxito (KPI)} & \textbf{Línea Base} & \textbf{Meta Esperada} & \textbf{Método de Medición} \\
@@ -311,7 +315,7 @@ El alcance delimita la frontera de la solución propuesta. Establece explícitam
 \begin{tabularx}{\textwidth}{c X}
 \toprule
 \rowcolor{tablebg}
-\textbf{Caracterísitca} & \textbf{Lanzamiento 1}\\
+\textbf{Característica} & \textbf{Lanzamiento 1}\\
 \midrule
 \textbf{CAR-01} & Conocer en todo momento la ubicación y tenencia de cada equipo. \\
 \textbf{CAR-02} & Reducir la tasa de devoluciones tardías durante el semestre. \\
@@ -425,7 +429,7 @@ El alcance delimita la frontera de la solución propuesta. Establece explícitam
 \centering
 \caption{Matriz de Caracterización de Interesados del Proyecto}
 \small
-\begin{tabularx}{\textwidth}{>{\bfseries}l X c X}
+\begin{tabularx}{\textwidth}{>{\bfseries}l >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}X}
 \toprule
 \rowcolor{tablebg}
 Interesado & Beneficio / Valor Esperado & Actitud & Características de Interés / Restricciones \\
