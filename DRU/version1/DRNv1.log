@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  6 NOV 2026 23:14
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  7 NOV 2026 00:37
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -889,12 +889,15 @@ LaTeX Info: Redefining \% on input line 171.
 LaTeX Info: Redefining \. on input line 194.
 LaTeX Info: Redefining \% on input line 194.
  [4]
-LaTeX Info: Redefining \. on input line 218.
-LaTeX Info: Redefining \% on input line 218.
+LaTeX Info: Redefining \. on input line 239.
+LaTeX Info: Redefining \% on input line 239.
  [5]
-LaTeX Info: Redefining \. on input line 228.
-LaTeX Info: Redefining \% on input line 228.
- [6] (DRNv1.aux
+LaTeX Info: Redefining \. on input line 249.
+LaTeX Info: Redefining \% on input line 249.
+ [6]
+LaTeX Info: Redefining \. on input line 253.
+LaTeX Info: Redefining \% on input line 253.
+ [7] (DRNv1.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -906,17 +909,17 @@ Package rerunfilecheck Info: File `DRNv1.out' has not changed.
 (rerunfilecheck)             Checksum: 3376FCA3D0F5B656613145CD726B5FF8;2893.
  ) 
 Here is how much of TeX's memory you used:
- 28960 strings out of 467871
- 540072 string characters out of 5418376
- 992268 words of memory out of 5000000
- 57195 multiletter control sequences out of 15000+600000
- 674430 words of font info for 168 fonts, out of 8000000 for 9000
+ 28986 strings out of 467871
+ 540325 string characters out of 5418376
+ 996266 words of memory out of 5000000
+ 57198 multiletter control sequences out of 15000+600000
+ 675241 words of font info for 181 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,13n,94p,1076b,624s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,13n,94p,1076b,762s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRNv1.pdf (7 pages, 56161 bytes).
+Output written on DRNv1.pdf (8 pages, 61173 bytes).
 PDF statistics:
- 145 PDF objects out of 1000 (max. 8388607)
- 24 named destinations out of 1000 (max. 500000)
+ 151 PDF objects out of 1000 (max. 8388607)
+ 26 named destinations out of 1000 (max. 500000)
  61589 words of extra memory for PDF output out of 61914 (max. 10000000)
 
