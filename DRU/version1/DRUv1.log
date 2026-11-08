@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  8 NOV 2026 00:14
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  8 NOV 2026 02:39
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -931,78 +931,191 @@ c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.
 LaTeX Info: Redefining \. on input line 233.
 LaTeX Info: Redefining \% on input line 233.
  [3]
-Overfull \hbox (455.24411pt too wide) detected at line 259
+Overfull \hbox (455.24411pt too wide) detected at line 258
 []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 258--264
+Overfull \hbox (5.32124pt too wide) in alignment at lines 257--263
 [] [] [] [] []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 266
+Overfull \hbox (455.24411pt too wide) detected at line 265
 []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 264--271
+Overfull \hbox (5.32124pt too wide) in alignment at lines 263--270
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 271--275
+Overfull \hbox (5.32124pt too wide) in alignment at lines 270--274
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 275--278
+Overfull \hbox (5.32124pt too wide) in alignment at lines 274--277
 [] [] [] [] []
  []
 
 
-Overfull \hbox (4.96805pt too wide) in paragraph at lines 286--286
+Overfull \hbox (4.96805pt too wide) in paragraph at lines 285--285
 []|\T1/phv/m/n/10 (-20) ADMINISTRACIÓN 
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 278--295
+Overfull \hbox (5.32124pt too wide) in alignment at lines 277--294
 [] [] [] [] []
  []
 
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:295: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 295.
-LaTeX Info: Redefining \% on input line 295.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:294: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 294.
+LaTeX Info: Redefining \% on input line 294.
  [4]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:295: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 295.
-LaTeX Info: Redefining \% on input line 295.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:294: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 294.
+LaTeX Info: Redefining \% on input line 294.
  [5]
-LaTeX Info: Redefining \. on input line 300.
-LaTeX Info: Redefining \% on input line 300.
- [6]
-LaTeX Info: Redefining \. on input line 328.
-LaTeX Info: Redefining \% on input line 328.
+Overfull \hbox (455.24411pt too wide) detected at line 308
+[]
+ []
+
+
+Overfull \hbox (5.32124pt too wide) in alignment at lines 307--313
+[] [] [] [] []
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 315
+[]
+ []
+
+
+Overfull \hbox (5.32124pt too wide) in alignment at lines 313--320
+[] [] [] [] []
+ []
+
+
+Overfull \hbox (5.32124pt too wide) in alignment at lines 320--324
+[] [] [] [] []
+ []
+
+
+Overfull \hbox (5.32124pt too wide) in alignment at lines 324--327
+[] [] [] [] []
+ []
+
+
+Overfull \hbox (5.32124pt too wide) in alignment at lines 327--346
+[] [] [] [] []
+ []
+
+LaTeX Info: Redefining \. on input line 346.
+LaTeX Info: Redefining \% on input line 346.
+[6]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:346: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 346.
+LaTeX Info: Redefining \% on input line 346.
  [7]
-Overfull \hbox (455.24411pt too wide) detected at line 348
-[]
- []
-
-
-Overfull \hbox (455.24411pt too wide) detected at line 355
-[]
- []
-
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:391: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 391.
-LaTeX Info: Redefining \% on input line 391.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:346: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 346.
+LaTeX Info: Redefining \% on input line 346.
  [8]
-LaTeX Info: Redefining \. on input line 402.
-LaTeX Info: Redefining \% on input line 402.
+Overfull \hbox (455.24411pt too wide) detected at line 360
+[]
+ []
+
+
+Overfull \hbox (5.29259pt too wide) in alignment at lines 359--365
+[] [] [] [] []
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 367
+[]
+ []
+
+
+Overfull \hbox (5.29259pt too wide) in alignment at lines 365--372
+[] [] [] [] []
+ []
+
+
+Overfull \hbox (5.29259pt too wide) in alignment at lines 372--376
+[] [] [] [] []
+ []
+
+
+Overfull \hbox (5.29259pt too wide) in alignment at lines 376--379
+[] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 2384) in paragraph at lines 381--381
+\T1/phv/m/n/10 (+20) CIÓN DE DIS-CA-PA-CI-
+ []
+
+
+Underfull \hbox (badness 2384) in paragraph at lines 385--385
+\T1/phv/m/n/10 (+20) CIÓN DE DIS-CA-PA-CI-
+ []
+
+
+Underfull \hbox (badness 1184) in paragraph at lines 385--385
+\T1/phv/m/n/10 (+20) DAD, COOR-DI-NA-CIÓN
+ []
+
+
+Overfull \hbox (5.29259pt too wide) in alignment at lines 379--390
+[] [] [] [] []
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:390: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 390.
+LaTeX Info: Redefining \% on input line 390.
  [9]
-LaTeX Info: Redefining \. on input line 406.
-LaTeX Info: Redefining \% on input line 406.
- [10] (DRUv1.aux
+Overfull \hbox (455.24411pt too wide) detected at line 407
+[]
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 414
+[]
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:466: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 466.
+LaTeX Info: Redefining \% on input line 466.
+ [10]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:466: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 466.
+LaTeX Info: Redefining \% on input line 466.
+ [11]
+LaTeX Info: Redefining \. on input line 483.
+LaTeX Info: Redefining \% on input line 483.
+ [12]
+Overfull \hbox (455.24411pt too wide) detected at line 511
+[]
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 518
+[]
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:554: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 554.
+LaTeX Info: Redefining \% on input line 554.
+ [13]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:554: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 554.
+LaTeX Info: Redefining \% on input line 554.
+ [14]
+LaTeX Info: Redefining \. on input line 569.
+LaTeX Info: Redefining \% on input line 569.
+ [15] (DRUv1.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -1014,17 +1127,17 @@ Package rerunfilecheck Info: File `DRUv1.out' has not changed.
 (rerunfilecheck)             Checksum: EDD6AEE09506FE160A1963B138174ABA;3127.
  ) 
 Here is how much of TeX's memory you used:
- 29247 strings out of 467871
- 543990 string characters out of 5418376
- 1016347 words of memory out of 5000000
- 57357 multiletter control sequences out of 15000+600000
- 685257 words of font info for 244 fonts, out of 8000000 for 9000
+ 29356 strings out of 467871
+ 544969 string characters out of 5418376
+ 1022551 words of memory out of 5000000
+ 57371 multiletter control sequences out of 15000+600000
+ 691353 words of font info for 302 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,13n,94p,1081b,790s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRUv1.pdf (11 pages, 101823 bytes).
+Output written on DRUv1.pdf (16 pages, 120065 bytes).
 PDF statistics:
- 181 PDF objects out of 1000 (max. 8388607)
- 32 named destinations out of 1000 (max. 500000)
- 69789 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 208 PDF objects out of 1000 (max. 8388607)
+ 40 named destinations out of 1000 (max. 500000)
+ 73885 words of extra memory for PDF output out of 74296 (max. 10000000)
 
