@@ -18,6 +18,7 @@
 \usepackage{booktabs}
 \usepackage{multirow}
 \usepackage{tabularx}
+\usepackage{xltabular}
 \usepackage{array}
 \usepackage{enumitem}
 \usepackage{fancyhdr}
@@ -36,6 +37,22 @@
 \definecolor{lightbg}{RGB}{245, 247, 250}    % Fondo Claro para Cajas de Instrucción
 \definecolor{boxborder}{RGB}{180, 200, 220}  % Borde Caja Instrucción
 \definecolor{tablebg}{RGB}{235, 242, 250}    % Fondo Encabezados Tablas
+
+% --- VARIABLES DEL PROYECTO ---
+% --- INTEGRANTES ---
+\newcommand{\integranteG}{German Uriel Marcial Carrasco}
+\newcommand{\integranteE}{Emilio Brito Zeferino}
+\newcommand{\integranteA}{Ahmed Yamil García Ibáñez}
+% --- INTERESADOS ---
+\newcommand{\interesadoCoord}{Coordinación de la UAT}
+\newcommand{\interesadoAdm}{Administración de la UAT}
+\newcommand{\interesadoEst}{Estudiantes en situación de discapacidad}
+\newcommand{\interesadoServ}{Prestadores de Servicio Social}
+\newcommand{\interesadoCEN}{CENDHIU}
+\newcommand{\interesadoDoc}{Docentes}
+\newcommand{\interesadoFac}{Facultades de la Universidad Veracruzana}
+\newcommand{\interesadoUSBI}{USBI (Unidad de Servicios Bibliotecarios y de Información)}
+\newcommand{\interesadoExt}{Usuarios externos y empresarios}
 
 % --- ENLACES Y METADATOS ---
 \usepackage[
@@ -125,21 +142,57 @@
 \section*{Control de Revisiones y Cambios}
 \addcontentsline{toc}{section}{Control de Revisiones y Cambios}
 
-\begin{table}[H]
-\centering
 \small
-\begin{tabularx}{\textwidth}{c c >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{2.6cm}}
+\begin{xltabular}{\textwidth}{
+	c
+	c 
+	>{\raggedright\arraybackslash}X 
+    >{\centering\arraybackslash}p{1.7cm}
+	>{\raggedright\arraybackslash}p{2.6cm} 
+	>{\raggedright\arraybackslash}p{2.6cm}
+}
+
 \toprule
 \rowcolor{tablebg}
 \textbf{Versión} & \textbf{Fecha} & \textbf{Descripción del Cambio} & \textbf{Tarea} & \textbf{Responsable} & \textbf{Revisor} \\
 \midrule
-0.1 & 25/10/26 & Especificación de docentes y Facultades de la Universidad Veracruzana como Stakeholders, antes se confundía con instancia externa. & T0.2 & German Uriel Marcial Carrasco & Emilio Brito Zeferino \\
-\addlinespace
-0.2 & [Fecha] & Incorporación de comentarios del Patrocinador en objetivos y métricas. & [Tarea] & [Responsable] & [Revisor] \\
-1.0 & [Fecha] & Versión final aprobada para establecer la línea base del proyecto. & [Tarea] & [Responsable] & [Revisor] \\
+\endfirsthead
+
+\toprule
+\rowcolor{tablebg}
+\textbf{Versión} & \textbf{Fecha} & \textbf{Descripción del Cambio} & \textbf{Tarea} & \textbf{Responsable} & \textbf{Revisor} \\
+\midrule
+\endhead
+
+\\
 \bottomrule
-\end{tabularx}
-\end{table}
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+0.1 & 25 oct. 26 & Especificación de docentes y Facultades de la Universidad Veracruzana como Stakeholders, antes se confundía con instancia externa. & T0.2 & \integranteG & \integranteE \\
+\addlinespace
+%% Aqui deberian ir las correciones de PY-01 que correspondería a version 0.1
+\addlinespace
+0.2 & 5 nov. 26 & Tabla de versiones completa de todo el DRN agregada. & Correciones a revisión de docente & \integranteG & [Revisor] \\
+\addlinespace
+0.2 & 5 nov. 26 & En los antecedentes se decia que la UAT gestiona el procedimiento de ajustes razonables con evidencia erronea que citaba a RC-P01-02 contradecía a las evidencias RC-P05-02, RC-R03-01 y E-10, ahora es congruente con una fuente de evidencia, pero ahora genera un Asunto Abierto. & Correciones a revisión de docente & \integranteG & [Revisor] \\
+\addlinespace
+0.2 & 5 nov. 26 & La sección de antecedentes fue revisada, verificada y justificada con la evidencia disponible. & Correciones a revisión de docente & \integranteG & [Revisor] \\
+\addlinespace
+0.2 & 5 nov. 26 & La oportunidad de negocio se ha alineado y evidenciado a la continuidad entre semestres. & Correciones a revisión de docente & \integranteG & [Revisor] \\
+\addlinespace
+0.2 & 5 nov. 26 & Los objetivos fueron corregidos, se agregaron más y se agregó la fuente a preguntar para obtener un dato faltante. & Correciones a revisión de docente & \integranteG & [Revisor] \\
+\addlinespace
+1.0 & 8 nov. 26 & El problema central identificado y su análisis no tenía o era insuficiente en evidencia o en su defecto un supuesto que lo justificara. & Correciones a revisión de docente & \integranteG & [Revisor] \\
+\addlinespace
+1.0 & 8 nov. 26 & Agregación de evidencia y situación actual de mantenimiento o reparacones. & Correcion individual & \integranteG & [Revisor] \\ % Esto se le puede atribuir a Emilio porque de lo que el hizó agarré lo mejor que nos hiciera falta.
+\addlinespace
+1.0 & 8 nov. 26 & Replanteamiento de OB-02 y OB-03 a algo estimable y acanzable. & Correcion individual & \integranteG & [Revisor] \\
+\addlinespace
+
+\end{xltabular}
 
 \newpage
 \tableofcontents
@@ -149,29 +202,36 @@
 % 1. REQUISITOS DE NEGOCIO
 % =========================================================================
 \section{Requisitos de Negocio}
-
-Los requisitos de negocio definen el contexto estratégico, el problema a resolver y los beneficios cuantificables que la organización espera alcanzar al desarrollar la solución. Representan la cúspide de la cadena de trazabilidad de requisitos.
-
 \subsection{Antecedentes y Problema}
-\begin{instruccion}
-    \textbf{Pauta de redacción:} Resuma la historia, el contexto y los motivos que impulsaron el inicio del proyecto. Describa cómo opera actualmente el negocio (proceso \textit{as-is}), qué limitaciones o cuellos de botella existen (ej. registros manuales en papel, sistemas desconectados) y qué evento o decisión institucional desencadenó esta iniciativa.
-\end{instruccion}
+\textbf{Problema Central Identificado: } La falta de un proceso institucional de seguimiento continuo hacia los apoyos de ajustes razonables para los estudiantes en situación de discapacidad (especialmente a los que poseen discapacidades invisibles [Supuesto $\rightarrow$ \hyperlink{AA-04}{AA-04}]) al cambiar de semestre obliga a la UAT a improvisar [RC-R03-01 $\rightarrow$ \hyperlink{AA-01}{AA-01}] y deja a estudiantes sin atención oportuna o con la carga de volver a gestionar sus apoyos [Supuesto, I-02 $\rightarrow$ \hyperlink{AA-04}{AA-04} y \hyperlink{AA-05}{AA-05}]. \\
 
-[Redacte aquí los antecedentes del proyecto. Por ejemplo: \textit{"Actualmente, el departamento de Recursos Audiovisuales gestiona el préstamo de más de 120 proyectores y equipos de cómputo mediante libretas físicas de papel. Esta modalidad genera pérdida recurrente de control sobre la tenencia de los activos, devoluciones tardías que afectan a las clases subsiguientes e incertidumbre sobre la disponibilidad real del inventario..."}]
+\textbf{Análisis del problema con el Método de los 5 Por qué:}
+\begin{enumerate}
+	\item ¿Por qué ocurre el problema central? \\
+	Porque la UAT realiza el seguimiento de forma independiente y no cuenta con un protocolo formal para el traspaso de información de nuevo ingreso o cambio de semestre. [DOC-46 pág. 37, RC-R03-01,E-10 $\rightarrow$ \hyperlink{AA-02}{AA-02}]
+	\item ¿Por qué no existe dicho protocolo formal? \\
+	Porque a nivel institucional no se ha establecido un proceso formal de seguimiento continuo de ajustes razonables. [RC-R03-01, E-10 $\rightarrow$ \hyperlink{AA-01}{AA-01})
+	\item ¿Por qué el seguimiento de ajustes razonables ha operado de manera fragmentada? [Supuesto] \\
+	Porque la comunicación y la validación de solicitudes se han manejado de forma manual, dependiendo también de que el docente o el estudiante (en ocasiones cuando tiene que actuar directamente cuando los profesores no actúan) inicie el contacto primero para solicitar un ajuste razonable especifico. [RC-P03-01, RC-P03-02, RC-P08-02, RC-R01-01, RC-R01-02, E-03, T-01 $\rightarrow$ \hyperlink{AA-03}{AA-03}]
+	\item ¿Por qué se depende de la gestión manual y del actuar del estudiante o docente en el primer contacto? [Supuesto] \\
+	Porque todo lo indicado para gestionar solicitudes de apoyos razonables han sido herramientas de llenado manual [Supuesto, RC-P03-01 \& RC-R01-02, falta confirmar con \interesadoCoord] y porque los estudiantes solo acuden a solicitar un ajuste razonable en especifico lo que ocasiona que se tenga que repetir el proceso por cada solicitud [Supuesto, RC-R03-01 \& RC-R03-02, falta confirmar con \interesadoCoord].
+	\item ¿Cuál es la causa raíz profunda? \\
+	La ausencia de un proceso institucional y un sistema de gestión que vincule los registros de ajustes razonables con los servicios de la UAT hacia los estudiantes de la facultad para dar seguimiento continuo a sus ajustes razonables. [RC-R03-01, RC-R03-01,E-10, falta confirmar con \interesadoCoord].
+\end{enumerate} \bigskip
+
+\textbf{Antecedentes: } \\
+En la actualidad, la UAT es la institución responsable de aplicar los ajustes necesarios al material didáctico, incluyendo en los casos frecuentes impresiones en braille, impresiones 3D, asesorías para la generación de contenidos y para la evaluación de accesibilidad en materiales de enseñanza-aprendizaje; [DOC-47 pág. 17-20, RC-P01-01, RC-R02-01, falta confirmar con coordinación] para el apoyo a los procesos de aprendizaje de los estudiantes en situación de discapacidad que requieren de ajustes razonables [DOC-47 pág. 11, RC-P01-01, RC-P01-02 $\rightarrow$ \hyperlink{AA-06}{AA-06} \& falta confirmar con \interesadoCoord] tanto para estudiantes de la Universidad Veracruzana como para instituciones que son ajenas a esta [RC-P01-02, RC-P01-02, RC-P01-03, RC-P01-04]. \\
+
+%*Pendiente de veriicar en el glosario contacto incial* Pendiente 2: A que se refiere concentrado general?
+El contacto inicial ocurre por tres canales, correo electrónico institucional, redes sociales y de manera presencial [RC-P03-01 \& RC-P03-02 $\rightarrow$ \hyperlink{AA-07}{AA-07}]. Actualmente, el llenado del concentrado general [Pendiente] de las solicitudes de apoyos de ajustes razonables se realiza manualmente en documentos de Word [RC-R01-02 $\rightarrow$ \hyperlink{AA-08}{AA-08}]. \\ % Pendiente checar ultima afirmación, hay alguna normativa o protocolo que indique el concentrado de las solicitudes?
+
+% Queda pendiente revisar si en antecedentes se tiene que describir el protocolo alumnado con discapacidad DOC-46 y si se tiene que incluir aunque no haya evidencia, en caso contrario, falta elicitar.
+En la gestión de los ajustes razonables actualmente no se cuenta con una estandarización en los procesos, lo que deriva en que los estudiantes en situación de discapacidad, desde el momento en el que se empieza a dar seguimiento de los ajustes razonables en su ingreso a la institución [DOC-46 pág. 37 $\rightarrow$ \hyperlink{AA-02}{AA-02}], pasando por su permanencia en la institución al cambiar de semestre o necesitar un nuevo ajuste y concluir finalmente en su egreso de la institución [DOC-46 pág. 55 $\rightarrow$ \hyperlink{AA-02}{AA-02}], no puedan recibir un seguimiento o continuidad de manera correcta por parte de la UAT (especialmente a estudiantes con discapacidades invisibles) [RC-R03-01, I-02 $\rightarrow$ \hyperlink{AA-04}{AA-04} \& \hyperlink{AA-05}{AA-05}]. En esta situación, la UAT se ve obligada a improvisar los procesos que se llevan a cabo para la atención de los ajustes razonables [RC-R03-01]. Sumado a esto, cuando un equipo utilizado para elaborar un material didáctico deja de funcionar mientras se encuentra en funcionamiento, la UAT tiene que canalizar el material no terminado hacia los equipos de la USBI. Esto liga los tiempos y las decisiones a esta entidad formando una dependencia lo cual repercute directamente en las solicitudes de ajustes razonables [RC-P10-02 $\rightarrow$ \hyperlink{AA-09}{AA-09} \& falta confirmar con \interesadoCoord]. Asímismo cuando la UAT tiene que reparar o dar mantenimiento a algún equipo, la UAT dispone de la ayuda de los \interesadoServ \ para buscar en manuales y si tienen conocimientos en repaciones tecnologícas ayudan con las reparaciones o mantenimiento [RC-R02-02, I-01 $\rightarrow$ \hyperlink{AA-12}{AA-12}]. La UAT no cuenta actualmente con un fondo monetario para el mantenimiento de equipo utilizado en la elaboración de material didáctico, en esta situación, la UAT se apoya del CENDHIU de forma monetaria. En este sentido la UAT es dependiente del CENDHIU, sin embargo, la coordinación evalúa la posibilidad de generar un fondo monetario para el mantenimiento de equipos implementando un costo al público en general (personas externas no estudiantes) sin fines de lucro [RC-P06-01 \& RC-R02-02 $\rightarrow$ \hyperlink{AA-10}{AA-10} \& \hyperlink{AA-11}{AA-11}].\\
 
 \subsection{Oportunidad de Negocio}
-
-\begin{instruccion}
-    \textbf{Pauta de redacción:} Para un sistema corporativo interno, describa el problema de negocio exacto que se está resolviendo o el proceso que se mejorará, así como el entorno en que operará. Para un producto comercial, describa el nicho de mercado, la ventaja competitiva y por qué la solución será atractiva frente a alternativas existentes.
-\end{instruccion}
-
-[Describa aquí la oportunidad o justificación del problema. Por ejemplo: \textit{"La automatización del ciclo de vida del préstamo permitirá erradicar la falta de disponibilidad de equipos para profesores, garantizando la trazabilidad en tiempo real y generando datos históricos confiables para orientar las compras de equipamiento del próximo ciclo presupuestal..."}]
+La UAT actualmente enfrenta dificultades por la falta de un proceso institucional estandarizado de seguimiento y continuidad de los apoyos de ajustes razonables para los estudiantes en situación de discapacidad desde que ingresa un alumno a la institución hasta su permanencia al cambiar de semestre, lo que los obliga a improvisar en sus procesos dejando sin atención oportuna o con la carga de volver a gestionar sus apoyos a los estudiantes [RC-R03-01 \& RC-R03-02 $\rightarrow$ \hyperlink{AA-05}{AA-05}]. La estandarización de los procesos de atención, seguimiento y ajuste hacia los interesados ayudará a poder conseguir una mayor aprobación de las personas y que estas tengan más confianza para pedir del apoyo de la UAT para darle seguimiento a sus ajustes razonables [DOC-46 pág. 38 \& RC-P07-01 $\rightarrow$ falta confirmar con \interesadoCoord].
 
 \subsection{Objetivos de Negocio}
-
-\begin{instruccion}
-    \textbf{Pauta de redacción:} Enuncie las metas concretas, cuantificables y verificables del negocio (financieras y no financieras). Evite formulaciones vagas como \textit{"mejorar la experiencia del usuario"}. Utilice indicadores con metas numéricas y plazos claros.
-\end{instruccion}
 
 \begin{table}[H]
 \centering
@@ -182,59 +242,53 @@ Los requisitos de negocio definen el contexto estratégico, el problema a resolv
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Enunciado del Objetivo de Negocio}\\
 \midrule
-\textbf{ON-01} & Conocer en todo momento la ubicación y tenencia de cada equipo. \\
-\textbf{ON-02} & Reducir la tasa de devoluciones tardías durante el semestre. \\
-\textbf{ON-03} & Optimizar el presupuesto anual de adquisición de equipamiento. \\
-\textbf{ON-04} & [Enunciado del objetivo específico 4] \\
+\textbf{OB-01} & Asegurar la continuidad intersemestral del seguimiento a los apoyos de material didáctico para ajustes razonables. [DOC-47 pág. 11 \& 20, RC-P05-02, NC-01 $\rightarrow$ \hyperlink{AA-13}{AA-13} \& falta confirmar con coordinación] \\
+\addlinespace
+\textbf{OB-02} & Garantizar en todos los casos de las solicitudes de apoyos de ajustes razonables la validación directa con la persona solicitante en situación de discapacidad antes, durante y al finalizar la elaboración del ajuste. [RC-P03-01, RC-P03-02, RC-P05-01, RC-P08- 02, RC-R01-01 $\rightarrow$ confirmar con \interesadoCoord] \\
+\addlinespace
+\textbf{OB-03} & Fomentar los servicios de ajustes razonables que la UAT ofrece a estudiantes en situación de discapacidad para que soliciten apoyos de forma voluntaria. [RC-P07-01 \& NC-02] $\rightarrow$ confirmar con \interesadoCoord] \\
+\addlinespace
+\textbf{OB-04} & Incrementar el alcance informativo de los servicios de adaptación, asesoría y talleres de sensibilización de la UAT para que los docentes conozcan de antemano el apoyo que requiere un estudiante en situación de discapacidad para un mejor seguimiento intersemestral de sus ajustes razonables. [RC-P07-02, RC-R08-01, NC-02 $\rightarrow$ \hyperlink{AA-15}{AA-15}] \\
+\addlinespace
+
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \subsection{Métricas de Éxito}
 
-\begin{instruccion}
-    \textbf{Pauta de redacción:} Defina los indicadores clave de rendimiento (\textit{KPIs}) que permitirán evaluar si el proyecto está alcanzando sus objetivos. Combine métricas tempranas / intermedias (\textit{leading indicators}) con métricas finales de resultado (\textit{lagging indicators}).
-\end{instruccion}
-
 \begin{table}[H]
 \centering
 \caption{Métricas de Éxito}
 \small
-\begin{tabularx}{\textwidth}{c >{\raggedright\arraybackslash}X c c >{\raggedright\arraybackslash}X}
+\begin{tabularx}{\textwidth}{c >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
 \toprule
 \rowcolor{tablebg}
-\textbf{ID Obj.} & \textbf{Indicador de Éxito (KPI)} & \textbf{Línea Base} & \textbf{Meta Esperada} & \textbf{Método de Medición} \\
+\textbf{ID} & \textbf{Indicador de Éxito (KPI)} & \textbf{Línea Base} & \textbf{Meta Esperada} & \textbf{Plazo Esperado} & \textbf{Herramienta de medición}\\
 \midrule
-\textbf{OB-01} & Porcentaje de discrepancias en inventario físico vs. sistema. & 35\% de extravíos & $<$ 1\% discrepancia & Auditoría quincenal de almacén. \\
-\textbf{OB-02} & Incidencias registradas de devoluciones fuera de hora. & 140 casos/mes & $\le$ 70 casos/mes & Reporte de auditoría del sistema. \\
-\textbf{OB-03} & Horas hombre invertidas en conciliación de inventarios. & 25 horas/semana & $\le$ 3 horas/semana & Registro operativo semanal. \\
+\textbf{OB-01} & Porcentaje de estudiantes registrados por la UAT cuyos ajustes razonables activos no se gestionan y renuevan desde cero.[Supuesto] & [Porcentaje de estudiantes registrados por la UAT cuyos ajustes razonables activos no se gestionan y renuevan desde cero actual $\rightarrow$ \interesadoCoord] & [Porcentaje de estudiantes registrados por la UAT cuyos ajustes razonables activos no se gestionan y renuevan desde cero objetivo $\rightarrow$ \interesadoCoord] & [Fecha estimada objetivo $\rightarrow$ \interesadoCoord] & Concetrado de registro y seguimiento de ajustes razonables [RC-R01-02 $\rightarrow$ \hyperlink{AA-08}{AA-08}]\\
+\addlinespace
+\textbf{OB-02} & Nivel de satisfacción del estudiante con el ajuste elaborado [RC-P09-01 \& RC-P10-01] & [Nivel de satisfacción del estudiante con el ajuste elaborado actual $\rightarrow$ \interesadoCoord] & [Nivel de satisfacción del estudiante con el ajuste elaborado objetivo $\rightarrow$ \interesadoCoord] & [Fecha estimada objetivo $\rightarrow$ \interesadoCoord]. & Encuesta de satisfacción [RC-P09-01 \& RC-P10-01 $\rightarrow$ \hyperlink{AA-14}{AA-014}]\\
+\addlinespace
+\textbf{OB-03} & Número de solicitudes voluntarias. [Supuesto] & [Número de solicitudes de apoyo voluntarias actual $\rightarrow$ \interesadoCoord] & [Número de solicitudes de apoyo volountarias objetivo $\rightarrow$ \interesadoCoord] & [Fecha esperada de objetivo $\rightarrow$ \interesadoCoord] & Concetrado de registro y seguimiento de ajustes razonables [RC-R01-02 $\rightarrow$ \hyperlink{AA-08}{AA-08}] \\
+\addlinespace
+\textbf{OB-04} & Número de capacitaciones registradas [Supuesto] & [Número de capacitaciones registradas actual $\rightarrow$ \interesadoCoord] & [Número de capacitaciones registradas objetivo $\rightarrow$ \interesadoCoord] & [Plazo de tiempo estimado de medida objetivo $\rightarrow$ \interesadoCoord]. & Registro de capacitaciones [Supuesto, $\rightarrow$ \hyperlink{AA-15}{AA-15}] \\
+\addlinespace
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \subsection{Visión de la Solución}
-
-\begin{instruccion}
-    \textbf{Pauta de redacción:} Redacte una visión concisa y equilibrada utilizando la plantilla estándar de palabras clave de Geoffrey Moore (\textit{Crossing the Chasm}):
-\end{instruccion}
-
-\begin{mdframed}[backgroundcolor=lightbg, linecolor=primary, linewidth=1pt, roundcorner=4pt]
-\small
-\begin{description}[leftmargin=!, labelwidth=3.2cm]
-    \item[\textbf{Para:}] [Clientes / usuarios objetivo que tienen la necesidad o problema]
-    \item[\textbf{Que:}] [Declaración de la necesidad, insatisfacción u oportunidad de negocio]
-    \item[\textbf{El / La:}] [Nombre oficial del producto o sistema propuesto]
-    \item[\textbf{Es un / una:}] [Categoría del producto o tipo de sistema informático]
-    \item[\textbf{Que:}] [Capacidades esenciales, beneficios primarios y valor que entrega]
-    \item[\textbf{A diferencia de:}] [Alternativa actual, proceso manual o sistema legado competidor]
-    \item[\textbf{Nuestro producto:}] [Diferenciación principal y ventaja competitiva de la solución]
-\end{description}
-\end{mdframed}
-
-\textbf{Ejemplo Redactado:}
-\textit{«\textbf{Para} los profesores y el personal de Recursos Audiovisuales \textbf{que} requieren apartar, prestar y devolver equipos audiovisuales para actividades académicas, \textbf{el} Sistema de Gestión de Préstamos Audiovisuales \textbf{es una} aplicación web corporativa \textbf{que} automatiza el control de inventario en tiempo real, registra la tenencia de cada activo y gestiona las penalizaciones por retraso. \textbf{A diferencia del} registro manual actual en libretas de papel, \textbf{nuestro producto} garantiza la disponibilidad inmediata de información, bloquea solicitudes automáticas ante suspensiones y genera reportes de uso para la toma de decisiones institucionales.»}
+Para los estudiantes en situación de discapacidad, docentes, personal de Coordinación y Servicio Social de la UAT en la Universidad Veracruzana, que enfrentan la falta de un procedimiento institucional formal para solicitar, validar, dar seguimiento y mantener la continuidad de los ajustes razonables curriculares y la adaptación de materiales al cambiar de semestre [RC-P05-02, RC-R03-01, I-02], el Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares es un auxilio en el primer contacto de una solicitud de ajustes razonables [\hyperlink{AA-16}{AA-16}], registro de solicitudes y seguimiento continuo desde el ingreso hasta el egreso del estudiante en situación de discapacidad [DOC- 46 pág. 37-55 $\rightarrow$ \hyperlink{AA-02}{AA-02}]. A diferencia de la práctica actual, en la que las peticiones se reciben de forma dispersa por correo, en redes sociales o en persona [RC-P03-01 \& RC-P03-02 $\rightarrow$ \hyperlink{AA-03}{AA-03}], se concentran manualmente en archivos de Word [RC-R01-02 $\rightarrow$ \hyperlink{AA-08}{AA-08}] y de que el seguimiento continuo dependa de que el estudiante vuelva a gestionar o mediar sus ajustes con cada nuevo profesor [RC-P03-01, RC-R03-01, T-01], nuestro producto ofrece un canal institucional estandarizado y trazable que reduce la brecha de comunicación entre el estudiante, sus profesores y la UAT, facilitando la atención oportuna desde su ingreso y la continuidad de los apoyos a lo largo de su trayectoria escolar [RC- P05-02, RC-P08-02, RC-R03-01, RC-CIE-01, NC-01].
 
 \subsection{Riesgos, Supuestos y Dependencias}
+% Asuntos a atender:
+%5. Las flechas del diagrama de contexto nombran acciones. Cámbialas por el dato que viaja.
+%6. Revisa si Administración y Servicio social deben aparecer en el diagrama de contexto.
+%7. El «Diagrama de Ecosistema» repite el diagrama de contexto. Rehazlo con sistemas, según la sección 3.5.
+%8. Falta la lista de elementos dentro y fuera del alcance. Agrégala.
+%9. La "Tabla de Decisiones" está vacía. Llénala según la sección 3.7.
+%11. La definición de braille mezcla el sistema de escritura con el servicio de la UAT. Sepáralos.
 
 \begin{instruccion}
     \textbf{Pauta de redacción:} Identifique los riesgos que podrían impedir obtener los beneficios esperados del negocio (factores de adopción cultural, rechazo de usuarios, fallos de conectividad, obsolescencia tecnológica o riesgos regulatorios).
@@ -425,26 +479,54 @@ El alcance delimita la frontera de la solución propuesta. Establece explícitam
 \section{Contexto de Negocio}
 
 \subsection{Interesados y Clases de Usuario}
+%10. El catálogo de interesados no incluye a Administración. Agrégala.
 
-\begin{table}[H]
-\centering
-\caption{Matriz de Caracterización de Interesados del Proyecto}
 \small
-\begin{tabularx}{\textwidth}{>{\bfseries}l >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}X}
+\begin{xltabular}{\textwidth}{
+	>{\bfseries}X
+	c 
+	>{\raggedright\arraybackslash}X 
+	>{\raggedright\arraybackslash}X 
+	>{\raggedright\arraybackslash}X
+}
+\caption{Matriz de Caracterización de Interesados del Proyecto}
+
 \toprule
 \rowcolor{tablebg}
-Interesado & Beneficio / Valor Esperado & Actitud & Características de Interés / Restricciones \\
+\textbf{Clase de usuario} & \textbf{Representante} & \textbf{Beneficio} & \textbf{Influencia} & \textbf{¿Cómo y cuándo participan?} \\
 \midrule
-Profesorado & Certeza de contar con equipo audiovisual funcional para sus clases. & Favorable & Exigen rapidez en ventanilla ($<$ 1 minuto por trámite). \\
-\addlinespace
-Encargado de Préstamos & Eliminación de libretas de papel y respaldo automatizado ante reclamos. & Altamente Favorable & Requiere interfaz clara, intuitiva y lectura rápida de códigos. \\
-\addlinespace
-Jefatura de Recursos & Control estricto del inventario y aplicación imparcial del reglamento. & Favorable & Requiere alertas de retrasos y tableros de control. \\
-\addlinespace
-Dirección de Facultad & Justificación basada en evidencia para las adquisiciones presupuestales. & Favorable & Interés exclusivo en métricas agregadas y reducción de costos. \\
+\endfirsthead
+
+\toprule
+\rowcolor{tablebg}
+\textbf{Clase de usuario} & \textbf{Representante} & \textbf{Beneficio} & \textbf{Influencia} & \textbf{¿Cómo y cuándo participan?} \\
+\midrule
+\endhead
+
 \bottomrule
-\end{tabularx}
-\end{table}
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\interesadoCoord & Por conseguir & Brindar apoyos de ajustes razonables eficientes y asegurar la continuidad del servicio. & Alta, toman decisiones sobre evaluación de tiempos de entrega y canales. & Participan evaluando solicitudes en equipo, validando directamente con el estudiante y coordinandose con el CENDHIU. \\
+\addlinespace
+\interesadoAdm & Por conseguir & Mantener un orden estandarizado en los procesos de la UAT. & Media-Alta, toma decisiones y aplica procesos en el funcionamiento operativo del día a día en la UAT. & Administra la UAT integrando los procesos que se llevan a cabo para la aplicación y gestión de ajustes razonables. \\ % De esto no estoy seguro, checar
+\addlinespace
+\interesadoEst & Por conseguir & Recibir ajustes razonables oportunos, adaptaciones de material didáctico para reducir la carga cognitiva y mantener la continuidad de sus apoyos. & Media-Alta, deciden lo que necesitan y solicitan el apoyo. & Participan al inicio del proceso solicitando apoyo definiendo sus necesidades. \\
+\addlinespace
+\interesadoServ & Personal de servicio social adscrito a la UAT. & Acreditar su servicio social realizando labores varías. & Media, su rendimiento sostiene la operación técnica y el mantenimiento. & Participan diariamente en labores operativas, ayudan a darle mantenimiento a los equipos y dan difusión a los servicios ofrecidos por la UAT. \\
+\addlinespace
+\interesadoCEN & Por conseguir & Dar atención y seguimiento a programas para la inclusión de personas en situación de discapacidad. & Alta, brinda respaldo institucional y monetario [Supuesto] a la UAT & Participan en la comunidad institucional con la UAT. \\
+\addlinespace
+\interesadoDoc y \interesadoFac & Por conseguir & Conocer los servicios existentes y facilitar u orientar a los estudiantes en situación de discapacidad en la solicitud de apoyos. & Media, pueden facilitar o bloquear el acceso y la mediación hacia los estudiantes. & Participan recibiendo capacitaciones de difusión, canalizando solicitudes y aplicando los ajustes razonables en el aula. \\
+\addlinespace
+\interesadoUSBI & Por conseguir & Colaborar en equemas de préstamo de equipos de emergencia. & Media, soporte externo en contingencias de maquinaria. & Participan en la posible gestión o préstamo de equipos de respaldo ante fallas de maquinaria usada en la UAT durante elaboración de un material didactico. \\
+\addlinespace
+\interesadoExt & Por conseguir. & Solicitar servicios especializados para necesidades especificas (como creación de contenido en braille). & Baja, no influyen en los procesos ni son prioritarios [supuesto] pero se atienden de igual forma. & Participan al realizar solicitudes puntuales de impresión o servicios a la coordinación. \\
+\addlinespace
+
+\end{xltabular}
 
 \subsection{Tabla de Decisiones del Proyecto}
 
@@ -479,6 +561,7 @@ Dirección de Facultad & Justificación basada en evidencia para las adquisicion
 \end{tabularx}
 \end{table}
 
+\newpage
 %\subsection{Consideraciones de Despliegue}
 
 %\begin{itemize}
@@ -521,9 +604,72 @@ Dirección de Facultad & Justificación basada en evidencia para las adquisicion
 %%\end{table}
 
 \section{Glosario}
-
+\newpage
 
 \section{Asuntos Abiertos}
 
+\small
+\begin{xltabular}{\textwidth}{
+	c
+	>{\raggedright\arraybackslash}X 
+	>{\raggedright\arraybackslash}p{2.6cm} 
+	>{\raggedright\arraybackslash}X
+	c
+}
+
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Qué no sabemos} & \textbf{Quién puede responder} & \textbf{¿Qué decisión bloquea?} & \textbf{Estado} \\
+\midrule
+\endfirsthead
+
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Qué no sabemos} & \textbf{Quién puede responder} & \textbf{¿Qué decisión bloquea?} & \textbf{Estado} \\
+\midrule
+\endhead
+
+\\
+\bottomrule
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\hypertarget{AA-01}{\textbf{AA-01}} & ¿los procesos realizados en el seguimiento de ajustes razonables no establecidos en el protocolo oficial que tiene que seguir la UAT son registrados en el concentrado general en Word? [RC-R01-02, \hyperlink{AA-08}{AA-08}] & [Pendiente] & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-02}{\textbf{AA-02}} & ¿Cuál es el protocolo exacto del CENDHIU para notificar a la UAT sobre alumnos de nuevo ingreso en situación de discapacidad? [DOC-46 pág. 37] & \interesadoCEN & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-03}{\textbf{AA-03}} & ¿Cómo es el proceso que la UAT sigue en el contacto inicial de una solicitud de ajustes razonables? [RC-P03-01] & \interesadoCoord & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-04}{\textbf{AA-04}} & ¿Qué porcentaje de estudiantes con discapacidades invisibles no está recibiendo apoyo debido a la falta de procesos formales? [RC-P03-01] & \interesadoCoord & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-05}{\textbf{AA-05}} & Cuando un estudiante avanza de semestre, ¿los ajustes razonables se gestionan desde que él lo pide voluntariamente o desde que la UAT le da seguimiento individual? [RC-P03-01] & [Pendiente] & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-06}{\textbf{AA-06}} & ¿La UAT aplica los ajustes razonables solo mediante el aporte de material
+didáctico? [DOC-47 pág. 11, RC-P01-01, RC-P01-02] & \interesadoCoord & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-07}{\textbf{AA-07}} & ¿Cómo es el proceso que la UAT sigue en el contacto inicial de una solicitud de ajustes razonables en sus tres canales? [RC-P03-01 \& RC-P03-02] & \interesadoCoord & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-08}{\textbf{AA-08}} & ¿Cómo es el proceso que la UAT sigue para el vaciado y concentrado general de las solicitudes en los documentos Word? [RC-R01-02] & \interesadoCoord \ o \interesadoServ & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-09}{\textbf{AA-09}} & ¿Cómo funciona el esquema de préstamo de equipos de emergencia con la USBI cuando falla la maquinaria de la UAT? [RC-P10-02] & \interesadoCoord \ o \interesadoUSBI & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-10}{\textbf{AA-10}} & ¿Tener un fondo monetario para el mantenimiento de equipo, es una necesidad en este momento para los procesos actuales? [RC-P06-01 \& RC-R02-02] & \interesadoCoord & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-11}{\textbf{AA-11}} & ¿La medida del fondo monetario propuesto tendrá repercusión directa en los procesos actuales de ajustes razonables? [RC-P06-01 \& RC-R02-02] & \interesadoCoord & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-12}{\textbf{AA-12}} & ¿El mantenimiento o reparación de equipos realizado por la misma institución, ha afectado a la recepción y cumplimiento de solicitudes de ajustes razonables? [RC-R02-02] & [Pendiente] & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-13}{\textbf{AA-13}} & ¿Existe un proceso de recolección de estadística en el proceso de solicitud de ajustes razonables? [DOC-47 pág. 24 \& RC-P05-02] & \interesadoCoord & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-14}{\textbf{AA-14}} & ¿Qué información evaluá la encuesta de satisfacción post-servicio? [RC-P09-01 \& RC-P10-01] & \interesadoCoord, \interesadoServ & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-15}{\textbf{AA-15}} & ¿Existe un proceso de recolección de estadística para los talleres de concientización a docentes? [RC-P07-02 \& RC-R08-01] & \interesadoCoord, \interesadoServ & [Pendiente] & [Pendiente] \\
+\addlinespace
+\hypertarget{AA-16}{\textbf{AA-16}} & ¿Actualmente basta con que el contacto inicial sea presencial, mediante redes sociales o mediante correo electrónico institucional? [RC-P03-01] & \interesadoCoord & [Pendiente] & [Pendiente] \\
+\addlinespace
+
+\end{xltabular}
 
 \end{document}
