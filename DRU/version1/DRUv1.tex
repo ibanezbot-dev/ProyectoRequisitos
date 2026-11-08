@@ -18,6 +18,7 @@
 \usepackage{booktabs}
 \usepackage{multirow}
 \usepackage{tabularx}
+\usepackage{longtable}
 \usepackage{array}
 \usepackage{enumitem}
 \usepackage{fancyhdr}
@@ -98,7 +99,7 @@
     \rule{\linewidth}{1.8pt}\\[0.8cm]
     
     {\LARGE \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}}\\[0.4cm]
-    {\large \textit{Plantilla}}\\[1.5cm]
+    {\large \textit{Version 1.0}}\\[1.5cm]
 
 
     
@@ -110,7 +111,7 @@
         \textbf{Versión:} & 1 \\
         \textbf{Catedrático:} & Jorge Octavio Ocharán Hernández \\
         \textbf{Fecha de Emisión:} & \today \\
-        \textbf{Estado del Documento:} & Borrador \\
+        \textbf{Estado del Documento:} & Versión 1 \\
         \textbf{Responsable:} & Ahmed Yamil García Ibáñez \\
         \textbf{Revisor:} & Germán Uriel Marcial Carrasco \\
     \end{tabular}
@@ -128,14 +129,20 @@
 \begin{table}[H]
 \centering
 \small
-\begin{tabularx}{\textwidth}{c c X c c c}
+\begin{tabularx}{\textwidth}{
+    >{\centering\arraybackslash}p{1.1cm}
+    >{\centering\arraybackslash}p{1.7cm}
+    >{\raggedright\arraybackslash}X
+    >{\centering\arraybackslash}p{1.7cm}
+    >{\raggedright\arraybackslash}p{2.8cm}
+    >{\raggedright\arraybackslash}p{2.8cm}
+}
 \toprule
 \rowcolor{tablebg}
 \textbf{Versión} & \textbf{Fecha} & \textbf{Descripción del Cambio} & \textbf{Tarea} & \textbf{Responsable} & \textbf{Revisor} \\
 \midrule
-0.1 & [Fecha] & Borrador inicial para revisión interna con el equipo de análisis. & [Tarea] & [Responsable] & [Revisor] \\
-0.2 & [Fecha] & Incorporación de comentarios del Patrocinador en objetivos y métricas. & [Tarea] & [Responsable] & [Revisor] \\
-1.0 & [Fecha] & Versión final aprobada para establecer la línea base del proyecto. & [Tarea] & [Responsable] & [Revisor] \\
+0.1 & 02/11/26 & Borrador inicial para revisión interna con el equipo de análisis. & T1.4, \newline T1.5, \newline T1.6 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
+1.0 & 02/12/15 & Versión final aprobada para establecer la línea base del proyecto. & T2.1, \newline T2.2, \newline T2.3 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -149,15 +156,85 @@
 % =========================================================================
 \section{Introducción}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
+\subsection{Propósito y Relación con el DRN}
+
+El propósito del presente Documento de Requisitos de Usuario (DRU) es definir y documentar las necesidades y expectativas de los usuarios con respecto al \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}. Este documento se relaciona directamente con el Documento de Requisitos del Negocio (DRN), ya que proporciona una visión más detallada y específica de los requisitos desde la perspectiva del usuario final. \\
+
+Este documento constituye el segundo nivel de especificación en la jerarquía de requisitos del proyecto y mantiene una relación directa y bidireccional con el \textbf{Documento de Requisitos del Negocio (DRN)}.
+
+\begin{itemize}
+    \item Aterriza lo cuatro \textbf{Objetivo de Negocio} y el \textbf{Alcance} en \textbf{Necesidades del Usuario} y \textbf{Casos de Uso esenciales}.
+    \item Respeta estrictamente las fronteras y exclusiones definidas en el DRN, absteniéndose de describir arquitectura interna, diseño de pantallas o procesos fuera del alcance curricular.
+\end{itemize}
 
 \subsection{Convenciones}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
+Para poder garantizar la trazabilidad y el manejo riguroso de la incertidumbre a lo largo del documento, se utilizan los siguientes prefijos de identificación y marcas formales:
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    >{\raggedright\arraybackslash}p{3cm}
+    >{\raggedright\arraybackslash}p{9cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-3cm-9cm-6\tabcolsep\relax}
+}
+\caption{Tabla de convenciones usadas en el DRU} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Prefijo} & \textbf{Significado} & \textbf{Ejemplo}\\
+\midrule
+\endfirsthead
+
+\caption[]{Tabla de convenciones usadas en el DRU (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Prefijo} & \textbf{Significado} & \textbf{Ejemplo}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{3}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\textbf{OB-XX} & Objetivo de Negocio definido en el DRN & \textit{OB-01} \\
+\addlinespace
+\textbf{IN-XX} / \textbf{OUT-XX} & Elemento Dentro (IN) o Fuera (OUT) del Alcance definido en el DRN & \textit{IN-01} / \textit{OUT-02} \\
+\addlinespace
+\textbf{ROL-XX} & Clase de Usuario, rol operativo o interesado identificado en el dominio & \textit{ROL-01} \\
+\addlinespace
+\textbf{NU-XX} & Necesidad de Usuario derivada de la evidencia & \textit{NU-03} \\
+\addlinespace
+\textbf{CU-XX} & Caso de Uso especificando en nivel esencial & \textit{CU-02} \\
+\addlinespace
+\textbf{FA-XX} / \textbf{EX-XX} & Flujo Alterno esperado (FA) o Excepción extraordinaria del dominio (EX) & \textit{FA-01} / \textit{EX-02} \\
+\addlinespace
+\textbf{EV-XX} & Evento externo al que reacciona el sistema & \textit{EV-03} \\
+\addlinespace
+\textbf{RN-XX} & Regla de Negocio atómica que restringe o habilita acciones en el dominio & \textit{RN-04} \\
+\addlinespace
+\textbf{PC-XX} & Procupación o Necesidad de Calidad Observable por el usuario & \textit{PC-05} \\
+\addlinespace
+\textbf{AA-XX} & Asunto Abierto que registra un vacío de información, conflicto o decisción pendiente & \textit{AA-06} \\       
+\addlinespace
+\textbf{RC-PXX-XX} / \textbf{RC-RXX-XX} / \textbf{RC-CIE-XX} & Evidencia del Registro Común de la entrevista con la UAT (Pregunta prinicpal \textit{P}, Reserva \textit{R} o Cierre \textit{CIE}) & \textit{RC-P04-02} / \textit{RC-R03-01} / \textit{RC-CIE-05} \\
+\addlinespace
+\textbf{E-XX} / \textbf{I-XX} / \textbf{T-XX} / \textbf{NC-XX} & Evidencia (\textit{E}), Interpretación (\textit{I}), Tensión (\textit{T}) o Necesidad Candidata (\textit{NC}) & \textit{E-10} / \textit{I-02} / \textit{T-01} / \textit{NC-67} \\
+\addlinespace
+\textbf{DOC-XX} & Documento normativo o institucional de apoyo del expediente del caso & \textit{DOC-46} \\
+\addlinespace
+\textbf{[Supuesto]} & Afirmación operativa razonable aún no confirmada por evidencia directa, sujeta a validación & \textit{[Supuesto]} \\
+\addlinespace
+\textbf{[TBD: \textit{Pregunta} $$\rightarrow$$ \textit{Responsable} ]} & Dato cuantitativo o regla por determinar, indicando la pregunta pendiente y el rol responsable de responderla & \textit{[TBD: ¿Cuál es el tiempo máximo de entrega de un libro en Braille? $\rightarrow$ Coordinación UAT]} \\
+
+\end{longtable}
 
 \subsection{Referencias}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
+\textbf{Falta agregar las referencias}
 
 % =========================================================================
 % 2. MODELO DE CASOS DE USO
@@ -166,7 +243,56 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendi
 
 \subsection{Clases de usuario}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\raggedright\arraybackslash}p{1.3cm}
+    >{\raggedright\arraybackslash}p{2.8cm}
+    >{\raggedright\arraybackslash}p{2.0cm}
+    >{\arraybackslash}p{6.3cm}
+    >{\raggedright\arraybackslash}p{2.1cm}
+    @{}
+}
+\caption{Clases de usuario del sistema} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID Rol} & \textbf{Rol / Clase de Usuario} & \textbf{Interacción con el Sistema} & \textbf{Relación Operativa, Responsabilidades y Privilegios en el Dominio} & \textbf{Evidencia}\\
+\midrule
+\endfirsthead
+
+\caption[]{Clases de usuario del sistema (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID Rol} & \textbf{Rol / Clase de Usuario} & \textbf{Interacción con el Sistema} & \textbf{Relación Operativa, Responsabilidades y Privilegios en el Dominio} & \textbf{Evidencia}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{5}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\textbf{ROL-01} & ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD & Usuario Directo & Estudiantes con inscripción vigente o aspirante admitido en la UV que presenta alguna discapacidad física/motriz, sensorial, intelectual, psicosocial o invisible. Es quien decide qué apoyo necesita. Otorga su autorización de consentimiento por escrito, solicita directamente adaptaciones de material o ajustes razonables, participa obligatoriamente en la validación del formato propuesto, revisa el producto entregado solicitando reajustes si se requieren, responde la encuesta de satisfacción y confirma o actualiza sus ajustes al cambiar de semestre. & RC-P01-01, RC-P01-02, RC-P03-01, RC-P07-01, RC-P08-02, E-01, E-03, E-07, E-08, DOC-46 \\
+\addlinespace
+\textbf{ROL-02} & DOCENTE & Usuario Directo & Personal académico que imparte Experiencias Educativas o realiza funciones de tutoría académica/inclusiva en la UV. Solicita la adaptación o impresión de exámenes y materiales de clase para sus estudiantes en situación de discapacidad, o bien pone en contacto al estudiante con la UAT. Solicita talleres o asesorías para la generación de contenidos accesibles y recibe notificaciones (con previo consentimiento del alumno) cuando tendrá a un estudiante con discapacidad en su curso para preparar los ajustes y capacitarse. & RC-P01-01, RC-P01-02, RC-P01-03, RC-P03-01, RC-P05-02, RC-P07-01, RC-P07-02, RC-P08-02, RC-R03-02, RC-R08-01, RC-CIE-01, E-01, E-07, DOC-46, DOC-47 \\
+\addlinespace
+\textbf{ROL-03} & COORDINACIÓN UAT & Usuario Directo & Personal académico coordinador de la UAT encargado de la dirección técnica, evaluación de casos y articulación interinstitucional. Evalúa en equipo las solicitudes recibidas y dictamina desde las primeras reuniones si el apoyo es técnicamente realizable en la unidad. Conduce la validación directa con el estudiante para acordar las líneas de acción, gestiona la comunicación con otras dependencias ante casos especiales o fallas de maquinaria, y encabeza el seguimiento intersemestral de los estudiantes. & RC-P01-02, RC-P03-02, RC-P04-01, RC-P04-02, RC-P04-03, RC-P05-02, RC-P06-01, RC-P06-02, RC-P10-02, RC-R01-01, RC-R01-02, RC-R03-01, RC-R03-02, RC-CIE-01, E-03, E-04, E-06, E-10 \\
+\addlinespace
+\textbf{ROL-04} & ADMINISTRACIÓN UAT & Usuario Directo & Persona encargada de administrar, supervisar, resguardar y vigilar la operación diaria de la UAT. Recibe las solicitudes por los medios institucionales, presenta el aviso de privacidad y recaba el consentimiento por escrito. Asigna las prioridades a los trabajos, delega responsabilidades operativas a los prestadores de Servicio Social, notifica al solicitante cuando el material está disponible, aplica la encuesta de satisfacción y genera los reportes y estadísticas de actividades de la unidad. & RC-P01-01, RC-P03-01, RC-P09-01, RC-P09-02, RC-P10-01, RC-R02-01, RC-R02-02, RC-R02-03, RC-R07-01, RC-R07-02, RC-R07-03, E-03, E-09, DOC-47 \\
+\addlinespace
+\textbf{ROL-05} & PRESTADOR DE SERVICIO SOCIAL & Usuario Directo & Estudiante universitario que realiza su servicio social en la UAT apoyando las tareas técnicas y operativas. Consulta las tareas asignadas por ADMINISTRACIÓN UAT o COORDINACIÓN UAT viendo únicamente las especificaciones técnicas y necesidades del material sin acceder a los datos personales sensibles reservados `[Supuesto de control de acceso por rol $\rightarrow$ Véase AA-04]`. Ejecuta la adaptación de documentos/videos, impresión Braille, impresión 3D o pruebas manuales de accesibilidad de plataformas con lectores de pantalla. Informa tiempos aproximados, registra cuando el producto está listo para revisión, atiende reajustes por retroalimentación y apoya la revisión y reparación básica de equipos con manuales. & RC-P01-03, RC-P01-04, RC-P05-01, RC-P08-01, RC-R02-02, RC-R02-03, RC-R04-01, RC-R04-02, RC-R04-03, RC-R07-02, E-02, E-05, E-08, E-11, DOC-49 \\
+\addlinespace
+\textbf{ROL-06} & DEPENDENCIAS UNIVERSITARIAS VINCULADAS & Interesados Indirectos / Entidades externas de la frontera & \textbf{DGAE y CENDHIU/PUEI:} Registran preventivamente a los aspirantes con discapacidad admitidos, realizan valoraciones y canalizan requerimientos de ajustes razonables hacia las entidades académicas. Además, el CENDHIU gestiona recursos para mantenimiento mayor de equipos. \newline \textbf{USBI:} Recibe trabajos de impresión Braille canalizados por la UAT cuando ocurre una falla de maquinaria a mitad de una impresión. & RC-P04-03, RC-P05-02, RC-P06-01, RC-P06-02, RC-P10-02, RC-R02-02, RC-R03-01, RC-CIE-01, E-04, E-06, AA-01, AA-03, DOC-46, DOC-49 \\
+\addlinespace
+\textbf{ROL-07} & SOLICITANTE EXTERNO & Usuario Condicionado por Alcance del Proyecto & Estudiantes de diversas licenciaturas sin discapacidad que acuden a la UAT para usar equipo en el sitio, imprimir flyers accesibles, adaptar juegos o elaborar cartas en Braille para comunicarse con personas con discapacidad, así como usuarios externos a la UV (como colegios, empresarios, etc.). El registro en bitácora o módulo de solicitud/reserva depende de las decisiones de alcance de \textit{AA-09} y \textit{AA-10}. & RC-P01-01, RC-P01-02, RC-P01-03, RC-P01-04, RC-P08-01, RC-R04-01, RC-R04-02, RC-R04-03, RC-R07-01, RC-R07-02, E-01, DOC-47 \\
+\addlinespace
+
+\end{longtable}
 
 \subsection{Diagrama de casos de uso}
 
@@ -210,20 +336,35 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendi
 
 \subsection{Asuntos abiertos}
 
-\begin{table}[H]
-\centering
-\caption{Tabla de asuntos abiertos del DRU}
 \small
-\begin{tabularx}{\textwidth}{
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
     >{\centering\arraybackslash}p{1.2cm}
-    >{\raggedright\arraybackslash}X
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.2cm-3.6cm-2.2cm-8\tabcolsep\relax}
     >{\raggedright\arraybackslash}p{3.6cm}
     >{\raggedright\arraybackslash}p{2.2cm}
-}   
+}
+\caption{Tabla de asuntos abiertos del DRU} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Asunto abierto} & \textbf{A Quién se le Consultara} & \textbf{Impacto}\\
 \midrule
+\endfirsthead
+
+\caption[]{Tabla de asuntos abiertos del DRU (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Asunto abierto} & \textbf{A Quién se le Consultara} & \textbf{Impacto}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{4}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
 \textbf{AA-01} & ¿Cuál es el mecanismo técnico y administrativo exacto mediante el cual la DGAE y el CENDHIU / PUEI notifican preventivamente a la UAT sobre los aspirantes admitidos con discapacidad tras el examen de ingreso, y qué áreas específicas de la Facultad intervienen cuando un caso sí requiere gestión externa?  & CENDHIU / Coordinación PUEI y Coordinación UAT & RC-P04-02, RC-P04-03, RC-P05-02, RC-CIE-01, \newline PY-01 AA-01, DOC-46 \\
 \addlinespace
 \textbf{AA-02} & ¿Qué proporción o cantidad estimada de estudiantes con discapacidades invisibles (dislexia, discalculia, daltonismo, dislalia) o psicosociales no está recibiendo apoyo hoy por falta de un proceso formal, y cómo se vinculará el cuestionario del Censo universitario con la UAT? & CENDHIU / Coordinación PUEI y Coordinación UAT & RC-R03-01, RC-CIE-01, \newline E-10, I-02, \newline PY-01 AA-02, DOC-46  \\
@@ -233,9 +374,21 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendi
 \textbf{AA-04} & ¿Qué campos exactos del expediente y de la solicitud puede visualizar cada rol (Coordinación UAT, Administración UAT, Prestador de Servicio Social, Docente), cómo se resguarda el consentimiento escrito y cómo lo firma el estudiante cuando quien inicia la solicitud en el sistema es su profesor? & Administración UAT y Coordinación UAT & RC-P03-01, RC-P09-01, RC-P09-02, T-01 \\
 \addlinespace
 \textbf{AA-05} & Al cambiar de semestre, ¿cómo obtiene la UAT la lista de nuevas Experiencias Educativas y profesores de un estudiante en seguimiento (¿la captura el alumno o se consulta a control escolar?), y con cuántos días de anticipación al inicio de clases debe notificarse al docente? & Coordinación UAT y Estudiantes en Situación de Discapacidad & RC-P04-03, RC-R03-01, RC-R03-02, RC-CIE-01, NC-01 \\
-\bottomrule
-\end{tabularx}
-\end{table}
+\addlinespace
+\textbf{AA-06} & Se sabe que una impresión Braille corta se entrega el mismo día, pero ¿cuál es el tiempo promedio actual y el plazo máximo aceptable para materiales extensos (como libros, tesis, modelos 3D, evaluación de plataformas web) antes de considerar que hay retraso?  & Coordinación UAT, Administración UAT y Prestadores de Servicio Social & RC-P05-01, RC-R02-03, E-05  \\
+\addlinespace
+\textbf{AA-07} & ¿Cuáles son los campos exactos que hoy llenan en los documentos de Word donde hacen el concentrado general y cuáles son las preguntas específicas de la Encuesta de Satisfacción?  & Coordinación UAT y Administración UAT & RC-P10-01, RC-R01-02, RC-R05-01 \\
+\addlinespace
+\textbf{AA-08} & ¿Cuáles son las cifras históricas mensuales y semestrales de usuarios atendidos, servicios más solicitados y talleres impartidos que la COORDINACIÓN UAT ofreció extraer tentativamente al cierre de la entrevista?  & Coordinación UAT & RC-CIE-02, RC-CIE-03 \\
+\addlinespace
+\textbf{AA-09} & Para usar equipos en la UAT de 8:00 a 16:00 h, ¿se requiere habilitar reservación previa en línea o basta con el registro en bitácora al llegar, y cómo se determina si el usuario ya sabe usar el equipo sin acompañamiento?  & Administración UAT & RC-R07-01, RC-R07-02, DOC-47 \\
+\addlinespace
+\textbf{AA-10} & Las solicitudes de personas o entidades externas (como cuentos de colegios externos o menús en Braille de empresarios de restaurantes), ¿se registrarán en el sistema para control de carga de las impresoras o quedan totalmente fuera de la plataforma curricular?  & Coordinación UAT & RC-P01-01, RC-P01-02, RC-P06-01, E-01, DOC-47  \\
+\addlinespace
+\textbf{AA-11} & Cuando un equipo requiere mantenimiento correctivo mayor, ¿qué dependencias además del CENDHIU intervienen y qué datos técnicos del equipo requiere exportar la UAT para respaldar su solicitud de apoyo institucional?  & Coordinación UAT & RC-P06-01, RC-P06-02, RC-R02-02 \\
+\addlinespace
+\textbf{AA-12} & ¿Cómo participarán los estudiantes usuarios en la validación de prototipos y qué nivel exacto de pautas W3C se evaluará? & Coordinación UAT y Estudiantes en Situación de Discapacidad & RC-P05-01, RC-CIE-05, RC-CIE-06, DOC-46 \\
+\end{longtable}
 
 \subsection{Matriz de Trazabilidad}
 
