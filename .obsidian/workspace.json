@@ -1,0 +1,201 @@
+{
+  "main": {
+    "id": "a160346e5cd4d1ff",
+    "type": "split",
+    "children": [
+      {
+        "id": "126b4cbb964d48b9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e793d46255d79893",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9789fad574a5d1b8",
+    "type": "split",
+    "children": [
+      {
+        "id": "d96954a193c3410c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f5d9e795739f0200",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "ae2182dbc09014c9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "148dc4d099640754",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "195cba2036911aaf",
+    "type": "split",
+    "children": [
+      {
+        "id": "d2d697aa5201af69",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9841cac1a0823240",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "DRN/MD/Pre-DRN.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "a7e438685776371a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "DRN/MD/Pre-DRN.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "be9d411315b95913",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "f6c64bb62db20437",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "491ca1c726c85270",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "DRN/MD/Pre-DRN.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "e793d46255d79893",
+  "lastOpenFiles": [
+    "DRN/MD/Pre-DRN.md",
+    "documentos/DOC-48_UV_lineamientos-inclusion-estudiantes-discapacidad_2019.pdf.part",
+    "documentos/DOC-48_UV_lineamientos-inclusion-estudiantes-discapacidad_2019.pdf",
+    "documentos/DOC-47_UV_guia-uso-unidades-accesibilidad-tecnologica_2024-03.pdf",
+    "documentos/DOC-46_UV_protocolo-alumnado-con-discapacidad_2024-07.pdf",
+    "documentos/DOC-46_UV_protocolo-alumnado-con-discapacidad_2024-07.docx",
+    "documentos/DOC-45_UV-CTAIE_acuerdos-escolaridad-permanencia-discapacidad_2023-12-04.pdf",
+    "documentos/DOC-36_UV_reglamento-sistema-institucional-de-tutorias_compendio-2025-11-20.pdf",
+    "documentos/DOC-35_UV_reglamento-academias_2000-01-20.pdf",
+    "documentos/DOC-34_UV_estatuto-de-los-alumnos-2008_compendio-2025-09-19.pdf",
+    "documentos/DOC-33_UV_estatuto-general_reforma-2025-12-15_compendio-2026.pdf"
+  ]
+}
