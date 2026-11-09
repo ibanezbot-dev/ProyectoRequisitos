@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  8 NOV 2026 02:39
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  8 NOV 2026 18:27
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -877,13 +877,13 @@ LaTeX Font Info:    Font shape `T1/phv/m/it' in size <12> not available
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 108.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 106.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 108.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 106.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
@@ -891,9 +891,9 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 ) [1
 
 {C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-Package hyperref Info: Option `pageanchor' set `true' on input line 121.
+Package hyperref Info: Option `pageanchor' set `true' on input line 119.
 
-Overfull \hbox (3.99783pt too wide) in paragraph at lines 147--147
+Overfull \hbox (3.99783pt too wide) in paragraph at lines 145--145
  []|\T1/phv/b/n/10 (-20) Versión| 
  []
 
@@ -904,177 +904,177 @@ LaTeX Info: Redefining \% on input line 1.
 \tf@toc=\write5
 \openout5 = `DRUv1.toc'.
 
-LaTeX Info: Redefining \. on input line 152.
-LaTeX Info: Redefining \% on input line 152.
+LaTeX Info: Redefining \. on input line 150.
+LaTeX Info: Redefining \% on input line 150.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 152.
+(babel)             Reported on input line 150.
  [2]
-Underfull \hbox (badness 10000) in paragraph at lines 161--162
+Underfull \hbox (badness 10000) in paragraph at lines 159--160
 
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 182
+Overfull \hbox (455.24411pt too wide) detected at line 180
 []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 189
+Overfull \hbox (455.24411pt too wide) detected at line 187
 []
  []
 
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 203.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 201.
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 231.
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:233: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 233.
-LaTeX Info: Redefining \% on input line 233.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 229.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:231: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 231.
+LaTeX Info: Redefining \% on input line 231.
  [3]
-Overfull \hbox (455.24411pt too wide) detected at line 258
+Overfull \hbox (455.24411pt too wide) detected at line 256
 []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 257--263
+Overfull \hbox (5.32124pt too wide) in alignment at lines 255--261
 [] [] [] [] []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 265
+Overfull \hbox (455.24411pt too wide) detected at line 263
 []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 263--270
+Overfull \hbox (5.32124pt too wide) in alignment at lines 261--268
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 270--274
+Overfull \hbox (5.32124pt too wide) in alignment at lines 268--272
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 274--277
+Overfull \hbox (5.32124pt too wide) in alignment at lines 272--275
 [] [] [] [] []
  []
 
 
-Overfull \hbox (4.96805pt too wide) in paragraph at lines 285--285
+Overfull \hbox (4.96805pt too wide) in paragraph at lines 283--283
 []|\T1/phv/m/n/10 (-20) ADMINISTRACIÓN 
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 277--294
+Overfull \hbox (5.32124pt too wide) in alignment at lines 275--292
 [] [] [] [] []
  []
 
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:294: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 294.
-LaTeX Info: Redefining \% on input line 294.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:292: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 292.
+LaTeX Info: Redefining \% on input line 292.
  [4]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:294: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 294.
-LaTeX Info: Redefining \% on input line 294.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:292: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 292.
+LaTeX Info: Redefining \% on input line 292.
  [5]
-Overfull \hbox (455.24411pt too wide) detected at line 308
+Overfull \hbox (455.24411pt too wide) detected at line 306
 []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 307--313
+Overfull \hbox (5.32124pt too wide) in alignment at lines 305--311
 [] [] [] [] []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 315
+Overfull \hbox (455.24411pt too wide) detected at line 313
 []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 313--320
+Overfull \hbox (5.32124pt too wide) in alignment at lines 311--318
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 320--324
+Overfull \hbox (5.32124pt too wide) in alignment at lines 318--322
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 324--327
+Overfull \hbox (5.32124pt too wide) in alignment at lines 322--325
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 327--346
+Overfull \hbox (5.32124pt too wide) in alignment at lines 325--344
 [] [] [] [] []
  []
 
-LaTeX Info: Redefining \. on input line 346.
-LaTeX Info: Redefining \% on input line 346.
+LaTeX Info: Redefining \. on input line 344.
+LaTeX Info: Redefining \% on input line 344.
 [6]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:346: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 346.
-LaTeX Info: Redefining \% on input line 346.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:344: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 344.
+LaTeX Info: Redefining \% on input line 344.
  [7]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:346: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 346.
-LaTeX Info: Redefining \% on input line 346.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:344: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 344.
+LaTeX Info: Redefining \% on input line 344.
  [8]
-Overfull \hbox (455.24411pt too wide) detected at line 360
+Overfull \hbox (455.24411pt too wide) detected at line 358
 []
  []
 
 
-Overfull \hbox (5.29259pt too wide) in alignment at lines 359--365
+Overfull \hbox (5.29259pt too wide) in alignment at lines 357--363
 [] [] [] [] []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 367
+Overfull \hbox (455.24411pt too wide) detected at line 365
 []
  []
 
 
-Overfull \hbox (5.29259pt too wide) in alignment at lines 365--372
+Overfull \hbox (5.29259pt too wide) in alignment at lines 363--370
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.29259pt too wide) in alignment at lines 372--376
+Overfull \hbox (5.29259pt too wide) in alignment at lines 370--374
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.29259pt too wide) in alignment at lines 376--379
+Overfull \hbox (5.29259pt too wide) in alignment at lines 374--377
 [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 2384) in paragraph at lines 381--381
+Underfull \hbox (badness 2384) in paragraph at lines 379--379
 \T1/phv/m/n/10 (+20) CIÓN DE DIS-CA-PA-CI-
  []
 
 
-Underfull \hbox (badness 2384) in paragraph at lines 385--385
+Underfull \hbox (badness 2384) in paragraph at lines 383--383
 \T1/phv/m/n/10 (+20) CIÓN DE DIS-CA-PA-CI-
  []
 
 
-Underfull \hbox (badness 1184) in paragraph at lines 385--385
+Underfull \hbox (badness 1184) in paragraph at lines 383--383
 \T1/phv/m/n/10 (+20) DAD, COOR-DI-NA-CIÓN
  []
 
 
-Overfull \hbox (5.29259pt too wide) in alignment at lines 379--390
+Overfull \hbox (5.29259pt too wide) in alignment at lines 377--388
 [] [] [] [] []
  []
 
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:390: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 390.
-LaTeX Info: Redefining \% on input line 390.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:388: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 388.
+LaTeX Info: Redefining \% on input line 388.
  [9]
 Overfull \hbox (455.24411pt too wide) detected at line 407
 []
@@ -1085,37 +1085,354 @@ Overfull \hbox (455.24411pt too wide) detected at line 414
 []
  []
 
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:466: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 466.
-LaTeX Info: Redefining \% on input line 466.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:514: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 514.
+LaTeX Info: Redefining \% on input line 514.
  [10]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:466: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 466.
-LaTeX Info: Redefining \% on input line 466.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:514: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 514.
+LaTeX Info: Redefining \% on input line 514.
  [11]
-LaTeX Info: Redefining \. on input line 483.
-LaTeX Info: Redefining \% on input line 483.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:514: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 514.
+LaTeX Info: Redefining \% on input line 514.
  [12]
-Overfull \hbox (455.24411pt too wide) detected at line 511
+Overfull \hbox (455.24411pt too wide) detected at line 527
 []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 518
+Overfull \hbox (455.24411pt too wide) detected at line 534
 []
  []
 
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:554: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 554.
-LaTeX Info: Redefining \% on input line 554.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:636: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 636.
+LaTeX Info: Redefining \% on input line 636.
  [13]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:554: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 554.
-LaTeX Info: Redefining \% on input line 554.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:636: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 636.
+LaTeX Info: Redefining \% on input line 636.
  [14]
-LaTeX Info: Redefining \. on input line 569.
-LaTeX Info: Redefining \% on input line 569.
- [15] (DRUv1.aux
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:636: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 636.
+LaTeX Info: Redefining \% on input line 636.
+ [15]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:636: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 636.
+LaTeX Info: Redefining \% on input line 636.
+ [16]
+Overfull \hbox (455.24411pt too wide) detected at line 649
+[]
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 656
+[]
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:729: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 729.
+LaTeX Info: Redefining \% on input line 729.
+ [17]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:729: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 729.
+LaTeX Info: Redefining \% on input line 729.
+ [18]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:729: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 729.
+LaTeX Info: Redefining \% on input line 729.
+ [19]
+Overfull \hbox (455.24411pt too wide) detected at line 742
+[]
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 749
+[]
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:812: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 812.
+LaTeX Info: Redefining \% on input line 812.
+ [20]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:812: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 812.
+LaTeX Info: Redefining \% on input line 812.
+ [21]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:812: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 812.
+LaTeX Info: Redefining \% on input line 812.
+ [22]
+Overfull \hbox (455.24411pt too wide) detected at line 832
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 835--835
+[]|\T1/phv/b/n/10 (+20) Respuesta Es-pe-ra-da
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 831--837
+[] [] [] [] [] []
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 839
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 842--842
+[]|\T1/phv/b/n/10 (+20) Respuesta Es-pe-ra-da
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 837--844
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 844--848
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 848--851
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 853--853
+[]|\T1/phv/m/n/10 (+20) Un ES-TU-DIAN-TE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 853--853
+\T1/phv/m/n/10 (+20) DIS-CA-PA-CI-DAD
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 853--853
+\T1/phv/m/n/10 (+20) o un DO-CEN-TE
+ []
+
+
+Underfull \hbox (badness 2781) in paragraph at lines 853--853
+\T1/phv/m/n/10 (+20) tud de adap-ta-ción
+ []
+
+
+Underfull \hbox (badness 4266) in paragraph at lines 853--853
+\T1/phv/m/n/10 (+20) de ma-te-rial di-dác-
+ []
+
+
+Underfull \hbox (badness 7151) in paragraph at lines 853--853
+\T1/phv/m/n/10 (+20) ti-co/examen o un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 853--853
+\T1/phv/m/n/10 (+20) ajus-te ra-zo-na-ble
+ []
+
+
+Underfull \hbox (badness 3746) in paragraph at lines 853--853
+[]|\T1/phv/m/n/10 (+20) Registrar la \T1/phv/b/n/10 (+20) Au-to-ri-za-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 855--855
+[]|\T1/phv/m/n/10 (+20) COORDINACIÓN
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 855--855
+\T1/phv/m/n/10 (+20) va-li-da-ción con el
+ []
+
+
+Underfull \hbox (badness 7869) in paragraph at lines 857--857
+\T1/phv/m/n/10 (+20) apo-yo a "Lis-to pa-ra
+ []
+
+
+Underfull \hbox (badness 1163) in paragraph at lines 859--859
+\T1/phv/m/n/10 (+20) CA-PA-CI-DAD re-vi-sa
+ []
+
+
+Underfull \hbox (badness 2961) in paragraph at lines 861--861
+[]|\T1/phv/m/n/10 (+20) Registrar la \T1/phv/b/n/10 (+20) So-li-ci-tud
+ []
+
+
+Underfull \hbox (badness 3343) in paragraph at lines 861--861
+\T1/phv/m/n/10 (+20) ción con COOR-DI-NA-
+ []
+
+
+Overfull \hbox (20.95091pt too wide) in paragraph at lines 863--864
+[]|\T1/phv/m/n/10 (-20) Condicionado 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 865--865
+[]|\T1/phv/m/n/10 (+20) Un SO-LI-CI-TAN-TE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 865--865
+\T1/phv/m/n/10 (+20) EX-TERNO so-li-ci-ta
+ []
+
+
+Overfull \hbox (7.88757pt too wide) in paragraph at lines 865--866
+[]|\T1/phv/m/n/10 (-20) Bloqueado 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 869--869
+[]|\T1/phv/m/n/10 (+20) Las DE-PEN-DEN-
+ []
+
+
+Underfull \hbox (badness 3386) in paragraph at lines 869--869
+\T1/phv/m/n/10 (+20) de as-pi-ran-tes con
+ []
+
+
+Underfull \hbox (badness 1242) in paragraph at lines 869--869
+\T1/phv/m/n/10 (+20) el avi-so pre-ven-ti-vo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 869--869
+\T1/phv/m/n/10 (+20) a las en-ti-da-des
+ []
+
+
+Overfull \hbox (7.88757pt too wide) in paragraph at lines 869--870
+[]|\T1/phv/m/n/10 (-20) Bloqueado 
+ []
+
+
+Underfull \hbox (badness 2529) in paragraph at lines 871--871
+[]|\T1/phv/m/n/10 (+20) Alertar a COOR-DI-NA-
+ []
+
+
+Underfull \hbox (badness 1067) in paragraph at lines 871--871
+\T1/phv/b/n/10 (+20) Con-sen-ti-mien-to \T1/phv/m/n/10 (+20) y en-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 873--873
+\T1/phv/m/n/10 (+20) del Cen-so Anual
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 873--873
+\T1/phv/m/n/10 (+20) uni-ver-si-ta-rio pa-ra
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 873--873
+\T1/phv/m/n/10 (+20) la iden-ti-fi-ca-ción
+ []
+
+
+Underfull \hbox (badness 3291) in paragraph at lines 873--873
+\T1/phv/m/n/10 (+20) del alum-na-do con
+ []
+
+
+Underfull \hbox (badness 1838) in paragraph at lines 875--875
+[]|\T1/phv/m/n/10 (+20) Fin de mes / cie-
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 851--877
+[] [] [] [] [] []
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:877: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 877.
+LaTeX Info: Redefining \% on input line 877.
+ [23]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:877: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 877.
+LaTeX Info: Redefining \% on input line 877.
+ [24]
+LaTeX Info: Redefining \. on input line 882.
+LaTeX Info: Redefining \% on input line 882.
+ [25]
+Overfull \hbox (455.24411pt too wide) detected at line 899
+[]
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 906
+[]
+ []
+
+
+Underfull \hbox (badness 1194) in paragraph at lines 928--928
+[]|\T1/phv/m/n/10 (+20) Resultado tan-gi-ble o di-gi-tal
+ []
+
+
+Underfull \hbox (badness 1005) in paragraph at lines 936--936
+[]|\T1/phv/m/n/10 (+20) Registro de una fa-lla téc-ni-
+ []
+
+
+Underfull \hbox (badness 2689) in paragraph at lines 936--936
+\T1/phv/m/n/10 (+20) ca, man-te-ni-mien-to pre-ven-ti-
+ []
+
+
+Underfull \hbox (badness 1496) in paragraph at lines 938--938
+\T1/phv/m/n/10 (+20) di-dos por en-ti-dad aca-dé-mi-
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:943: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 943.
+LaTeX Info: Redefining \% on input line 943.
+ [26]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:943: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 943.
+LaTeX Info: Redefining \% on input line 943.
+ [27]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:943: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 943.
+LaTeX Info: Redefining \% on input line 943.
+ [28]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:943: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 943.
+LaTeX Info: Redefining \% on input line 943.
+ [29]
+Overfull \hbox (455.24411pt too wide) detected at line 972
+[]
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 979
+[]
+ []
+
+LaTeX Info: Redefining \. on input line 1015.
+LaTeX Info: Redefining \% on input line 1015.
+[30]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1015: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1015.
+LaTeX Info: Redefining \% on input line 1015.
+ [31]
+LaTeX Info: Redefining \. on input line 1030.
+LaTeX Info: Redefining \% on input line 1030.
+ [32] (DRUv1.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -1127,17 +1444,17 @@ Package rerunfilecheck Info: File `DRUv1.out' has not changed.
 (rerunfilecheck)             Checksum: EDD6AEE09506FE160A1963B138174ABA;3127.
  ) 
 Here is how much of TeX's memory you used:
- 29356 strings out of 467871
- 544969 string characters out of 5418376
- 1022551 words of memory out of 5000000
- 57371 multiletter control sequences out of 15000+600000
- 691353 words of font info for 302 fonts, out of 8000000 for 9000
+ 29485 strings out of 467871
+ 546031 string characters out of 5418376
+ 1035858 words of memory out of 5000000
+ 57383 multiletter control sequences out of 15000+600000
+ 693127 words of font info for 338 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,13n,94p,1081b,790s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRUv1.pdf (16 pages, 120065 bytes).
+Output written on DRUv1.pdf (33 pages, 184774 bytes).
 PDF statistics:
- 208 PDF objects out of 1000 (max. 8388607)
- 40 named destinations out of 1000 (max. 500000)
+ 337 PDF objects out of 1000 (max. 8388607)
+ 103 named destinations out of 1000 (max. 500000)
  73885 words of extra memory for PDF output out of 74296 (max. 10000000)
 

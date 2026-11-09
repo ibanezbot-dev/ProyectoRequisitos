@@ -101,8 +101,6 @@
     {\LARGE \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}}\\[0.4cm]
     {\large \textit{Version 1.0}}\\[1.5cm]
 
-
-    
     \vfill
     
     \begin{tabular}{ll}
@@ -395,6 +393,8 @@ Para poder garantizar la trazabilidad y el manejo riguroso de la incertidumbre a
 
 \subsection{ Descripción de cada caso}
 
+%% CASO DE USO 1
+
 \small
 \setlength{\LTleft}{0pt}
 \setlength{\LTright}{0pt}
@@ -437,7 +437,7 @@ Actores & \textbf{Principal:} ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD o DOCENTE
 Disparador & Un ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD o un DOCENTE necesita la adaptación de un material didáctico/examen, un ajuste razonable curricular o una asesoría/taller de accesibilidad (EV-01, EV-05). \\
 \addlinespace
 Precondiciones y postcondiciones & \textbf{PRE-01:} El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD o el DOCENTE cuenta con identificación institucional vigente en la Universidad Veracruzana [Supuesto: se ha autenticado en el sistema institucional $\rightarrow$ Véase AA-01].\newline
-                                   \textbf{POS-01:} Queda registrada una \textbf{Solicitud de Apoyo} con identificador único en estado "En espera de evaluación y validación" [Supuesto de nombre de estado], con los datos de contacto del solicitante, el tipo de servicio requerido, la descripción de la necesidad y, cuando aplica, el \textbf{Material de Origen} asociado. 
+                                   \textbf{POS-01:} Queda registrada una \textbf{Solicitud de Apoyo} con identificador único en estado "En espera de evaluación y validación" [Supuesto de nombre de estado], con los datos de contacto del solicitante, el tipo de servicio requerido, la descripción de la necesidad y, cuando aplica, el \textbf{Material de Origen} asociado. \newline
                                    \textbf{POS-02:} Queda registrada una \textbf{Autorización de Consentimiento} por escrito vinculada a la \textbf{Solicitud de Apoyo} (o marcada en estado "Pendiente de consentimiento del estudiante" si fue iniciada por un DOCENTE), conforme al aviso de privacidad institucional.\\
 \addlinespace
 Flujo normal & 1. El SISTEMA presenta el aviso de privacidad institucional y solicita la \textbf{Autorización de Consentimiento} por escrito para el tratamiento de datos personales con fines de atención académica, estadística y mejora continua (RC-P09-01, RC-P09-02, DOC-46, DOC-47) (aplica RN-02, RN-03).\newline
@@ -453,16 +453,362 @@ Flujo normal & 1. El SISTEMA presenta el aviso de privacidad institucional y sol
                11. El SISTEMA informa al ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD el identificador de su \textbf{Solicitud de Apoyo} y notifica a la COORDINACIÓN UAT y a la ADMINISTRACIÓN UAT para evaluar la solicitud y programar el acercamiento de validación (RC-P03-01, RC-P04-01, E-03, E-04).\newline
                12. Termina el caso de uso.\\               
 \addlinespace
-Flujos alternos & \textbf{FA-...:} [Paso donde empieza y paso al que regresa, o ``Ninguno'']. \\
+Flujos alternos & \textbf{FA-01:} Consentimiento de tratamiento de datos no otorgado.
+                    \begin{itemize}
+                        \item Paso de origen: 2
+                        \item Condición: El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD decide no otorgar la \textbf{Autorización de Consentimiento} para el tratamiento de sus datos (RC-P09-02, DOC-46).
+                        \begin{enumerate}
+                            \item El SISTEMA informa que sin el consentimiento no es posible almacenar datos personales en el expediente e indica los canales presenciales y horarios de orientación de la UAT (RC-P03-01, RC-R07-01, DOC-46). 
+                            \item Termina el caso de uso sin cumplir ni POS-01 ni POS-02. 
+                        \end{enumerate}
+                    \end{itemize}
+                  \textbf{FA-02:} La solicitud es registrada por un Docente para un estudiante.
+                    \begin{itemize}
+                        \item Paso de origen: 2
+                        \item Condición: Un DOCENTE inicia el registro para adaptar un examen o material de clase para un estudiante en situación de discapacidad (RC-P01-01, RC-P01-02, RC-P03-01, RC-P08-01, RC-P08-02).
+                        \begin{enumerate}
+                            \item El DOCENTE acepta el aviso de privacidad institucional para el registro de su solicitud docente (DOC-47). 
+                            \item El SISTEMA solicita los datos de contacto del DOCENTE, la Experiencia Educativa, el tipo de servicio y, si el apoyo es para un alumno específico, el medio del contexto del ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD para que la UAT realice la validación directa con él. [Supuesto $\rightarrow$ Véase AA-04] (RC-P03-01, RC-P03-02, E-03).  
+                            \item El DOCENTE proporciona los datos requeridos (RC-P03-01). 
+                            \item El SISTEMA marca la \textbf{Solicitud de Apoyo} con \textbf{Autorización de Consentimiento} en estado “Pendiente de consentimiento y validación directa del estudiante”. (RC-P03-01, RC-P03-02, RC-P09-02, DOC-46) (aplica RN-01 y RN-02). 
+                            \item Continúa en el paso 5.
+                        \end{enumerate}
+                    \end{itemize} \\
+                & \textbf{FA-03:} Falta un dato obligatorio de contacto o necesidad.  
+                    \begin{itemize}
+                        \item Paso de origen: 5
+                        \item Condición: El SISTEMA detecta que falta el medio de contacto o la descripción de la necesidad (RC-P03-01) (aplica RN-04).  
+                        \begin{enumerate}
+                            \item El SISTEMA indica qué dato obligatorio falta (RC-P03-01).  
+                            \item El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD proporciona el dato faltante.  
+                            \item Regresa al paso 5.
+                        \end{enumerate}
+                    \end{itemize}
+                  \textbf{FA-04:} La solicitud es de asesoría o ajuste curricular sin material adjunto previo.
+                    \begin{itemize}
+                        \item Paso de origen: 7
+                        \item Condición: El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD solicita orientación, uso de equipo o un ajuste razonable en el aula que no requiere entregar un archivo inicial (RC-P03-01, RC-R03-02, RC-P08-01, DOC-46). 
+                        \begin{enumerate}
+                            \item El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD indica que la solicitud no incluye \textbf{Material de Origen} inicial.    
+                            \item Continúa en el paso 8.
+                        \end{enumerate}
+                    \end{itemize}
+                  \textbf{FA-05:} Registro cancelado por el solicitante. 
+                    \begin{itemize}
+                        \item Paso de origen: 9
+                        \item Condición: El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD cancela el envío de la Solicitud de Apoyo. 
+                        \begin{enumerate}
+                            \item El SISTEMA descarta toda la información capturada sin almacenar datos personales.  
+                            \item Termina el caso de uso sin cumplir POS-01 ni POS-02. 
+                        \end{enumerate}
+                    \end{itemize}\\
 \addlinespace
-Excepciones & \textbf{EX-... (paso X):} [Qué lo impide y qué hace el sistema]. (\textbf{RC-...}) \\
+Excepciones & Ninguno. \\
 \addlinespace
-Reglas de negocio & [Las \textbf{RN-...} del catálogo de la sección 4.2, o ``Ninguno'']. \\
+Reglas de negocio & RN-01, RN-02, RN-03, RN-04. \\
 \addlinespace
-Incluye y extiende & [Casos que usa o que lo amplían, o ``Ninguno'']. \\
+Incluye y extiende & Ninguno. \\
 \addlinespace
-Evidencia & [ID de cada afirmación (\textbf{RC-...}) y marca de cada inferencia (\textbf{[Supuesto]})]. \\
+Evidencia & \textbf{Afirmaciones directas:} RC-P01-01, RC-P01-02, RC-P03-01, RC-P03-02, RC-P04-01, RC-P05-01, RC-P07-02, RC-P08-01, RC-P08-02, RC-P09-01, RC-P09-02, RC-P10-01, RC-R03-02, RC-R07-01, RC-R08-01, E-01, E-03, E-04, E-08, E-09, DOC-46, DOC-47 \newline
+            \textbf{Inferencias e Incertidumbres: } [Supuesto: autenticación institucional previa $\rightarrow$ AA-01], [Supuesto: nombre de estado inicial y folio único], [Supuesto: flujo de consentimiento diferido cuando inicia el docente $\rightarrow$ AA-04].
+\end{longtable}
+
+%% CASO DE USO 2
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\color{primary}\raggedright\arraybackslash}p{4.2cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-4.2cm-2\tabcolsep\relax}
+    @{}
+}
+\caption{CU-02 - Evaluar viabilidad y gestionar la solicitud} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{Campo} & \textbf{Información} \\
+\midrule
+\endfirsthead
+
+\caption[]{CU-02 - Evaluar viabilidad y gestionar la solicitud (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{Campo} & \textbf{Información} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{2}{r}{Continúa en la siguiente página}\\
+\endfoot
+
 \bottomrule
+\endlastfoot
+
+ID y nombre & \textbf{CU-02} Evaluar viabilidad y validar con el estudiante y gestionar atención de solicitud. \\
+\addlinespace
+Responsable y fecha & Ahmed Yamil García Ibáñez (3/11/2026) \\
+\addlinespace
+Descripción & La COORDINACIÓN UAT y la ADMINISTRACIÓN UAT evalúan la factibilidad técnica de una \textbf{Solicitud de Apoyo}, acuerdan y validan directamente con el ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD el formato específico requerido, asignan prioridad y delegan la elaboración al PRESTADOR DE SERVICIO SOCIAL hasta que el estudiante revisa el \textbf{Material Adaptado}, confirma su conformidad y responde la \textbf{Encuesta de Satisfacción}, para garantizar entregas oportunas y adaptadas a la necesidad real del alumno sin inferir formatos genéricos.\\
+\addlinespace
+Actores & \textbf{Principal:} COORDINACIÓN UAT y ADMINISTRACIÓN UAT.\newline
+          \textbf{Secundarios:} ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD, PRESTADOR DE SERVICIO SOCIAL, DEPENDENCIAS UNIVERSITARIAS VINCULADAS. \\
+\addlinespace
+Disparador & Existe una \textbf{Solicitud de Apoyo} pendiente de dictamen técnico y de acercamiento de validación con el estudiante, o un material terminado listo para revisión y entrega (EV-02, EV-03, EV-04). \\
+\addlinespace
+Precondiciones y postcondiciones & \textbf{PRE-01:} La COORDINACIÓN UAT y la ADMINISTRACIÓN UAT cuentan con sesión activa en el sistema [Supuesto].\newline
+                                   \textbf{PRE-02:} Existe al menos una \textbf{Solicitud de Apoyo} registrada en estado ``En espera de evaluación y validación'' (o ``Pendiente de consentimiento del estudiante'') (RC-P03-01, RC-P04-01).\newline
+                                   \textbf{POS-01:} Queda registrado un \textbf{Acuerdo de Ajuste Validado} vinculado a la \textbf{Solicitud de Apoyo}, con el formato validado directamente con el estudiante, la prioridad asignada, el responsable operativo (PRESTADOR DE SERVICIO SOCIAL) y el tiempo aproximado de respuesta (RC-P03-01, RC-P03-02, RC-P05-01, RC-R01-01, RC-R02-03). \newline
+                                   \textbf{POS-02:} La \textbf{Solicitud de Apoyo} queda en estado ``Entregada y validada'', con el \textbf{Material Adaptado} confirmado por el estudiante, la \textbf{Encuesta de Satisfacción} registrada (si el solicitante la respondió) y el servicio integrado al \textbf{Concentrado Estadístico de Servicios} (RC-P05-01, RC-P09-01, RC-P10-01, RC-R01-02, DOC-47).\\ 
+\addlinespace
+Flujo normal & 1. El SISTEMA presenta a la COORDINACIÓN UAT los detalles de la \textbf{Solicitud de Apoyo} seleccionada y el estado de su \textbf{Autorización de Consentimiento} (RC-P04-01, E-04).\newline 
+               2. La COORDINACIÓN UAT evalúa la viabilidad técnica del apoyo respecto a las capacidades del equipamiento de la unidad y registra una sugerencia inicial de formato o línea de acción (RC-P03-01, RC-P04-01, RC-P10-02, RC-R01-01, E-03, E-04) (aplica RN-06) (ver FA-01 y FA-02). \newline 
+               3. El SISTEMA notifica la sugerencia inicial al ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD y solicita su validación directa (y su \textbf{Autorización de Consentimiento} por escrito, en caso de que la solicitud haya sido iniciada por un DOCENTE) (RC-P03-01, RC-P03-02, RC-P08-02, RC-P09-02, E-03, E-08) (aplica RN-01 y RN-02). \newline  
+               4. El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD valida o precisa el formato específico que necesita (p. ej., texto plano para lector de pantalla, descripción de diagramas o impresión Braille/3D) (RC-P03-01, RC-P03-02, RC-P08-02, E-03, E-08) (aplica RN-01). \\
+             & 5. El SISTEMA cambia el estado de la solicitud a Validada por el estudiante y solicita a la ADMINISTRACIÓN UAT asignar la prioridad de atención, el tiempo aproximado de respuesta y el responsable operativo (PRESTADOR DE SERVICIO SOCIAL o personal de la unidad) (RC-P05-01, RC-R02-03, E-05) (aplica RN-05).\newline
+               6. La ADMINISTRACIÓN UAT asigna la prioridad (dando preferencia a materiales para clases próximas sobre revisiones extensas), registra el tiempo aproximado [TBD $\rightarrow$ AA-06] y delega la tarea al PRESTADOR DE SERVICIO SOCIAL (RC-P05-01, RC-R02-03) (aplica RN-05). \newline
+               7. El SISTEMA registra el \textbf{Acuerdo de Ajuste Validado}, cambia el estado de la \textbf{Solicitud de Apoyo} a ``En elaboración'', informa al ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD el tiempo aproximado de respuesta y presenta la tarea al PRESTADOR DE SERVICIO SOCIAL mostrando únicamente los datos técnicos y el \textbf{Material de Origen} necesarios para elaborar el apoyo [Supuesto de vista restringida $\rightarrow$ Véase AA-04] (RC-P05-01, RC-P09-01, RC-R01-01, RC-R02-03, E-09, DOC-46) (aplica RN-03) (cumple POS-01). \newline 
+               8. El PRESTADOR DE SERVICIO SOCIAL elabora la adaptación, impresión o reporte de evaluación de accesibilidad y registra la conclusión del \textbf{Material Adaptado} para revisión (EV-03) (RC-P03-01, RC-P05-01, RC-P08-01, E-02, E-05) (ver EX-01).\newline 
+               9. El SISTEMA cambia el estado de la \textbf{Solicitud de Apoyo} a ``Lista para revisión del estudiante'' y envía un aviso al correo electrónico o teléfono del ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD (y del DOCENTE, si aplica) indicando que el material está disponible para su revisión (RC-P03-01, RC-P05-01, E-03).\newline
+               10. El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD revisa el \textbf{Material Adaptado}, confirma que cumple con lo acordado y responde la \textbf{Encuesta de Satisfacción} bajo aviso de privacidad (EV-04) (RC-P03-01, RC-P05-01, RC-P09-01, RC-P10-01, RC-R01-01) (aplica RN-01 y RN-07) (ver FA-03 y FA-04).\newline
+               11. El SISTEMA registra la conformidad del estudiante y la \textbf{Encuesta de Satisfacción}, cambia el estado de la \textbf{Solicitud de Apoyo} a ``Entregada y validada'' y actualiza el \textbf{Expediente de Continuidad} y el \textbf{Concentrado Estadístico de Servicios} (RC-P09-01, RC-P10-01, RC-R01-01, RC-R01-02, DOC-47) (cumple POS-02).\newline 
+               12. Termina el caso de uso.\\               
+\addlinespace
+Flujos alternos & \textbf{FA-01:} El apoyo solicitado no es técnicamente realizable en la UAT desde el inicio. 
+                    \begin{itemize} 
+                        \item Paso de origen: 2 
+                        \item Condición: La COORDINACIÓN UAT determina desde las primeras reuniones que el ajuste o material no es posible de realizar en la unidad por limitaciones físicas del equipamiento (p. ej., dimensiones de impresora 3D) (RC-P10-02) (aplica RN-06). 
+                        \begin{enumerate}
+                            \item La COORDINACIÓN UAT registra el dictamen de inviabilidad técnica indicando el motivo y las alternativas o sugerencias de canalización (RC-P10-02).  
+                            \item El SISTEMA cambia el estado de la \textbf{Solicitud de Apoyo} a ``No viable técnicamente / Orientada'' e informa de inmediato al solicitante el motivo técnico y las opciones sugeridas (RC-P10-02).
+                            \item Termina el caso de uso sin cumplir POS-01 ni POS-02.
+                        \end{enumerate} 
+                    \end{itemize} \\
+                & \textbf{FA-02:} El caso requiere intervención o contacto con otra dependencia universitaria.
+                    \begin{itemize}
+                        \item Paso de origen: 2
+                        \item Condición: La COORDINACIÓN UAT identifica que la naturaleza del caso requiere la intervención o coordinación con otra instancia universitaria (CENDHIU, Coordinación/Enlace PUEI o autoridades de la facultad) (RC-P04-02, RC-P04-03, RC-R03-01, E-04, DOC-46 $\rightarrow$ Véase AA-01).
+                        \begin{enumerate}
+                            \item La COORDINACIÓN UAT registra el requerimiento de gestión interdependencia y el medio de contacto utilizado (correo electrónico o llamada telefónica según la urgencia) (RC-P04-03, E-04).
+                            \item El SISTEMA vincula el seguimiento de la dependencia externa a la \textbf{Solicitud de Apoyo} (RC-P04-03, DOC-46).
+                            \item Regresa al paso 3 del flujo normal.
+                        \end{enumerate}
+                    \end{itemize} \\
+                & \textbf{FA-03:} El estudiante solicita reajustes tras revisar el material entregado.
+                    \begin{itemize}
+                        \item Paso de origen: 10
+                        \item Condición: Al revisar el \textbf{Material Adaptado}, el ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD proporciona retroalimentación e indica que el producto requiere ajustes adicionales (RC-P05-01) (aplica RN-01).
+                        \begin{enumerate}
+                            \item El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD registra las observaciones de retroalimentación y los ajustes requeridos sobre el material (RC-P05-01).
+                            \item El SISTEMA cambia el estado de la \textbf{Solicitud de Apoyo} a ``En reajuste por retroalimentación'' y notifica al PRESTADOR DE SERVICIO SOCIAL y a la ADMINISTRACIÓN UAT para regresar el trabajo a elaboración (RC-P05-01).
+                            \item Regresa al paso 8 del flujo normal.
+                        \end{enumerate}
+                    \end{itemize} \\
+                & \textbf{FA-04:} El estudiante confirma la entrega pero omite responder la Encuesta de Satisfacción.
+                    \begin{itemize}
+                        \item Paso de origen: 10
+                        \item Condición: El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD confirma la recepción conforme del \textbf{Material Adaptado}, pero decide no contestar la \textbf{Encuesta de Satisfacción} [Supuesto: la encuesta se solicita al cierre pero no bloquea la entrega del apoyo] (RC-P09-01, RC-P10-01).
+                        \begin{enumerate}
+                            \item El SISTEMA registra únicamente la conformidad de entrega del apoyo sin asociar respuestas de encuesta.
+                            \item Regresa al paso 11 del flujo normal.
+                        \end{enumerate}
+                    \end{itemize} \\
+\addlinespace
+Excepciones & \textbf{EX-01:} Falla o desperfecto imprevisto del equipo especializado a mitad de la elaboración. 
+                \begin{itemize} 
+                    \item Paso de origen: 8 
+                    \item Condición: Mientras se elabora el apoyo (p. ej., a media impresión de un libro en Braille o modelo 3D), la impresora o equipo especializado sufre una falla mecánica o técnica que impide completar la tarea en la UAT (EV-08) (RC-P10-02, RC-R02-02, E-11, I-01) (aplica RN-08). 
+                    \item Qué hace el sistema: 
+                    \begin{enumerate} 
+                        \item El PRESTADOR DE SERVICIO SOCIAL o la COORDINACIÓN UAT registra la incidencia del equipo y el bloqueo temporal del trabajo (incluye \textbf{CU-04} Gestionar contingencia de equipo y generar concentrado estadístico) (RC-P10-02, RC-R02-02). 
+                        \item El SISTEMA cambia el estado de la \textbf{Solicitud de Apoyo} a En contingencia por falla de equipo'' y envía una notificación inmediata al ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD informando lo que está sucediendo (RC-P10-02).
+                        \item La COORDINACIÓN UAT registra la acción de contingencia aplicada: canalización del trabajo de impresión Braille a la USBI o recuperación de una impresora prestada en otra facultad para completar la tarea (RC-P10-02 $\rightarrow$ Véase AA-03).
+                        \item Una vez completado el material por la vía de contingencia, el SISTEMA regresa al paso 9 del flujo normal (o si resulta imposible completarlo, termina el caso de uso sin cumplir POS-02, conservando el registro de canalización y aviso al estudiante) (RC-P10-02).
+                    \end{enumerate}
+                \end{itemize} \\
+\addlinespace
+Reglas de negocio & RN-01, RN-02, RN-03, RN-05, RN-06, RN-07, RN-08. \\
+\addlinespace
+Incluye y extiende & \textbf{Incluye:} \textbf{CU-04} Gestionar contingencia de equipo y generar concentrado estadístico (cuando ocurre la excepción EX-01). \\
+\addlinespace
+Evidencia & \textbf{Afirmaciones directas:} RC-P03-01, RC-P03-02, RC-P04-01, RC-P04-02, RC-P04-03, RC-P05-01, RC-P08-01, RC-P08-02, RC-P09-01, RC-P09-02, RC-P10-01, RC-P10-02, RC-R01-01, RC-R01-02, RC-R02-02, RC-R02-03, E-02, E-03, E-04, E-05, E-08, E-09, E-11, I-01, DOC-46, DOC-47.\newline
+            \textbf{Inferencias e Incertidumbres:} [Supuesto: vista técnica restringida para Servicio Social $\rightarrow$ AA-04], [Supuesto: encuesta opcional para no bloquear entrega $\rightarrow$ AA-07], [TBD: umbrales de tiempo máximo de entrega $\rightarrow$ AA-06], [Protocolo de contingencia con USBI $\rightarrow$ AA-03].
+\end{longtable}
+
+% CASO DE USO 3
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\color{primary}\raggedright\arraybackslash}p{4.2cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-4.2cm-2\tabcolsep\relax}
+    @{}
+}
+\caption{CU-03 - Dar continuidad intersemestral a ajustes razonables} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{Campo} & \textbf{Información} \\
+\midrule
+\endfirsthead
+
+\caption[]{CU-03 - Dar continuidad intersemestral a ajustes razonables (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{Campo} & \textbf{Información} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{2}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+ID y nombre & \textbf{CU-03} Dar continuidad intersemestral a ajustes razonables. \\
+\addlinespace
+Responsable y fecha & Ahmed Yamil García Ibáñez (3/11/2026) \\
+\addlinespace
+Descripción & Al iniciar un nuevo periodo escolar (o durante el censo anual de permanencia), la COORDINACIÓN UAT y el ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD revisan el \textbf{Expediente de Continuidad}, confirman o actualizan la vigencia de los \textbf{Acuerdos de Ajuste Validados} que funcionaron en semestres previos y emiten la \textbf{Notificación Preventiva a Docente} a los nuevos profesores autorizados, para asegurar la continuidad académica de los apoyos (incluyendo discapacidades invisibles) sin obligar al alumno a gestionar su solicitud desde cero cada semestre. \\
+\addlinespace
+Actores & \textbf{Principal:} COORDINACIÓN UAT y ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD.\newline
+\textbf{Secundarios:} DOCENTE, DEPENDENCIAS UNIVERSITARIAS VINCULADAS (condicionado por AA-01). \\
+\addlinespace
+Disparador & Inicia un nuevo semestre/periodo escolar para estudiantes con expediente activo, se recibe el aviso preventivo de nuevo ingreso o se abre el periodo del Censo Anual de autoidentificación voluntaria (EV-09, EV-10, EV-11). \\
+\addlinespace
+Precondiciones y postcondiciones & \textbf{PRE-01:} Existe un \textbf{Expediente de Continuidad} previo del ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD con al menos un \textbf{Acuerdo de Ajuste Validado} que funcionó en un semestre anterior (RC-R01-01, RC-R03-01, RC-R03-02) (o bien el estudiante responde a la convocatoria de autoidentificación voluntaria durante la permanencia en FA-03).\newline
+                                   \textbf{POS-01:} El \textbf{Expediente de Continuidad} del estudiante queda actualizado para el periodo escolar vigente en estado ``Continuidad activa en semestre'', vinculando los ajustes razonables confirmados con las nuevas Experiencias Educativas y docentes del alumno (RC-R01-01, RC-R03-01, RC-R03-02, E-10). \newline
+                                   \textbf{POS-02:} Se ha emitido la \textbf{Notificación Preventiva a Docente} (con invitación a los cursos o talleres de generación de material accesible de la UAT) a los profesores autorizados por el estudiante para el nuevo semestre (RC-P05-02, RC-P07-02, RC-R03-02, RC-CIE-01, DOC-46).\\
+\addlinespace
+Flujo normal & 1. El SISTEMA presenta a la COORDINACIÓN UAT y al ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD el \textbf{Expediente de Continuidad} con el historial de los \textbf{Acuerdos de Ajuste Validados} que funcionaron en el semestre anterior (RC-R01-01, RC-R03-01, RC-R03-02) (ver FA-03).\newline
+               2. El SISTEMA solicita al ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD confirmar si los ajustes razonables previos siguen respondiendo a sus necesidades académicas para el nuevo periodo escolar (RC-R01-01, RC-R03-02) (aplica RN-01 y RN-09). \newline
+               3. El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD confirma la continuidad de sus ajustes razonables e indica (o confirma) las Experiencias Educativas y DOCENTES que cursará en el nuevo semestre [Supuesto de confirmación por el alumno mientras se define el enlace con DGAE $\rightarrow$ Véase AA-01 y AA-05] (RC-R03-01, RC-R03-02, NC-01) (ver FA-01). \newline
+               4. El SISTEMA solicita al ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD ratificar su \textbf{Autorización de Consentimiento} por escrito para notificar anticipadamente a los nuevos DOCENTES los ajustes académicos requeridos (RC-P09-02, RC-CIE-01, DOC-46) (aplica RN-02).\\
+             & 5. El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD ratifica su \textbf{Autorización de Consentimiento} para compartir las especificaciones técnicas del ajuste con sus nuevos profesores (RC-P09-02, DOC-46) (ver FA-02).\\
+             & 6. El SISTEMA actualiza el \textbf{Expediente de Continuidad} al estado ``Continuidad activa en semestre'' y emite la \textbf{Notificación Preventiva a Docente} a los profesores de las Experiencias Educativas registradas, incluyendo las recomendaciones del ajuste (p. ej., facilitar lecturas del curso en texto plano) y la invitación a los talleres de generación de material accesible de la UAT (RC-P05-02, RC-P07-02, RC-R03-02, RC-CIE-01, E-07, E-10) (aplica RN-03 y RN-09) (cumple POS-01 y POS-02).\newline
+               7. Termina el caso de uso.\\
+\addlinespace
+Flujos alternos & \textbf{FA-01:} Las necesidades académicas del estudiante cambiaron o requiere un nuevo apoyo en el semestre.
+                    \begin{itemize}
+                        \item Paso de origen: 3
+                        \item Condición: El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD indica que por la naturaleza de sus nuevas Experiencias Educativas o por un cambio en su situación académica necesita modificar sus ajustes o solicitar una nueva adaptación (RC-R03-01, RC-R03-02).
+                        \begin{enumerate}
+                            \item El SISTEMA invoca el registro de la nueva necesidad vinculándola al \textbf{Expediente de Continuidad} existente (incluye \textbf{CU-01} Solicitar apoyo o ajuste razonable curricular) (RC-P03-01, RC-R03-02).
+                            \item Una vez registrado el nuevo requerimiento, regresa al paso 4 del flujo normal.
+                        \end{enumerate}
+                    \end{itemize} \\
+                & \textbf{FA-02:} El estudiante renueva sus apoyos en la UAT pero reserva la notificación ante sus docentes.
+                    \begin{itemize}
+                        \item Paso de origen: 5
+                        \item Condición: El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD (p. ej., con una discapacidad invisible o psicosocial que prefiere no revelar a terceros) decide conservar sus apoyos internos en la UAT sin autorizar el envío de notificaciones a sus profesores (RC-R03-01, DOC-46) (aplica RN-02).
+                        \begin{enumerate}
+                            \item El SISTEMA actualiza el \textbf{Expediente de Continuidad} al estado ``Continuidad activa (reserva ante docentes)'' para que la UAT atienda directamente sus materiales sin emitir avisos a profesores (RC-P09-02, DOC-46) (cumple POS-01).
+                            \item Termina el caso de uso cumpliendo POS-01 y sin ejecutar POS-02.
+                        \end{enumerate}
+                    \end{itemize} \\
+                & \textbf{FA-03:} Autoidentificación voluntaria de un estudiante con discapacidad invisible o adquirida durante la permanencia.
+                    \begin{itemize}
+                        \item Paso de origen: 1
+                        \item Condición: Un ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD que ya cursa la carrera y no había declarado previamente su condición (p. ej., dislexia, discalculia, daltonismo, dislalia o condición psicosocial) responde a la convocatoria de autoidentificación voluntaria (EV-11) para incorporarse al seguimiento de la UAT (RC-R03-01, RC-CIE-01, E-10, DOC-46 $\rightarrow$ Véase AA-02).
+                        \begin{enumerate}
+                            \item El SISTEMA crea el \textbf{Expediente de Continuidad} inicial del estudiante sin exigir diagnóstico médico obligatorio e invoca el registro de su primera solicitud y consentimiento (incluye \textbf{CU-01} Solicitar apoyo o ajuste razonable curricular) (DOC-46) (aplica RN-02 y RN-03).
+                            \item Termina el caso de uso dejando la solicitud lista para su validación en \textbf{CU-02}.
+                        \end{enumerate}
+                    \end{itemize}\\
+\addlinespace
+Excepciones & Ninguno. \\
+\addlinespace
+Reglas de negocio & RN-01, RN-02, RN-03, RN-09. \\
+\addlinespace
+Incluye y extiende & \textbf{Incluye:} \textbf{CU-01} Solicitar apoyo o ajuste razonable curricular (en FA-01 cuando el estudiante requiere un nuevo ajuste en el semestre, y en FA-03 durante la primera autoidentificación voluntaria). \\
+\addlinespace
+Evidencia & \textbf{Afirmaciones directas:} RC-P05-02, RC-P07-02, RC-P09-02, RC-R01-01, RC-R03-01, RC-R03-02, RC-CIE-01, E-07, E-10, I-02, NC-01, DOC-46, DOC-49.\newline
+\textbf{Inferencias e Incertidumbres:} [Supuesto: confirmación de nuevas Experiencias Educativas por el alumno mientras se resuelve integración escolar $\rightarrow$ AA-01, AA-05], [Vinculación con el Censo anual de discapacidades invisibles $\rightarrow$ AA-02], [TBD: días de anticipación para notificar a docentes $\rightarrow$ AA-05].
+\end{longtable}
+
+% CASO DE USO 4
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\color{primary}\raggedright\arraybackslash}p{4.2cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-4.2cm-2\tabcolsep\relax}
+    @{}
+}
+\caption{CU-04 - Gestionar contingencia de equipo y generar concentrado estadístico} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{Campo} & \textbf{Información} \\
+\midrule
+\endfirsthead
+
+\caption[]{CU-04 - Gestionar contingencia de equipo y generar concentrado estadístico (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{Campo} & \textbf{Información} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{2}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+ID y nombre & \textbf{CU-04} Gestionar contingencia de equipo y generar concentrado estadístico. \\
+\addlinespace
+Responsable y fecha & Ahmed Yamil García Ibáñez (3/11/2026) \\
+\addlinespace
+Descripción & La ADMINISTRACIÓN UAT, la COORDINACIÓN UAT o el PRESTADOR DE SERVICIO SOCIAL registran la asistencia en bitácora y las incidencias o mantenimientos de equipos especializados (impresoras Braille/3D, líneas Braille) activando la ruta de contingencia para no detener los apoyos en curso, y extraen al cierre del periodo el \textbf{Concentrado Estadístico de Servicios} anonimizado, para eliminar el vaciado manual en archivos de Word y sustentar la toma de decisiones y la mejora continua de la unidad. \\
+\addlinespace
+Actores & \textbf{Principal:} ADMINISTRACIÓN UAT, COORDINACIÓN UAT o PRESTADOR DE SERVICIO SOCIAL.\newline
+          \textbf{Secundarios:} ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD (recibe aviso en FA-01), DEPENDENCIAS UNIVERSITARIAS VINCULADAS (USBI y CENDHIU en FA-01). \\
+\addlinespace
+Disparador & Se cumple el corte mensual/semestral para reporte estadístico de la UAT (EV-12), ocurre una falla imprevista en un equipo especializado (EV-08) o acude un usuario a utilizar equipo en sitio en horario de 8:00 a 16:00 h (EV-06). \\
+\addlinespace
+Precondiciones y postcondiciones & \textbf{PRE-01:} El actor (ADMINISTRACIÓN UAT, COORDINACIÓN UAT o PRESTADOR DE SERVICIO SOCIAL) cuenta con sesión activa en el sistema [Supuesto].\newline
+                                   \textbf{POS-01:} (En extracción estadística) Se genera el \textbf{Concentrado Estadístico de Servicios} del periodo seleccionado con el total de usuarios atendidos, servicios más utilizados, tiempos de respuesta, uso en sitio, incidencias de equipo y resultados/comentarios de las \textbf{Encuestas de Satisfacción}, sin exponer datos personales sensibles (RC-P09-01, RC-P10-01, RC-R01-02, RC-CIE-02, RC-CIE-03, DOC-47). \newline
+                                   \textbf{POS-02:} (En contingencia de equipo --- FA-01) Queda registrado un \textbf{Reporte de Contingencia de Equipo} que actualiza el estado del equipo a En revisión / mantenimiento'', notifica a los estudiantes con solicitudes afectadas y documenta la revisión por Servicio Social, la gestión ante CENDHIU o la canalización a la USBI (RC-P06-01, RC-P10-02, RC-R02-02, DOC-47).\\
+\addlinespace
+Flujo normal & 1. La ADMINISTRACIÓN UAT o la COORDINACIÓN UAT solicita generar el \textbf{Concentrado Estadístico de Servicios} indicando el periodo escolar o mensual de consulta (EV-12) (RC-R01-02, RC-CIE-02, RC-CIE-03, DOC-47) (ver FA-01 y FA-02).\newline
+               2. El SISTEMA recopila las \textbf{Solicitudes de Apoyo} atendidas en el periodo, la frecuencia de servicios utilizados (impresión Braille, impresión 3D, texto plano, adaptación de video, evaluación de accesibilidad web, talleres docentes), los \textbf{Registros de Bitácora en Sitio}, los \textbf{Reportes de Contingencia de Equipo} y las valoraciones y comentarios de las \textbf{Encuestas de Satisfacción}, anonimizando los datos personales sensibles (RC-P01-01, RC-P09-01, RC-P10-01, RC-R01-02, RC-CIE-03, DOC-47) (aplica RN-03 y RN-07). \\
+             & 3. El SISTEMA presenta y exporta el \textbf{Concentrado Estadístico de Servicios} consolidado para informe institucional y revisión de mejora continua, sustituyendo el vaciado manual en procesador de textos (RC-P09-01, RC-R01-02, RC-CIE-03, DOC-47) (cumple POS-01). \\
+             & 4. Termina el caso de uso.\\
+\addlinespace
+Flujos alternos & \textbf{FA-01:} Registro de falla, mantenimiento o contingencia de equipo especializado.
+                    \begin{itemize}
+                        \item Paso de origen: 1
+                        \item Condición: Un equipo especializado (impresora Braille, impresora 3D o línea Braille) presenta un desperfecto o requiere mantenimiento (EV-08) (RC-P06-01, RC-P10-02, RC-R02-02, E-06, E-11).
+                        \begin{enumerate}
+                            \item El PRESTADOR DE SERVICIO SOCIAL o la ADMINISTRACIÓN UAT selecciona el equipo afectado y registra la fecha, las observaciones de la falla y las \textbf{Solicitudes de Apoyo} interrumpidas (RC-P10-02, RC-R02-02, DOC-47).
+                            \item El SISTEMA cambia el estado del equipo a En revisión / mantenimiento'' y solicita indicar la vía de atención técnica y de contingencia operativa (RC-P10-02, RC-R02-02) (aplica RN-08).
+                            \item El actor registra si el equipo es revisado internamente por Servicio Social con apoyo de manuales o si requiere gestión de mantenimiento mayor ante el CENDHIU, e indica si los trabajos urgentes interrumpidos se canalizan a la USBI o se atienden recuperando impresoras prestadas en otras facultades (RC-P06-01, RC-P10-02, RC-R02-02, E-06, E-11 $\rightarrow$ Véase AA-03 y AA-11).
+                            \item El SISTEMA guarda el \textbf{Reporte de Contingencia de Equipo}, cambia el estado de las solicitudes afectadas a ``En contingencia por falla de equipo'', envía notificación del contratiempo a los estudiantes correspondientes (RC-P10-02, DOC-47) (cumple POS-02) y termina el caso de uso.
+                        \end{enumerate}
+                    \end{itemize} \\
+                & \textbf{FA-02:} Registro de bitácora por uso presencial de equipo o software en sitio.
+                    \begin{itemize}
+                        \item Paso de origen: 1
+                        \item Condición: Un usuario acude a las instalaciones de la UAT en horario de 8:00 a 16:00 h para utilizar equipo o software especializado (JAWS, NVDA, ZoomText, Dragon, línea Braille, regletas, impresora 3D/Braille) (EV-06) (RC-R02-01, RC-R04-01, RC-R07-01, DOC-47).
+                        \begin{enumerate}
+                            \item La ADMINISTRACIÓN UAT verifica la credencial UV o identificación oficial bajo aviso de privacidad y captura el \textbf{Registro de Bitácora en Sitio} indicando hora de entrada/salida, equipo utilizado y si requirió acompañamiento del personal o consulta de manuales/tutoriales en video (RC-R07-01, RC-R07-02, RC-R07-03, DOC-47) (aplica RN-10; reserva previa en línea condicionada por AA-09).
+                            \item El SISTEMA almacena el \textbf{Registro de Bitácora en Sitio} vinculado al \textbf{Concentrado Estadístico de Servicios} y termina el caso de uso.
+                        \end{enumerate}
+                    \end{itemize}\\
+\addlinespace
+Excepciones & Ninguno. \\
+\addlinespace
+Reglas de negocio & RN-03, RN-07, RN-08, RN-10. \\
+\addlinespace
+Incluye y extiende & Ninguno. (Nota: el flujo FA-01 de este caso de uso es incluido por \textbf{CU-02} cuando ocurre la excepción EX-01). \\
+\addlinespace
+Evidencia & \textbf{Afirmaciones directas:} RC-P01-01, RC-P06-01, RC-P06-02, RC-P09-01, RC-P10-01, RC-P10-02, RC-R01-02, RC-R02-01, RC-R02-02, RC-R04-01, RC-R07-01, RC-R07-02, RC-R07-03, RC-CIE-02, RC-CIE-03, E-06, E-11, I-01, DOC-47.\newline
+\textbf{Inferencias e Incertidumbres:} [Estructura exacta de campos del concentrado actual en Word y preguntas de la encuesta $\rightarrow$ AA-07], [Cifras históricas de línea base ofrecidas tentativamente $\rightarrow$ AA-08], [Definición de reserva anticipada vs. registro exclusivo en sitio $\rightarrow$ AA-09], [Trámites de mantenimiento mayor ante CENDHIU $\rightarrow$ AA-11].
 \end{longtable}
 
 % =========================================================================
@@ -470,7 +816,65 @@ Evidencia & [ID de cada afirmación (\textbf{RC-...}) y marca de cada inferencia
 % =========================================================================
 \section{Eventos y Tabla Evento-Respuesta}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\raggedright\arraybackslash}p{1.3cm}
+    >{\arraybackslash}p{3.2cm}
+    >{\raggedright\arraybackslash}p{1.6cm}
+    >{\raggedright\arraybackslash}p{2.2cm}
+    >{\arraybackslash}p{3.8cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.3cm-3.2cm-1.6cm-2.2cm-3.8cm-12\tabcolsep\relax}
+    @{}
+}
+\caption{Tabla Evento-Respuesta del Dominio} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Descripción} & \textbf{Tipo de Evento} & \textbf{Evidencia} & \textbf{Respuesta Esperada del Sistema} & \textbf{Caso de Uso / AA Vinculado}\\
+\midrule
+\endfirsthead
+
+\caption[]{Tabla Evento-Respuesta del Dominio (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Descripción} & \textbf{Tipo de Evento} & \textbf{Evidencia} & \textbf{Respuesta Esperada del Sistema} & \textbf{Caso de Uso / AA Vinculado}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{6}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\textbf{EV-01} & Un ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD o un DOCENTE presenta una solicitud de adaptación de material didáctico/examen o un ajuste razonable curricular. & \textbf{De Negocio} & RC-P01-01, RC-P01-02, RC-P03-01, RC-P08-02, E-01, E-03, DOC-46 & Registrar la \textbf{Autorización de Consentimiento}, la \textbf{Solicitud de Apoyo} con datos de contacto y necesidad y notificar a COORDINACIÓN UAT para su evaluación. & \textbf{CU-01}, (AA-04) \\
+\addlinespace
+\textbf{EV-02} & COORDINACIÓN UAT y ADMINISTRACIÓN UAT evalúan la viabilidad técnica de la solicitud y realizan el acercamiento de validación con el estudiante. & \textbf{De Negocio} & RC-P03-01, RC-P03-02, RC-P04-01, RC-P10-02, RC-R01-01, RC-R02-03, E-03, E-04 & Si es viable y el estudiante valida el formato requerido, registrar el \textbf{Acuerdo de Ajuste Validado}, asignar prioridad y delegar la tarea a PRESTADOR DE SERVICIO SOCIAL ocultando datos sensibles no necesarios; si excede dimensiones o capacidad de la UAT, informar desde el inicio al solicitante. & \textbf{CU-02}, (AA-04, AA-06) \\
+\addlinespace
+\textbf{EV-03} & El PRESTADOR DE SERVICIO SOCIAL concluye la adaptación o impresión del material (o prototipo) para revisión del estudiante. & \textbf{De Negocio} & RC-P03-01, RC-P05-01, RC-P08-01, E-02, E-05 & Cambiar el estado del apoyo a "Listo para revisión" y enviar aviso al correo o teléfono del solicitante para que valide el producto terminado. & \textbf{CU-02}\\
+\addlinespace
+\textbf{EV-04} & El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD revisa el material entregado y solicita correcciones/reajustes, o bien confirma su conformidad y responde la encuesta de satisfacción. & \textbf{De Negocio} & RC-P05-01, RC-P09-01, RC-P10-01, RC-R01-01 & Si solicita reajuste, devolver la tarea a estado "En ajuste por retroalimentación"; si confirma conformidad, registrar la \textbf{Encuesta de Satisfacción}, cerrar la solicitud como entregada y actualizar el concentrado general y el expediente histórico. & \textbf{CU-02}, (AA-07) \\
+\addlinespace
+\textbf{EV-05} & Un DOCENTE o entidad académica solicita un taller de sensibilización, curso o asesoría para la generación de contenidos educativos accesibles. & \textbf{De Negocio} & RC-P07-02, RC-R03-02, RC-R08-01, E-07, DOC-47 & Registrar la \textbf{Solicitud de Apoyo} de tipo asesoría/taller docente sin exigir \textbf{Material de Origen}, programar su atención con COORDINACIÓN UAT y contabilizarla en el concentrado de visibilidad y capacitación (OB-04). & CU-01, CU-02, (AA-08) \\
+\addlinespace
+\textbf{EV-06} & Un usuario acude a las instalaciones de la UAT para utilizar equipo o software especializado (impresora 3D/braille, JAWS, NVDA, Dragon, línea braille). & \textbf{De Negocio} & RC-R02-01, RC-R04-01, RC-R07-01, RC-R07-02, RC-R07-03, E-11, DOC-47 & Registrar el uso del equipo en horario de 8:00 am a 4:00 pm, indicar si el usuario ya está familiarizado o requiere acompañamiento del personal y facilitar el acceso a manuales y tutoriales en video. & Condicionado por (AA-09) \\
+\addlinespace
+\textbf{EV-07} & Un SOLICITANTE EXTERNO solicita impresión en braille de menús o cuentos. & \textbf{De Negocio} & RC-P01-01, RC-P01-02, E-01, DOC-47 & Pendiente de decisión de alcance: registrar como solicitud externa no curricular o excluir de la plataforma. & Bloqueado por (AA-10) \\
+\addlinespace
+\textbf{EV-08} & Una impresora braille, impresora 3D u otro equipo especializado sufre una falla o desperfecto imprevisto a mitad de un trabajo o requiere mantenimiento. & \textbf{De Señal} & RC-P06-01, RC-P10-02, RC-R02-02, E-06, E-11, I-01, DOC-47 & Registrar el equipo como no disponible/en revisión por Servicio Social o soporte externo (CENDHIU), notificar al estudiante sobre el contratiempo y activar el flujo de canalización a la USBI o recuperación de impresoras prestadas en otras facultades. & \textbf{CU-02}, \textbf{CU-04}, (AA-03, AA-11) \\
+\addlinespace
+\textbf{EV-09} & Las DEPENDENCIAS UNIVERSITARIAS VINCULADAS concluyen el registro de aspirantes con discapacidad admitidos tras el examen de ingreso y emiten el aviso preventivo a las entidades académicas.  & \textbf{De Señal} & RC-P05-02, DOC-46, DOC-49 & Recibir o importar la notificación preventiva de nuevo ingreso para preparar los ajustes razonables y la capacitación de los profesores del primer semestre. & Bloqueado por (AA-01) \\
+\addlinespace
+\textbf{EV-10} & Inicia un nuevo semestre / periodo escolar (cambio de semestre, Experiencia Educativa o profesor para estudiantes registrados). & \textbf{Temporal} & RC-R03-01, RC-R03-02, RC-CIE-01, E-10, I-02, NC-01, DOC-46 & Alertar a COORDINACIÓN UAT y a los estudiantes con expediente activo para confirmar la vigencia de sus ajustes razonables, actualizar su \textbf{Autorización de Consentimiento} y enviar aviso anticipado a sus nuevos profesores. & \textbf{CU-03}, (AA-02, AA-05) \\
+\addlinespace
+\textbf{EV-11} & Se cumple el periodo del Censo Anual universitario para la identificación del alumnado con discapacidad. & \textbf{Temporal} & RC-R03-01, RC-CIE-01, E-10, DOC-46 & Habilitar el cuestionario de autoidentificación voluntaria (incluyendo discapacidades invisibles o adquiridas durante la carrera) para vincular a los estudiantes con los servicios de la UAT. & \textbf{CU-01}, \textbf{CU-03}, (AA-01, AA-02) \\
+\addlinespace
+\textbf{EV-12} & Fin de mes / cierre de semestre para evaluación de servicios y extracción de resumen de actividades de la UAT. & \textbf{Temporal} & RC-P09-01, RC-P10-01, RC-R01-02, RC-CIE-02, RC-CIE-03, DOC-47 & Generar automáticamente el \textbf{Concentrado Estadístico de Servicios} con usuarios atendidos, servicios más utilizados y resultados de las encuestas de satisfacción para mejora continua. & \text{CU-04}, (AA-07, AA-08) \\
+
+\end{longtable}
 
 % =========================================================================
 % 4. INFORMACION Y REGLAS DE NEGOCIO
@@ -479,7 +883,64 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendi
 
 \subsection{Datos que usan los casos de uso}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\raggedright\arraybackslash}p{2.2cm}
+    >{\raggedright\arraybackslash}p{2.1cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-2.2cm-2.1cm-1.4cm-1.4cm-2.1cm-10\tabcolsep\relax}
+    >{\raggedright\arraybackslash}p{1.4cm}
+    >{\raggedright\arraybackslash}p{1.4cm}
+    >{\raggedright\arraybackslash}p{2.1cm}
+    @{}
+}
+\caption{Diccionario y Glosario de Datos de Interacción} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Nombre Único y Estable} & \textbf{Términos Equivalentes o Ambiguos} & \textbf{Definición Conceptual} & \textbf{Quién lo Produce} & \textbf{Quién lo Recibe} & \textbf{Evidencia}\\
+\midrule
+\endfirsthead
+
+\caption[]{Diccionario y Glosario de Datos de Interacción (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Nombre Único y Estable} & \textbf{Términos Equivalentes o Ambiguos} & \textbf{Definición Conceptual} & \textbf{Quién lo Produce} & \textbf{Quién lo Recibe} & \textbf{Evidencia}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{6}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\textbf{Solicitud de Apoyo} & Escrito, Solicitud, Petición por correo o redes. & Petición formal para recibir un ajuste razonable, adaptación de material, impresión accesible o asesoría. \textbf{Contiene:} Identificador Único [Supuesto], fecha de solicitud, rol del solicitante, datos de contacto, entidad académica/programa educativo, Experiencia Educativa (si aplica), categoría del servicio, descripción de la necesidad y estado actual de la solicitud. & ROL-01, ROL-02 & ROL-03, ROL-04, ROL-05 & RC-P01-01, RC-P03-01, RC-P04-01, RC-P04-02, RC-P05-01, RC-P08-02, E-01, E-03, E-04, E-08, DOC-47 \\
+\addlinespace
+\textbf{Autorización de Consentimiento} & Mesa de privacidad, Autorización personal por escrito, Anexo 6, Aviso de privacidad. & Declaración expresa y por escrito mediante la cual la persona en situación de discapacidad autoriza el tratamiento de sus datos personales y sensibles bajo el aviso de privacidad institucional. \textbf{Contiene:} Identificación del estudiante, aceptación del aviso de privacidad, e indicación explícita de si autoriza o reserva la transferencia de información sobre sus ajustes requeridos a los docentes de sus Experiencias Educativas o a otras dependencias. & ROL-01 & ROL-04, ROL-03 & RC-P09-01, RC-P09-02, E-09, DOC-46, DOC-47 \\
+\addlinespace
+\textbf{Material de Origen} & Contenido que se ve en clase, Examen, Archivo, Flyer, Video. & Recurso didáctico, evaluativo o informativo en formato original entregado por el solicitante para ser adaptado o impreso en un formato accesible. \textbf{Contiene:} Tipo de insumo original, archivo o enlace al recurso y especificaciones o dimensiones requeridas. & ROL-01, ROL-02 & ROL-03, ROL-05 & RC-P01-02, RC-P01-04, RC-P03-02, RC-P05-01, RC-P08-01, RC-P08-02, RC-P10-02, E-01, E-05, E-08 \\
+\addlinespace
+\textbf{Acuerdo de Ajuste Validado} & Sugerencia validada, Línea de acción o de trabajo acordada. & Determinación técnica y pedagógica acordada directamente entre la UAT y el estudiante sobre el formato y las características con las que se elaborará el apoyo, sin inferir necesidades. \textbf{Contiene:} Dictamen de viabilidad técnica en la unidad, sugerencia técnica de la UAT, formato final validado por el estudiante, nivel de prioridad asignado, tiempo aproximado de entrega y PRESTADOR DE SERVICIO SOCIAL asignado. & ROL-03, ROL-04, ROL-01 & ROL-01, ROL-05 & RC-P03-01, RC-P03-02, RC-P04-01, RC-P05-01, RC-P08-01, RC-P10-02, RC-R01-01, RC-R02-03, E-03, E-04, E-05, E-08 \\
+\addlinespace
+Material Adaptado & Producto que ellos necesiten, Producto listo, Reporte de accesibilidad. & Resultado tangible o digital producido por la UAT conforme al Acuerdo de Ajuste Validado. \textbf{Contiene:} Producto final, fecha de conclusión, estado de revisión por el estudiante y observaciones de retroalimentación. & ROL-05, ROL-03 & ROL-01, ROL-02 & RC-P03-01, RC-P03-02, RC-P05-01, RC-P08-01, RC-R01-02, E-02, E-03, E-05, DOC-47 \\
+\addlinespace
+Encuesta de Satisfacción & Encuesta de mesa de privacidad, Comentarios de mejora. & Instrumento de evaluación respondido por el usuario al concluir un servicio de la UAT para medir la conformidad con la atención recibida. \textbf{Contiene:} Servicio utilizado, valoración de satisfacción sobre si el apoyo funcionó y hasta qué punto, comentarios u opiniones de mejora continua y vínculo al aviso de privacidad para uso estadístico. & ROL-01, ROL-02 & ROL-04, ROL-03 & RC-P09-01, RC-P10-01, RC-R01-01, E-09 \\
+\addlinespace
+Expediente de Continuidad & Seguimiento propio de la unidad, Registro permanente de alumnos con discapacidad. & Registro académico longitudinal de un estudiante en situación de discapacidad a lo largo de sus semestres en la universidad. \textbf{Contiene:} Matrícula y programa educativo del estudiante, tipo de necesidades académicas o de accesibilidad declaradas voluntariamente, historial de Acuerdos de Ajuste Validados que le han funcionado en semestres previos, periodo escolar vigente, Experiencias Educativas y docentes actuales, y estado de continuidad semestral. & ROL-01, ROL-03 & ROL-01, ROL-03 & RC-P05-02, RC-R01-01, RC-R03-01, RC-R03-02, RC-CIE-01, E-10, I-02, NC-01, DOC-46, DOC-49 \\
+\addlinespace
+Notificación Preventiva a Docente & Notificar con anticipación a los profesores, Solicitar a sus profesores. & Aviso institucional emitido al inicio del periodo escolar dirigido a los profesores que impartirán una Experiencia Educativa a un alumno con ajustes razonables activos. \textbf{Contiene:} Experiencia Educativa, periodo escolar, especificaciones del ajuste razonable curricular o formato del material requerido por el estudiante e invitación a los cursos o talleres de sensibilización y generación de material accesible de la UAT. & ROL-03 & ROL-02 & RC-P05-02, RC-P07-02, RC-R03-02, RC-CIE-01, E-07, E-10, DOC-46 \\
+\addlinespace
+Reporte de Contingencia de Equipo & Formato de bitácora Anexo 2, Desperfecto a media impresión. & Registro de una falla técnica, mantenimiento preventivo/correctivo o indisponibilidad de un equipo especializado de la UAT (impresora Braille, impresora 3D, línea Braille o computadora). \textbf{Contiene:} Región, responsable, fecha, equipo afectado, observaciones de la falla, tipo de atención técnica (revisión interna por Servicio Social con manuales o gestión de mantenimiento mayor ante CENDHIU), Solicitudes de Apoyo afectadas y acción de contingencia tomada (canalización a USBI o recuperación de impresora prestada en otra facultad). & ROL-05, ROL-04, ROL-03 & ROL-03, ROL-04, ROL-01 & RC-P06-01, RC-P06-02, RC-P10-02, RC-R02-01, RC-R02-02, E-06, E-11, I-01, DOC-47 \\
+\addlinespace
+Concentrado Estadístico de Servicios & Vaciado en un archivo de Word, Resumen de actividades, Bitácora electrónica de uso para estadísticas. & Reporte consolidado y anonimizado de la operación de la UAT en un periodo determinado, utilizado para informes institucionales y mejora continua. \textbf{Contiene:} Periodo reportado, total de usuarios atendidos por entidad académica/dependencia, frecuencia de servicios más utilizados, tiempos de respuesta registrados, incidencias de equipo y concentrado de valoraciones y comentarios de las Encuestas de Satisfacción. & ROL-04, ROL-03 & ROL-03, ROL-04, ROL-06 & RC-P09-01, RC-P10-01, RC-R01-02, RC-CIE-02, RC-CIE-03, DOC-47 \\
+\addlinespace
+Registro de Bitácora en Sitio & Formato de registro de usuarios Anexo 1, Solamente se anota. & Asiento de asistencia presencial de un usuario a las instalaciones de la UAT en el horario de 8:00 a 16:00 h para utilizar hardware o software especializado (JAWS, NVDA, ZoomText, Dragon, línea Braille, regletas, impresora 3D/Braille). \textbf{Contiene:} Número consecutivo, fecha, nombre, matrícula/número de personal (o identificación oficial si es externo), entidad académica o dependencia, hora de entrada y salida, equipo/servicio utilizado e indicación de si requirió acompañamiento del personal o consulta de manuales/tutoriales. & ROL-04, ROL-01, ROL-02, ROL-07 & ROL-04, ROL-03 & RC-R02-01, RC-R04-01, RC-R07-01, RC-R07-02, RC-R07-03, E-11, DOC-47 \\
+\addlinespace
+
+\end{longtable}
 
 \subsection{Catálogo de reglas}
 
