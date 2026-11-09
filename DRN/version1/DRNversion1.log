@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.7)  8 NOV 2026 17:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.7)  9 NOV 2026 12:31
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -924,7 +924,14 @@ LaTeX Font Info:    Trying to load font information for T1+phv on input line 10
 
 (/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
-) (./DRNversion1.aux)
+) (./DRNversion1.aux
+LaTeX Info: Redefining \. on input line 12.
+LaTeX Info: Redefining \% on input line 12.
+
+
+LaTeX Warning: Label `fig:diagrama_contexto' multiply defined.
+
+)
 \openout1 = `DRNversion1.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 105.
@@ -1065,92 +1072,219 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 st/fonts/enc/dvips/base/8r.enc}]
 Package hyperref Info: Option `pageanchor' set `true' on input line 137.
 
-Overfull \hbox (4.4519pt too wide) in paragraph at lines 195--195
+Overfull \hbox (4.4519pt too wide) in paragraph at lines 203--203
  []|\T1/phv/m/n/10 (-20) Correciones 
  []
 
 
-Overfull \hbox (4.4519pt too wide) in paragraph at lines 195--195
+Overfull \hbox (4.4519pt too wide) in paragraph at lines 203--203
  []|\T1/phv/m/n/10 (-20) Correciones 
  []
 
 
-Overfull \hbox (4.4519pt too wide) in paragraph at lines 195--195
+Overfull \hbox (4.4519pt too wide) in paragraph at lines 203--203
  []|\T1/phv/m/n/10 (-20) Correciones 
  []
 
 
-Overfull \hbox (4.4519pt too wide) in paragraph at lines 195--195
+Overfull \hbox (4.4519pt too wide) in paragraph at lines 203--203
  []|\T1/phv/m/n/10 (-20) Correciones 
  []
 
 
-Overfull \hbox (4.4519pt too wide) in paragraph at lines 195--195
+Overfull \hbox (4.4519pt too wide) in paragraph at lines 203--203
  []|\T1/phv/m/n/10 (-20) Correciones 
  []
 
 
-Overfull \hbox (4.4519pt too wide) in paragraph at lines 195--195
+Overfull \hbox (4.4519pt too wide) in paragraph at lines 203--203
  []|\T1/phv/m/n/10 (-20) Correciones 
  []
 
 
-Package longtable Warning: Column widths have changed
-(longtable)                in table 0 on input line 195.
+Overfull \hbox (4.4519pt too wide) in paragraph at lines 203--203
+ []|\T1/phv/m/n/10 (-20) Correciones 
+ []
 
-[1] [2] (./DRNversion1.toc)
+
+Overfull \hbox (9.3519pt too wide) in paragraph at lines 203--203
+ []|\T1/phv/m/n/10 (-20) Correcciones 
+ []
+
+
+Overfull \hbox (9.3519pt too wide) in paragraph at lines 203--203
+ []|\T1/phv/m/n/10 (-20) Correcciones 
+ []
+
+
+Overfull \hbox (4.4519pt too wide) in paragraph at lines 203--203
+ []|\T1/phv/m/n/10 (-20) Correciones 
+ []
+
+[1] [2] (./DRNversion1.toc
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+)
 \tf@toc=\write5
 \openout5 = `DRNversion1.toc'.
 
-LaTeX Info: Redefining \. on input line 199.
-LaTeX Info: Redefining \% on input line 199.
+LaTeX Info: Redefining \. on input line 207.
+LaTeX Info: Redefining \% on input line 207.
  [3]
-Underfull \hbox (badness 10000) in paragraph at lines 206--207
+Underfull \hbox (badness 10000) in paragraph at lines 214--215
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 222--224
+Underfull \hbox (badness 10000) in paragraph at lines 230--232
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 226--227
+Underfull \hbox (badness 10000) in paragraph at lines 234--235
 
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 229--230
-
- []
-
-LaTeX Info: Redefining \. on input line 230.
-LaTeX Info: Redefining \% on input line 230.
+LaTeX Info: Redefining \. on input line 238.
+LaTeX Info: Redefining \% on input line 238.
 [4]
-LaTeX Info: Redefining \. on input line 280.
-LaTeX Info: Redefining \% on input line 280.
+LaTeX Info: Redefining \. on input line 288.
+LaTeX Info: Redefining \% on input line 288.
  [5]
-LaTeX Info: Redefining \. on input line 283.
-LaTeX Info: Redefining \% on input line 283.
+LaTeX Info: Redefining \. on input line 291.
+LaTeX Info: Redefining \% on input line 291.
  [6]
-LaTeX Info: Redefining \. on input line 359.
-LaTeX Info: Redefining \% on input line 359.
+<DIAGRAMA DE CONTEXTO.png, id=189, 839.135pt x 943.525pt>
+File: DIAGRAMA DE CONTEXTO.png Graphic file (type png)
+<use DIAGRAMA DE CONTEXTO.png>
+Package pdftex.def Info: DIAGRAMA DE CONTEXTO.png  used on input line 336.
+(pdftex.def)             Requested size: 364.19667pt x 409.49425pt.
+LaTeX Info: Redefining \. on input line 340.
+LaTeX Info: Redefining \% on input line 340.
  [7]
-! Misplaced \noalign.
-\toprule ->\noalign 
-                    {\ifnum 0=`}\fi \@aboverulesep =\abovetopsep \global \@b...
-l.529 \end{xltabular}
-                     
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
+<Diagrama de Ecosistema.png, id=197, 568.62437pt x 327.2225pt>
+File: Diagrama de Ecosistema.png Graphic file (type png)
+<use Diagrama de Ecosistema.png>
+Package pdftex.def Info: Diagrama de Ecosistema.png  used on input line 345.
+(pdftex.def)             Requested size: 364.19667pt x 209.59145pt.
+LaTeX Info: Redefining \. on input line 349.
+LaTeX Info: Redefining \% on input line 349.
+ [8 <./DIAGRAMA DE CONTEXTO.png>]
+LaTeX Info: Redefining \. on input line 366.
+LaTeX Info: Redefining \% on input line 366.
+ [9 <./Diagrama de Ecosistema.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 498--498
+[]|\T1/phv/b/n/10 (+20) Administración
+ []
 
-! Missing } inserted.
-<inserted text> 
-                }
-l.529 \end{xltabular}
-                     
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will b
+
+Underfull \hbox (badness 10000) in paragraph at lines 498--498
+[]|\T1/phv/b/n/10 (+20) Estudiantes en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 498--498
+\T1/phv/b/n/10 (+20) si-tua-ción de
+ []
+
+
+Underfull \hbox (badness 6493) in paragraph at lines 498--498
+[]|\T1/phv/b/n/10 (+20) Prestadores de
+ []
+
+
+Underfull \hbox (badness 2521) in paragraph at lines 498--498
+[]|\T1/phv/b/n/10 (+20) Docentes y Fa-
+ []
+
+
+Underfull \hbox (badness 5939) in paragraph at lines 498--498
+\T1/phv/b/n/10 (+20) cul-ta-des de la
+ []
+
+
+Underfull \hbox (badness 3815) in paragraph at lines 498--498
+\T1/phv/b/n/10 (+20) Uni-ver-si-dad Ve-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 498--498
+[]|\T1/phv/b/n/10 (+20) Usuarios ex-ter-
+ []
+
+
+Underfull \hbox (badness 1043) in paragraph at lines 498--498
+\T1/phv/b/n/10 (+20) nos y em-pre-sa-
+ []
+
+LaTeX Info: Redefining \. on input line 498.
+LaTeX Info: Redefining \% on input line 498.
+[10
+pdfTeX warning (ext4): destination with the same identifier (name{table.5}) has
+ been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.498 \end{xltabular}
+                     ]
+LaTeX Info: Redefining \. on input line 524.
+LaTeX Info: Redefining \% on input line 524.
+ [11]
+LaTeX Info: Redefining \. on input line 525.
+LaTeX Info: Redefining \% on input line 525.
+ [12]
+LaTeX Font Info:    Trying to load font information for TS1+phv on input line 5
+71.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1phv.fd
+File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `phv' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Info: Redefining \. on input line 619.
+LaTeX Info: Redefining \% on input line 619.
+ [13]
+LaTeX Info: Redefining \. on input line 684.
+LaTeX Info: Redefining \% on input line 684.
+ [14]
+LaTeX Info: Redefining \. on input line 684.
+LaTeX Info: Redefining \% on input line 684.
+ [15]
+LaTeX Info: Redefining \. on input line 686.
+LaTeX Info: Redefining \% on input line 686.
+
+[16] (./DRNversion1.aux
+LaTeX Info: Redefining \. on input line 12.
+LaTeX Info: Redefining \% on input line 12.
+)
+ ***********
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+ ***********
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package rerunfilecheck Info: File `DRNversion1.out' has not changed.
+(rerunfilecheck)             Checksum: 878BA61A148EC07D3F767C32ABCA972B;2991.
+ ) 
+Here is how much of TeX's memory you used:
+ 29022 strings out of 474222
+ 533302 string characters out of 5748733
+ 1964975 words of memory out of 5000000
+ 50461 multiletter control sequences out of 15000+600000
+ 609773 words of font info for 246 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 84i,13n,93p,2310b,739s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texl
+ive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on DRNversion1.pdf (17 pages, 183839 bytes).
+PDF statistics:
+ 281 PDF objects out of 1000 (max. 8388607)
+ 233 compressed objects within 3 object streams
+ 62 named destinations out of 1000 (max. 500000)
+ 63647 words of extra memory for PDF output out of 74296 (max. 10000000)
+
