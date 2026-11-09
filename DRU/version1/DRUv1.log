@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  8 NOV 2026 18:27
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  8 NOV 2026 19:23
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1414,25 +1414,1314 @@ c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.
 LaTeX Info: Redefining \. on input line 943.
 LaTeX Info: Redefining \% on input line 943.
  [29]
-Overfull \hbox (455.24411pt too wide) detected at line 972
+Overfull \hbox (455.24411pt too wide) detected at line 960
 []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 979
+Overfull \hbox (5.97885pt too wide) in paragraph at lines 963--963
+[]|\T1/phv/b/n/10 (-20) Volatilidad|  
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 967
 []
  []
 
-LaTeX Info: Redefining \. on input line 1015.
-LaTeX Info: Redefining \% on input line 1015.
-[30]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1015: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1015.
-LaTeX Info: Redefining \% on input line 1015.
+
+Overfull \hbox (5.97885pt too wide) in paragraph at lines 970--970
+[]|\T1/phv/b/n/10 (-20) Volatilidad|  
+ []
+
+
+Underfull \hbox (badness 3386) in paragraph at lines 981--981
+[]|\T1/phv/m/n/10 (+20) Todo apo-yo, for-ma-to de
+ []
+
+
+Underfull \hbox (badness 1033) in paragraph at lines 991--991
+\T1/phv/m/n/10 (+20) rac-te-rís-ti-cas téc-ni-cas que
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1002: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1002.
+LaTeX Info: Redefining \% on input line 1002.
+ [30]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1002: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1002.
+LaTeX Info: Redefining \% on input line 1002.
  [31]
-LaTeX Info: Redefining \. on input line 1030.
-LaTeX Info: Redefining \% on input line 1030.
- [32] (DRUv1.aux
+LaTeX Info: Redefining \. on input line 1007.
+LaTeX Info: Redefining \% on input line 1007.
+ [32]
+Overfull \hbox (455.24411pt too wide) detected at line 1023
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1026--1026
+[]|\T1/phv/b/n/10 (+20) Preocupación
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 1030
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1033--1033
+[]|\T1/phv/b/n/10 (+20) Preocupación
+ []
+
+
+Overfull \hbox (4.34694pt too wide) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (-20) AccesoPorRol|  
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+[]|\T1/phv/b/n/10 (+20) Protección
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/b/n/10 (+20) y mi-ni-mi-za-
+ []
+
+
+Underfull \hbox (badness 1584) in paragraph at lines 1044--1044
+\T1/phv/b/n/10 (+20) ción de da-tos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/b/n/10 (+20) per-so-na-les
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) la in-for-ma-ción
+ []
+
+
+Underfull \hbox (badness 6047) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) ne-ce-sa-ria pa-ra
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) el se-gui-mien-to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) y res-trin-gir el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) ac-ce-so a los
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) da-tos per-so-na-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) les sen-si-bles
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) del es-tu-dian-te
+ []
+
+
+Underfull \hbox (badness 6608) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) que rea-li-za la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+[]|\T1/phv/m/n/10 (+20) Nivel de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) au-to-ri-za-ción
+ []
+
+
+Underfull \hbox (badness 2409) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) de con-sul-ta
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) di-na-ción,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) Ad-mi-nis-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) tra-ción,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) Ser-vi-cio
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) So-cial, Do-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) cen-te) y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) por-cen-ta-je
+ []
+
+
+Underfull \hbox (badness 7722) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) de cam-pos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) sen-si-bles
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) pro-te-gi-dos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+[]|\T1/phv/m/n/10 (+20) Verificación
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) me-dian-te
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) prue-bas de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) con-trol de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) ac-ce-so del
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) sis-te-ma de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) que nin-gún
+ []
+
+
+Underfull \hbox (badness 7273) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) usua-rio con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) rol Ser-vi-cio
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) So-cial o
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) Do-cen-te no
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) au-to-ri-za-do
+ []
+
+
+Underfull \hbox (badness 2790) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) vi-sua-li-ce da-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) res-trin-gi-dos
+ []
+
+
+Underfull \hbox (badness 2080) in paragraph at lines 1044--1044
+\T1/phv/m/n/10 (+20) ni se exi-jan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1045
+\T1/phv/m/n/10 (+20) nes de-ben
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1045
+\T1/phv/m/n/10 (+20) te-ner ac-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1045
+\T1/phv/m/n/10 (+20) ce-so a la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1045
+\T1/phv/m/n/10 (+20) in-for-ma-ción
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1045
+\T1/phv/m/n/10 (+20) más sen-si-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1045
+\T1/phv/m/n/10 (+20) ble de los
+ []
+
+
+Underfull \hbox (badness 2460) in paragraph at lines 1044--1045
+\T1/phv/m/n/10 (+20) a los da-tos
+ []
+
+
+Underfull \hbox (badness 3849) in paragraph at lines 1044--1045
+\T1/phv/m/n/10 (+20) téc-ni-cos ne-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1045
+\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) Coor-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1044--1045
+\T1/phv/m/n/10 (+20) di-na-ción
+ []
+
+
+Overfull \hbox (9.7765pt too wide) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (-20) TiempoEntrega|  
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+[]|\T1/phv/b/n/10 (+20) Variabilidad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/b/n/10 (+20) en tiem-pos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/b/n/10 (+20) de en-tre-ga
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/b/n/10 (+20) de ma-te-ria-les
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) el mis-mo día
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) has-ta va-rios
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) en ma-te-ria-les
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) te-sis, mo-de-los
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) 3D, eva-lua-ción
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) re-qui-rien-do
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) se-gui-mien-to
+ []
+
+
+Underfull \hbox (badness 1122) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) de pla-zos pa-ra
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) no afec-tar al
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) trans-cu-rri-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) la en-tre-ga
+ []
+
+
+Underfull \hbox (badness 1226) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) por el es-tu-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+\T1/phv/m/n/10 (+20) dian-te, por
+ []
+
+
+Underfull \hbox (badness 5970) in paragraph at lines 1046--1046
+[]|\T1/phv/m/n/10 (+20) Tiempo pro-
+ []
+
+
+Underfull \hbox (badness 6876) in paragraph at lines 1046--1047
+\T1/phv/m/n/10 (+20) es el tiem-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1047
+\T1/phv/m/n/10 (+20) po má-xi-mo
+ []
+
+
+Underfull \hbox (badness 2005) in paragraph at lines 1046--1047
+\T1/phv/m/n/10 (+20) días há-bi-les
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1047
+\T1/phv/m/n/10 (+20) un ma-te-rial
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1047
+\T1/phv/m/n/10 (+20) ex-ten-so sin
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1047
+\T1/phv/m/n/10 (+20) afec-tar el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1047
+\T1/phv/m/n/10 (+20) de-sem-pe-ño
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1047
+\T1/phv/m/n/10 (+20) aca-dé-mi-co
+ []
+
+
+Underfull \hbox (badness 1331) in paragraph at lines 1046--1047
+\T1/phv/m/n/10 (+20) del alumno?
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1046--1047
+\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) Coor-di-
+ []
+
+
+Underfull \hbox (badness 1881) in paragraph at lines 1046--1047
+\T1/phv/m/n/10 (+20) na-ción UAT]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+[]|\T1/phv/b/n/10 (+20) Continuidad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/b/n/10 (+20) in-ter-se-mes-tral
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/b/n/10 (+20) e ins-ti-tu-cio-
+ []
+
+
+Underfull \hbox (badness 7944) in paragraph at lines 1048--1048
+\T1/phv/b/n/10 (+20) na-li-za-ción del
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/b/n/10 (+20) se-gui-mien-to:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) Fal-ta de un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) pro-ce-so ins-ti-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) tu-cio-nal for-mal
+ []
+
+
+Underfull \hbox (badness 5817) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) al cam-biar de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) se-mes-tre que
+ []
+
+
+Underfull \hbox (badness 1629) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) ti-nui-dad de los
+ []
+
+
+Underfull \hbox (badness 2478) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) apo-yos y evi-te
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) (es-pe-cial-men-te
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) des in-vi-si-bles)
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) que-den sin
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+[]|\T1/phv/m/n/10 (+20) Cantidad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) y pro-por-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) ción de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) es-tu-dian-tes
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) aten-di-dos
+ []
+
+
+Underfull \hbox (badness 2875) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) por la UAT
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) que man-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) tie-nen la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) con-ti-nui-dad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) apo-yos al
+ []
+
+
+Underfull \hbox (badness 6032) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) cam-biar de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+[]|\T1/phv/m/n/10 (+20) Media se-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) mes-tral de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) alum-nos
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) más de un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) se-mes-tre y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) ter-se-mes-tral
+ []
+
+
+Underfull \hbox (badness 2564) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) re-no-va-dos y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) sus do-cen-
+ []
+
+
+Underfull \hbox (badness 2277) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) tes al ini-cio
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1048
+\T1/phv/m/n/10 (+20) del pe-rio-do
+ []
+
+
+Underfull \hbox (badness 6094) in paragraph at lines 1048--1049
+\T1/phv/m/n/10 (+20) ac-tual y el
+ []
+
+
+Underfull \hbox (badness 1424) in paragraph at lines 1048--1049
+\T1/phv/m/n/10 (+20) um-bral mí-ni-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1049
+\T1/phv/m/n/10 (+20) de es-tu-
+ []
+
+
+Underfull \hbox (badness 6792) in paragraph at lines 1048--1049
+\T1/phv/m/n/10 (+20) dian-tes con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1049
+\T1/phv/m/n/10 (+20) se-gui-mien-to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1049
+\T1/phv/m/n/10 (+20) con-ti-nuo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1049
+\T1/phv/m/n/10 (+20) en-tre se-
+ []
+
+
+Underfull \hbox (badness 1320) in paragraph at lines 1048--1049
+\T1/phv/m/n/10 (+20) a do-cen-tes?
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1049
+\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) Coor-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1048--1049
+\T1/phv/m/n/10 (+20) di-na-ción
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+[]|\T1/phv/b/n/10 (+20) Visibilidad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/b/n/10 (+20) de apo-yos y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/b/n/10 (+20) ac-ce-si-bi-li-dad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/b/n/10 (+20) di-gi-tal de la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/b/n/10 (+20) pla-ta-for-ma:
+ []
+
+
+Underfull \hbox (badness 3792) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) ci-mien-to en la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) fa-cul-tad so-bre
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) los ser-vi-cios
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) dis-po-ni-bles en
+ []
+
+
+Underfull \hbox (badness 1509) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) la UAT, y to-da
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) he-rra-mien-ta
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) alum-na-do con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) dis-ca-pa-ci-dad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) los es-tán-da-res
+ []
+
+
+Underfull \hbox (badness 3138) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) je de aten-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) ción/alcance
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) co-mu-ni-dad
+ []
+
+
+Underfull \hbox (badness 2050) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) de la fa-cul-
+ []
+
+
+Underfull \hbox (badness 1688) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) 2) Ni-vel de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) con-for-mi-dad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) con pau-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) tas W3C
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) y prue-bas
+ []
+
+
+Underfull \hbox (badness 7685) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) de pan-ta-lla
+ []
+
+
+Overfull \hbox (4.69402pt too wide) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (-20) (JAWS/NVDA)
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) (RC-R02-01,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+[]|\T1/phv/m/n/10 (+20) 1) Nú-me-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) ro men-
+ []
+
+
+Overfull \hbox (3.31912pt too wide) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (-20) sual/semestral
+ []
+
+
+Underfull \hbox (badness 1082) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) de per-so-nas
+ []
+
+
+Underfull \hbox (badness 5077) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) 2) Ta-sa de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) ta-reas com-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) au-to-no-mía
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) to-tal por
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) usua-rios
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) con dis-ca-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) pa-ci-dad en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) prue-bas de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) acep-ta-ción
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) (na-ve-ga-ción
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) por te-cla-do,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) con-tras-te
+ []
+
+
+Underfull \hbox (badness 5741) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) y lec-tor de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1050
+\T1/phv/m/n/10 (+20) pan-ta-lla)
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) es la es-ti-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) ma-ción de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) so-li-ci-ta-ron
+ []
+
+
+Underfull \hbox (badness 2401) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) ser-vi-cios en
+ []
+
+
+Underfull \hbox (badness 3148) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) y qué ni-vel
+ []
+
+
+Underfull \hbox (badness 1360) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) de con-for-mi-
+ []
+
+
+Underfull \hbox (badness 1859) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) dad W3C y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) en prue-bas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) se exi-gi-rá
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) pa-ra li-be-rar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) el sis-te-ma?
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1051
+\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) Coor-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1051
+\T1/phv/m/n/10 (+20) di-na-ción
+ []
+
+
+Overfull \hbox (7.36205pt too wide) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (-20) Mantenimiento 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+[]|\T1/phv/b/n/10 (+20) Resiliencia
+ []
+
+
+Underfull \hbox (badness 2856) in paragraph at lines 1052--1052
+\T1/phv/b/n/10 (+20) ope-ra-ti-va an-te
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/b/n/10 (+20) de-pen-den-cia
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/b/n/10 (+20) de Ser-vi-cio
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/b/n/10 (+20) So-cial pa-ra
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/b/n/10 (+20) man-te-ni-mien-to
+ []
+
+
+Underfull \hbox (badness 4713) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) pres-ta-do-res de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) ser-vi-cio so-cial
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) pa-ra re-pa-rar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) im-pre-so-ras
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) 3D/braille y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) lí-neas brai-lle
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) re-pre-sen-ta un
+ []
+
+
+Underfull \hbox (badness 1424) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) fa-lla un equi-po
+ []
+
+
+Underfull \hbox (badness 1521) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) a mi-tad de un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+[]|\T1/phv/m/n/10 (+20) Cantidad
+ []
+
+
+Underfull \hbox (badness 7685) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) de equi-pos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) re-pa-ra-dos
+ []
+
+
+Underfull \hbox (badness 2012) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) por ser-vi-cio
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) y tiem-po
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) trans-cu-rri-do
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) des-de que
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) se re-por-ta
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) una fa-lla
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) de equi-po
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) a me-dia
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) im-pre-sión
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) has-ta que
+ []
+
+
+Underfull \hbox (badness 1033) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) US-BI / otra
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+[]|\T1/phv/m/n/10 (+20) Número
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) men-sual
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) de man-te-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) ni-mien-tos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) re-gis-tra-dos
+ []
+
+
+Underfull \hbox (badness 3954) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) por Ser-vi-cio
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) So-cial y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) tiem-po de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) res-pues-ta
+ []
+
+
+Underfull \hbox (badness 2799) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) y de-ri-var el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) tra-ba-jo a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) equi-po de
+ []
+
+
+Underfull \hbox (badness 6032) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) res-pal-do en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1052
+\T1/phv/m/n/10 (+20) con-tin-gen-cia
+ []
+
+
+Underfull \hbox (badness 2012) in paragraph at lines 1052--1053
+[]|\T1/phv/m/n/10 (+20) [TBD: ¾Qué
+ []
+
+
+Underfull \hbox (badness 5217) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) can-ti-dad de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) equi-pos re-
+ []
+
+
+Underfull \hbox (badness 2384) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) pa-ra-dos por
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) ser-vi-cio so-
+ []
+
+
+Underfull \hbox (badness 2012) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) cial tu-vie-ron
+ []
+
+
+Underfull \hbox (badness 2932) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) mes y cuál
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) ca-na-li-zar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) un tra-ba-jo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) in-te-rrum-pi-do
+ []
+
+
+Underfull \hbox (badness 3439) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) a la US-BI?
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1053
+\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) Coor-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1052--1053
+\T1/phv/m/n/10 (+20) di-na-ción
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1055: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1055.
+LaTeX Info: Redefining \% on input line 1055.
+ [33]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1055: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1055.
+LaTeX Info: Redefining \% on input line 1055.
+ [34]
+Overfull \hbox (455.24411pt too wide) detected at line 1073
+[]
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 1080
+[]
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1116: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1116.
+LaTeX Info: Redefining \% on input line 1116.
+ [35]
+Overfull \hbox (455.24411pt too wide) detected at line 1134
+[]
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 1141
+[]
+ []
+
+LaTeX Info: Redefining \. on input line 1172.
+LaTeX Info: Redefining \% on input line 1172.
+[36]
+LaTeX Info: Redefining \. on input line 1182.
+LaTeX Info: Redefining \% on input line 1182.
+ [37]
+LaTeX Info: Redefining \. on input line 1183.
+LaTeX Info: Redefining \% on input line 1183.
+ [38] (DRUv1.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -1444,17 +2733,17 @@ Package rerunfilecheck Info: File `DRUv1.out' has not changed.
 (rerunfilecheck)             Checksum: EDD6AEE09506FE160A1963B138174ABA;3127.
  ) 
 Here is how much of TeX's memory you used:
- 29485 strings out of 467871
- 546031 string characters out of 5418376
- 1035858 words of memory out of 5000000
- 57383 multiletter control sequences out of 15000+600000
- 693127 words of font info for 338 fonts, out of 8000000 for 9000
+ 29503 strings out of 467871
+ 546170 string characters out of 5418376
+ 1036181 words of memory out of 5000000
+ 57386 multiletter control sequences out of 15000+600000
+ 693321 words of font info for 342 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,13n,94p,1081b,790s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,13n,94p,1272b,790s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRUv1.pdf (33 pages, 184774 bytes).
+Output written on DRUv1.pdf (39 pages, 204177 bytes).
 PDF statistics:
- 337 PDF objects out of 1000 (max. 8388607)
- 103 named destinations out of 1000 (max. 500000)
+ 369 PDF objects out of 1000 (max. 8388607)
+ 112 named destinations out of 1000 (max. 500000)
  73885 words of extra memory for PDF output out of 74296 (max. 10000000)
 

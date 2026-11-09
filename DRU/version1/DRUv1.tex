@@ -944,14 +944,115 @@ Registro de Bitácora en Sitio & Formato de registro de usuarios Anexo 1, Solame
 
 \subsection{Catálogo de reglas}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\raggedright\arraybackslash}p{1.4cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-1.4cm-2.0cm-1.5cm-2.2cm-2.5cm-10\tabcolsep\relax}
+    >{\raggedright\arraybackslash}p{2.0cm}
+    >{\raggedright\arraybackslash}p{1.5cm}
+    >{\raggedright\arraybackslash}p{2.2cm}
+    >{\raggedright\arraybackslash}p{2.5cm}
+    @{}
+}
+\caption{Catálogo de Reglas de Negocio} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID Regla} & \textbf{Enunciado Atómico} & \textbf{Tipo de Regla} & \textbf{Volatilidad} & \textbf{Fuente} & \textbf{Trazabilidad}\\
+\midrule
+\endfirsthead
+
+\caption[]{Catálogo de Reglas de Negocio (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID Regla} & \textbf{Enunciado Atómico} & \textbf{Tipo de Regla} & \textbf{Volatilidad} & \textbf{Fuente} & \textbf{Trazabilidad}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{6}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+RN-01 & Todo apoyo, formato de adaptación de material o línea de acción debe ser consultado y validado directamente con la persona en situación de discapacidad antes de su elaboración y al momento de su entrega, sin inferir ni imponer formatos por defecto aunque una norma general sugiera otro formato. & Restricción & Estática & RC-P03-01, RC-P03-02, RC-P05-01, RC-P08-02, RC-R01-01, E-03, E-08, DOC-46 & CU-01, \newline CU-02, \newline CU-03, \newline EV-02, EV-04 \\
+\addlinespace
+RN-02 & El tratamiento y la transferencia de datos personales o relativos a la situación de discapacidad de un estudiante requieren obligatoriamente su \textbf{Autorización de Consentimiento} expresa y por escrito conforme al aviso de privacidad institucional. & Restricción & Estática & RC-P09-01, RC-P09-02, E-09, DOC-46, DOC-47 & CU-01, \newline CU-02, \newline CU-03, \newline EV-01, EV-10 \\
+\addlinespace
+RN-03 & Para solicitar o recibir un ajuste razonable no se debe obligar al estudiante a presentar diagnósticos o certificados médicos acreditativos de discapacidad, ni se le debe exigir evidencia fotográfica o toma de videos; cada participante del apoyo solo debe conocer la información técnica de la necesidad requerida para realizar su tarea. & Restricción & Estática & RC-P09-01, RC-P09-02, E-09, DOC-46 & CU-01, \newline CU-02, \newline CU-03, \newline CU-04, \newline PC-01 \\
+\addlinespace
+RN-04 & Toda \textbf{Solicitud de Apoyo} requiere registrar como mínimo el nombre o identificación del solicitante, un medio de contacto, el servicio requerido y la descripción de la necesidad específica. & Restricción & Estática & RC-P03-01, RC-P09-01, E-03, E-09, DOC-47 & CU-01, \newline EV-01 \\
+\addlinespace
+RN-05 & Cuando coinciden múltiples solicitudes de apoyo que superan la capacidad inmediata de atención, se asigna prioridad a la adaptación de materiales o exámenes requeridos para las clases siguientes de un estudiante por encima de las revisiones extensas de plataformas de accesibilidad web o libros completos. & Habilitador de acción & Dinámica & RC-P05-01, RC-R02-03, E-05 & CU-02, \newline EV-02, \newline PC-02 \\
+\addlinespace
+RN-06 & Si una solicitud requiere características técnicas que exceden la capacidad física del equipamiento de la UAT, la imposibilidad debe determinarse y manifestarse al solicitante desde las primeras reuniones de evaluación. & Habilitador de acción & Estática & RC-P04-01, RC-P10-02, E-04 & CU-02, \newline EV-02 \\
+\addlinespace
+RN-07 & Al concluir la prestación de cada servicio en la UAT, se solicita al usuario responder la \textbf{Encuesta de Satisfacción} advirtiendo bajo aviso de privacidad que sus respuestas y comentarios se utilizan exclusivamente con fines estadísticos y de mejora continua. & Habilitador de acción & Estática & RC-P09-01, RC-P10-01, DOC-47 & CU-02, \newline CU-04, \newline EV-04, EV-12 \\
+\addlinespace
+RN-08 & Si una impresora Braille u otro equipo especializado sufre un desperfecto imprevisto a mitad de la elaboración de un apoyo, la UAT debe mantener comunicación constante con el estudiante sobre el contratiempo y canalizar el trabajo a la USBI o gestionar la recuperación de impresoras prestadas en otras facultades para completar la tarea. & Habilitador de acción & Dinámica & RC-P10-02, RC-R02-02, E-11, I-01 & CU-02, \newline CU-04, \newline EV-08, \newline PC-05 \\
+\addlinespace
+RN-09 & El seguimiento intersemestral de la UAT se circunscribe exclusivamente a la parte académica y a las necesidades tecnológicas o de material derivadas de la situación de discapacidad (excluyendo la atención médica o clínica de la discapacidad), procurando notificar con anticipación a los profesores del estudiante para su capacitación. & Restricción / Habilitador & Estática & RC-P05-02, RC-R03-02, RC-CIE-01, E-10, DOC-46 & CU-03, \newline EV-09, EV-10, \newline PC-03 \\
+\addlinespace
+RN-10 & El uso presencial de equipos y software especializado en las instalaciones de la UAT opera en el horario de 8:00 a 16:00 horas, es gratuito para el alumnado con discapacidad, y requiere que el usuario se anote en la bitácora de registro indicando si requiere acompañamiento del personal o préstamo directo con apoyo de manuales y tutoriales. & Restricción & Dinámica & RC-P06-01, RC-R07-01, RC-R07-02, RC-R07-03, E-06, DOC-46, DOC-47 & EV-06, \newline CU-04, \newline \textit{(AA-09, AA-10)} \\
+\addlinespace
+
+\end{longtable}
 
 % =========================================================================
 % 5. NECESIDADES DE CALIDAD OBSERVABLES
 % =========================================================================
 \section{Necesidades de calidad observables}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\raggedright\arraybackslash}p{1.1cm}
+    >{\raggedright\arraybackslash}p{2.0cm}
+    >{\arraybackslash}p{2.6cm}
+    >{\raggedright\arraybackslash}p{1.6cm}
+    >{\arraybackslash}p{2.0cm}
+    >{\arraybackslash}p{2.1cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-1.1cm-2.0cm-2.6cm-1.6cm-2.0cm-2.1cm-12\tabcolsep\relax}
+    @{}
+}
+\caption{Necesidades de Calidad Observables} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Atributo} & \textbf{Preocupación de Calidad} & \textbf{Evidencia} & \textbf{Escala Propuesta} & \textbf{Medida Propuesta} & \textbf{Umbral / Meta ([TBD])}\\
+\midrule
+\endfirsthead
+
+\caption[]{Necesidades de Calidad Observables (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Atributo} & \textbf{Preocupación de Calidad} & \textbf{Evidencia} & \textbf{Escala Propuesta} & \textbf{Medida Propuesta} & \textbf{Umbral / Meta ([TBD])}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{7}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+PC-01 & Seguridad.\allowbreak Privacidad.\allowbreak AccesoPorRol & \textbf{Protección y minimización de datos personales sensibles:} Solo se debe solicitar la información necesaria para el seguimiento y restringir el acceso a los datos personales sensibles del estudiante dependiendo del rol del personal que realiza la consulta. & RC-P09-01, RC-P09-02, E-09, DOC-46, DOC-47 & Nivel de autorización de consulta por rol (Coordinación, Administración, Servicio Social, Docente) y porcentaje de campos sensibles protegidos sin consentimiento. & Verificación mediante pruebas de control de acceso del sistema de que ningún usuario con rol Servicio Social o Docente no autorizado visualice datos sensibles restringidos ni se exijan fotos/videos. & {[TBD: ¿Quiénes deben tener acceso a la información más sensible de los estudiantes y quiénes solo a los datos técnicos necesarios para su atención? $\rightarrow$ Coordinación UAT]} (AA-04, AA-07). \\
+\addlinespace
+PC-02 & Eficiencia.\allowbreak Atencion.\allowbreak TiempoEntrega & \textbf{Variabilidad en tiempos de entrega de materiales adaptados:} Los tiempos de entrega varían desde el mismo día (impresión corta) hasta varios días o semanas en materiales extensos (libros, tesis, modelos 3D, evaluación de plataformas), requiriendo seguimiento de plazos para no afectar al estudiante. & RC-P05-01, RC-R02-03, E-05 & Días hábiles transcurridos desde el registro de la \textbf{Solicitud de Apoyo} hasta la entrega final validada por el estudiante, por categoría de servicio. & Tiempo promedio y máximo registrado en el sistema desde la captura de la solicitud hasta la confirmación de entrega por tipo de material (corto vs. extenso). & {[TBD: ¿Cuál es el tiempo máximo aceptable en días hábiles para entregar un material extenso sin afectar el desempeño académico del alumno? $\rightarrow$ Coordinación UAT]} (AA-06). \\
+\addlinespace
+PC-03 & Efectividad.\allowbreak Seguimiento.\allowbreak Continuidad\allowbreak Semestral & \textbf{Continuidad intersemestral e institucionalización del seguimiento:} Falta de un proceso institucional formal al cambiar de semestre que asegure la continuidad de los apoyos y evite que estudiantes (especialmente con discapacidades invisibles) queden sin atención. & RC-R03-01, RC-R03-02, RC-CIE-01, E-10, I-02, NC-01, DOC-46 & Cantidad y proporción de estudiantes atendidos por la UAT que mantienen la continuidad activa de sus apoyos al cambiar de semestre. & Media semestral de alumnos atendidos por más de un semestre y proporción de planes de seguimiento intersemestral renovados y notificados a sus docentes al inicio del periodo escolar. & {[TBD: ¿Cuál es la media actual y el umbral mínimo aceptable de estudiantes con seguimiento continuo entre semestres y el plazo de aviso anticipado a docentes? $\rightarrow$ Coordinación UAT]} (AA-02, AA-05). \\
+\addlinespace
+PC-04 & Usabilidad.\allowbreak Alcance.\allowbreak VisibilidadY\allowbreak Accesibilidad & \textbf{Visibilidad de apoyos y accesibilidad digital de la plataforma:} Existe desconocimiento en la facultad sobre los servicios disponibles en la UAT, y toda herramienta digital dirigida al alumnado con discapacidad debe cumplir con los estándares de accesibilidad W3C. & RC-P07-01, RC-P07-02, E-07, NC-02, DOC-46 & 1) Porcentaje de atención/alcance de servicios respecto a la comunidad de la facultad.\newline 2) Nivel de conformidad con pautas W3C y pruebas con usuarios con lectores de pantalla (JAWS/NVDA) (RC-R02-01, DOC-46). & 1) Número mensual/semestral de personas que solicitan servicios a la UAT.\newline 2) Tasa de tareas completadas con autonomía total por usuarios con discapacidad en pruebas de aceptación (navegación por teclado, contraste y lector de pantalla) (DOC-46). & {[TBD: ¿Cuál es la estimación de personas que solicitaron servicios en el último mes y qué nivel de conformidad W3C y tasa de éxito en pruebas con usuarios se exigirá para liberar el sistema? $\rightarrow$ Coordinación UAT]} (AA-08, AA-12). \\
+\addlinespace
+PC-05 & Fiabilidad.\allowbreak Continuidad\allowbreak Operativa.\allowbreak Mantenimiento\allowbreak Equipo & \textbf{Resiliencia operativa ante dependencia de Servicio Social para mantenimiento de equipos:} La dependencia de prestadores de servicio social para reparar impresoras 3D/braille y líneas braille representa un punto de quiebre riesgoso cuando falla un equipo a mitad de un apoyo. & RC-P06-01, RC-P10-02, RC-R02-02, I-01, E-06, E-11 & Cantidad de equipos reparados por servicio social al mes y tiempo transcurrido desde que se reporta una falla de equipo a media impresión hasta que el apoyo se reanuda o se canaliza a la USBI / otra facultad. & Número mensual de mantenimientos registrados por Servicio Social y tiempo de respuesta para notificar al estudiante y derivar el trabajo a equipo de respaldo en contingencia (RC-P10-02). & {[TBD: ¿Qué cantidad de equipos reparados por servicio social tuvieron en el último mes y cuál es el tiempo máximo para canalizar un trabajo interrumpido a la USBI? $\rightarrow$ Coordinación UAT]} (AA-03, AA-11). \\
+\addlinespace
+
+\end{longtable}
 
 % =========================================================================
 % 6. ASUNTOS ABIERTOS Y TRAZABILIDAD
@@ -1016,7 +1117,59 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendi
 
 \subsection{Matriz de Trazabilidad}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\raggedright\arraybackslash}p{1.4cm}
+    >{\raggedright\arraybackslash}p{1.7cm}
+    >{\raggedright\arraybackslash}p{1.1cm}
+    >{\raggedright\arraybackslash}p{2.3cm}
+    >{\raggedright\arraybackslash}p{1.6cm}
+    >{\raggedright\arraybackslash}p{1.5cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.4cm-1.7cm-1.1cm-2.3cm-1.6cm-1.5cm-12\tabcolsep\relax}
+    @{}
+}
+\caption{Matriz de Trazabilidad Completa} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Obj. / Alcance} & \textbf{Roles} & \textbf{Nec.} & \textbf{Requisito / Interacción} & \textbf{Reglas / Calidad} & \textbf{Asuntos Abiertos} & \textbf{Evidencia}\\
+\midrule
+\endfirsthead
+
+\caption[]{Matriz de Trazabilidad Completa (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Obj. / Alcance} & \textbf{Roles} & \textbf{Nec.} & \textbf{Requisito / Interacción} & \textbf{Reglas / Calidad} & \textbf{Asuntos Abiertos} & \textbf{Evidencia}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{7}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+OB-02, \newline OB-03, \newline IN-01 & ROL-01, \newline ROL-02 & NU-01 & \textbf{CU-01} (Pasos 3–11, FA-02, FA-03, FA-04) \newline \textbf{EV-01} & RN-04, \newline PC-04 & AA-04, \newline AA-08, \newline AA-12 & RC-P01-01, RC-P01-02, RC-P03-01, RC-P07-01, RC-P08-02, E-01, E-03, E-07, E-08, NC-02, T-01, DOC-46, DOC-47 \\
+\addlinespace
+OB-02, \newline OB-03, \newline IN-01 & ROL-01, \newline ROL-04 & NU-02 & \textbf{CU-01} (Pasos 1–2, 5, FA-01, FA-02) \newline \textbf{CU-02} (Pasos 3, 7) \newline \textbf{EV-01}, \textbf{EV-02} & RN-02, \newline RN-03, \newline PC-01 & AA-04 & RC-P09-01, RC-P09-02, E-09, DOC-46, DOC-47 \\
+\addlinespace
+OB-02, \newline IN-02, \newline IN-05 & ROL-01, \newline ROL-03 & NU-03 & \textbf{CU-02} (Pasos 3–4, 9–11, FA-03) \newline \textbf{EV-02}, \textbf{EV-03}, \textbf{EV-04} & RN-01, \newline PC-02 & AA-06 & RC-P03-01, RC-P03-02, RC-P05-01, RC-P08-02, RC-R01-01, E-03, E-08, DOC-46 \\
+\addlinespace
+OB-02, \newline IN-02, \newline IN-03 & ROL-03, \newline ROL-04, \newline ROL-05 & NU-04 & \textbf{CU-02} (Pasos 1–2, 5–9, FA-01, FA-02) \newline \textbf{EV-02}, \textbf{EV-03} & RN-03, \newline RN-05, \newline RN-06, \newline PC-01, PC-02 & AA-01, \newline AA-04, \newline AA-06 & RC-P03-01, RC-P04-01, RC-P04-02, RC-P04-03, RC-P05-01, RC-P10-02, RC-R02-03, E-02, E-04, E-05 \\
+\addlinespace
+OB-01, \newline OB-03, \newline IN-03, \newline IN-04 & ROL-01, \newline ROL-03, \newline ROL-06 & NU-05 & \textbf{CU-03} (Pasos 1–6, FA-01, FA-02, FA-03) \newline \textbf{EV-09}, \textbf{EV-10}, \textbf{EV-11} & RN-01, \newline RN-02, \newline RN-03, \newline RN-09, \newline PC-03, PC-04 & AA-01, \newline AA-02, \newline AA-05 & RC-P05-02, RC-R01-01, RC-R03-01, RC-R03-02, RC-CIE-01, E-10, I-02, NC-01, DOC-46, DOC-49 \\
+\addlinespace
+OB-01, \newline OB-04, \newline IN-01, \newline IN-04 & ROL-02, \newline ROL-03 & NU-06 & \textbf{CU-01} (FA-02, FA-04) \newline \textbf{CU-03} (Paso 6) \newline \textbf{EV-05}, \textbf{EV-09}, \textbf{EV-10} & RN-02, \newline RN-09, \newline PC-03, PC-04 & AA-01, \newline AA-05, \newline AA-08 & RC-P05-02, RC-P07-01, RC-P07-02, RC-R03-02, RC-R08-01, RC-CIE-01, E-07, NC-02, DOC-46, DOC-47 \\
+\addlinespace
+OB-02, \newline IN-03 & ROL-03, \newline ROL-04, \newline ROL-05, \newline ROL-06 & NU-07 & \textbf{CU-02} (EX-01) \newline \textbf{CU-04} (FA-01) \newline \textbf{EV-08} & RN-08, \newline PC-05 & AA-03, \newline AA-11 & RC-P06-01, RC-P06-02, RC-P10-02, RC-R02-01, RC-R02-02, E-06, E-11, I-01, DOC-47 \\
+\addlinespace
+OB-01 a \newline OB-04, \newline IN-05, \newline IN-06 & ROL-04, \newline ROL-03 & NU-08 & \textbf{CU-02} (Pasos 10–11, FA-04) \newline \textbf{CU-04} (Pasos 1–3) \newline \textbf{EV-04}, \textbf{EV-06}, \textbf{EV-07}, \textbf{EV-12} & RN-03, \newline RN-07, \newline RN-10, \newline PC-01 & AA-07, \newline AA-08, \newline AA-09, \newline AA-10 & RC-P09-01, RC-P10-01, RC-R01-02, RC-R07-01, RC-R07-02, RC-R07-03, RC-CIE-02, RC-CIE-03, DOC-47 \\
+\addlinespace
+
+\end{longtable}
 
 % =========================================================================
 % APÉNDICES

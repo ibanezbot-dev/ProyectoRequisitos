@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1794184051.28087 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" "DRUv1.pdf" "DRUv1" 1794184052.43913 0
-  "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1791771930 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
+["pdflatex"] 1794187412.77165 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" "DRUv1.pdf" "DRUv1" 1794187414.03374 0
+  "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794185394 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1774489468 13333487 93dcce76164bd62c47fa034c6e15b1c0 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/helvetic/phvb8r.tfm" 1136793854 4484 b828043cbd581d289d955903c1339981 ""
@@ -196,11 +196,11 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1790507212 2294 840ca847edaf2be963de3005b9031aad ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
-  "DRUv1.aux" 1794184052 5797 fcf5f3b372d0a455e92cbf6edac36ff9 "pdflatex"
-  "DRUv1.out" 1794184052 3127 edd6aee09506fe160a1963b138174aba "pdflatex"
-  "DRUv1.tex" 1794184050 92877 f9148d9c37836644f0d539d6d26c9ec9 ""
-  "DRUv1.toc" 1794184052 1553 3d5ba872c1274ccd6b499dc292689d79 "pdflatex"
-  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" 1794184050 92877 f9148d9c37836644f0d539d6d26c9ec9 ""
+  "DRUv1.aux" 1794187413 6877 560343b49634b7d743f82bcc9789e638 "pdflatex"
+  "DRUv1.out" 1794187413 3127 edd6aee09506fe160a1963b138174aba "pdflatex"
+  "DRUv1.tex" 1794187411 106311 2e613c00c2f14bed0fa416d49f3a8870 ""
+  "DRUv1.toc" 1794187413 1553 30d6157f18b4dfad6147609dba0928b6 "pdflatex"
+  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" 1794187411 106311 2e613c00c2f14bed0fa416d49f3a8870 ""
   (generated)
   "DRUv1.aux"
   "DRUv1.log"
