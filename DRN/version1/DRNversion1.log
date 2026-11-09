@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  9 NOV 2026 13:36
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  9 NOV 2026 13:37
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -763,12 +763,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 28
 LaTeX Font Info:    Trying to load font information for T1+phv on input line 105.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
-) (DRNversion1.aux
-LaTeX Info: Redefining \. on input line 12.
-LaTeX Info: Redefining \% on input line 12.
-Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 12.
-)
+) (DRNversion1.aux)
 \openout1 = `DRNversion1.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 105.
@@ -791,6 +786,8 @@ LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 105.
 LaTeX Font Info:    ... okay on input line 105.
 LaTeX Info: Redefining \. on input line 105.
 LaTeX Info: Redefining \% on input line 105.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 105.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -871,7 +868,6 @@ Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
 Package hyperref Info: Link coloring ON on input line 105.
- (DRNversion1.out) (DRNversion1.out)
 \@outlinefile=\write4
 \openout4 = `DRNversion1.out'.
 
@@ -946,10 +942,12 @@ Overfull \hbox (4.4519pt too wide) in paragraph at lines 203--203
  []|\T1/phv/m/n/10 (-20) Correciones 
  []
 
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:203: ignored error: Infinite glue shrinkage found in box being split [1] [2] (DRNversion1.toc
-LaTeX Info: Redefining \. on input line 1.
-LaTeX Info: Redefining \% on input line 1.
-)
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table 1 on input line 203.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:203: ignored error: Infinite glue shrinkage found in box being split [1] [2]
+No file DRNversion1.toc.
 \tf@toc=\write5
 \openout5 = `DRNversion1.toc'.
 
@@ -957,7 +955,7 @@ LaTeX Info: Redefining \. on input line 207.
 LaTeX Info: Redefining \% on input line 207.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
 (babel)             Reported on input line 207.
- [3]
+[3]
 Underfull \hbox (badness 10000) in paragraph at lines 214--215
 
  []
@@ -981,657 +979,1408 @@ LaTeX Info: Redefining \% on input line 288.
 LaTeX Info: Redefining \. on input line 291.
 LaTeX Info: Redefining \% on input line 291.
  [6]
-Underfull \hbox (badness 1132) in paragraph at lines 307--307
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Extra }, or forgotten \endgroup.
+<template> ...\hskip \z@ plus.5fill\relax \egroup 
+                                                  \egroup \begingroup \CT@se...
+l.308 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Extra }, or forgotten \endgroup.
+<template> ...z@ plus.5fill\relax \egroup \egroup 
+                                                  \begingroup \CT@setup \CT@...
+l.308 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing } inserted.
+<inserted text> 
+                }
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing } inserted.
+<inserted text> 
+                }
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Extra }, or forgotten \endgroup.
+<template> ...\hskip \z@ plus.5fill\relax \egroup 
+                                                  \egroup \begingroup \CT@se...
+l.308 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Extra }, or forgotten \endgroup.
+<template> ...z@ plus.5fill\relax \egroup \egroup 
+                                                  \begingroup \CT@setup \CT@...
+l.308 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing } inserted.
+<inserted text> 
+                }
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing } inserted.
+<inserted text> 
+                }
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Extra }, or forgotten \endgroup.
+<template> ...\hskip \z@ plus.5fill\relax \egroup 
+                                                  \egroup \begingroup \CT@se...
+l.308 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Extra }, or forgotten \endgroup.
+<template> ...z@ plus.5fill\relax \egroup \egroup 
+                                                  \begingroup \CT@setup \CT@...
+l.308 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing } inserted.
+<inserted text> 
+                }
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:308: Missing } inserted.
+<inserted text> 
+                }
+l.308 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+
+Underfull \hbox (badness 1132) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) tra-so en la ela-
  []
 
 
-Underfull \hbox (badness 3668) in paragraph at lines 307--307
+Underfull \hbox (badness 3668) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ac-ce-si-bles de-bi-
  []
 
 
-Underfull \hbox (badness 1708) in paragraph at lines 307--307
+Underfull \hbox (badness 1708) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) da a mi-tad del
  []
 
 
-Underfull \hbox (badness 1502) in paragraph at lines 307--307
+Underfull \hbox (badness 1502) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ta-do-res de Ser-
  []
 
 
-Underfull \hbox (badness 4072) in paragraph at lines 307--307
+Underfull \hbox (badness 4072) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) vi-cio So-cial-pa-ra
  []
 
 
-Underfull \hbox (badness 4416) in paragraph at lines 307--307
+Underfull \hbox (badness 4416) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) mien-tos pre-ven-
  []
 
 
-Underfull \hbox (badness 2418) in paragraph at lines 307--307
+Underfull \hbox (badness 2418) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ti-vos o co-rrec-ti-
  []
 
 
-Underfull \hbox (badness 6708) in paragraph at lines 307--307
+Underfull \hbox (badness 6708) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) 02, RC-R02-02,
  []
 
 
-Underfull \hbox (badness 1721) in paragraph at lines 307--307
+Underfull \hbox (badness 1721) in paragraph at lines 308--308
 []|\T1/phv/m/n/10 (+20) Mantener co-mu-
  []
 
 
-Underfull \hbox (badness 3407) in paragraph at lines 307--307
+Underfull \hbox (badness 3407) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) de su so-li-ci-tud,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ca-na-li-zar los
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) tra-ba-jos in-con-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) im-pre-so-ras de
  []
 
 
-Underfull \hbox (badness 5681) in paragraph at lines 307--307
+Underfull \hbox (badness 5681) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) res-pal-do en la
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) US-BI o re-cu-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) pe-rar equi-pos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) pres-ta-dos en
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) asi-mis-mo, ges-
  []
 
 
-Underfull \hbox (badness 3098) in paragraph at lines 307--307
+Underfull \hbox (badness 3098) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) tio-nar el apo-yo
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) eco-nó-mi-co e
  []
 
 
-Underfull \hbox (badness 7667) in paragraph at lines 307--307
+Underfull \hbox (badness 7667) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ins-ti-tu-cio-nal del
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) CENDHIU y
  []
 
 
-Underfull \hbox (badness 3713) in paragraph at lines 307--307
+Underfull \hbox (badness 3713) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) co-bro sin fi-nes
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) rios ex-ter-nos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) pa-ra cons-ti-tuir
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) un fon-do de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) man-te-ni-mien-to
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) [RC-P06-01,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) RC-P06-02,
  []
 
 
-Underfull \hbox (badness 1048) in paragraph at lines 307--307
+Underfull \hbox (badness 1048) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) RC-P10-02, RC-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) AA-09, AA-10,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 []|\T1/phv/m/n/10 (+20) Falta de aten-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ción opor-tu-na,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) im-pro-vi-sa-ción
  []
 
 
-Underfull \hbox (badness 2073) in paragraph at lines 307--307
+Underfull \hbox (badness 2073) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ope-ra-ti-va o dis-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) con-ti-nui-dad en
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) de se-mes-tre,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) Ex-pe-rien-cia
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) Edu-ca-ti-va o
  []
 
 
-Underfull \hbox (badness 1270) in paragraph at lines 307--307
+Underfull \hbox (badness 1270) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) pro-fe-sor, de-bi-do
  []
 
 
-Underfull \hbox (badness 4954) in paragraph at lines 307--307
+Underfull \hbox (badness 4954) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) de un pro-ce-so
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ins-ti-tu-cio-nal
  []
 
 
-Underfull \hbox (badness 3333) in paragraph at lines 307--307
+Underfull \hbox (badness 3333) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) es-tu-dian-tes con
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) dis-ca-pa-ci-da-des
  []
 
 
-Underfull \hbox (badness 7081) in paragraph at lines 307--307
+Underfull \hbox (badness 7081) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) in-vi-si-bles (dis-le-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) xia, dis-cal-cu-lia,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) dal-to-nis-mo, dis-
  []
 
 
-Underfull \hbox (badness 1527) in paragraph at lines 307--307
+Underfull \hbox (badness 1527) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) la-lia) no sue-len
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) di-ción an-te el
  []
 
 
-Underfull \hbox (badness 7631) in paragraph at lines 307--307
+Underfull \hbox (badness 7631) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) alum-nos de-ben
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) o me-diar sus
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) apo-yos cuan-do
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) 01, RC-P05-02,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) RC-P08-02,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) CIE-01, E-03,
  []
 
 
-Underfull \hbox (badness 2409) in paragraph at lines 307--307
+Underfull \hbox (badness 2409) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) T-01, NC-01 $\OMS/cmsy/m/n/10 !$
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) AA-01, AA-02,
  []
 
 
-Underfull \hbox (badness 4543) in paragraph at lines 307--307
+Underfull \hbox (badness 4543) in paragraph at lines 308--308
 []|\T1/phv/m/n/10 (+20) Implementar un
  []
 
 
-Underfull \hbox (badness 5862) in paragraph at lines 307--307
+Underfull \hbox (badness 5862) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) gui-mien-to con-ti-
  []
 
 
-Underfull \hbox (badness 1881) in paragraph at lines 307--307
+Underfull \hbox (badness 1881) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ac-ción y for-ma-
  []
 
 
-Underfull \hbox (badness 4254) in paragraph at lines 307--307
+Underfull \hbox (badness 4254) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) tos que fun-cio-
  []
 
 
-Underfull \hbox (badness 5036) in paragraph at lines 307--307
+Underfull \hbox (badness 5036) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) na-ron pa-ra ca-
  []
 
 
-Underfull \hbox (badness 1845) in paragraph at lines 307--307
+Underfull \hbox (badness 1845) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) bi-li-tar un me-ca-
  []
 
 
-Underfull \hbox (badness 3302) in paragraph at lines 307--307
+Underfull \hbox (badness 3302) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) nis-mo ins-ti-tu-cio-
  []
 
 
-Underfull \hbox (badness 3701) in paragraph at lines 307--307
+Underfull \hbox (badness 3701) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) te en si-tua-ción
  []
 
 
-Underfull \hbox (badness 1838) in paragraph at lines 307--307
+Underfull \hbox (badness 1838) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ta-lle-res de sen-
  []
 
 
-Underfull \hbox (badness 1248) in paragraph at lines 307--307
+Underfull \hbox (badness 1248) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) te-ni-do ac-ce-si-ble
  []
 
 
-Underfull \hbox (badness 6708) in paragraph at lines 307--307
+Underfull \hbox (badness 6708) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) 02, RC-R01-01,
  []
 
 
-Underfull \hbox (badness 1509) in paragraph at lines 307--307
+Underfull \hbox (badness 1509) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) 07, NC-01, NC-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 []|\T1/phv/m/n/10 (+20) Subutilización
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) de adap-ta-ción
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) de la UAT o
  []
 
 
-Underfull \hbox (badness 4416) in paragraph at lines 307--307
+Underfull \hbox (badness 4416) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) re-tra-ba-jo en la
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ela-bo-ra-ción de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) des-co-no-ci-mien-to
  []
 
 
-Underfull \hbox (badness 6173) in paragraph at lines 307--307
+Underfull \hbox (badness 6173) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) uni-ver-si-ta-ria so-
  []
 
 
-Underfull \hbox (badness 1226) in paragraph at lines 307--307
+Underfull \hbox (badness 1226) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) a la adap-ta-ción
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) de ma-te-ria-les
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ge-ne-ra-les sin
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) va-li-dar pre-via-
  []
 
 
-Underfull \hbox (badness 1521) in paragraph at lines 307--307
+Underfull \hbox (badness 1521) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) en si-tua-ción de
  []
 
 
-Underfull \hbox (badness 2443) in paragraph at lines 307--307
+Underfull \hbox (badness 2443) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) dis-ca-pa-ci-dad (p.
  []
 
 
-Underfull \hbox (badness 5667) in paragraph at lines 307--307
+Underfull \hbox (badness 5667) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) de pan-ta-lla en
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) PDF) [RC-P03-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) 01, RC-P03-02,
  []
 
 
-Underfull \hbox (badness 1048) in paragraph at lines 307--307
+Underfull \hbox (badness 1048) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) RC-P05-01, RC-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) P07-01, E-03,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) 02 $\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) AA-03,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 []|\T1/phv/m/n/10 (+20) Realizar va-li-da-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) ción obli-ga-to-ria
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) y di-rec-ta con
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) el es-tu-dian-te
  []
 
 
-Underfull \hbox (badness 1584) in paragraph at lines 307--307
+Underfull \hbox (badness 1584) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) pa-ra acor-dar el
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) for-ma-to exac-to
  []
 
 
-Underfull \hbox (badness 7468) in paragraph at lines 307--307
+Underfull \hbox (badness 7468) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) car-ga cog-ni-ti-va,
  []
 
 
-Underfull \hbox (badness 5954) in paragraph at lines 307--307
+Underfull \hbox (badness 5954) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) me-dian-te re-des
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) [RC-P03-01,
  []
 
 
-Underfull \hbox (badness 1048) in paragraph at lines 307--307
+Underfull \hbox (badness 1048) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) RC-P03-02, RC-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) 01, RC-P07-02,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 307--307
+Underfull \hbox (badness 10000) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) RC-R01-01, E-
  []
 
 
-Underfull \hbox (badness 2426) in paragraph at lines 307--307
+Underfull \hbox (badness 2426) in paragraph at lines 308--308
 \T1/phv/m/n/10 (+20) 03, E-07, E-08,
  []
 
-LaTeX Info: Redefining \. on input line 309.
-LaTeX Info: Redefining \% on input line 309.
+LaTeX Info: Redefining \. on input line 310.
+LaTeX Info: Redefining \% on input line 310.
 [7]
 Overfull \vbox (710.27159pt too high) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 309.
-LaTeX Info: Redefining \% on input line 309.
+LaTeX Info: Redefining \. on input line 310.
+LaTeX Info: Redefining \% on input line 310.
  [8]
-<DIAGRAMA DE CONTEXTO.png, id=225, 839.135pt x 943.525pt>
-File: DIAGRAMA DE CONTEXTO.png Graphic file (type png)
-<use DIAGRAMA DE CONTEXTO.png>
-Package pdftex.def Info: DIAGRAMA DE CONTEXTO.png  used on input line 344.
-(pdftex.def)             Requested size: 364.19667pt x 409.49425pt.
-LaTeX Info: Redefining \. on input line 348.
-LaTeX Info: Redefining \% on input line 348.
- [9]
-<Diagrama de Ecosistema.png, id=232, 568.62437pt x 327.2225pt>
-File: Diagrama de Ecosistema.png Graphic file (type png)
-<use Diagrama de Ecosistema.png>
-Package pdftex.def Info: Diagrama de Ecosistema.png  used on input line 358.
-(pdftex.def)             Requested size: 364.19667pt x 209.59145pt.
-LaTeX Info: Redefining \. on input line 362.
-LaTeX Info: Redefining \% on input line 362.
- [10 <./DIAGRAMA DE CONTEXTO.png>]
-LaTeX Info: Redefining \. on input line 379.
-LaTeX Info: Redefining \% on input line 379.
- [11 <./Diagrama de Ecosistema.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 511--511
-[]|\T1/phv/b/n/10 (+20) Administración
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:313: Misplaced alignment tab character &.
+l.313 \textbf{RI-01} &
+                       InterrupciÃ³n o retraso en la elaboraciÃ³n y entrega ...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:313: Misplaced alignment tab character &.
+l.313 ...-10}{AA-10}, \hyperlink{AA-12}{AA-12}]. &
+                                                   [Por confirmar $\rightarr...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:313: Misplaced alignment tab character &.
+l.313 ...$\rightarrow$ \hyperlink{AA-17}{AA-17}] &
+                                                   [Por confirmar $\rightarr...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:313: Misplaced alignment tab character &.
+l.313 ...] & [Por confirmar $\rightarrow$ AA-17] &
+                                                   Mantener comunicaciÃ³n co...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:314: Misplaced alignment tab character &.
+l.314 \textbf{RI-02} &
+                       Falta de atenciÃ³n oportuna, improvisaciÃ³n operativa...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:314: Misplaced alignment tab character &.
+l.314 ...ightarrow$ AA-01, AA-02, AA-04, AA-05]. &
+                                                   [Por confirmar $\rightarr...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:314: Misplaced alignment tab character &.
+l.314 .... & [Por confirmar $\rightarrow$ AA-17] &
+                                                   [Por confirmar $\rightarr...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:314: Misplaced alignment tab character &.
+l.314 ...] & [Por confirmar $\rightarrow$ AA-17] &
+                                                   Implementar un expediente...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:315: Misplaced alignment tab character &.
+l.315 \textbf{RI-03} &
+                       SubutilizaciÃ³n de los servicios de adaptaciÃ³n de la...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:315: Misplaced alignment tab character &.
+l.315 ...-08, NC-02 $\rightarrow$ AA-03, AA-07]. &
+                                                   [Por confirmar $\rightarr...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:315: Misplaced alignment tab character &.
+l.315 .... & [Por confirmar $\rightarrow$ AA-17] &
+                                                   [Por confirmar $\rightarr...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:315: Misplaced alignment tab character &.
+l.315 ...] & [Por confirmar $\rightarrow$ AA-17] &
+                                                   Realizar validaciÃ³n obli...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 313--316
+
  []
 
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:317: Misplaced \noalign.
+\bottomrule ->\noalign 
+                       {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global...
+l.317 \bottomrule
+                 
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
 
-Underfull \hbox (badness 10000) in paragraph at lines 511--511
-[]|\T1/phv/b/n/10 (+20) Estudiantes en
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:318: LaTeX Error: \begin{document} ended by \end{tabularx}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.318 \end{tabularx}
+                    
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:318: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.318 \end{tabularx}
+                    
+Things are pretty mixed up, but I think the worst is over.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:319: Too many }'s.
+\@endfloatbox ...pagefalse \outer@nobreak \egroup 
+                                                  \color@endbox 
+l.319 \end{table}
+                 
+You've closed more groups than you opened.
+Such booboos are generally harmless, so keep going.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:319: Extra \endgroup.
+\color@endgroup ->\endgraf \@endpefalse \endgroup 
+                                                  
+l.319 \end{table}
+                 
+Things are pretty mixed up, but I think the worst is over.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:319: Too many }'s.
+\color@endbox ->\color@endgroup \egroup 
+                                        
+l.319 \end{table}
+                 
+You've closed more groups than you opened.
+Such booboos are generally harmless, so keep going.
+
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:319: LaTeX Error: \begin{document} ended by \end{table}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.319 \end{table}
+                 
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:319: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.319 \end{table}
+                 
+Things are pretty mixed up, but I think the worst is over.
+
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:321: LaTeX Error: \begin{document} ended by \end{quoting}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.321 >>
+        >>>>> 4b14faa860c9698f6425bfc35067ec285745c842
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:321: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.321 >>
+        >>>>> 4b14faa860c9698f6425bfc35067ec285745c842
+Things are pretty mixed up, but I think the worst is over.
+
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:321: LaTeX Error: \begin{document} ended by \end{quoting}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.321 >>>>
+          >>> 4b14faa860c9698f6425bfc35067ec285745c842
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:321: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.321 >>>>
+          >>> 4b14faa860c9698f6425bfc35067ec285745c842
+Things are pretty mixed up, but I think the worst is over.
+
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:321: LaTeX Error: \begin{document} ended by \end{quoting}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.321 >>>>>>
+            > 4b14faa860c9698f6425bfc35067ec285745c842
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:321: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.321 >>>>>>
+            > 4b14faa860c9698f6425bfc35067ec285745c842
+Things are pretty mixed up, but I think the worst is over.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Extra }, or forgotten \endgroup.
+<template> ...\hskip \z@ plus.5fill\relax \egroup 
+                                                  \egroup \begingroup \CT@se...
+l.339 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Extra }, or forgotten \endgroup.
+<template> ...z@ plus.5fill\relax \egroup \egroup 
+                                                  \begingroup \CT@setup \CT@...
+l.339 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing } inserted.
+<inserted text> 
+                }
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing } inserted.
+<inserted text> 
+                }
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Extra }, or forgotten \endgroup.
+<template> ...\hskip \z@ plus.5fill\relax \egroup 
+                                                  \egroup \begingroup \CT@se...
+l.339 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Extra }, or forgotten \endgroup.
+<template> ...z@ plus.5fill\relax \egroup \egroup 
+                                                  \begingroup \CT@setup \CT@...
+l.339 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing } inserted.
+<inserted text> 
+                }
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing } inserted.
+<inserted text> 
+                }
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Extra }, or forgotten \endgroup.
+<template> ...\hskip \z@ plus.5fill\relax \egroup 
+                                                  \egroup \begingroup \CT@se...
+l.339 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Extra }, or forgotten \endgroup.
+<template> ...z@ plus.5fill\relax \egroup \egroup 
+                                                  \begingroup \CT@setup \CT@...
+l.339 \end{tabularx}
+                    
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing \endgroup inserted.
+<inserted text> 
+                \endgroup 
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing } inserted.
+<inserted text> 
+                }
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:339: Missing } inserted.
+<inserted text> 
+                }
+l.339 \end{tabularx}
+                    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+LaTeX Info: Redefining \. on input line 341.
+LaTeX Info: Redefining \% on input line 341.
+[9]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:344: Misplaced alignment tab character &.
+l.344 \textbf{SU-01} &
+                       Se asume que la operaciÃ³n fragmentada en el seguimie...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:345: Misplaced alignment tab character &.
+l.345 \textbf{SU-02} &
+                       Se asume que los estudiantes con discapacidades invis...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:346: Misplaced alignment tab character &.
+l.346 \textbf{SU-03} &
+                       Se asume que las solicitudes puntuales realizadas por...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:347: Misplaced alignment tab character &.
+l.347 \textbf{DE-01} &
+                       \textbf{Dependencia del CENDHIU y enlaces institucion...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:348: Misplaced alignment tab character &.
+l.348 \textbf{DE-02} &
+                       \textbf{Dependencia de la USBI (DGB) y otras facultad...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:349: Misplaced alignment tab character &.
+l.349 \textbf{DE-03} &
+                       \textbf{Dependencia operativa de los Prestadores de S...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 344--350
+
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 511--511
-\T1/phv/b/n/10 (+20) si-tua-ción de
- []
-
-
-Underfull \hbox (badness 6493) in paragraph at lines 511--511
-[]|\T1/phv/b/n/10 (+20) Prestadores de
- []
-
-
-Underfull \hbox (badness 2521) in paragraph at lines 511--511
-[]|\T1/phv/b/n/10 (+20) Docentes y Fa-
- []
+LaTeX Info: Redefining \. on input line 350.
+LaTeX Info: Redefining \% on input line 350.
+[10]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:351: Misplaced \noalign.
+\bottomrule ->\noalign 
+                       {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global...
+l.351 \bottomrule
+                 
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
 
 
-Underfull \hbox (badness 5939) in paragraph at lines 511--511
-\T1/phv/b/n/10 (+20) cul-ta-des de la
- []
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:352: LaTeX Error: \begin{document} ended by \end{tabularx}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.352 \end{tabularx}
+                    
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:352: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.352 \end{tabularx}
+                    
+Things are pretty mixed up, but I think the worst is over.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:353: Too many }'s.
+\@endfloatbox ...pagefalse \outer@nobreak \egroup 
+                                                  \color@endbox 
+l.353 \end{table}
+                 
+You've closed more groups than you opened.
+Such booboos are generally harmless, so keep going.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:353: Extra \endgroup.
+\color@endgroup ->\endgraf \@endpefalse \endgroup 
+                                                  
+l.353 \end{table}
+                 
+Things are pretty mixed up, but I think the worst is over.
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:353: Too many }'s.
+\color@endbox ->\color@endgroup \egroup 
+                                        
+l.353 \end{table}
+                 
+You've closed more groups than you opened.
+Such booboos are generally harmless, so keep going.
 
 
-Underfull \hbox (badness 3815) in paragraph at lines 511--511
-\T1/phv/b/n/10 (+20) Uni-ver-si-dad Ve-
- []
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:353: LaTeX Error: \begin{document} ended by \end{table}.
 
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.353 \end{table}
+                 
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
 
-Underfull \hbox (badness 10000) in paragraph at lines 511--511
-[]|\T1/phv/b/n/10 (+20) Usuarios ex-ter-
- []
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:353: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.353 \end{table}
+                 
+Things are pretty mixed up, but I think the worst is over.
 
-
-Underfull \hbox (badness 1043) in paragraph at lines 511--511
-\T1/phv/b/n/10 (+20) nos y em-pre-sa-
- []
-
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:511: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 511.
-LaTeX Info: Redefining \% on input line 511.
- [12]
-Underfull \hbox (badness 10000) in paragraph at lines 525--526
-[]|\T1/phv/m/n/10 (+20) Coordinación de la
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 527--528
-[]|\T1/phv/m/n/10 (+20) Coordinación de la
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 529--530
-[]|\T1/phv/m/n/10 (+20) Coordinación de la
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 531--532
-[]|\T1/phv/m/n/10 (+20) Coordinación de la
- []
-
-LaTeX Info: Redefining \. on input line 537.
-LaTeX Info: Redefining \% on input line 537.
-[13]
-LaTeX Info: Redefining \. on input line 538.
-LaTeX Info: Redefining \% on input line 538.
- [14]
-LaTeX Font Info:    Trying to load font information for TS1+phv on input line 584.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1phv.fd
-File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
-)
 Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `phv' (encoding: TS1).
+(microtype)             `cmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Info: Redefining \. on input line 632.
-LaTeX Info: Redefining \% on input line 632.
- [15]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:698: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 698.
-LaTeX Info: Redefining \% on input line 698.
- [16]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRN/version1/DRNversion1.tex:698: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 698.
-LaTeX Info: Redefining \% on input line 698.
- [17]
-LaTeX Info: Redefining \. on input line 700.
-LaTeX Info: Redefining \% on input line 700.
- [18] (DRNversion1.aux
-LaTeX Info: Redefining \. on input line 12.
-LaTeX Info: Redefining \% on input line 12.
 )
- ***********
-LaTeX2e <2025-11-01>
-L3 programming layer <2025-12-24>
- ***********
-Package rerunfilecheck Info: File `DRNversion1.out' has not changed.
-(rerunfilecheck)             Checksum: 878BA61A148EC07D3F767C32ABCA972B;2991.
- ) 
+Runaway argument?
+ 
+! File ended while scanning use of \TX@get@body.
+<inserted text> 
+                \par 
+<*> ...ectoRequisitos/DRN/version1/DRNversion1.tex
+                                                  
+I suspect you have forgotten a `}', causing me
+to read past where you wanted me to stop.
+I'll try to recover; but if the error is serious,
+you'd better type `E' or `X' now and fix your file.
+
+! Emergency stop.
+<*> ...ectoRequisitos/DRN/version1/DRNversion1.tex
+                                                  
+*** (job aborted, no legal \end found)
+
+ 
 Here is how much of TeX's memory you used:
- 29449 strings out of 467871
- 547664 string characters out of 5418376
- 1026118 words of memory out of 5000000
- 57485 multiletter control sequences out of 15000+600000
- 680064 words of font info for 262 fonts, out of 8000000 for 9000
+ 29322 strings out of 467871
+ 545369 string characters out of 5418376
+ 1054393 words of memory out of 5000000
+ 57417 multiletter control sequences out of 15000+600000
+ 679163 words of font info for 244 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,13n,94p,2384b,870s stack positions out of 10000i,1000n,20000p,200000b,200000s
-
-pdfTeX warning (dest): name{AA-17} has been referenced but does not exist, replaced by a fixed one
-
-<C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRNversion1.pdf (19 pages, 223235 bytes).
-PDF statistics:
- 317 PDF objects out of 1000 (max. 8388607)
- 67 named destinations out of 1000 (max. 500000)
- 63647 words of extra memory for PDF output out of 74296 (max. 10000000)
-
+ 84i,13n,94p,2384b,760s stack positions out of 10000i,1000n,20000p,200000b,200000s
+!  ==> Fatal error occurred, no output PDF file produced!
