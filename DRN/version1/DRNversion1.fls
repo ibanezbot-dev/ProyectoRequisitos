@@ -1,6 +1,6 @@
-PWD C:\Users\ibane\OneDrive\Documentos\GitHub\ProyectoRequisitos\DRN\version1
+PWD c:\Users\ibane\OneDrive\Documentos\GitHub\ProyectoRequisitos\DRN\version1
 INPUT C:\Users\ibane\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT DRNversion1.tex
+INPUT c:\Users\ibane\OneDrive\Documentos\GitHub\ProyectoRequisitos\DRN\version1\DRNversion1.tex
 OUTPUT DRNversion1.log
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
@@ -94,6 +94,12 @@ INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\multirow\multirow.s
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\multirow\multirow.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\tools\tabularx.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\tools\tabularx.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\xltabular\xltabular.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\xltabular\xltabular.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\ltablex\ltablex.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\ltablex\ltablex.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\tools\longtable.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\tools\longtable.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\enumitem\enumitem.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\enumitem\enumitem.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\fancyhdr\fancyhdr.sty
@@ -137,6 +143,8 @@ INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption3.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption3.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\caption\ltcaption.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\caption\ltcaption.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\float\float.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\float\float.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\pgf\frontendlayer\tikz.sty
@@ -382,31 +390,32 @@ INPUT .\DRNversion1.toc
 INPUT DRNversion1.toc
 OUTPUT DRNversion1.toc
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8t.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8t.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8t.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvb8t.vf
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8r.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvro8t.vf
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8r.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvro8t.vf
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8r.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvbo8t.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvbo8t.vf
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvbo8r.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8t.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvro8t.vf
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8r.tfm
+INPUT .\DIAGRAMA DE CONTEXTO.png
+INPUT .\DIAGRAMA DE CONTEXTO.png
+INPUT .\DIAGRAMA DE CONTEXTO.png
+INPUT .\DIAGRAMA DE CONTEXTO.png
+INPUT .\DIAGRAMA DE CONTEXTO.png
+INPUT .\DIAGRAMA DE CONTEXTO.png
+INPUT .\Diagrama de Ecosistema.png
+INPUT .\Diagrama de Ecosistema.png
+INPUT .\Diagrama de Ecosistema.png
+INPUT .\Diagrama de Ecosistema.png
+INPUT .\Diagrama de Ecosistema.png
+INPUT .\Diagrama de Ecosistema.png
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\ts1phv.fd
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\ts1phv.fd
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\ts1phv.fd
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvr8c.tfm
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvr8c.vf
 INPUT DRNversion1.aux
 INPUT .\DRNversion1.out
 INPUT .\DRNversion1.out
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi10.pfb
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi10.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy10.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy10.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\helvetic\uhvb8a.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\helvetic\uhvb8a.pfb
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\helvetic\uhvbo8a.pfb
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\helvetic\uhvbo8a.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\helvetic\uhvr8a.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\helvetic\uhvr8a.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\helvetic\uhvro8a.pfb

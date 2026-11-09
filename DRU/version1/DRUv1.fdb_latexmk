@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1794187412.77165 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" "DRUv1.pdf" "DRUv1" 1794187414.03374 0
+["pdflatex"] 1794252894.03591 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" "DRUv1.pdf" "DRUv1" 1794252895.99429 0
   "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794185394 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1774489468 13333487 93dcce76164bd62c47fa034c6e15b1c0 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -7,6 +7,7 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/helvetic/phvb8t.tfm" 1136793854 6628 34c39492c0adc454c1c199922bba8363 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/helvetic/phvbo8r.tfm" 1136793854 4736 423eba67d4e9420ec9df4a8def143b08 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/helvetic/phvbo8t.tfm" 1136793854 6880 fe6c7967f27585f6fa9876f3af14edd2 ""
+  "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/helvetic/phvr8c.tfm" 1136793854 1348 c311631dfec4123b7faa7f864709e626 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/helvetic/phvr8r.tfm" 1136793854 4712 9ef4d7d106579d4b136e1529e1a4533c ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/helvetic/phvr8t.tfm" 1136793854 7040 b2bd27e2bfe6f6948cbc3239cae7444f ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/helvetic/phvro8r.tfm" 1136793854 4964 f223217e5e1f85fa3742fb0480aba9e8 ""
@@ -37,6 +38,7 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb" 1136874948 48169 065450055814ce4dfc30f7922d24ab30 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/vf/adobe/helvetic/phvb8t.vf" 1136793854 2340 0efed6a948c3c37d870e4e7ddb85c7c3 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/vf/adobe/helvetic/phvbo8t.vf" 1136793854 2344 88834f8322177295b0266ecc4b0754c3 ""
+  "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/vf/adobe/helvetic/phvr8c.vf" 1136793854 3556 570286160ebfdd10d887aaa718e2e64d ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/vf/adobe/helvetic/phvr8t.vf" 1136793854 2344 44ff28c9ef2fc97180cd884f900fee71 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/vf/adobe/helvetic/phvro8t.vf" 1136793854 2348 717f0e01beff9c30c0df4945e471886f ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/context/base/mkii/supp-pdf.mkii" 1580390158 71627 94eb9990bed73c364d7f53f960cc8c5b ""
@@ -186,6 +188,7 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/pgf/utilities/pgfrcs.sty" 1756451144 325 f9f16d12354225b7dd52a3321f085955 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/psnfss/helvet.sty" 1585926771 1558 de0ad166b701b820e03588a29bb30798 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/psnfss/t1phv.fd" 1585253778 1536 47067fbe7c3ffed1ede7aaa7b8549d7a ""
+  "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/psnfss/ts1phv.fd" 1585253778 1221 ec0c641cd2e0fb69a449534a0279b5ca ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/refcount/refcount.sty" 1576433952 9878 9e94e8fa600d95f9c7731bb21dfb67a4 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/rerunfilecheck/rerunfilecheck.sty" 1751104012 9684 a33a14b82ce60d6e77cb9be689d79ee6 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/titlesec/titlesec.sty" 1736608268 48766 87a17a4ef312a39cd43896e34a679a56 ""
@@ -196,11 +199,12 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1790507212 2294 840ca847edaf2be963de3005b9031aad ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
-  "DRUv1.aux" 1794187413 6877 560343b49634b7d743f82bcc9789e638 "pdflatex"
-  "DRUv1.out" 1794187413 3127 edd6aee09506fe160a1963b138174aba "pdflatex"
-  "DRUv1.tex" 1794187411 106311 2e613c00c2f14bed0fa416d49f3a8870 ""
-  "DRUv1.toc" 1794187413 1553 30d6157f18b4dfad6147609dba0928b6 "pdflatex"
-  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" 1794187411 106311 2e613c00c2f14bed0fa416d49f3a8870 ""
+  "DRUv1.aux" 1794252895 7306 3117a18a80fd37be44b23dcface2a0a1 "pdflatex"
+  "DRUv1.out" 1794252895 3127 edd6aee09506fe160a1963b138174aba "pdflatex"
+  "DRUv1.tex" 1794252891 108939 feff520b5f4c01bd9fafbad157629afa ""
+  "DRUv1.toc" 1794252895 1553 84c750e4d91326d8fc427559fb97526e "pdflatex"
+  "DiagramaDRU1.png" 1794252544 225416 0353fa56ab9b10983ced819dcba8023f ""
+  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" 1794252891 108939 feff520b5f4c01bd9fafbad157629afa ""
   (generated)
   "DRUv1.aux"
   "DRUv1.log"
