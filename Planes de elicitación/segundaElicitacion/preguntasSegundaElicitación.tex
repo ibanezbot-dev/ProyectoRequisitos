@@ -1,0 +1,198 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- PAQUETES DE CONFIGURACIÓN Y TIPOGRAFÍA ---
+\usepackage[spanish, es-nodecimaldot]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[margin=2.5cm,headheight=24pt]{geometry}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+
+% --- PAQUETES GRÁFICOS, DIAGRAMAS Y TABLAS ---
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{mdframed}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, trees}
+\setlength{\emergencystretch}{3em}
+
+% --- CONFIGURACIÓN DE COLORES CORPORATIVOS ---
+\definecolor{primary}{RGB}{31, 78, 121}      % Azul Corporativo Principal
+\definecolor{secondary}{RGB}{89, 89, 89}     % Gris Oscuro
+\definecolor{accent}{RGB}{192, 0, 0}         % Rojo Énfasis
+\definecolor{lightbg}{RGB}{245, 247, 250}    % Fondo Claro para Cajas de Instrucción
+\definecolor{boxborder}{RGB}{180, 200, 220}  % Borde Caja Instrucción
+\definecolor{tablebg}{RGB}{235, 242, 250}    % Fondo Encabezados Tablas
+
+% --- ENLACES Y METADATOS ---
+\usepackage[
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    citecolor=primary,
+    pdftitle={Preguntas - Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares},
+    pdfauthor={Ahmed Yamil García Ibáñez},
+]{hyperref}
+
+% --- CONFIGURACIÓN DE ENCABEZADOS Y PIES DE PÁGINA ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\parbox[b]{0.45\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Preguntas de la Segunda Elicitación}}}
+\fancyhead[R]{\parbox[b]{0.50\textwidth}{\raggedleft\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% --- ESTILO DE TÍTULOS ---
+\titleformat{\section}
+  {\color{primary}\normalfont\Large\bfseries}
+  {\thesection}{1em}{}
+  [\color{primary}\titlerule]
+
+\titleformat{\subsection}
+  {\color{primary}\normalfont\large\bfseries}
+  {\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+  {\color{secondary}\normalfont\bfseries}
+  {\thesubsubsection}{1em}{}
+
+\setlist[itemize]{noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
+\setlist[enumerate]{noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
+
+% --- CAJA DE INSTRUCCIONES / GUÍA PARA EL USUARIO ---
+\newmdenv[
+    backgroundcolor=lightbg,
+    linecolor=boxborder,
+    linewidth=0.8pt,
+    roundcorner=4pt,
+    innerleftmargin=12pt,
+    innerrightmargin=12pt,
+    innertopmargin=8pt,
+    innerbottommargin=8pt
+]{instruccion}
+
+\begin{document}
+\hypersetup{pageanchor=false}
+
+% =========================================================================
+% PORTADA DEL DOCUMENTO
+% =========================================================================
+\begin{titlepage}
+    \centering
+    \vspace*{0.5cm}
+    {\huge \bfseries \color{primary} Documento de Requisitos de Software}\\[0.4cm]
+    \rule{\linewidth}{1.8pt}\\[0.8cm]
+    
+    {\LARGE \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}}\\[0.4cm]
+    {\large \textit{Preguntas de la Segunda Elicitación}}\\[1.5cm]
+
+    \vfill
+    
+    \begin{tabular}{ll}
+        \textbf{Integrantes del Equipo:} & Emilio Brito Zeferino \\ & Ahmed Yamil García Ibáñez \\ & Germán Uriel Marcial Carrasco \\
+        \textbf{Equipo:} & 7 \\
+        \textbf{Catedrático:} & Jorge Octavio Ocharán Hernández \\
+        \textbf{Fecha de Emisión:} & \today \\
+        \textbf{Elaboro: } & Ahmed Yamil García Ibáñez \\
+    \end{tabular}
+    
+    \vspace*{0.5cm}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\newpage
+
+% =========================================================================
+% 1. Preguntas de la Segunda Elicitación
+% =========================================================================
+
+\section{Preguntas de la Segunda Elicitación}
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    >{\bfseries\raggedright\arraybackslash}p{0.8cm}
+    >{\arraybackslash}p{6cm}
+    >{\raggedright\arraybackslash}p{3cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-0.8cm-6cm-3cm-6\tabcolsep\relax}
+}
+\caption{Tabla de Preguntas de la Segunda Elicitación} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{No.} & \textbf{Pregunta} & \textbf{A quién va dirigida} & \textbf{Objetivo de la Pregunta}\\
+\midrule
+\endfirsthead
+
+\caption[]{Tabla de Preguntas de la Segunda Elicitación (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{No.} & \textbf{Pregunta} & \textbf{A quién va dirigida} & \textbf{Objetivo de la Pregunta}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{4}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+1. & ¿Las solicitudes de personas o entidades externas a la UV (como cuentos de colegios o menús en Braille de restaurantes) se registrarán en el sistema para controlar la carga de las impresoras, o quedan totalmente fuera de la plataforma curricular? & Coordinación UAT & Definir la frontera del alcance para el rol ROL-07, desbloquear el evento EV-07 y validar el supuesto SU-03 sobre la prioridad de atención. \\
+\addlinespace
+2. & ¿La propuesta de crear un fondo monetario de mantenimiento mediante cobros sin fines de lucro al público externo modifica el flujo actual de solicitudes, o confirman que toda gestión contable y de cobro queda excluida del sistema? & Coordinación UAT & Confirmar la exclusión OUT-02 del alcance y verificar si el financiamiento de mantenimiento altera el proceso operativo de ajustes razonables. \\
+\addlinespace
+3. & Para usar equipos o software especializado en las instalaciones de la UAT (8:00 a 16:00 h), ¿basta con anotarse en la bitácora al llegar o se requiere reservación previa en línea, y cómo determinan si el usuario necesita acompañamiento del personal? & Administración UAT & Decidir si se incluye o descarta un módulo de reservación en línea y precisar las reglas de CU-04 FA-02, el evento EV-06 y la regla RN-10. \\
+\addlinespace
+4. & ¿Qué campos exactos del expediente y de la solicitud puede ver cada rol (Coordinación, Administración, Servicio Social y Docente), cómo se resguarda el consentimiento escrito y cómo lo firma el alumno cuando la solicitud la inicia su profesor? & Administración UAT y Coordinación UAT & Establecer la matriz de control de acceso por rol para cumplir RN-02, RN-03 y el umbral de privacidad PC-01, además de validar el flujo alterno CU-01 FA-02. \\
+\addlinespace
+5. & Al cambiar de semestre, ¿el seguimiento inicia por contacto de la UAT o a petición del alumno, cómo se obtiene la lista de nuevas Experiencias Educativas y docentes (¿la captura el alumno o proviene de control escolar?), y con cuántos días de anticipación al inicio de clases se debe notificar al profesor? & Coordinación UAT, Administración UAT y Estudiantes en Situación de Discapacidad & Cerrar el diseño del flujo de renovación semestral en CU-03, el disparador temporal EV-10 y fijar el plazo de notificación preventiva en PC-03. \\
+\addlinespace
+6. & ¿Cuál es el mecanismo técnico y administrativo exacto mediante el cual la DGAE y el CENDHIU/PUEI notifican preventivamente a la UAT sobre los aspirantes admitidos con discapacidad, y qué áreas de la Facultad intervienen cuando un caso requiere gestión externa? & CENDHIU / Coordinación PUEI y Coordinación UAT & Desbloquear el evento EV-09, detallar el flujo alterno de gestión interdependencia CU-02 FA-02 y estandarizar la recepción de casos de nuevo ingreso. \\
+\addlinespace
+7. & ¿Qué proporción o cantidad estimada de estudiantes con discapacidades invisibles (dislexia, discalculia, daltonismo, dislalia) o psicosociales no recibe apoyo hoy por falta de proceso formal, y cómo se vinculará el cuestionario del Censo Anual universitario con la UAT? & CENDHIU / Coordinación PUEI y Coordinación UAT & Validar el supuesto SU-02, precisar el evento EV-11 y definir la entrada del flujo de autoidentificación voluntaria CU-03 FA-03. \\
+\addlinespace
+8. & Cuando una impresora Braille o 3D falla a mitad de un trabajo, ¿bajo qué protocolo, tiempos máximos de respuesta y catálogo de equipos recibe la USBI los trabajos canalizados, a quiénes se notifica y cómo se rastrean las impresoras prestadas en otras facultades? & USBI y Coordinación UAT & Especificar la excepción CU-02 EX-01, el flujo CU-04 FA-01, la regla RN-08 y el tiempo límite de canalización en el atributo de calidad PC-05. \\
+\addlinespace
+9. & ¿Cómo han afectado las reparaciones internas hechas por Servicio Social al cumplimiento de solicitudes, qué dependencias además del CENDHIU intervienen en un mantenimiento mayor y qué datos técnicos del equipo necesita exportar la UAT para tramitar ese apoyo? & Coordinación UAT y Prestadores de Servicio Social & Definir los campos de exportación del Reporte de Contingencia de Equipo en CU-04 FA-01 y documentar el impacto operativo en PC-05 y RI-01. \\
+\addlinespace
+10. & Sabiendo que una impresión Braille corta se entrega el mismo día, ¿cuál es el tiempo promedio actual y el plazo máximo aceptable (en días hábiles) para materiales extensos (libros, tesis, modelos 3D, evaluación web) antes de considerar que hay retraso? & Coordinación UAT, Administración UAT y Prestadores de Servicio Social & Fijar la meta cuantitativa de tiempo de respuesta en PC-02 y el parámetro de estimación en el paso 6 de CU-02. \\
+\addlinespace
+11. & ¿Cuáles son las columnas y campos exactos que hoy llenan manualmente en los documentos de Word del concentrado general, cómo realizan ese vaciado y si ahí también anotan los seguimientos hechos fuera del protocolo oficial? & Coordinación UAT, Administración UAT y Prestadores de Servicio Social & Estandarizar los datos del Concentrado Estadístico de Servicios en el diccionario de datos y automatizar su generación en CU-04. \\
+\addlinespace
+12. & ¿Cuáles son las preguntas y escalas exactas de la Encuesta de Satisfacción post-servicio, y confirman que responderla sea opcional para el estudiante para no bloquear el cierre de entrega del material? & Coordinación UAT, Administración UAT y Prestadores de Servicio Social & Completar los atributos de la entidad Encuesta de Satisfacción, validar el supuesto en CU-02 FA-04 y estructurar la medición de OB-02. \\
+\addlinespace
+13. & Con base en los datos comentados al cierre de la primera entrevista, ¿cuáles son sus cifras actuales, metas esperadas y plazos respecto a las solicitudes voluntarias y usuarios totales atendidos? & Coordinación UAT & Completar la métrica de éxito OB-03 y definir la estimación pendiente en PC-04 del DRU. \\
+\addlinespace
+14. & ¿Cuál es el porcentaje actual de alumnos que logran mantener una continuidad intersemestral en sus apoyos sin tener que iniciar su trámite desde cero, y cuál es la meta que esperan alcanzar con el sistema? & Coordinación UAT & Completar la métrica de éxito OB-01 y definir el umbral de seguimiento en PC-03 del DRU. \\
+\addlinespace
+15. & Actualmente, ¿cuál es el nivel de satisfacción reportado por los estudiantes con los ajustes elaborados y qué nivel de satisfacción objetivo esperan lograr en qué plazo? & Coordinación UAT & Completar la métrica de éxito OB-02 sobre encuestas de satisfacción. \\
+\addlinespace
+16. & ¿Cuántas capacitaciones o talleres de sensibilización a docentes se imparten actualmente (línea base) y cuál es el número de talleres que se plantean como meta a alcanzar? & Coordinación UAT y Prestadores de Servicio Social & Completar la métrica de éxito OB-04. \\
+\addlinespace
+17. & ¿Cuántos equipos especializados son reparados por Servicio Social en promedio al mes, y cuál es el tiempo máximo de respuesta esperado para solucionar fallas antes de afectar el servicio? & Coordinación UAT y Prestadores de Servicio Social & Definir los umbrales cuantitativos pendientes en el atributo de calidad PC-05 del DRU sobre continuidad operativa. \\
+\addlinespace
+18. & ¿Qué nivel exacto de pautas de accesibilidad W3C (WCAG) y tasa de tareas completadas con lectores de pantalla (JAWS/NVDA) se exigirá para aceptar el sistema, y cómo participarán los estudiantes con discapacidad en la validación de prototipos? & Coordinación UAT y Estudiantes en Situación de Discapacidad & Establecer los criterios de aceptación de usabilidad y accesibilidad en PC-04 y acordar la dinámica de evaluación de prototipos con usuarios reales. \\
+\addlinespace
+19. & En una escala de Baja, Media o Alta, ¿qué probabilidad e impacto asignan a los tres riesgos identificados: 1) retrasos por falla de maquinaria sin fondo propio, 2) pérdida de continuidad al cambiar de semestre, y 3) subutilización o retrabajo por falta de difusión o de validación previa? & Coordinación UAT & Completar la evaluación de probabilidad e impacto en la Matriz de Riesgos de Negocio. \\
+\addlinespace
+
+
+\end{longtable}
+
+
+\end{document}
