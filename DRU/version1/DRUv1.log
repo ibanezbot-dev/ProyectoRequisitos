@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  9 NOV 2026 13:34
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  9 NOV 2026 13:42
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -891,10 +891,15 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 ) [1
 
 {C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-Package hyperref Info: Option `pageanchor' set `true' on input line 119.
+Package hyperref Info: Option `pageanchor' set `true' on input line 118.
 
 Overfull \hbox (3.99783pt too wide) in paragraph at lines 145--145
  []|\T1/phv/b/n/10 (-20) Versión| 
+ []
+
+
+Overfull \hbox (4.4519pt too wide) in paragraph at lines 145--145
+ []|\T1/phv/m/n/10 (-20) Correciones| 
  []
 
 [1] (DRUv1.toc
@@ -2760,7 +2765,7 @@ Here is how much of TeX's memory you used:
  1141 hyphenation exceptions out of 8191
  84i,13n,94p,1272b,790s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRUv1.pdf (41 pages, 308883 bytes).
+Output written on DRUv1.pdf (41 pages, 309053 bytes).
 PDF statistics:
  382 PDF objects out of 1000 (max. 8388607)
  115 named destinations out of 1000 (max. 500000)

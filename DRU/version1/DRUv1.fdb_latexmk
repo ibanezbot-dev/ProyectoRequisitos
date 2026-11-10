@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1794252894.03591 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" "DRUv1.pdf" "DRUv1" 1794252895.99429 0
+["pdflatex"] 1794253347.23195 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" "DRUv1.pdf" "DRUv1" 1794253349.25483 0
   "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794185394 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1774489468 13333487 93dcce76164bd62c47fa034c6e15b1c0 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -199,12 +199,12 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1790507212 2294 840ca847edaf2be963de3005b9031aad ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
-  "DRUv1.aux" 1794252895 7306 3117a18a80fd37be44b23dcface2a0a1 "pdflatex"
-  "DRUv1.out" 1794252895 3127 edd6aee09506fe160a1963b138174aba "pdflatex"
-  "DRUv1.tex" 1794252891 108939 feff520b5f4c01bd9fafbad157629afa ""
-  "DRUv1.toc" 1794252895 1553 84c750e4d91326d8fc427559fb97526e "pdflatex"
+  "DRUv1.aux" 1794253348 7306 3117a18a80fd37be44b23dcface2a0a1 "pdflatex"
+  "DRUv1.out" 1794253348 3127 edd6aee09506fe160a1963b138174aba "pdflatex"
+  "DRUv1.tex" 1794253346 109067 a1df91144bc77ffe1c1447e0d61573b5 ""
+  "DRUv1.toc" 1794253348 1553 84c750e4d91326d8fc427559fb97526e "pdflatex"
   "DiagramaDRU1.png" 1794252544 225416 0353fa56ab9b10983ced819dcba8023f ""
-  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" 1794252891 108939 feff520b5f4c01bd9fafbad157629afa ""
+  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex" 1794253346 109067 a1df91144bc77ffe1c1447e0d61573b5 ""
   (generated)
   "DRUv1.aux"
   "DRUv1.log"
