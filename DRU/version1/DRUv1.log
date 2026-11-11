@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  9 NOV 2026 21:44
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  11 NOV 2026 12:48
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -672,8 +672,14 @@ File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfarrowlinewidth=\dimen315
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarypositioning.code.tex
 File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytrees.code.tex
-File: tikzlibrarytrees.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryfit.code.tex
+File: tikzlibraryfit.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarycalc.code.tex
+File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarybackgrounds.code.tex
+File: tikzlibrarybackgrounds.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@layerbox@background=\box83
+\pgf@layerboxsaved@background=\box84
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
@@ -756,7 +762,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 28
 )
 \Hy@SectionHShift=\skip148
 )
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 89.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 91.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 ) (DRUv1.aux
@@ -767,26 +773,26 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 )
 \openout1 = `DRUv1.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 89.
-LaTeX Font Info:    ... okay on input line 89.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 89.
-LaTeX Font Info:    ... okay on input line 89.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 89.
-LaTeX Font Info:    ... okay on input line 89.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 89.
-LaTeX Font Info:    ... okay on input line 89.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 89.
-LaTeX Font Info:    ... okay on input line 89.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 89.
-LaTeX Font Info:    ... okay on input line 89.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 89.
-LaTeX Font Info:    ... okay on input line 89.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 89.
-LaTeX Font Info:    ... okay on input line 89.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 89.
-LaTeX Font Info:    ... okay on input line 89.
-LaTeX Info: Redefining \. on input line 89.
-LaTeX Info: Redefining \% on input line 89.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 91.
+LaTeX Font Info:    ... okay on input line 91.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 91.
+LaTeX Font Info:    ... okay on input line 91.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 91.
+LaTeX Font Info:    ... okay on input line 91.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 91.
+LaTeX Font Info:    ... okay on input line 91.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 91.
+LaTeX Font Info:    ... okay on input line 91.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 91.
+LaTeX Font Info:    ... okay on input line 91.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 91.
+LaTeX Font Info:    ... okay on input line 91.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 91.
+LaTeX Font Info:    ... okay on input line 91.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 91.
+LaTeX Font Info:    ... okay on input line 91.
+LaTeX Info: Redefining \. on input line 91.
+LaTeX Info: Redefining \% on input line 91.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -796,15 +802,15 @@ LaTeX Info: Redefining \% on input line 89.
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
-* h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
-* v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
+* h-part:(L,W,R)=(42.67912pt, 512.14963pt, 42.67912pt)
+* v-part:(T,H,B)=(42.67912pt, 759.6886pt, 42.67912pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
-* \textwidth=455.24411pt
-* \textheight=702.78308pt
-* \oddsidemargin=-1.1381pt
-* \evensidemargin=-1.1381pt
-* \topmargin=-50.1381pt
+* \textwidth=512.14963pt
+* \textheight=759.6886pt
+* \oddsidemargin=-29.59087pt
+* \evensidemargin=-29.59087pt
+* \topmargin=-78.59087pt
 * \headheight=24.0pt
 * \headsep=25.0pt
 * \topskip=11.0pt
@@ -822,13 +828,13 @@ LaTeX Info: Redefining \% on input line 89.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 89.
-Package microtype Info: Applying patch `item' on input line 89.
-Package microtype Info: Applying patch `toc' on input line 89.
-Package microtype Info: Applying patch `eqnum' on input line 89.
-Package microtype Info: Applying patch `footnote' on input line 89.
-Package microtype Info: Applying patch `verbatim' on input line 89.
-LaTeX Info: Redefining \microtypesetup on input line 89.
+LaTeX Info: Redefining \microtypecontext on input line 91.
+Package microtype Info: Applying patch `item' on input line 91.
+Package microtype Info: Applying patch `toc' on input line 91.
+Package microtype Info: Applying patch `eqnum' on input line 91.
+Package microtype Info: Applying patch `footnote' on input line 91.
+Package microtype Info: Applying patch `verbatim' on input line 91.
+LaTeX Info: Redefining \microtypesetup on input line 91.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -847,7 +853,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count362
 \scratchdimen=\dimen320
-\scratchbox=\box83
+\scratchbox=\box85
 \nofMPsegments=\count363
 \nofMParguments=\count364
 \everyMPshowfont=\toks51
@@ -866,24 +872,24 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring ON on input line 89.
+Package hyperref Info: Link coloring ON on input line 91.
  (DRUv1.out) (DRUv1.out)
 \@outlinefile=\write4
 \openout4 = `DRUv1.out'.
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 90.
+Package hyperref Info: Option `pageanchor' set `false' on input line 92.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <12> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 102.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 104.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 106.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 108.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 106.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 108.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
@@ -891,14 +897,14 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 ) [1
 
 {C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-Package hyperref Info: Option `pageanchor' set `true' on input line 118.
+Package hyperref Info: Option `pageanchor' set `true' on input line 120.
 
-Overfull \hbox (3.99783pt too wide) in paragraph at lines 145--145
+Overfull \hbox (3.99783pt too wide) in paragraph at lines 147--147
  []|\T1/phv/b/n/10 (-20) Versión| 
  []
 
 
-Overfull \hbox (4.4519pt too wide) in paragraph at lines 145--145
+Overfull \hbox (4.4519pt too wide) in paragraph at lines 147--147
  []|\T1/phv/m/n/10 (-20) Correciones| 
  []
 
@@ -909,1833 +915,1574 @@ LaTeX Info: Redefining \% on input line 1.
 \tf@toc=\write5
 \openout5 = `DRUv1.toc'.
 
-LaTeX Info: Redefining \. on input line 150.
-LaTeX Info: Redefining \% on input line 150.
+LaTeX Info: Redefining \. on input line 152.
+LaTeX Info: Redefining \% on input line 152.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 150.
+(babel)             Reported on input line 152.
  [2]
-Underfull \hbox (badness 10000) in paragraph at lines 159--160
+Underfull \hbox (badness 10000) in paragraph at lines 161--162
 
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 180
+Overfull \hbox (512.14963pt too wide) detected at line 182
 []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 187
+Overfull \hbox (512.14963pt too wide) detected at line 189
 []
  []
 
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 201.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 203.
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 229.
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:231: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 231.
-LaTeX Info: Redefining \% on input line 231.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 217.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:233: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 233.
+LaTeX Info: Redefining \% on input line 233.
  [3]
-Overfull \hbox (455.24411pt too wide) detected at line 256
-[]
- []
-
-
-Overfull \hbox (5.32124pt too wide) in alignment at lines 255--261
-[] [] [] [] []
- []
-
-
-Overfull \hbox (455.24411pt too wide) detected at line 263
-[]
- []
-
-
-Overfull \hbox (5.32124pt too wide) in alignment at lines 261--268
-[] [] [] [] []
- []
-
-
-Overfull \hbox (5.32124pt too wide) in alignment at lines 268--272
-[] [] [] [] []
- []
-
-
-Overfull \hbox (5.32124pt too wide) in alignment at lines 272--275
-[] [] [] [] []
- []
-
-
-Overfull \hbox (4.96805pt too wide) in paragraph at lines 283--283
-[]|\T1/phv/m/n/10 (-20) ADMINISTRACIÓN 
- []
-
-
-Overfull \hbox (5.32124pt too wide) in alignment at lines 275--292
-[] [] [] [] []
- []
-
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:292: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 292.
-LaTeX Info: Redefining \% on input line 292.
+LaTeX Info: Redefining \. on input line 300.
+LaTeX Info: Redefining \% on input line 300.
  [4]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:292: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 292.
-LaTeX Info: Redefining \% on input line 292.
+Overfull \hbox (512.14963pt too wide) detected at line 321
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 320--326
+[] [] [] [] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 328
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 326--333
+[] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 333--337
+[] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 337--340
+[] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 340--357
+[] [] [] [] []
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:357: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 357.
+LaTeX Info: Redefining \% on input line 357.
  [5]
-Overfull \hbox (455.24411pt too wide) detected at line 306
+Overfull \hbox (512.14963pt too wide) detected at line 371
 []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 305--311
+Underfull \hbox (badness 10000) in alignment at lines 370--376
 [] [] [] [] []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 313
+Overfull \hbox (512.14963pt too wide) detected at line 378
 []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 311--318
+Underfull \hbox (badness 10000) in alignment at lines 376--383
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 318--322
+Underfull \hbox (badness 10000) in alignment at lines 383--387
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 322--325
+Underfull \hbox (badness 10000) in alignment at lines 387--390
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.32124pt too wide) in alignment at lines 325--344
+Underfull \hbox (badness 10000) in alignment at lines 390--409
 [] [] [] [] []
  []
 
-LaTeX Info: Redefining \. on input line 344.
-LaTeX Info: Redefining \% on input line 344.
+LaTeX Info: Redefining \. on input line 409.
+LaTeX Info: Redefining \% on input line 409.
 [6]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:344: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 344.
-LaTeX Info: Redefining \% on input line 344.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:409: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 409.
+LaTeX Info: Redefining \% on input line 409.
  [7]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:344: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 344.
-LaTeX Info: Redefining \% on input line 344.
- [8]
-Overfull \hbox (455.24411pt too wide) detected at line 358
+Overfull \hbox (512.14963pt too wide) detected at line 423
 []
  []
 
 
-Overfull \hbox (5.29259pt too wide) in alignment at lines 357--363
+Underfull \hbox (badness 10000) in alignment at lines 422--428
 [] [] [] [] []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 365
+Overfull \hbox (512.14963pt too wide) detected at line 430
 []
  []
 
 
-Overfull \hbox (5.29259pt too wide) in alignment at lines 363--370
+Underfull \hbox (badness 10000) in alignment at lines 428--435
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.29259pt too wide) in alignment at lines 370--374
+Underfull \hbox (badness 10000) in alignment at lines 435--439
 [] [] [] [] []
  []
 
 
-Overfull \hbox (5.29259pt too wide) in alignment at lines 374--377
+Underfull \hbox (badness 10000) in alignment at lines 439--442
 [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 2384) in paragraph at lines 379--379
+Underfull \hbox (badness 2384) in paragraph at lines 444--444
 \T1/phv/m/n/10 (+20) CIÓN DE DIS-CA-PA-CI-
  []
 
 
-Underfull \hbox (badness 2384) in paragraph at lines 383--383
+Underfull \hbox (badness 2384) in paragraph at lines 448--448
 \T1/phv/m/n/10 (+20) CIÓN DE DIS-CA-PA-CI-
  []
 
 
-Underfull \hbox (badness 1184) in paragraph at lines 383--383
+Underfull \hbox (badness 1184) in paragraph at lines 448--448
 \T1/phv/m/n/10 (+20) DAD, COOR-DI-NA-CIÓN
  []
 
 
-Overfull \hbox (5.29259pt too wide) in alignment at lines 377--388
+Underfull \hbox (badness 10000) in alignment at lines 442--453
 [] [] [] [] []
  []
 
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:388: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 388.
-LaTeX Info: Redefining \% on input line 388.
+LaTeX Info: Redefining \. on input line 453.
+LaTeX Info: Redefining \% on input line 453.
+[8]
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <10> not available
+(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 598.
+LaTeX Info: Redefining \. on input line 603.
+LaTeX Info: Redefining \% on input line 603.
  [9]
-Overfull \hbox (455.24411pt too wide) detected at line 407
-[]
- []
-
-
-Overfull \hbox (455.24411pt too wide) detected at line 414
-[]
- []
-
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:514: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 514.
-LaTeX Info: Redefining \% on input line 514.
+LaTeX Info: Redefining \. on input line 603.
+LaTeX Info: Redefining \% on input line 603.
  [10]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:514: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 514.
-LaTeX Info: Redefining \% on input line 514.
+Overfull \hbox (512.14963pt too wide) detected at line 617
+[]
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 616--622
+[] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 624
+[]
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 622--629
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 629--633
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 633--636
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 636--705
+[] []
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:705: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 705.
+LaTeX Info: Redefining \% on input line 705.
  [11]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:514: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 514.
-LaTeX Info: Redefining \% on input line 514.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:705: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 705.
+LaTeX Info: Redefining \% on input line 705.
  [12]
-Overfull \hbox (455.24411pt too wide) detected at line 527
-[]
- []
-
-
-Overfull \hbox (455.24411pt too wide) detected at line 534
-[]
- []
-
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:636: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 636.
-LaTeX Info: Redefining \% on input line 636.
+LaTeX Info: Redefining \. on input line 708.
+LaTeX Info: Redefining \% on input line 708.
  [13]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:636: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 636.
-LaTeX Info: Redefining \% on input line 636.
+Overfull \hbox (512.14963pt too wide) detected at line 718
+[]
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 717--723
+[] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 725
+[]
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 723--730
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 730--734
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 734--737
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 737--807
+[] []
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:807: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 807.
+LaTeX Info: Redefining \% on input line 807.
  [14]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:636: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 636.
-LaTeX Info: Redefining \% on input line 636.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:807: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 807.
+LaTeX Info: Redefining \% on input line 807.
  [15]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:636: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 636.
-LaTeX Info: Redefining \% on input line 636.
+LaTeX Info: Redefining \. on input line 811.
+LaTeX Info: Redefining \% on input line 811.
  [16]
-Overfull \hbox (455.24411pt too wide) detected at line 649
+Overfull \hbox (512.14963pt too wide) detected at line 821
 []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 656
+Overfull \hbox (6.0pt too wide) in alignment at lines 820--826
+[] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 828
 []
  []
 
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:729: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 729.
-LaTeX Info: Redefining \% on input line 729.
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 826--833
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 833--837
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 837--840
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 840--902
+[] []
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:902: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 902.
+LaTeX Info: Redefining \% on input line 902.
  [17]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:729: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 729.
-LaTeX Info: Redefining \% on input line 729.
+LaTeX Info: Redefining \. on input line 905.
+LaTeX Info: Redefining \% on input line 905.
  [18]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:729: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 729.
-LaTeX Info: Redefining \% on input line 729.
+Overfull \hbox (512.14963pt too wide) detected at line 915
+[]
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 914--920
+[] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 922
+[]
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 920--927
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 927--931
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 931--934
+[] []
+ []
+
+
+Overfull \hbox (6.0pt too wide) in alignment at lines 934--982
+[] []
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:982: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 982.
+LaTeX Info: Redefining \% on input line 982.
  [19]
-Overfull \hbox (455.24411pt too wide) detected at line 742
+Overfull \hbox (512.14963pt too wide) detected at line 1002
 []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 749
-[]
- []
-
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:812: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 812.
-LaTeX Info: Redefining \% on input line 812.
- [20]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:812: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 812.
-LaTeX Info: Redefining \% on input line 812.
- [21]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:812: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 812.
-LaTeX Info: Redefining \% on input line 812.
- [22]
-Overfull \hbox (455.24411pt too wide) detected at line 832
-[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 835--835
+Underfull \hbox (badness 10000) in paragraph at lines 1005--1005
 []|\T1/phv/b/n/10 (+20) Respuesta Es-pe-ra-da
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 831--837
+Underfull \hbox (badness 10000) in alignment at lines 1001--1007
 [] [] [] [] [] []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 839
+Overfull \hbox (512.14963pt too wide) detected at line 1009
 []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 842--842
+Underfull \hbox (badness 10000) in paragraph at lines 1012--1012
 []|\T1/phv/b/n/10 (+20) Respuesta Es-pe-ra-da
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 837--844
+Underfull \hbox (badness 10000) in alignment at lines 1007--1014
 [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 844--848
+Underfull \hbox (badness 10000) in alignment at lines 1014--1018
 [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 848--851
+Underfull \hbox (badness 10000) in alignment at lines 1018--1021
 [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 853--853
+Underfull \hbox (badness 10000) in paragraph at lines 1023--1023
 []|\T1/phv/m/n/10 (+20) Un ES-TU-DIAN-TE
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 853--853
+Underfull \hbox (badness 10000) in paragraph at lines 1023--1023
 \T1/phv/m/n/10 (+20) DIS-CA-PA-CI-DAD
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 853--853
+Underfull \hbox (badness 10000) in paragraph at lines 1023--1023
 \T1/phv/m/n/10 (+20) o un DO-CEN-TE
  []
 
 
-Underfull \hbox (badness 2781) in paragraph at lines 853--853
+Underfull \hbox (badness 2781) in paragraph at lines 1023--1023
 \T1/phv/m/n/10 (+20) tud de adap-ta-ción
  []
 
 
-Underfull \hbox (badness 4266) in paragraph at lines 853--853
+Underfull \hbox (badness 4266) in paragraph at lines 1023--1023
 \T1/phv/m/n/10 (+20) de ma-te-rial di-dác-
  []
 
 
-Underfull \hbox (badness 7151) in paragraph at lines 853--853
+Underfull \hbox (badness 7151) in paragraph at lines 1023--1023
 \T1/phv/m/n/10 (+20) ti-co/examen o un
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 853--853
+Underfull \hbox (badness 10000) in paragraph at lines 1023--1023
 \T1/phv/m/n/10 (+20) ajus-te ra-zo-na-ble
  []
 
 
-Underfull \hbox (badness 3746) in paragraph at lines 853--853
+Underfull \hbox (badness 3746) in paragraph at lines 1023--1023
 []|\T1/phv/m/n/10 (+20) Registrar la \T1/phv/b/n/10 (+20) Au-to-ri-za-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 855--855
+Underfull \hbox (badness 10000) in paragraph at lines 1025--1025
 []|\T1/phv/m/n/10 (+20) COORDINACIÓN
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 855--855
+Underfull \hbox (badness 10000) in paragraph at lines 1025--1025
 \T1/phv/m/n/10 (+20) va-li-da-ción con el
  []
 
 
-Underfull \hbox (badness 7869) in paragraph at lines 857--857
+Underfull \hbox (badness 7869) in paragraph at lines 1027--1027
 \T1/phv/m/n/10 (+20) apo-yo a "Lis-to pa-ra
  []
 
 
-Underfull \hbox (badness 1163) in paragraph at lines 859--859
+Underfull \hbox (badness 1163) in paragraph at lines 1029--1029
 \T1/phv/m/n/10 (+20) CA-PA-CI-DAD re-vi-sa
  []
 
 
-Underfull \hbox (badness 2961) in paragraph at lines 861--861
+Underfull \hbox (badness 2961) in paragraph at lines 1031--1031
 []|\T1/phv/m/n/10 (+20) Registrar la \T1/phv/b/n/10 (+20) So-li-ci-tud
  []
 
 
-Underfull \hbox (badness 3343) in paragraph at lines 861--861
+Underfull \hbox (badness 3343) in paragraph at lines 1031--1031
 \T1/phv/m/n/10 (+20) ción con COOR-DI-NA-
  []
 
 
-Overfull \hbox (20.95091pt too wide) in paragraph at lines 863--864
-[]|\T1/phv/m/n/10 (-20) Condicionado 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 865--865
+Underfull \hbox (badness 10000) in paragraph at lines 1035--1035
 []|\T1/phv/m/n/10 (+20) Un SO-LI-CI-TAN-TE
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 865--865
+Underfull \hbox (badness 10000) in paragraph at lines 1035--1035
 \T1/phv/m/n/10 (+20) EX-TERNO so-li-ci-ta
  []
 
 
-Overfull \hbox (7.88757pt too wide) in paragraph at lines 865--866
-[]|\T1/phv/m/n/10 (-20) Bloqueado 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 869--869
+Underfull \hbox (badness 10000) in paragraph at lines 1039--1039
 []|\T1/phv/m/n/10 (+20) Las DE-PEN-DEN-
  []
 
 
-Underfull \hbox (badness 3386) in paragraph at lines 869--869
+Underfull \hbox (badness 3386) in paragraph at lines 1039--1039
 \T1/phv/m/n/10 (+20) de as-pi-ran-tes con
  []
 
 
-Underfull \hbox (badness 1242) in paragraph at lines 869--869
+Underfull \hbox (badness 1242) in paragraph at lines 1039--1039
 \T1/phv/m/n/10 (+20) el avi-so pre-ven-ti-vo
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 869--869
+Underfull \hbox (badness 10000) in paragraph at lines 1039--1039
 \T1/phv/m/n/10 (+20) a las en-ti-da-des
  []
 
 
-Overfull \hbox (7.88757pt too wide) in paragraph at lines 869--870
-[]|\T1/phv/m/n/10 (-20) Bloqueado 
- []
-
-
-Underfull \hbox (badness 2529) in paragraph at lines 871--871
+Underfull \hbox (badness 2529) in paragraph at lines 1041--1041
 []|\T1/phv/m/n/10 (+20) Alertar a COOR-DI-NA-
  []
 
 
-Underfull \hbox (badness 1067) in paragraph at lines 871--871
+Underfull \hbox (badness 1067) in paragraph at lines 1041--1041
 \T1/phv/b/n/10 (+20) Con-sen-ti-mien-to \T1/phv/m/n/10 (+20) y en-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 873--873
+Underfull \hbox (badness 10000) in paragraph at lines 1043--1043
 \T1/phv/m/n/10 (+20) del Cen-so Anual
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 873--873
+Underfull \hbox (badness 10000) in paragraph at lines 1043--1043
 \T1/phv/m/n/10 (+20) uni-ver-si-ta-rio pa-ra
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 873--873
+Underfull \hbox (badness 10000) in paragraph at lines 1043--1043
 \T1/phv/m/n/10 (+20) la iden-ti-fi-ca-ción
  []
 
 
-Underfull \hbox (badness 3291) in paragraph at lines 873--873
+Underfull \hbox (badness 3291) in paragraph at lines 1043--1043
 \T1/phv/m/n/10 (+20) del alum-na-do con
  []
 
 
-Underfull \hbox (badness 1838) in paragraph at lines 875--875
+Underfull \hbox (badness 1838) in paragraph at lines 1045--1045
 []|\T1/phv/m/n/10 (+20) Fin de mes / cie-
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 851--877
+Underfull \hbox (badness 10000) in alignment at lines 1021--1047
 [] [] [] [] [] []
  []
 
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:877: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 877.
-LaTeX Info: Redefining \% on input line 877.
+LaTeX Info: Redefining \. on input line 1047.
+LaTeX Info: Redefining \% on input line 1047.
+[20]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1047: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1047.
+LaTeX Info: Redefining \% on input line 1047.
+ [21]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1047: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1047.
+LaTeX Info: Redefining \% on input line 1047.
+ [22]
+Overfull \hbox (512.14963pt too wide) detected at line 1069
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1076
+[]
+ []
+
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1113: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1113.
+LaTeX Info: Redefining \% on input line 1113.
  [23]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:877: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 877.
-LaTeX Info: Redefining \% on input line 877.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1113: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1113.
+LaTeX Info: Redefining \% on input line 1113.
  [24]
-LaTeX Info: Redefining \. on input line 882.
-LaTeX Info: Redefining \% on input line 882.
- [25]
-Overfull \hbox (455.24411pt too wide) detected at line 899
-[]
- []
-
-
-Overfull \hbox (455.24411pt too wide) detected at line 906
-[]
- []
-
-
-Underfull \hbox (badness 1194) in paragraph at lines 928--928
-[]|\T1/phv/m/n/10 (+20) Resultado tan-gi-ble o di-gi-tal
- []
-
-
-Underfull \hbox (badness 1005) in paragraph at lines 936--936
-[]|\T1/phv/m/n/10 (+20) Registro de una fa-lla téc-ni-
- []
-
-
-Underfull \hbox (badness 2689) in paragraph at lines 936--936
-\T1/phv/m/n/10 (+20) ca, man-te-ni-mien-to pre-ven-ti-
- []
-
-
-Underfull \hbox (badness 1496) in paragraph at lines 938--938
-\T1/phv/m/n/10 (+20) di-dos por en-ti-dad aca-dé-mi-
- []
-
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:943: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 943.
-LaTeX Info: Redefining \% on input line 943.
- [26]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:943: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 943.
-LaTeX Info: Redefining \% on input line 943.
- [27]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:943: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 943.
-LaTeX Info: Redefining \% on input line 943.
- [28]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:943: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 943.
-LaTeX Info: Redefining \% on input line 943.
- [29]
-<DiagramaDRU1.png, id=276, 1669.23625pt x 2023.56pt>
+<DiagramaDRU1.png, id=323, 1669.23625pt x 2023.56pt>
 File: DiagramaDRU1.png Graphic file (type png)
 <use DiagramaDRU1.png>
-Package pdftex.def Info: DiagramaDRU1.png  used on input line 952.
-(pdftex.def)             Requested size: 364.19667pt x 441.47934pt.
-LaTeX Info: Redefining \. on input line 956.
-LaTeX Info: Redefining \% on input line 956.
- [30]
-LaTeX Info: Redefining \. on input line 956.
-LaTeX Info: Redefining \% on input line 956.
- [31 <./DiagramaDRU1.png>]
-Overfull \hbox (455.24411pt too wide) detected at line 973
+Package pdftex.def Info: DiagramaDRU1.png  used on input line 1122.
+(pdftex.def)             Requested size: 409.72125pt x 496.68741pt.
+LaTeX Info: Redefining \. on input line 1126.
+LaTeX Info: Redefining \% on input line 1126.
+ [25]
+LaTeX Info: Redefining \. on input line 1126.
+LaTeX Info: Redefining \% on input line 1126.
+ [26 <./DiagramaDRU1.png>]
+Overfull \hbox (512.14963pt too wide) detected at line 1143
 []
  []
 
 
-Overfull \hbox (5.97885pt too wide) in paragraph at lines 976--976
+Overfull \hbox (5.97885pt too wide) in paragraph at lines 1146--1146
 []|\T1/phv/b/n/10 (-20) Volatilidad|  
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 980
+Overfull \hbox (512.14963pt too wide) detected at line 1150
 []
  []
 
 
-Overfull \hbox (5.97885pt too wide) in paragraph at lines 983--983
+Overfull \hbox (5.97885pt too wide) in paragraph at lines 1153--1153
 []|\T1/phv/b/n/10 (-20) Volatilidad|  
  []
 
-
-Underfull \hbox (badness 3386) in paragraph at lines 994--994
-[]|\T1/phv/m/n/10 (+20) Todo apo-yo, for-ma-to de
- []
-
-
-Underfull \hbox (badness 1033) in paragraph at lines 1004--1004
-\T1/phv/m/n/10 (+20) rac-te-rís-ti-cas téc-ni-cas que
- []
-
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1015: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1015.
-LaTeX Info: Redefining \% on input line 1015.
- [32]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1015: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1015.
-LaTeX Info: Redefining \% on input line 1015.
- [33]
-Overfull \hbox (455.24411pt too wide) detected at line 1036
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1185: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1185.
+LaTeX Info: Redefining \% on input line 1185.
+ [27]
+Overfull \hbox (512.14963pt too wide) detected at line 1206
 []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1039--1039
+Underfull \hbox (badness 10000) in paragraph at lines 1209--1209
 []|\T1/phv/b/n/10 (+20) Preocupación
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 1043
+Overfull \hbox (512.14963pt too wide) detected at line 1213
 []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1046--1046
+Underfull \hbox (badness 10000) in paragraph at lines 1216--1216
 []|\T1/phv/b/n/10 (+20) Preocupación
  []
 
 
-Overfull \hbox (4.34694pt too wide) in paragraph at lines 1057--1057
+Overfull \hbox (4.34694pt too wide) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (-20) AccesoPorRol|  
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 []|\T1/phv/b/n/10 (+20) Protección
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/b/n/10 (+20) y mi-ni-mi-za-
  []
 
 
-Underfull \hbox (badness 1584) in paragraph at lines 1057--1057
+Underfull \hbox (badness 1584) in paragraph at lines 1227--1227
 \T1/phv/b/n/10 (+20) ción de da-tos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/b/n/10 (+20) per-so-na-les
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) la in-for-ma-ción
  []
 
 
-Underfull \hbox (badness 6047) in paragraph at lines 1057--1057
+Underfull \hbox (badness 6047) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) ne-ce-sa-ria pa-ra
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) el se-gui-mien-to
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) y res-trin-gir el
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) ac-ce-so a los
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) da-tos per-so-na-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) les sen-si-bles
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) del es-tu-dian-te
  []
 
 
-Underfull \hbox (badness 6608) in paragraph at lines 1057--1057
+Underfull \hbox (badness 6608) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) que rea-li-za la
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 []|\T1/phv/m/n/10 (+20) Nivel de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) au-to-ri-za-ción
  []
 
 
-Underfull \hbox (badness 2409) in paragraph at lines 1057--1057
+Underfull \hbox (badness 2409) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) de con-sul-ta
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) di-na-ción,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) Ad-mi-nis-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) tra-ción,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) Ser-vi-cio
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) So-cial, Do-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) cen-te) y
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) por-cen-ta-je
  []
 
 
-Underfull \hbox (badness 7722) in paragraph at lines 1057--1057
+Underfull \hbox (badness 7722) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) de cam-pos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) sen-si-bles
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) pro-te-gi-dos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 []|\T1/phv/m/n/10 (+20) Verificación
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) me-dian-te
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) prue-bas de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) con-trol de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) ac-ce-so del
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) sis-te-ma de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) que nin-gún
  []
 
 
-Underfull \hbox (badness 7273) in paragraph at lines 1057--1057
+Underfull \hbox (badness 7273) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) usua-rio con
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) rol Ser-vi-cio
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) So-cial o
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) Do-cen-te no
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) au-to-ri-za-do
  []
 
 
-Underfull \hbox (badness 2790) in paragraph at lines 1057--1057
+Underfull \hbox (badness 2790) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) vi-sua-li-ce da-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1057
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) res-trin-gi-dos
  []
 
 
-Underfull \hbox (badness 2080) in paragraph at lines 1057--1057
+Underfull \hbox (badness 2080) in paragraph at lines 1227--1227
 \T1/phv/m/n/10 (+20) ni se exi-jan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1058
-\T1/phv/m/n/10 (+20) nes de-ben
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1058
-\T1/phv/m/n/10 (+20) te-ner ac-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1058
-\T1/phv/m/n/10 (+20) ce-so a la
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1058
-\T1/phv/m/n/10 (+20) in-for-ma-ción
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1058
-\T1/phv/m/n/10 (+20) más sen-si-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1058
-\T1/phv/m/n/10 (+20) ble de los
- []
-
-
-Underfull \hbox (badness 2460) in paragraph at lines 1057--1058
-\T1/phv/m/n/10 (+20) a los da-tos
- []
-
-
-Underfull \hbox (badness 3849) in paragraph at lines 1057--1058
-\T1/phv/m/n/10 (+20) téc-ni-cos ne-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1058
-\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) Coor-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1058
-\T1/phv/m/n/10 (+20) di-na-ción
- []
-
-
-Overfull \hbox (9.7765pt too wide) in paragraph at lines 1059--1059
+Overfull \hbox (9.7765pt too wide) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (-20) TiempoEntrega|  
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 []|\T1/phv/b/n/10 (+20) Variabilidad
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/b/n/10 (+20) en tiem-pos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/b/n/10 (+20) de en-tre-ga
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/b/n/10 (+20) de ma-te-ria-les
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) el mis-mo día
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) has-ta va-rios
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) en ma-te-ria-les
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) te-sis, mo-de-los
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) 3D, eva-lua-ción
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) re-qui-rien-do
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) se-gui-mien-to
  []
 
 
-Underfull \hbox (badness 1122) in paragraph at lines 1059--1059
+Underfull \hbox (badness 1122) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) de pla-zos pa-ra
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) no afec-tar al
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) trans-cu-rri-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) la en-tre-ga
  []
 
 
-Underfull \hbox (badness 1226) in paragraph at lines 1059--1059
+Underfull \hbox (badness 1226) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) por el es-tu-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1229
 \T1/phv/m/n/10 (+20) dian-te, por
  []
 
 
-Underfull \hbox (badness 5970) in paragraph at lines 1059--1059
+Underfull \hbox (badness 5970) in paragraph at lines 1229--1229
 []|\T1/phv/m/n/10 (+20) Tiempo pro-
  []
 
 
-Underfull \hbox (badness 6876) in paragraph at lines 1059--1060
-\T1/phv/m/n/10 (+20) es el tiem-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1060
-\T1/phv/m/n/10 (+20) po má-xi-mo
- []
-
-
-Underfull \hbox (badness 2005) in paragraph at lines 1059--1060
-\T1/phv/m/n/10 (+20) días há-bi-les
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1060
-\T1/phv/m/n/10 (+20) un ma-te-rial
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1060
-\T1/phv/m/n/10 (+20) ex-ten-so sin
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1060
-\T1/phv/m/n/10 (+20) afec-tar el
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1060
-\T1/phv/m/n/10 (+20) de-sem-pe-ño
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1060
-\T1/phv/m/n/10 (+20) aca-dé-mi-co
- []
-
-
-Underfull \hbox (badness 1331) in paragraph at lines 1059--1060
-\T1/phv/m/n/10 (+20) del alumno?
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1059--1060
-\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) Coor-di-
- []
-
-
-Underfull \hbox (badness 1881) in paragraph at lines 1059--1060
-\T1/phv/m/n/10 (+20) na-ción UAT]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 []|\T1/phv/b/n/10 (+20) Continuidad
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/b/n/10 (+20) in-ter-se-mes-tral
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/b/n/10 (+20) e ins-ti-tu-cio-
  []
 
 
-Underfull \hbox (badness 7944) in paragraph at lines 1061--1061
+Underfull \hbox (badness 7944) in paragraph at lines 1231--1231
 \T1/phv/b/n/10 (+20) na-li-za-ción del
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/b/n/10 (+20) se-gui-mien-to:
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) Fal-ta de un
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) pro-ce-so ins-ti-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) tu-cio-nal for-mal
  []
 
 
-Underfull \hbox (badness 5817) in paragraph at lines 1061--1061
+Underfull \hbox (badness 5817) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) al cam-biar de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) se-mes-tre que
  []
 
 
-Underfull \hbox (badness 1629) in paragraph at lines 1061--1061
+Underfull \hbox (badness 1629) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) ti-nui-dad de los
  []
 
 
-Underfull \hbox (badness 2478) in paragraph at lines 1061--1061
+Underfull \hbox (badness 2478) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) apo-yos y evi-te
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) (es-pe-cial-men-te
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) des in-vi-si-bles)
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) que-den sin
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 []|\T1/phv/m/n/10 (+20) Cantidad
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) y pro-por-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) ción de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) es-tu-dian-tes
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) aten-di-dos
  []
 
 
-Underfull \hbox (badness 2875) in paragraph at lines 1061--1061
+Underfull \hbox (badness 2875) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) por la UAT
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) que man-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) tie-nen la
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) con-ti-nui-dad
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) apo-yos al
  []
 
 
-Underfull \hbox (badness 6032) in paragraph at lines 1061--1061
+Underfull \hbox (badness 6032) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) cam-biar de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 []|\T1/phv/m/n/10 (+20) Media se-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) mes-tral de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) alum-nos
  []
 
 
-Underfull \hbox (badness 4995) in paragraph at lines 1061--1061
+Underfull \hbox (badness 4995) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) más de un
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) se-mes-tre y
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) ter-se-mes-tral
  []
 
 
-Underfull \hbox (badness 2564) in paragraph at lines 1061--1061
+Underfull \hbox (badness 2564) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) re-no-va-dos y
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) sus do-cen-
  []
 
 
-Underfull \hbox (badness 2277) in paragraph at lines 1061--1061
+Underfull \hbox (badness 2277) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) tes al ini-cio
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1231--1231
 \T1/phv/m/n/10 (+20) del pe-rio-do
  []
 
 
-Underfull \hbox (badness 6094) in paragraph at lines 1061--1062
-\T1/phv/m/n/10 (+20) ac-tual y el
- []
-
-
-Underfull \hbox (badness 1424) in paragraph at lines 1061--1062
-\T1/phv/m/n/10 (+20) um-bral mí-ni-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1062
-\T1/phv/m/n/10 (+20) de es-tu-
- []
-
-
-Underfull \hbox (badness 6792) in paragraph at lines 1061--1062
-\T1/phv/m/n/10 (+20) dian-tes con
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1062
-\T1/phv/m/n/10 (+20) se-gui-mien-to
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1062
-\T1/phv/m/n/10 (+20) con-ti-nuo
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1062
-\T1/phv/m/n/10 (+20) en-tre se-
- []
-
-
-Underfull \hbox (badness 1320) in paragraph at lines 1061--1062
-\T1/phv/m/n/10 (+20) a do-cen-tes?
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1062
-\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) Coor-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1061--1062
-\T1/phv/m/n/10 (+20) di-na-ción
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 []|\T1/phv/b/n/10 (+20) Visibilidad
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/b/n/10 (+20) de apo-yos y
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/b/n/10 (+20) ac-ce-si-bi-li-dad
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/b/n/10 (+20) di-gi-tal de la
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/b/n/10 (+20) pla-ta-for-ma:
  []
 
 
-Underfull \hbox (badness 3792) in paragraph at lines 1063--1063
+Underfull \hbox (badness 3792) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) ci-mien-to en la
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) fa-cul-tad so-bre
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) los ser-vi-cios
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) dis-po-ni-bles en
  []
 
 
-Underfull \hbox (badness 1509) in paragraph at lines 1063--1063
+Underfull \hbox (badness 1509) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) la UAT, y to-da
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) he-rra-mien-ta
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) alum-na-do con
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) dis-ca-pa-ci-dad
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) los es-tán-da-res
  []
 
 
-Underfull \hbox (badness 3138) in paragraph at lines 1063--1063
+Underfull \hbox (badness 3138) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) je de aten-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) ción/alcance
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) co-mu-ni-dad
  []
 
 
-Underfull \hbox (badness 2050) in paragraph at lines 1063--1063
+Underfull \hbox (badness 2050) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) de la fa-cul-
  []
 
 
-Underfull \hbox (badness 1688) in paragraph at lines 1063--1063
+Underfull \hbox (badness 1688) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) 2) Ni-vel de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) con-for-mi-dad
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) con pau-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) tas W3C
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) y prue-bas
  []
 
 
-Underfull \hbox (badness 7685) in paragraph at lines 1063--1063
+Underfull \hbox (badness 7685) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) de pan-ta-lla
  []
 
 
-Overfull \hbox (4.69402pt too wide) in paragraph at lines 1063--1063
+Overfull \hbox (4.69402pt too wide) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (-20) (JAWS/NVDA)
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) (RC-R02-01,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 []|\T1/phv/m/n/10 (+20) 1) Nú-me-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) ro men-
  []
 
 
-Overfull \hbox (3.31912pt too wide) in paragraph at lines 1063--1063
+Overfull \hbox (3.31912pt too wide) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (-20) sual/semestral
  []
 
 
-Underfull \hbox (badness 1082) in paragraph at lines 1063--1063
+Underfull \hbox (badness 1082) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) de per-so-nas
  []
 
 
-Underfull \hbox (badness 5077) in paragraph at lines 1063--1063
+Underfull \hbox (badness 5077) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) 2) Ta-sa de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) ta-reas com-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) au-to-no-mía
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) to-tal por
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) usua-rios
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) con dis-ca-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) pa-ci-dad en
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) prue-bas de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) acep-ta-ción
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) (na-ve-ga-ción
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) por te-cla-do,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) con-tras-te
  []
 
 
-Underfull \hbox (badness 5741) in paragraph at lines 1063--1063
+Underfull \hbox (badness 5741) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) y lec-tor de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1063
+Underfull \hbox (badness 10000) in paragraph at lines 1233--1233
 \T1/phv/m/n/10 (+20) pan-ta-lla)
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) es la es-ti-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) ma-ción de
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) so-li-ci-ta-ron
- []
-
-
-Underfull \hbox (badness 2401) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) ser-vi-cios en
- []
-
-
-Underfull \hbox (badness 3148) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) y qué ni-vel
- []
-
-
-Underfull \hbox (badness 1360) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) de con-for-mi-
- []
-
-
-Underfull \hbox (badness 1859) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) dad W3C y
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) en prue-bas
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) se exi-gi-rá
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) pa-ra li-be-rar
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) el sis-te-ma?
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
-\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) Coor-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
-\T1/phv/m/n/10 (+20) di-na-ción
- []
-
-
-Overfull \hbox (7.36205pt too wide) in paragraph at lines 1065--1065
+Overfull \hbox (7.36205pt too wide) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (-20) Mantenimiento 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 []|\T1/phv/b/n/10 (+20) Resiliencia
  []
 
 
-Underfull \hbox (badness 2856) in paragraph at lines 1065--1065
+Underfull \hbox (badness 2856) in paragraph at lines 1235--1235
 \T1/phv/b/n/10 (+20) ope-ra-ti-va an-te
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/b/n/10 (+20) de-pen-den-cia
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/b/n/10 (+20) de Ser-vi-cio
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/b/n/10 (+20) So-cial pa-ra
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/b/n/10 (+20) man-te-ni-mien-to
  []
 
 
-Underfull \hbox (badness 4713) in paragraph at lines 1065--1065
+Underfull \hbox (badness 4713) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) pres-ta-do-res de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) ser-vi-cio so-cial
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) pa-ra re-pa-rar
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) im-pre-so-ras
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) 3D/braille y
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) lí-neas brai-lle
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) re-pre-sen-ta un
  []
 
 
-Underfull \hbox (badness 1424) in paragraph at lines 1065--1065
+Underfull \hbox (badness 1424) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) fa-lla un equi-po
  []
 
 
-Underfull \hbox (badness 1521) in paragraph at lines 1065--1065
+Underfull \hbox (badness 1521) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) a mi-tad de un
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 []|\T1/phv/m/n/10 (+20) Cantidad
  []
 
 
-Underfull \hbox (badness 7685) in paragraph at lines 1065--1065
+Underfull \hbox (badness 7685) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) de equi-pos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) re-pa-ra-dos
  []
 
 
-Underfull \hbox (badness 2012) in paragraph at lines 1065--1065
+Underfull \hbox (badness 2012) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) por ser-vi-cio
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) y tiem-po
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) trans-cu-rri-do
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) des-de que
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) se re-por-ta
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) una fa-lla
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) de equi-po
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) a me-dia
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) im-pre-sión
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) has-ta que
  []
 
 
-Underfull \hbox (badness 1033) in paragraph at lines 1065--1065
+Underfull \hbox (badness 1033) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) US-BI / otra
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 []|\T1/phv/m/n/10 (+20) Número
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) men-sual
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) de man-te-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) ni-mien-tos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) re-gis-tra-dos
  []
 
 
-Underfull \hbox (badness 3954) in paragraph at lines 1065--1065
+Underfull \hbox (badness 3954) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) por Ser-vi-cio
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) So-cial y
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) tiem-po de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) res-pues-ta
  []
 
 
-Underfull \hbox (badness 2799) in paragraph at lines 1065--1065
+Underfull \hbox (badness 2799) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) y de-ri-var el
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) tra-ba-jo a
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) equi-po de
  []
 
 
-Underfull \hbox (badness 6032) in paragraph at lines 1065--1065
+Underfull \hbox (badness 6032) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) res-pal-do en
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1065
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1235
 \T1/phv/m/n/10 (+20) con-tin-gen-cia
  []
 
-
-Underfull \hbox (badness 2012) in paragraph at lines 1065--1066
-[]|\T1/phv/m/n/10 (+20) [TBD: ¾Qué
- []
-
-
-Underfull \hbox (badness 5217) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) can-ti-dad de
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) equi-pos re-
- []
-
-
-Underfull \hbox (badness 2384) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) pa-ra-dos por
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) ser-vi-cio so-
- []
-
-
-Underfull \hbox (badness 2012) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) cial tu-vie-ron
- []
-
-
-Underfull \hbox (badness 2932) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) mes y cuál
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) ca-na-li-zar
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) un tra-ba-jo
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) in-te-rrum-pi-do
- []
-
-
-Underfull \hbox (badness 3439) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) a la US-BI?
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1066
-\OMS/cmsy/m/n/10 !$ \T1/phv/m/n/10 (+20) Coor-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1066
-\T1/phv/m/n/10 (+20) di-na-ción
- []
-
-LaTeX Info: Redefining \. on input line 1068.
-LaTeX Info: Redefining \% on input line 1068.
-[34]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1068: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1068.
-LaTeX Info: Redefining \% on input line 1068.
- [35]
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1068: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1068.
-LaTeX Info: Redefining \% on input line 1068.
- [36]
-Overfull \hbox (455.24411pt too wide) detected at line 1086
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1238: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1238.
+LaTeX Info: Redefining \% on input line 1238.
+ [28]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1238: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1238.
+LaTeX Info: Redefining \% on input line 1238.
+ [29]
+Overfull \hbox (512.14963pt too wide) detected at line 1256
 []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 1093
+Overfull \hbox (512.14963pt too wide) detected at line 1263
 []
  []
 
-c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1129: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1129.
-LaTeX Info: Redefining \% on input line 1129.
- [37]
-Overfull \hbox (455.24411pt too wide) detected at line 1147
+LaTeX Info: Redefining \. on input line 1299.
+LaTeX Info: Redefining \% on input line 1299.
+[30]
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1299: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1299.
+LaTeX Info: Redefining \% on input line 1299.
+ [31]
+Overfull \hbox (512.14963pt too wide) detected at line 1317
 []
  []
 
 
-Overfull \hbox (455.24411pt too wide) detected at line 1154
+Overfull \hbox (512.14963pt too wide) detected at line 1324
 []
  []
 
-LaTeX Info: Redefining \. on input line 1185.
-LaTeX Info: Redefining \% on input line 1185.
-[38]
-LaTeX Info: Redefining \. on input line 1187.
-LaTeX Info: Redefining \% on input line 1187.
- [39]
-LaTeX Font Info:    Trying to load font information for TS1+phv on input line 1199.
+c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version1/DRUv1.tex:1355: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1355.
+LaTeX Info: Redefining \% on input line 1355.
+ [32]
+LaTeX Info: Redefining \. on input line 1357.
+LaTeX Info: Redefining \% on input line 1357.
+ [33]
+LaTeX Font Info:    Trying to load font information for TS1+phv on input line 1369.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1phv.fd
 File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
 )
@@ -2743,9 +2490,9 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `phv' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Info: Redefining \. on input line 1248.
-LaTeX Info: Redefining \% on input line 1248.
- [40] (DRUv1.aux
+LaTeX Info: Redefining \. on input line 1418.
+LaTeX Info: Redefining \% on input line 1418.
+ [34] (DRUv1.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -2757,17 +2504,17 @@ Package rerunfilecheck Info: File `DRUv1.out' has not changed.
 (rerunfilecheck)             Checksum: EDD6AEE09506FE160A1963B138174ABA;3127.
  ) 
 Here is how much of TeX's memory you used:
- 29565 strings out of 467871
- 547160 string characters out of 5418376
- 1036302 words of memory out of 5000000
- 57434 multiletter control sequences out of 15000+600000
- 693813 words of font info for 347 fonts, out of 8000000 for 9000
+ 30006 strings out of 467871
+ 556119 string characters out of 5418376
+ 1038858 words of memory out of 5000000
+ 57845 multiletter control sequences out of 15000+600000
+ 700651 words of font info for 361 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,13n,94p,1272b,790s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRUv1.pdf (41 pages, 309053 bytes).
+ 84i,13n,94p,1272b,976s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\ibane\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk> <C:\Users\ibane\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on DRUv1.pdf (35 pages, 334138 bytes).
 PDF statistics:
- 382 PDF objects out of 1000 (max. 8388607)
- 115 named destinations out of 1000 (max. 500000)
- 75938 words of extra memory for PDF output out of 89155 (max. 10000000)
+ 499 PDF objects out of 1000 (max. 8388607)
+ 120 named destinations out of 1000 (max. 500000)
+ 83106 words of extra memory for PDF output out of 89155 (max. 10000000)
 
