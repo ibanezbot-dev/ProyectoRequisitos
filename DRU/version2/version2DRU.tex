@@ -508,9 +508,9 @@ Páginas 8, 13--14, 30--31, 201--202 y 203.
 \end{longtable}
 
 \Needspace{8\baselineskip}
-\subsection{Diagrama de casos de uso}
+\subsection{Diagrama de casos de uso} 
 
-En la Figura~\ref{fig:diagrama-casos-uso} se presenta el diagrama de casos de uso del \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}, el cual delimita la frontera del sistema conforme a los elementos de alcance \texttt{\ID{IN}{01}} a \texttt{\ID{IN}{06}} del \texttt{DRN v2.0}. El diagrama integra los diez casos de uso (\texttt{\ID{CU}{01}} a \texttt{\ID{CU}{10}}), los cinco actores que interactúan directamente con el sistema y las relaciones de inclusión (\texttt{\guillemotleft include\guillemotright}) desde \texttt{\ID{CU}{07}} (\texttt{\ID{FA}{01}}) hacia \texttt{\ID{CU}{01}}, y desde \texttt{\ID{CU}{05}} (\texttt{\ID{EX}{01}}) y \texttt{\ID{CU}{08}} (\texttt{\ID{FA}{02}}) hacia \texttt{\ID{CU}{09} Registrar falla y gestionar contingencia de equipo especializado}. Las dependencias universitarias vinculadas (\texttt{\ID{ROL}{06}}) no figuran como actores en el diagrama debido a que no intercambian información directamente con el sistema, sino a través del registro que realiza la COORDINACIÓN DE LA UAT.
+En la Figura~\ref{fig:diagrama-casos-uso} se presenta el diagrama de casos de uso del \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}, el cual delimita la frontera del sistema conforme a los elementos de alcance \textbf{IN-01} a \textbf{IN-06} del \textbf{DRN}. El diagrama integra los diez casos de uso \textbf{\ID{CU}{01}} a \textbf{\ID{CU}{10}}, los cinco actores que interactúan directamente con el sistema y las relaciones de inclusión. Las dependencias universitarias vinculadas (\textbf{\ID{ROL}{06}}) no figuran como actores en el diagrama debido a que no intercambian información directamente con el sistema, sino a través del registro que realiza la COORDINACIÓN DE LA UAT.
 
 
 \begin{figure}[htbp]
@@ -560,17 +560,17 @@ En la Figura~\ref{fig:diagrama-casos-uso} se presenta el diagrama de casos de us
 
     % --- Actores izquierdos
     \pic at (-7.2, -0.2) {umlactor};
-    \node[actorlabel, anchor=north] (doc) at (-7.2, -1.15) {Docente\\(\texttt{\ID{ROL}{02}})};
+    \node[actorlabel, anchor=north] (doc) at (-7.2, -1.15) {Docente\\(\text{\ID{ROL}{02}})};
     \pic at (-7.2, -10.0) {umlactor};
-    \node[actorlabel, anchor=north] (est) at (-7.2, -10.95) {Estudiante en situación\\de discapacidad\\(\texttt{\ID{ROL}{01}})};
+    \node[actorlabel, anchor=north] (est) at (-7.2, -10.95) {Estudiante en situación\\de discapacidad\\(\text{\ID{ROL}{01}})};
 
     % --- Actores derechos
     \pic at (7.2, -4.2) {umlactor};
-    \node[actorlabel, anchor=north] (coord) at (7.2, -5.15) {Coordinación de la UAT\\(\texttt{\ID{ROL}{03}})};
+    \node[actorlabel, anchor=north] (coord) at (7.2, -5.15) {Coordinación de la UAT\\(\text{\ID{ROL}{03}})};
     \pic at (7.2, -10.2) {umlactor};
-    \node[actorlabel, anchor=north] (pss) at (7.2, -11.15) {Prestador de servicio\\social\\(\texttt{\ID{ROL}{05}})};
+    \node[actorlabel, anchor=north] (pss) at (7.2, -11.15) {Prestador de servicio\\social\\(\text{\ID{ROL}{05}})};
     \pic at (7.2, -15.6) {umlactor};
-    \node[actorlabel, anchor=north] (admin) at (7.2, -16.55) {Administración de la UAT\\(\texttt{\ID{ROL}{04}})};
+    \node[actorlabel, anchor=north] (admin) at (7.2, -16.55) {Administración de la UAT\\(\text{\ID{ROL}{04}})};
 
     % --- Asociaciones
     \draw[assoc] (-6.5, -0.2) -- (cu02.west);
@@ -600,7 +600,7 @@ En la Figura~\ref{fig:diagrama-casos-uso} se presenta el diagrama de casos de us
     \draw[include_rel] (cu08.north) -- node[inclabel, midway] {\guillemotleft include\guillemotright\ (\ID{FA}{02})} (cu09.south);
 \end{tikzpicture}%
 }
-\caption{Diagrama de casos de uso del Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (\texttt{\ID{CU}{01}} a \texttt{\ID{CU}{10}}).}
+\caption{Diagrama de casos de uso del Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (\text{\ID{CU}{01}} a \text{\ID{CU}{10}}).}
 \label{fig:diagrama-casos-uso}
 \end{figure}
 
@@ -1500,26 +1500,68 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P01-01}, \ID{RC}{P09-01}, \I
 \subsection{Datos que usan los casos de uso}
 
 
-\subsubsection*{Catálogo Unificado de Estados del Dominio (con \enquote{…})}
+\Needspace{8\baselineskip}
+\subsubsection*{Catálogo de estados del dominio}
 
-Para garantizar la consistencia terminológica en todo el documento y en la especificación de requisitos de software, las transiciones de estado utilizan exclusivamente los siguientes nombres únicos escritos con \enquote{…}:
+Para preservar la integridad referencial y la consistencia terminológica a lo largo de la especificación, el ciclo de vida de las entidades principales del dominio se rige exclusivamente por los estados nominales definidos en el presente catálogo:
 
-\begin{itemize}
-	\item \textbf{Estados de Solicitud de Apoyo:}
-\begin{enumerate}
-	\item \enquote{Pendiente de consentimiento del estudiante} (establecido en \ID{CU}{02} POS-01 cuando un DOCENTE registra una solicitud de adaptación para un alumno).
-	\item \enquote{En espera de evaluación y validación} (establecido en \ID{CU}{01} POS-01, \ID{CU}{02} \ID{FA}{01} POS-02 y \ID{CU}{03} \ID{FA}{03}).
-	\item \enquote{No viable técnicamente / Orientada} (establecido en \ID{CU}{03} \ID{FA}{01} cuando la solicitud rebasa la capacidad física del equipamiento de la UAT).
-	\item \enquote{Validada por el estudiante} (establecido en \ID{CU}{03} POS-01 tras acordar directamente con el estudiante el formato requerido).
-	\item \enquote{En elaboración} (establecido en \ID{CU}{04} POS-02 cuando la ADMINISTRACIÓN DE LA UAT asigna prioridad y delega la tarea al PRESTADOR DE SERVICIO SOCIAL).
-	\item \enquote{En contingencia por falla de equipo} (establecido en \ID{CU}{05} \ID{EX}{01} y \ID{CU}{09} POS-02 cuando falla el equipo especializado requerido).
-	\item \enquote{Lista para revisión del estudiante} (establecido en \ID{CU}{05} POS-01 cuando el PRESTADOR DE SERVICIO SOCIAL registra el \textbf{Material Adaptado}).
-	\item \enquote{En reajuste por retroalimentación} (establecido en \ID{CU}{06} \ID{FA}{01} cuando el estudiante revisa el material y solicita ajustes adicionales).
-	\item \enquote{Entregada y validada} (establecido en \ID{CU}{06} POS-01 cuando el estudiante confirma su conformidad con el \textbf{Material Adaptado}).
-\end{enumerate}
-	\item \textbf{Estados de Expediente de Continuidad (\ID{CU}{07}):} \enquote{Continuidad activa en semestre} y \enquote{Continuidad activa (reserva ante docentes)}.
-	\item \textbf{Estados de Equipo Especializado (\ID{CU}{08}, \ID{CU}{09}):} \enquote{Disponible} y \enquote{En revisión / mantenimiento}.
-\end{itemize}
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3.1cm}
+    >{\bfseries\raggedright\arraybackslash}p{4.3cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-3.1cm-4.3cm-4\tabcolsep\relax}
+    @{}
+}
+\caption{Catálogo unificado de estados del dominio} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{\textbf{Entidad del Dominio}} & \textbf{Estado Nominal Unificado} & \textbf{Condición de Transición y Trazabilidad Operativa} \\
+\midrule
+\endfirsthead
+
+\caption[]{Catálogo unificado de estados del dominio (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{\textbf{Entidad del Dominio}} & \textbf{Estado Nominal Unificado} & \textbf{Condición de Transición y Trazabilidad Operativa} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{3}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+Solicitud de Apoyo & \enquote{Pendiente de consentimiento del estudiante} & Se asigna cuando un Docente registra una solicitud de adaptación curricular para un alumno (\ID{CU}{02}, POS-01) y permanece activo hasta recabar la autorización expresa del estudiante (\RN{01}, \RN{02}). \\
+\addlinespace
+Solicitud de Apoyo & \enquote{En espera de evaluación y validación} & Se establece cuando la solicitud cuenta con datos completos y consentimiento vigente (\ID{CU}{01} POS-01, \ID{CU}{02} \ID{FA}{01} POS-02 y \ID{CU}{03} \ID{FA}{03}), quedando disponible para dictamen técnico. \\
+\addlinespace
+Solicitud de Apoyo & \enquote{No viable técnicamente / Orientada} & Se registra cuando la Coordinación de la UAT dictamina en la evaluación inicial que el requerimiento rebasa la capacidad física del equipamiento (\ID{CU}{03}, \ID{FA}{01}, aplica \RN{06}). \\
+\addlinespace
+Solicitud de Apoyo & \enquote{Validada por el estudiante} & Se establece una vez que el Estudiante en situación de discapacidad confirma directamente el formato específico de adaptación acordado con la Coordinación de la UAT (\ID{CU}{03}, POS-01, aplica \RN{01}). \\
+\addlinespace
+Solicitud de Apoyo & \enquote{En elaboración} & Se asigna cuando la Administración de la UAT establece la prioridad (\RN{05}), estima el tiempo de entrega y delega la tarea a un Prestador de servicio social bajo vista restringida (\ID{CU}{04}, POS-02, aplica \RN{03}). \\
+\addlinespace
+Solicitud de Apoyo & \enquote{En contingencia por falla de equipo} & Se activa cuando el equipo especializado indispensable para producir el apoyo sufre una falla imprevista (\ID{CU}{05} \ID{EX}{01} y \ID{CU}{09} POS-02, aplica \RN{08}). \\
+\addlinespace
+Solicitud de Apoyo & \enquote{Lista para revisión del estudiante} & Se registra cuando el Prestador de servicio social concluye y almacena el \textbf{Material Adaptado}, enviando la notificación de disponibilidad al solicitante (\ID{CU}{05}, POS-01). \\
+\addlinespace
+Solicitud de Apoyo & \enquote{En reajuste por retroalimentación} & Se asigna cuando el Estudiante en situación de discapacidad revisa el material entregado y solicita correcciones o ajustes adicionales sobre el producto (\ID{CU}{06}, \ID{FA}{01}, aplica \RN{01}). \\
+\addlinespace
+Solicitud de Apoyo & \enquote{Entregada y validada} & Estado final que se alcanza cuando el Estudiante en situación de discapacidad confirma su conformidad con el \textbf{Material Adaptado} y se actualiza su historial académico (\ID{CU}{06}, POS-01). \\
+\midrule
+Expediente de Continuidad & \enquote{Continuidad activa en semestre} & Se establece al renovar la vigencia de los ajustes razonables para el nuevo periodo escolar con autorización para emitir avisos preventivos al cuerpo docente (\ID{CU}{07}, POS-01 y POS-02). \\
+\addlinespace
+Expediente de Continuidad & \enquote{Continuidad activa (reserva ante docentes)} & Se asigna cuando el estudiante renueva sus apoyos internos ante la UAT pero reserva la notificación de su condición frente a sus profesores (\ID{CU}{07}, \ID{FA}{02}, aplica \RN{02}). \\
+\midrule
+Equipo Especializado & \enquote{Disponible} & Estado operativo ordinario del equipamiento especializado para su asignación en tareas de adaptación o uso presencial en sitio de 8:00 a 16:00 horas (\ID{CU}{08}, \ID{CU}{09} \ID{FA}{01}, aplica \RN{10}). \\
+\addlinespace
+Equipo Especializado & \enquote{En revisión / mantenimiento} & Estado de indisponibilidad temporal registrado ante un desperfecto técnico mientras se ejecuta su revisión interna o mantenimiento externo (\ID{CU}{09}, POS-01, aplica \RN{08}). \\
+\end{longtable}
 
 \small
 \setlength{\LTleft}{0pt}
@@ -1579,18 +1621,62 @@ Para garantizar la consistencia terminológica en todo el documento y en la espe
 \addlinespace
 \end{longtable}
 
-\subsubsection*{Propósito y Hallazgos del Modelo Conceptual del Dominio (Registro T2.2)}
+\newpage
+\Needspace{10\baselineskip}
+\subsubsection*{Análisis y fundamentación del modelo conceptual del dominio}
 
-\begin{itemize}
-	\item \textbf{Pregunta que responde el modelo conceptual:} \textit{¿Cómo se relacionan los conceptos de información del dominio de la UAT para trazar una Solicitud de Apoyo desde su registro (por un Estudiante en situación de discapacidad en \ID{CU}{01} o un Docente en \ID{CU}{02}) y su Autorización de Consentimiento, pasando por el Acuerdo de Ajuste Validado (\ID{CU}{03}, \ID{CU}{04}), la elaboración del Material Adaptado (\ID{CU}{05}), las eventuales contingencias en el equipamiento (\ID{CU}{09}) y la revisión de satisfacción (\ID{CU}{06}), hasta su conservación intersemestral en el Expediente de Continuidad (\ID{CU}{07}) y su agregación anonimizada junto con el Registro de Bitácora en Sitio (\ID{CU}{08}) en el Concentrado Estadístico de Servicios (\ID{CU}{10})?}
-	\item \textbf{Qué reveló la construcción del modelo (Registro T2.2):}
-\begin{enumerate}
-	\item \textbf{Omisiones detectadas:} Permitió identificar que la \textbf{Autorización de Consentimiento} debe modelarse como un concepto independiente de la \textbf{Solicitud de Apoyo} (ya que en \ID{CU}{02} un DOCENTE registra primero la solicitud en estado \enquote{Pendiente de consentimiento del estudiante} y el estudiante otorga su consentimiento después en \ID{CU}{03}), y reveló la necesidad de vincular el \textbf{Reporte de Contingencia de Equipo} con las \textbf{Solicitudes de Apoyo} interrumpidas para sustentar el cambio al estado \enquote{En contingencia por falla de equipo}.
-	\item \textbf{Contradicciones detectadas entre fuentes:} Evidenció la contradicción entre el Anexo 5 de la tesina \ID{DOC}{51} (p. 203, que proponía exigir Certificado Médico de Discapacidad) y el marco normativo vigente de la UV (\ID{DOC}{46} p. 39 y \ID{RC}{P09-01}), que prohíbe obligar al estudiante a presentar certificados médicos por su efecto estigmatizante; por ello, se excluyó cualquier atributo de diagnóstico médico obligatorio (\RN{03}).
-	\item \textbf{Nuevas preguntas (Asuntos Abiertos) originadas por el modelo:} Reveló la necesidad de definir qué atributos quedan ocultos para el PRESTADOR DE SERVICIO SOCIAL en la vista técnica restringida (\ID{AA}{04}) y cuáles son los campos exactos del archivo concentrado en Word actual y de la \textbf{Encuesta de Satisfacción} (\ID{AA}{07}).
-\end{enumerate}
-	\item \textbf{Verificación de correspondencia con el Diccionario de Datos:} Todos los conceptos representados en el Modelo Conceptual (\textbf{Solicitud de Apoyo}, \textbf{Autorización de Consentimiento}, \textbf{Material de Origen}, \textbf{Acuerdo de Ajuste Validado}, \textbf{Material Adaptado}, \textbf{Encuesta de Satisfacción}, \textbf{Expediente de Continuidad}, \textbf{Notificación Preventiva a Docente}, \textbf{Reporte de Contingencia de Equipo}, \textbf{Concentrado Estadístico de Servicios} y \textbf{Registro de Bitácora en Sitio}) se encuentran definidos en la Tabla 16.
-\end{itemize}
+En la Figura~\ref{fig:modelo_conceptual} se estructura el modelo conceptual de datos del dominio, cuyo propósito es representar las entidades de información, sus atributos esenciales y las asociaciones estructurales que respaldan las interacciones de los casos de uso (\ID{CU}{01} a \ID{CU}{10}).
+
+\begin{instruccion}
+\textbf{\textcolor{primary}{Pregunta rectora que responde el modelo conceptual:}}\\[3pt]
+\textit{¿Cómo se articulan las entidades de información del dominio de la UAT para garantizar la trazabilidad completa de una \textbf{Solicitud de Apoyo} desde su registro inicial (\ID{CU}{01}, \ID{CU}{02}) y el resguardo de su \textbf{Autorización de Consentimiento}, pasando por la formalización del \textbf{Acuerdo de Ajuste Validado} (\ID{CU}{03}, \ID{CU}{04}), la producción del \textbf{Material Adaptado} (\ID{CU}{05}), la gestión de contingencias tecnológicas (\ID{CU}{09}) y la evaluación de satisfacción (\ID{CU}{06}), hasta su preservación longitudinal en el \textbf{Expediente de Continuidad} (\ID{CU}{07}) y su consolidación anonimizada junto con el \textbf{Registro de Bitácora en Sitio} (\ID{CU}{08}) en el \textbf{Concentrado Estadístico de Servicios} (\ID{CU}{10})?}
+\end{instruccion}
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3.6cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-3.6cm-2\tabcolsep\relax}
+    @{}
+}
+\caption{Síntesis de hallazgos derivados del modelado conceptual del dominio} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{\textbf{Dimensión de Análisis}} & \textbf{Hallazgos Estructurales y Decisiones de Especificación} \\
+\midrule
+\endfirsthead
+
+\caption[]{Síntesis de hallazgos derivados del modelado conceptual del dominio (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{\textbf{Dimensión de Análisis}} & \textbf{Hallazgos Estructurales y Decisiones de Especificación} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{2}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+Omisiones detectadas y subsanadas & 
+\textbf{1. Desacoplamiento de la Autorización de Consentimiento:} El modelado reveló que el consentimiento informado debe existir como una entidad independiente de la \textbf{Solicitud de Apoyo} (multiplicidad \texttt{0..1} a \texttt{1..*}), dado que en \ID{CU}{02} un Docente registra inicialmente la petición en estado \enquote{Pendiente de consentimiento del estudiante} y la autorización se incorpora posteriormente en \ID{CU}{03} (\RN{02}). \newline
+\textbf{2. Trazabilidad de interrupciones por falla de equipo:} Se identificó la necesidad de asociar explícitamente el \textbf{Reporte de Contingencia de Equipo} con las \textbf{Solicitudes de Apoyo} en curso (multiplicidad \texttt{0..*} a \texttt{0..*}) para fundamentar la transición al estado \enquote{En contingencia por falla de equipo} en \ID{CU}{05} (\ID{EX}{01}) y \ID{CU}{09} (\RN{08}). \\
+\addlinespace
+Contradicciones normativas resueltas & 
+\textbf{Exclusión de certificados médicos obligatorios:} El contraste documental evidenció una contradicción entre el Anexo 5 de la tesina \ID{DOC}{51} (p.~203, que proponía requerir un Certificado Médico de Discapacidad) y la normatividad institucional vigente (\ID{DOC}{46}, p.~39 y \ID{RC}{P09-01}), la cual prohíbe exigir documentos médicos acreditativos por su efecto estigmatizante. En apego a \RN{03}, se descartó todo atributo clínico obligatorio dentro de las entidades del modelo. \\
+\addlinespace
+Incertidumbres descubiertas (Asuntos Abiertos) & 
+El análisis de atributos permitió formular dos asuntos abiertos críticos para el diseño de datos: \newline
+\textbf{a) \ID{AA}{04}:} Delimitación exacta de los atributos que deben permanecer ocultos en la vista técnica restringida que consulta el Prestador de servicio social (\ID{ROL}{05}) durante \ID{CU}{04} y \ID{CU}{05}. \newline
+\textbf{b) \ID{AA}{07}:} Confirmación de la estructura exacta de campos del archivo concentrado actual en procesador de textos y de los reactivos de la \textbf{Encuesta de Satisfacción}. \\
+\addlinespace
+Consistencia con el Diccionario de Datos & 
+Se verificó que las once clases representadas en el diagrama (\textbf{Solicitud de Apoyo}, \textbf{Autorización de Consentimiento}, \textbf{Material de Origen}, \textbf{Acuerdo de Ajuste Validado}, \textbf{Material Adaptado}, \textbf{Encuesta de Satisfacción}, \textbf{Expediente de Continuidad}, \textbf{Notificación Preventiva a Docente}, \textbf{Reporte de Contingencia de Equipo}, \textbf{Concentrado Estadístico de Servicios} y \textbf{Registro de Bitácora en Sitio}) coinciden íntegramente con las entradas definidas en el Diccionario y Glosario de Datos de Interacción. \\
+\end{longtable}
 
 
 \begin{figure}[H]
@@ -1639,7 +1725,7 @@ Para garantizar la consistencia terminológica en todo el documento y en la espe
     node[mult, pos=0.1, below] {0..*} node[mult, pos=0.9, below] {0..*};
 
 % --- Continuidad intersemestral
-\draw[rel] (exp.east) -- (acu.west) node[rlab, pos=0.5, above=1pt] {conserva historial}
+\draw[rel] (exp.east) -- (acu.west) node[rlab, pos=0.5, above=1pt] {conservahistorial}
     node[mult, pos=0.1, above] {1} node[mult, pos=0.9, above] {0..*};
 \draw[rel] (exp.south) -- (not.north) node[rlab, pos=0.5, right=2pt] {genera en \ID{CU}{07}}
     node[mult, pos=0.1, left] {1} node[mult, pos=0.9, left] {0..*};
@@ -1662,7 +1748,6 @@ Para garantizar la consistencia terminológica en todo el documento y en la espe
 \end{figure}
 
 
-\newpage
 
 \Needspace{8\baselineskip}
 \subsection{Catálogo de reglas}
@@ -1858,10 +1943,10 @@ Las medidas sobre los días de entrega de un material (\ID{PC}{02}), la cantidad
     >{\bfseries\raggedright\arraybackslash}p{1.4cm}
     >{\raggedright\arraybackslash}p{1.7cm}
     >{\raggedright\arraybackslash}p{1.1cm}
-    >{\raggedright\arraybackslash}p{2.3cm}
+    >{\raggedright\arraybackslash}p{4.3cm}
     >{\raggedright\arraybackslash}p{1.6cm}
     >{\raggedright\arraybackslash}p{1.5cm}
-    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.4cm-1.7cm-1.1cm-2.3cm-1.6cm-1.5cm-12\tabcolsep\relax}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.4cm-1.7cm-1.1cm-4.3cm-1.6cm-1.5cm-12\tabcolsep\relax}
     @{}
 }
 \caption{Matriz de Trazabilidad Completa} \\

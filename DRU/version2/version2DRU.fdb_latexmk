@@ -1,8 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1794442378.15258 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version2/version2DRU.tex" "version2DRU.pdf" "version2DRU" 1794442379.94505 0
+["pdflatex"] 1794454323.56591 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version2/version2DRU.tex" "version2DRU.pdf" "version2DRU" 1794454325.37567 0
   "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794440402 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ectt1000.pk" 1791504455 20028 d362b479ea92413ac7bdf71adceb5a47 ""
-  "C:/Users/ibane/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ectt1095.pk" 1790886168 21972 ecc6f4808d21ca7cb953d550e22b1220 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1774489468 13333487 93dcce76164bd62c47fa034c6e15b1c0 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/helvetic/phvb8r.tfm" 1136793854 4484 b828043cbd581d289d955903c1339981 ""
@@ -16,7 +15,6 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/adobe/helvetic/phvro8t.tfm" 1136793854 7292 d408122871055bbc541d7280c154e210 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecrm1095.tfm" 993062124 3172 eb6efaa83c6c52473a1c403f376eab0f ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ectt1000.tfm" 993062340 1348 d70ddf2d5d512b838e50a335e385e919 ""
-  "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ectt1095.tfm" 993062342 1352 fa21dcb5ddc7d1dc47d14cd897fdeb0f ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1233951848 1004 54797486969f23fa377b128694d548df ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1233951848 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex9.tfm" 1234365220 996 a18840b13b499c08ac2de96a99eda4bc ""
@@ -215,11 +213,11 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1790507212 2294 840ca847edaf2be963de3005b9031aad ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
-  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version2/version2DRU.tex" 1794442377 184617 7879986ba62689b322a4028efd0e178c ""
-  "version2DRU.aux" 1794442379 14445 c86fab83ffeee2b85aa2fcff63de664a "pdflatex"
-  "version2DRU.out" 1794442379 3119 cbbcb9c5c4061e7332692aeb37744e14 "pdflatex"
-  "version2DRU.tex" 1794442377 184617 7879986ba62689b322a4028efd0e178c ""
-  "version2DRU.toc" 1794442379 1551 952f1d5d73ece7eea51ff571cf930e02 "pdflatex"
+  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version2/version2DRU.tex" 1794454323 188909 dac485a29ceddd9221c3f12fbf357fbd ""
+  "version2DRU.aux" 1794454325 14960 638b1593be08074a9dc849272c67b2d3 "pdflatex"
+  "version2DRU.out" 1794454325 3119 cbbcb9c5c4061e7332692aeb37744e14 "pdflatex"
+  "version2DRU.tex" 1794454323 188909 dac485a29ceddd9221c3f12fbf357fbd ""
+  "version2DRU.toc" 1794454325 1551 1e0375ccad183459cca1806f4e44d9a7 "pdflatex"
   (generated)
   "version2DRU.aux"
   "version2DRU.log"
