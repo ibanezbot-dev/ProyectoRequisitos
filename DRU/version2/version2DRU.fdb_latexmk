@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1794454323.56591 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version2/version2DRU.tex" "version2DRU.pdf" "version2DRU" 1794454325.37567 0
+["pdflatex"] 1794460080.85669 "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version2/version2DRU.tex" "version2DRU.pdf" "version2DRU" 1794460082.71581 0
   "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794440402 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ectt1000.pk" 1791504455 20028 d362b479ea92413ac7bdf71adceb5a47 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1774489468 13333487 93dcce76164bd62c47fa034c6e15b1c0 ""
@@ -146,9 +146,6 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/base/inputenc.sty" 1761900684 5048 0270515b828149155424600fd2d58ac5 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/base/size11.clo" 1761900684 8464 f339f4d5391fbe0425b2d94c90e6819e ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/booktabs/booktabs.sty" 1579093635 6253 f1cb470c9199e7110a27851508ed7a5c ""
-  "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/caption/caption.sty" 1696169587 56128 c2ccf1a29d78c33bc553880402e4fb9a ""
-  "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/caption/caption3.sty" 1696169587 72619 ee90b6612147680fd73c3b1406a74245 ""
-  "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/caption/ltcaption.sty" 1696169587 7418 021d7c4eb11bde94592761855a3d046e ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/colortbl/colortbl.sty" 1779548668 13080 f98a2553799c9b6bab45c92c96381908 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.cfg" 1779200918 7068 06f8d141725d114847527a66439066b6 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.def" 1779200918 22334 1233affb950683ab8014b8f34ef92279 ""
@@ -213,11 +210,11 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1790507212 2294 840ca847edaf2be963de3005b9031aad ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
-  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version2/version2DRU.tex" 1794454323 188909 dac485a29ceddd9221c3f12fbf357fbd ""
-  "version2DRU.aux" 1794454325 14960 638b1593be08074a9dc849272c67b2d3 "pdflatex"
-  "version2DRU.out" 1794454325 3119 cbbcb9c5c4061e7332692aeb37744e14 "pdflatex"
-  "version2DRU.tex" 1794454323 188909 dac485a29ceddd9221c3f12fbf357fbd ""
-  "version2DRU.toc" 1794454325 1551 1e0375ccad183459cca1806f4e44d9a7 "pdflatex"
+  "c:/Users/ibane/OneDrive/Documentos/GitHub/ProyectoRequisitos/DRU/version2/version2DRU.tex" 1794460080 188754 223d68cc1518ae2a396cc9f52743958e ""
+  "version2DRU.aux" 1794460082 14433 1a0c35640589033ddb6b1d5963cdc3a1 "pdflatex"
+  "version2DRU.out" 1794460082 3119 cbbcb9c5c4061e7332692aeb37744e14 "pdflatex"
+  "version2DRU.tex" 1794460080 188754 223d68cc1518ae2a396cc9f52743958e ""
+  "version2DRU.toc" 1794460082 1551 3bd7e24ab84b27cf68e10dfde07a7da5 "pdflatex"
   (generated)
   "version2DRU.aux"
   "version2DRU.log"

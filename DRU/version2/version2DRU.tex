@@ -27,7 +27,6 @@
 \usepackage{fancyhdr}
 \usepackage{titlesec}
 \usepackage{mdframed}
-\usepackage{caption}
 \usepackage{float}
 \usepackage{tikz}
 \usetikzlibrary{shapes.geometric, shapes.multipart, arrows.meta, positioning, fit, calc, backgrounds}
@@ -61,7 +60,15 @@
 \newcommand{\ID@NU}[1]{\hyperref[id:NU-#1]{\textbf{NU-#1}}}
 \newcommand{\ID@CU}[1]{\hyperref[id:CU-#1]{\textbf{CU-#1}}}
 \newcommand{\ID@EV}[1]{\hyperref[id:EV-#1]{\textbf{EV-#1}}}
-\newcommand{\ID@PC}[1]{\hyperref[id:PC-#1]{\textbf{PC-#1}}}
+\newcommand{\ID@PC}[1]{%
+    \ifnum#1=1
+        \hyperref[id:PC-#1]{\textbf{PC-#1}}%
+    \else\ifnum#1=4
+        \hyperref[id:PC-#1]{\textbf{PC-#1}}%
+    \else
+        \textbf{PC-#1}%
+    \fi\fi
+}
 \newcommand{\ID@AA}[1]{\hyperref[id:AA-#1]{\textbf{AA-#1}}}
 \makeatother
 
@@ -174,12 +181,12 @@
 0.1 & 22/10/2026 & Redacción inicial del propósito, relación con el DRN, tabla de convenciones y referencias preliminares. & T1.4 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
 0.1 & 24/10/2026 & Identificación inicial de clases de usuario (\ID{ROL}{01} a \ID{ROL}{07}) y declaración de necesidades de usuario (\ID{NU}{01} a \ID{NU}{08}). & T1.5 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
 0.1 & 26/10/2026 & Consolidación preliminar de casos de uso esenciales y tabla de eventos del dominio. & T1.6 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
-1.0 & 02/11/2026 & Especificación detallada de casos de uso en nivel esencial (cabeceras, flujos normales, alternos y excepciones). & T2.1 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
-1.0 & 03/11/2026 & Elaboración del diccionario de datos de interacción, modelo conceptual del dominio y catálogo de reglas de negocio (RN-01 a RN-10). & T2.2 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
-1.0 & 04/11/2026 & Definición de necesidades de calidad observables (PC), tabla de asuntos abiertos (AA), matriz de trazabilidad y glosario. & T2.3 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
-2.0 & 08/11/2026 & Actualización de referencias, diagrama de casos de uso y primera separación de los casos de uso \ID{CU}{01} a \ID{CU}{08}. & T2.4 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
-3.0 & 11/11/2026 & Descomposición de \ID{CU}{01} en \ID{CU}{01} (estudiante) y \ID{CU}{02} (docente), y separación de evaluación/validación (\ID{CU}{03}) respecto de asignación/delegación (\ID{CU}{04}), consolidando los 10 casos de uso (\ID{CU}{01} a \ID{CU}{10}) y alineando con el DRN v2.0 (\ID{IN}{06}). & T3.1 & Emilio Brito Zeferino & Ahmed Yamil García Ibáñez \\
-3.0 & 11/11/2026 & Corrección de \ID{EV}{08}, \ID{EV}{09} y \ID{EV}{12a}/\ID{EV}{12b}, traslado de \ID{PC}{02} \label{id:PC-02}, \ID{PC}{03} \label{id:PC-03}, difusión y \ID{PC}{05} \label{id:PC-05} al DRN v2.0, especificación de pruebas en \ID{PC}{01} y \ID{PC}{04}, explicación del modelo conceptual (T2.2), unificación de estados con \enquote{…} y actualización de \ID{AA}{01} a \ID{AA}{12}, matriz y glosario. & T3.2 & Germán Uriel Marcial Carrasco & Emilio Brito Zeferino \\
+0.2 & 02/11/2026 & Especificación detallada de casos de uso en nivel esencial (cabeceras, flujos normales, alternos y excepciones). & T2.1 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
+0.2 & 03/11/2026 & Elaboración del diccionario de datos de interacción, modelo conceptual del dominio y catálogo de reglas de negocio (RN-01 a RN-10). & T2.2 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+0.2 & 04/11/2026 & Definición de necesidades de calidad observables (PC), tabla de asuntos abiertos (AA), matriz de trazabilidad y glosario. & T2.3 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
+0.3 & 08/11/2026 & Actualización de referencias, diagrama de casos de uso y primera separación de los casos de uso \ID{CU}{01} a \ID{CU}{08}. & T2.4 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+0.8 & 11/11/2026 & Descomposición de \ID{CU}{01} en \ID{CU}{01} (estudiante) y \ID{CU}{02} (docente), y separación de evaluación/validación (\ID{CU}{03}) respecto de asignación/delegación (\ID{CU}{04}), consolidando los 10 casos de uso (\ID{CU}{01} a \ID{CU}{10}) y alineando con el DRN v2.0 (\ID{IN}{06}). & T3.1 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
+0.8 & 11/11/2026 & Corrección de \ID{EV}{08}, \ID{EV}{09} y \ID{EV}{12a}/\ID{EV}{12b}, traslado de \ID{PC}{02}, \ID{PC}{03}, difusión y \ID{PC}{05} al DRN v2.0, especificación de pruebas en \ID{PC}{01} y \ID{PC}{04}, explicación del modelo conceptual (T2.2), unificación de estados con \enquote{…} y actualización de \ID{AA}{01} a \ID{AA}{12}, matriz y glosario. & T3.2 & Germán Uriel Marcial Carrasco & Emilio Brito Zeferino \\
 \end{longtable}
 
 \newpage
@@ -642,7 +649,7 @@ En la Figura~\ref{fig:diagrama-casos-uso} se presenta el diagrama de casos de us
 
 ID y nombre & \textbf{\ID{CU}{01}} Solicitar apoyo o ajuste razonable curricular. \\
 \addlinespace
-Responsable, revisor y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez · \textbf{Revisor:} Emilio Brito Zeferino (11/11/2026) \\
+Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (11/11/2026) \\
 \addlinespace
 Descripción & El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD registra directamente una solicitud formal de adaptación de material didáctico o examen, impresión en Braille o 3D, evaluación de accesibilidad o ajuste razonable curricular bajo consentimiento informado por escrito, para contar con un canal institucional directo que reduzca la brecha de comunicación con la UAT y proteja la reserva de sus datos personales sensibles. \\
 \addlinespace
@@ -707,13 +714,14 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P01-01}, \ID{RC}{P01-02}, \I
 
 % CASO DE USO \ID{CU}{02}
 \newpage
-\small
+\footnotesize
+\setlength{\tabcolsep}{3pt}
 \setlength{\LTleft}{0pt}
 \setlength{\LTright}{0pt}
 \begin{longtable}{
     @{}
-    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3cm}
-    >{\arraybackslash}p{\dimexpr\textwidth-3cm-2\tabcolsep\relax}
+    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3.4cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-3.4cm-2\tabcolsep\relax}
     @{}
 }
 \caption{\ID{CU}{02} - Solicitar adaptación de material o taller de accesibilidad docente} \\
@@ -739,7 +747,7 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P01-01}, \ID{RC}{P01-02}, \I
 
 ID y nombre & \textbf{\ID{CU}{02}} Solicitar adaptación de material o taller de accesibilidad docente. \\
 \addlinespace
-Responsable, revisor y fecha & \textbf{Responsable:} Emilio Brito Zeferino · \textbf{Revisor:} Germán Uriel Marcial Carrasco (11/11/2026) \\
+Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (11/11/2026) \\
 \addlinespace
 Descripción & El DOCENTE registra una \textbf{Solicitud de Apoyo} entregando el \textbf{Material de Origen} (examen, lectura, presentación o video de su Experiencia Educativa) para que sea adaptado para un estudiante en situación de discapacidad (quedando sujeta al consentimiento y validación directa del alumno), o bien solicita un taller de sensibilización o asesoría sobre generación de contenidos educativos accesibles (\ID{NU}{06}). \\
 \addlinespace
@@ -831,7 +839,7 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P01-01}, \ID{RC}{P01-02}, \I
 
 ID y nombre & \textbf{\ID{CU}{03}} Evaluar viabilidad y validar acuerdo de ajuste con el estudiante. \\
 \addlinespace
-Responsable, revisor y fecha & \textbf{Responsable:} Germán Uriel Marcial Carrasco · \textbf{Revisor:} Ahmed Yamil García Ibáñez (11/11/2026) \\
+Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (11/11/2026) \\
 \addlinespace
 Descripción & La COORDINACIÓN DE LA UAT evalúa la factibilidad técnica de una \textbf{Solicitud de Apoyo} respecto a las capacidades del equipamiento de la unidad, registra el contacto con otras dependencias universitarias cuando el caso lo requiere y conduce la validación directa con el ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD (recabando su consentimiento si la solicitud fue iniciada por un docente en \ID{CU}{02}) para acordar el formato específico con el que se elaborará el apoyo, dejando la solicitud en estado \enquote{Validada por el estudiante}. \\
 \addlinespace
@@ -914,7 +922,7 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P03-01}, \ID{RC}{P03-02}, \I
 
 ID y nombre & \textbf{\ID{CU}{04}} Asignar prioridad y delegar solicitud de apoyo. \\
 \addlinespace
-Responsable, revisor y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez · \textbf{Revisor:} Germán Uriel Marcial Carrasco (11/11/2026) \\
+Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (11/11/2026) \\
 \addlinespace
 Descripción & La ADMINISTRACIÓN DE LA UAT revisa una \textbf{Solicitud de Apoyo} en estado \enquote{Validada por el estudiante}, le asigna prioridad de atención conforme a la urgencia académica (\RN{05}), estima el tiempo aproximado de respuesta y delega la elaboración a un PRESTADOR DE SERVICIO SOCIAL, generando el \textbf{Acuerdo de Ajuste Validado} y dejando la solicitud en estado \enquote{En elaboración} con vista restringida de datos sensibles (\RN{03}). \\
 \addlinespace
@@ -950,17 +958,19 @@ Incluye y extiende & Ninguno. \\
 Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P05-01}, \ID{RC}{P09-01}, \ID{RC}{R01-01}, \ID{RC}{R02-03}, \ID{E}{05}, \ID{E}{09}, \ID{DOC}{46}. \newline \textbf{Inferencias e Incertidumbres:} [Supuesto: vista técnica restringida para Servicio Social $\rightarrow$ \ID{AA}{04}], [TBD: umbrales de tiempo máximo de entrega $\rightarrow$ \ID{AA}{06}]. \\
 \addlinespace
 \end{longtable}
+\setlength{\tabcolsep}{6pt}
 
 
 % CASO DE USO \ID{CU}{05}
 \newpage
-\small
+\footnotesize
+\setlength{\tabcolsep}{3pt}
 \setlength{\LTleft}{0pt}
 \setlength{\LTright}{0pt}
 \begin{longtable}{
     @{}
-    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3cm}
-    >{\arraybackslash}p{\dimexpr\textwidth-3cm-2\tabcolsep\relax}
+    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3.4cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-3.4cm-2\tabcolsep\relax}
     @{}
 }
 \caption{\ID{CU}{05} - Elaborar y registrar material adaptado} \\
@@ -986,7 +996,7 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P05-01}, \ID{RC}{P09-01}, \I
 
 ID y nombre & \textbf{\ID{CU}{05}} Elaborar y registrar material adaptado. \\
 \addlinespace
-Responsable, revisor y fecha & \textbf{Responsable:} Emilio Brito Zeferino · \textbf{Revisor:} Ahmed Yamil García Ibáñez (11/11/2026) \\
+Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (11/11/2026) \\
 \addlinespace
 Descripción & El PRESTADOR DE SERVICIO SOCIAL consulta la vista técnica restringida de una \textbf{Solicitud de Apoyo} asignada en estado \enquote{En elaboración} (o \enquote{En reajuste por retroalimentación}), elabora la adaptación conforme al \textbf{Acuerdo de Ajuste Validado} y registra el \textbf{Material Adaptado} resultante para dejar la solicitud en estado \enquote{Lista para revisión del estudiante}. \\
 \addlinespace
@@ -1026,17 +1036,19 @@ Incluye y extiende & \textbf{Incluye:} \textbf{\ID{CU}{09}} Registrar falla y ge
 Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P03-01}, \ID{RC}{P05-01}, \ID{RC}{P08-01}, \ID{RC}{P09-01}, \ID{RC}{P10-02}, \ID{RC}{R02-02}, \ID{E}{02}, \ID{E}{03}, \ID{E}{05}, \ID{E}{09}, \ID{E}{11}, \ID{I}{01}, \ID{DOC}{46}. \newline \textbf{Inferencias e Incertidumbres:} [Supuesto: vista técnica restringida para Servicio Social $\rightarrow$ \ID{AA}{04}], [Protocolo de contingencia con USBI $\rightarrow$ \ID{AA}{03}]. \\
 \addlinespace
 \end{longtable}
+\setlength{\tabcolsep}{6pt}
 
 
 % CASO DE USO \ID{CU}{06}
 \newpage
-\small
+\footnotesize
+\setlength{\tabcolsep}{3pt}
 \setlength{\LTleft}{0pt}
 \setlength{\LTright}{0pt}
 \begin{longtable}{
     @{}
-    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3cm}
-    >{\arraybackslash}p{\dimexpr\textwidth-3cm-2\tabcolsep\relax}
+    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3.4cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-3.4cm-2\tabcolsep\relax}
     @{}
 }
 \caption{\ID{CU}{06} - Revisar material adaptado y registrar satisfacción} \\
@@ -1062,7 +1074,7 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P03-01}, \ID{RC}{P05-01}, \I
 
 ID y nombre & \textbf{\ID{CU}{06}} Revisar material adaptado y registrar satisfacción. \\
 \addlinespace
-Responsable, revisor y fecha & \textbf{Responsable:} Germán Uriel Marcial Carrasco · \textbf{Revisor:} Emilio Brito Zeferino (11/11/2026) \\
+Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (11/11/2026) \\
 \addlinespace
 Descripción & El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD revisa el \textbf{Material Adaptado} de su \textbf{Solicitud de Apoyo} en estado \enquote{Lista para revisión del estudiante}, confirma si cumple con lo acordado en el \textbf{Acuerdo de Ajuste Validado} (o solicita reajustes por retroalimentación) y responde la \textbf{Encuesta de Satisfacción} bajo aviso de privacidad para cerrar la solicitud en estado \enquote{Entregada y validada}. \\
 \addlinespace
@@ -1104,6 +1116,7 @@ Incluye y extiende & Ninguno. \\
 Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{RC}{P05-01}, \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{RC}{R01-01}, \ID{RC}{R01-02}, \ID{E}{03}, \ID{E}{09}, \ID{DOC}{47}. \newline \textbf{Inferencias e Incertidumbres:} [Supuesto: encuesta opcional para no bloquear la entrega del apoyo $\rightarrow$ \ID{AA}{07}]. \\
 \addlinespace
 \end{longtable}
+\setlength{\tabcolsep}{6pt}
 
 
 % CASO DE USO \ID{CU}{07}
@@ -1140,7 +1153,7 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P03-01}, \ID{RC}{P03-02}, \I
 
 ID y nombre & \textbf{\ID{CU}{07}} Dar continuidad intersemestral a ajustes razonables. \\
 \addlinespace
-Responsable, revisor y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez · \textbf{Revisor:} Emilio Brito Zeferino (11/11/2026) \\
+Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (11/11/2026) \\
 \addlinespace
 Descripción & Al iniciar un nuevo semestre escolar, la COORDINACIÓN DE LA UAT inicia la revisión de los \textbf{Expedientes de Continuidad} activos y solicita a cada ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD confirmar o actualizar la vigencia de los \textbf{Acuerdos de Ajuste Validados} que funcionaron en semestres previos, así como sus nuevas Experiencias Educativas y docentes, para emitir la \textbf{Notificación Preventiva a Docente} (con consentimiento del alumno) sin obligarlo a gestionar sus apoyos desde cero cada semestre. \\
 \addlinespace
@@ -1218,7 +1231,7 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P05-02}, \ID{RC}{P07-02}, \I
 
 ID y nombre & \textbf{\ID{CU}{08}} Registrar uso presencial de equipo en bitácora en sitio. \\
 \addlinespace
-Responsable, revisor y fecha & \textbf{Responsable:} Emilio Brito Zeferino · \textbf{Revisor:} Germán Uriel Marcial Carrasco (11/11/2026) \\
+Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (11/11/2026) \\
 \addlinespace
 Descripción & La ADMINISTRACIÓN DE LA UAT (o el PRESTADOR DE SERVICIO SOCIAL en guardia) registra en el \textbf{Registro de Bitácora en Sitio} la asistencia presencial de un usuario que acude a las instalaciones de la UAT en el horario de 8:00 a 16:00 horas para utilizar hardware o software especializado, indicando si requiere acompañamiento del personal o uso autónomo con manuales/tutoriales y verificando las condiciones del equipo al concluir la sesión. \\
 \addlinespace
@@ -1264,13 +1277,14 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{R02-01}, \ID{RC}{R04-01}, \I
 
 % CASO DE USO \ID{CU}{09}
 \newpage
-\small
+\footnotesize
+\setlength{\tabcolsep}{3pt}
 \setlength{\LTleft}{0pt}
 \setlength{\LTright}{0pt}
 \begin{longtable}{
     @{}
-    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3cm}
-    >{\arraybackslash}p{\dimexpr\textwidth-3cm-2\tabcolsep\relax}
+    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3.4cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-3.4cm-2\tabcolsep\relax}
     @{}
 }
 \caption{\ID{CU}{09} - Registrar falla y gestionar contingencia de equipo especializado} \\
@@ -1296,7 +1310,7 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{R02-01}, \ID{RC}{R04-01}, \I
 
 ID y nombre & \textbf{\ID{CU}{09}} Registrar falla y gestionar contingencia de equipo especializado. \\
 \addlinespace
-Responsable, revisor y fecha & \textbf{Responsable:} Germán Uriel Marcial Carrasco · \textbf{Revisor:} Ahmed Yamil García Ibáñez (11/11/2026) \\
+Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (11/11/2026) \\
 \addlinespace
 Descripción & El PRESTADOR DE SERVICIO SOCIAL o la ADMINISTRACIÓN DE LA UAT registra un desperfecto o requerimiento de mantenimiento en un equipo especializado de la UAT (impresora Braille, impresora 3D o línea Braille), actualiza su estado a \enquote{En revisión / mantenimiento} y, junto con la COORDINACIÓN DE LA UAT, documenta la vía de atención técnica (revisión interna por servicio social con manuales o gestión ante el CENDHIU) y la ruta de contingencia para las solicitudes afectadas (canalización a la USBI o recuperación de impresoras prestadas en otras facultades). \\
 \addlinespace
@@ -1333,6 +1347,7 @@ Incluye y extiende & \textbf{Es incluido por:} \textbf{\ID{CU}{05}} Elaborar y r
 Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-02}, \ID{RC}{R02-02}, \ID{E}{06}, \ID{E}{11}, \ID{I}{01}, \ID{DOC}{47} (Anexo 2), \ID{DOC}{50} (Art. 106). \newline \textbf{Inferencias e Incertidumbres:} [Protocolo y tiempos de respuesta de la USBI ante canalizaciones $\rightarrow$ \ID{AA}{03}], [Trámites y datos técnicos para mantenimiento mayor ante CENDHIU $\rightarrow$ \ID{AA}{11}]. \\
 \addlinespace
 \end{longtable}
+\setlength{\tabcolsep}{6pt}
 
 
 % CASO DE USO \ID{CU}{10}
@@ -1369,7 +1384,7 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P06-01}, \ID{RC}{P06-02}, \I
 
 ID y nombre & \textbf{\ID{CU}{10}} Generar concentrado estadístico de servicios. \\
 \addlinespace
-Responsable, revisor y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez · \textbf{Revisor:} Emilio Brito Zeferino (11/11/2026) \\
+Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (11/11/2026) \\
 \addlinespace
 Descripción & Al cumplirse el corte de fin de mes (\ID{EV}{12a}) o el cierre de semestre (\ID{EV}{12b}), la ADMINISTRACIÓN DE LA UAT o la COORDINACIÓN DE LA UAT solicita al sistema generar el \textbf{Concentrado Estadístico de Servicios} anonimizado (consolidando solicitudes atendidas, uso en sitio, contingencias de equipo y encuestas de satisfacción), para eliminar el vaciado manual en documentos de Word y sustentar los informes institucionales y la mejora continua de la unidad. \\
 \addlinespace
