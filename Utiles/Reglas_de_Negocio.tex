@@ -1,0 +1,55 @@
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\raggedright\arraybackslash}p{1.4cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-1.4cm-2.0cm-1.5cm-2.2cm-2.5cm-10\tabcolsep\relax}
+    >{\raggedright\arraybackslash}p{2.0cm}
+    >{\raggedright\arraybackslash}p{1.5cm}
+    >{\raggedright\arraybackslash}p{2.2cm}
+    >{\raggedright\arraybackslash}p{2.5cm}
+    @{}
+}
+\caption{Catálogo de Reglas de Negocio} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID Regla} & \textbf{Enunciado Atómico} & \textbf{Tipo de Regla} & \textbf{Volatilidad} & \textbf{Fuente} & \textbf{Trazabilidad}\\
+\midrule
+\endfirsthead
+
+\caption[]{Catálogo de Reglas de Negocio (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID Regla} & \textbf{Enunciado Atómico} & \textbf{Tipo de Regla} & \textbf{Volatilidad} & \textbf{Fuente} & \textbf{Trazabilidad}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{6}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+RN-01\label{rn:01} & Todo apoyo, formato de adaptación de material o línea de acción debe ser consultado y validado directamente con el ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD antes de su elaboración y al momento de su entrega, sin inferir ni imponer formatos por defecto aunque una norma general sugiera otro formato. & Restricción & Estática & RC-P03-01, RC-P03-02, RC-P05-01, RC-P08-02, RC-R01-01, E-03, E-08, DOC-46 & CU-01, CU-02, CU-03, CU-05, CU-06, CU-07, EV-02a, EV-04 \\
+\addlinespace
+RN-02\label{rn:02} & El tratamiento y la transferencia de datos personales o relativos a la situación de discapacidad de un estudiante requieren obligatoriamente su \textbf{Autorización de Consentimiento} expresa y por escrito conforme al aviso de privacidad institucional. & Restricción & Estática & RC-P09-01, RC-P09-02, E-09, DOC-46, DOC-47 & CU-01, CU-02, CU-03, CU-07, EV-01a, EV-01b, EV-10 \\
+\addlinespace
+RN-03\label{rn:03} & Para solicitar o recibir un ajuste razonable no se debe obligar al estudiante a presentar diagnósticos o certificados médicos acreditativos de discapacidad, ni se le debe exigir evidencia fotográfica o toma de videos; cada participante del apoyo solo debe conocer la información técnica de la necesidad requerida para realizar su tarea. & Restricción & Estática & RC-P09-01, RC-P09-02, E-09, DOC-46 & CU-01, CU-02, CU-03, CU-04, CU-05, CU-07, CU-10, PC-01 \\
+\addlinespace
+RN-04\label{rn:04} & Toda \textbf{Solicitud de Apoyo} requiere registrar como mínimo el nombre o identificación del solicitante, un medio de contacto, el servicio requerido y la descripción de la necesidad específica. & Restricción & Estática & RC-P03-01, RC-P09-01, E-03, E-09, DOC-47 & CU-01, CU-02, EV-01a, EV-01b, EV-05 \\
+\addlinespace
+RN-05\label{rn:05} & Cuando coinciden múltiples solicitudes de apoyo que superan la capacidad inmediata de atención, se asigna prioridad a la adaptación de materiales o exámenes requeridos para las clases siguientes de un estudiante por encima de las revisiones extensas de plataformas de accesibilidad web o libros completos. & Habilitador de acción & Dinámica & RC-P05-01, RC-R02-03, E-05 & CU-04, EV-02b \\
+\addlinespace
+RN-06\label{rn:06} & Si una solicitud requiere características técnicas que exceden la capacidad física del equipamiento de la UAT, la imposibilidad debe determinarse y manifestarse al solicitante desde las primeras reuniones de evaluación. & Habilitador de acción & Estática & RC-P04-01, RC-P10-02, E-04 & CU-03, EV-02a \\
+\addlinespace
+RN-07\label{rn:07} & Al concluir la prestación de cada servicio en la UAT, se solicita al usuario responder la \textbf{Encuesta de Satisfacción} advirtiendo bajo aviso de privacidad que sus respuestas y comentarios se utilizan exclusivamente con fines estadísticos y de mejora continua. & Habilitador de acción & Estática & RC-P09-01, RC-P10-01, DOC-47 & CU-06, CU-10, EV-04, EV-12a, EV-12b \\
+\addlinespace
+RN-08\label{rn:08} & Si una impresora Braille u otro equipo especializado sufre un desperfecto imprevisto a mitad de la elaboración de un apoyo, la UAT debe mantener comunicación constante con el estudiante sobre el contratiempo y canalizar el trabajo a la USBI o gestionar la recuperación de impresoras prestadas en otras facultades para completar la tarea. & Habilitador de acción & Dinámica & RC-P10-02, RC-R02-02, E-11, I-01 & CU-05 (EX-01), CU-09, EV-08 \\
+\addlinespace
+RN-09\label{rn:09} & El seguimiento intersemestral de la UAT se circunscribe exclusivamente a la parte académica y a las necesidades tecnológicas o de material derivadas de la situación de discapacidad (excluyendo la atención médica o clínica de la discapacidad), procurando notificar con anticipación a los profesores del estudiante para su capacitación. & Restricción / Habilitador & Estática & RC-P05-02, RC-R03-02, RC-CIE-01, E-10, DOC-46 & CU-07, EV-10 \\
+\addlinespace
+RN-10\label{rn:10} & El uso presencial de equipos y software especializado en las instalaciones de la UAT opera en el horario de 8:00 a 16:00 horas, es gratuito para el alumnado con discapacidad, y requiere que el usuario se anote en la bitácora de registro indicando si requiere acompañamiento del personal o préstamo directo con apoyo de manuales y tutoriales, verificando la devolución del equipo al finalizar. & Restricción & Dinámica & RC-P06-01, RC-R07-01, RC-R07-02, RC-R07-03, E-06, DOC-46, DOC-47, DOC-50 & CU-08, EV-06, (AA-09, AA-10) \\
+\addlinespace
+\end{longtable}

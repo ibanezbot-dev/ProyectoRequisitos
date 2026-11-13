@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.7)  12 NOV 2026 07:57
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.7)  12 NOV 2026 22:34
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2081,73 +2081,105 @@ Underfull \hbox (badness 1796) in paragraph at lines 561--561
 []|\T1/phv/m/n/10 (+20) DRU v3.0 PC-
  []
 
-(/usr/share/texlive/texmf-dist/tex/latex/base/t1cmtt.fd)
-Underfull \hbox (badness 10000) in paragraph at lines 585--585
-[]|\T1/phv/b/n/8 (+20) Sección /
+LaTeX Info: Redefining \. on input line 596.
+LaTeX Info: Redefining \% on input line 596.
+[11] (../../Utiles/Asuntos_Abiertos.tex
+Underfull \hbox (badness 10000) in paragraph at lines 599--4
+
  []
 
 
-Overfull \hbox (6.32845pt too wide) in paragraph at lines 585--585
-[]|\T1/phv/b/n/8 (-20) Característica
+Overfull \hbox (455.24411pt too wide) detected at line 13
+[]
  []
 
 
-Overfull \hbox (1.9024pt too wide) in paragraph at lines 585--585
-[]|\T1/phv/b/n/8 (-20) Gravedad| 
+Underfull \hbox (badness 1478) in paragraph at lines 16--16
+[]|\T1/phv/b/n/10 (+20) Asunto Abier-to y De-ci-sión
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 585--585
-[]|\T1/phv/m/n/8 (+20) Completo /
+Overfull \hbox (455.24411pt too wide) detected at line 20
+[]
  []
 
 
-Underfull \hbox (badness 3525) in paragraph at lines 585--585
-[]|\T1/phv/m/n/8 (+20) Ahmed Ya-
+Underfull \hbox (badness 1478) in paragraph at lines 23--23
+[]|\T1/phv/b/n/10 (+20) Asunto Abier-to y De-ci-sión
  []
 
 
-Underfull \hbox (badness 7273) in paragraph at lines 585--585
-\T1/phv/m/n/8 (+20) mil Gar-cía
+Underfull \hbox (badness 2644) in paragraph at lines 56--56
+\T1/phv/b/n/10 (+20) Decisión que es-pe-ra: \T1/phv/m/n/10 (+20) Fi-jar
+ []
+
+LaTeX Info: Redefining \. on input line 58.
+LaTeX Info: Redefining \% on input line 58.
+[12]
+LaTeX Info: Redefining \. on input line 58.
+LaTeX Info: Redefining \% on input line 58.
+ [13]
+LaTeX Info: Redefining \. on input line 58.
+LaTeX Info: Redefining \% on input line 58.
+ [14])
+LaTeX Info: Redefining \. on input line 607.
+LaTeX Info: Redefining \% on input line 607.
+ [15] (../../Utiles/Glosario.tex
+LaTeX Font Info:    Trying to load font information for TS1+phv on input line 4
+.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1phv.fd
+File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `phv' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Info: Redefining \. on input line 40.
+LaTeX Info: Redefining \% on input line 40.
+ [16])
+LaTeX Info: Redefining \. on input line 610.
+LaTeX Info: Redefining \% on input line 610.
+ [17]
+(../../Utiles/Reglas_de_Negocio.tex
+Overfull \hbox (455.24411pt too wide) detected at line 14
+[]
  []
 
 
-Underfull \hbox (badness 1253) in paragraph at lines 585--585
-\T1/phv/m/n/8 (+20) por un mar-ca-dor
+Overfull \hbox (5.97885pt too wide) in paragraph at lines 17--17
+[]|\T1/phv/b/n/10 (-20) Volatilidad|  
  []
 
 
-Underfull \hbox (badness 4621) in paragraph at lines 585--585
-\T1/phv/m/n/8 (+20) de in-cer-ti-dum-bre
+Overfull \hbox (455.24411pt too wide) detected at line 21
+[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 585--585
-\T1/phv/m/n/8 (+20) ex-plí-ci-to \T1/cmtt/m/n/8 [TBD:
+Overfull \hbox (5.97885pt too wide) in paragraph at lines 24--24
+[]|\T1/phv/b/n/10 (-20) Volatilidad|  
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 585--585
-\T1/cmtt/m/n/8 Umbrales $\OMS/cmsy/m/n/8 !$
+Underfull \hbox (badness 3386) in paragraph at lines 35--35
+[]|\T1/phv/m/n/10 (+20) Todo apo-yo, for-ma-to de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 585--585
-[]|\T1/phv/m/n/8 (+20) Correcto /
+Underfull \hbox (badness 1033) in paragraph at lines 45--45
+\T1/phv/m/n/10 (+20) rac-te-rís-ti-cas téc-ni-cas que
  []
 
-
-Underfull \hbox (badness 2150) in paragraph at lines 585--585
-\T1/phv/m/n/8 (+20) li-da-ción se ha-ce
- []
-
-LaTeX Info: Redefining \. on input line 587.
-LaTeX Info: Redefining \% on input line 587.
-[11]
-LaTeX Info: Redefining \. on input line 615.
-LaTeX Info: Redefining \% on input line 615.
- [12{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
-(./DRS_v0.0_E7.aux
+LaTeX Info: Redefining \. on input line 55.
+LaTeX Info: Redefining \% on input line 55.
+[18]
+LaTeX Info: Redefining \. on input line 55.
+LaTeX Info: Redefining \% on input line 55.
+ [19])
+LaTeX Info: Redefining \. on input line 619.
+LaTeX Info: Redefining \% on input line 619.
+ [20] (./DRS_v0.0_E7.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -2155,28 +2187,30 @@ LaTeX Info: Redefining \% on input line 12.
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
 Package rerunfilecheck Info: File `DRS_v0.0_E7.out' has not changed.
 (rerunfilecheck)             Checksum: 9C71D56213DB5C51EB54AA3B13580843;8161.
  ) 
 Here is how much of TeX's memory you used:
- 29092 strings out of 474222
- 533268 string characters out of 5748733
- 1951975 words of memory out of 5000000
- 50403 multiletter control sequences out of 15000+600000
- 630589 words of font info for 330 fonts, out of 8000000 for 9000
+ 29248 strings out of 474222
+ 534705 string characters out of 5748733
+ 1965975 words of memory out of 5000000
+ 50446 multiletter control sequences out of 15000+600000
+ 634156 words of font info for 392 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,14n,93p,1008b,664s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,14n,93p,1008b,806s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></us
-r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share
-/texmf/fonts/type1/public/cm-super/sftt0800.pfb></usr/share/texlive/texmf-dist/
-fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/
-urw/helvetic/uhvbo8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/helveti
-c/uhvr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvro8a.pf
-b>
-Output written on DRS_v0.0_E7.pdf (13 pages, 135879 bytes).
+r/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texl
+ive/texmf-dist/fonts/type1/urw/helvetic/uhvbo8a.pfb></usr/share/texlive/texmf-d
+ist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/urw/helvetic/uhvro8a.pfb>
+Output written on DRS_v0.0_E7.pdf (21 pages, 118830 bytes).
 PDF statistics:
- 341 PDF objects out of 1000 (max. 8388607)
- 308 compressed objects within 4 object streams
- 75 named destinations out of 1000 (max. 500000)
- 82757 words of extra memory for PDF output out of 89155 (max. 10000000)
+ 365 PDF objects out of 1000 (max. 8388607)
+ 328 compressed objects within 4 object streams
+ 84 named destinations out of 1000 (max. 500000)
+ 84293 words of extra memory for PDF output out of 89155 (max. 10000000)
 

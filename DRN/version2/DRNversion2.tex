@@ -89,7 +89,7 @@
 % --- CONFIGURACIÓN DE ENCABEZADOS Y PIES DE PÁGINA ---
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Negocio (DRN v2.0)}}}
+\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Negocio}}}
 \fancyhead[R]{\parbox[b]{0.48\textwidth}{\raggedleft\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
@@ -133,27 +133,24 @@
 \begin{titlepage}
     \centering
     \vspace*{0.5cm}
-    {\huge \bfseries \color{primary} Documento de Requisitos de Negocio (DRN)}\\[0.4cm]
+    {\huge \bfseries \color{primary} Documento de Requisitos de Negocio}\\[0.4cm]
     \rule{\linewidth}{1.8pt}\\[0.8cm]
     
     {\LARGE \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}}\\[0.25cm]
-    {\normalsize \textbf{(Sistema de Gestión de Servicios y Seguimiento de Ajustes Razonables de la Unidad de Accesibilidad Tecnológica -- UAT)}}\\[0.4cm]
-    {\large \textit{Versión 2.0}}\\[1.5cm]
+    {\large \textit{Versión 0.4}}\\[1.5cm]
 
     \vfill
     
     \begin{tabular}{ll}
-        \textbf{Institución:} & Universidad Veracruzana --- Facultad de Estadística e Informática (FEI) \\
-        \textbf{Experiencia Educativa:} & Requisitos de Software (NRC 30998) \\
         \textbf{Integrantes del Equipo:} & Emilio Brito Zeferino \\
                                          & Ahmed Yamil García Ibáñez \\
                                          & Germán Uriel Marcial Carrasco \\
         \textbf{Equipo:} & 7 \\
         \textbf{Catedrático:} & Dr. Jorge Octavio Ocharán Hernández \\
-        \textbf{Fecha de Emisión:} & 2026-11-11 \\
-        \textbf{Estado del Documento:} & Versión 2.0 (Línea Base Homologada con DRU) \\
-        \textbf{Responsable de Integración:} & Ahmed Yamil García Ibáñez \\
-        \textbf{Revisor Principal:} & Emilio Brito Zeferino \\
+        \textbf{Fecha de Emisión:} & \today \\
+        \textbf{Estado del Documento:} & Borrador \\
+        \textbf{Responsable:} & Ahmed Yamil García Ibáñez \\
+        \textbf{Revisor:} & Emilio Brito Zeferino \\
     \end{tabular}
     
     \vspace*{0.5cm}
@@ -164,7 +161,7 @@
 % HISTORIAL DE REVISIONES Y CONTROL DE CAMBIOS
 % =========================================================================
 \section*{Historial de Revisiones y Control de Cambios}
-\addcontentsline{toc}{section}{Historial de Revisiones y Control de Cambios}
+\addcontentsline{toc}{section}{Control de Revisiones y cambios}
 
 \small
 \setlength{\LTleft}{0pt}
@@ -177,7 +174,7 @@
     >{\raggedright\arraybackslash}p{2.7cm}
     >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.1cm-1.6cm-1.9cm-2.7cm-2.7cm-12\tabcolsep\relax}
 }
-\caption{Historial de revisiones y control de versiones del DRN} \\
+\caption{Contro de revisiones y cambios} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{Versión} & \textbf{Tarea} & \textbf{Fecha} & \textbf{Responsable} & \textbf{Revisor} & \textbf{Descripción de lo Realizado o Modificado} \\
@@ -202,21 +199,21 @@
 \addlinespace
 0.2 & T0.3 & 2026-11-05 & \integranteG & \integranteA & Revisión de antecedentes con evidencia empírica (\ID{RC}{P05-02}, \ID{RC}{R03-01}, \ID{E}{10}), incorporación de \interesadoAdm\ al catálogo de interesados y corrección de flujos de datos en el diagrama de contexto y mapa de ecosistema. \\
 \addlinespace
-1.0 & T1.1 & 2026-11-08 & \integranteA & \integranteE & Redacción de antecedentes institucionales (sección 1.1), análisis de causa raíz con el método de los 5 Por qué, declaración estructurada del problema y necesidades candidatas (\ID{NC}{01} a \ID{NC}{04}) (sección 1.2). \\
+0.3 & T1.1 & 2026-11-08 & \integranteA & \integranteE & Redacción de antecedentes institucionales (sección 1.1), análisis de causa raíz con el método de los 5 Por qué, declaración estructurada del problema y necesidades candidatas (\ID{NC}{01} a \ID{NC}{04}) (sección 1.2). \\
 \addlinespace
-1.0 & T1.2 & 2026-11-08 & \integranteE & \integranteA & Definición inicial de objetivos de negocio (\ID{OB}{01} a \ID{OB}{03}), declaración de la visión del producto, matriz de riesgos (\ID{RI}{01} a \ID{RI}{05}) y supuestos/dependencias (secciones 1.3 a 1.7). \\
+0.3 & T1.2 & 2026-11-08 & \integranteE & \integranteA & Definición inicial de objetivos de negocio (\ID{OB}{01} a \ID{OB}{03}), declaración de la visión del producto, matriz de riesgos (\ID{RI}{01} a \ID{RI}{05}) y supuestos/dependencias (secciones 1.3 a 1.7). \\
 \addlinespace
-1.0 & T1.3 & 2026-11-08 & \integranteA & \integranteG & Definición de características principales (\ID{IN}{01} a \ID{IN}{05}), alcance de entregas inicial y subsecuentes, y limitaciones/exclusiones (secciones 2.1 a 2.5). \\
+0.3 & T1.3 & 2026-11-08 & \integranteA & \integranteG & Definición de características principales (\ID{IN}{01} a \ID{IN}{05}), alcance de entregas inicial y subsecuentes, y limitaciones/exclusiones (secciones 2.1 a 2.5). \\
 \addlinespace
-1.0 & T1.4 & 2026-11-08 & \integranteE & \integranteG & Elaboración de perfiles de interesados (\ID{ROL}{01} a \ID{ROL}{08}), matriz de prioridades de Wiegers, tabla de decisiones del proyecto, consideraciones de despliegue, reglas de negocio y glosario. \\
+0.3 & T1.4 & 2026-11-08 & \integranteE & \integranteG & Elaboración de perfiles de interesados (\ID{ROL}{01} a \ID{ROL}{08}), matriz de prioridades de Wiegers, tabla de decisiones del proyecto, consideraciones de despliegue, reglas de negocio y glosario. \\
 \addlinespace
-2.0 & T2.0.1 & 2026-11-10 & \integranteE & \integranteA & Adición de la característica \ID{IN}{06} (registro de bitácora de uso en sitio y reporte de fallas de equipamiento especializado) en la sección 2.1 y vinculación con el objetivo \ID{OB}{04} en la sección 1.3 para alinear el DRN con el DRU (\ID{CU}{01} a \ID{CU}{10}). Se explicita en \ID{IN}{04} la solicitud de talleres y asesorías docentes (\ID{CU}{02}, \ID{FA}{01}). \\
+0.4 & T2.0.1 & 2026-11-10 & \integranteE & \integranteA & Adición de la característica \ID{IN}{06} (registro de bitácora de uso en sitio y reporte de fallas de equipamiento especializado) en la sección 2.1 y vinculación con el objetivo \ID{OB}{04} en la sección 1.3 para alinear el DRN con el DRU (\ID{CU}{01} a \ID{CU}{10}). Se explicita en \ID{IN}{04} la solicitud de talleres y asesorías docentes (\ID{CU}{02}, \ID{FA}{01}). \\
 \addlinespace
-2.0 & T2.0.2 & 2026-11-10 & \integranteA & \integranteE & Traslado desde el DRU de las medidas de resultado del servicio de la UAT (\ID{PC}{02} días de entrega de material, \ID{PC}{03} seguimiento entre semestres, difusión de \ID{PC}{04} y \ID{PC}{05} equipos reparados/canalizados) a la sección 1.4 (\textit{Métricas de Éxito}, \ID{ME}{01} a \ID{ME}{04}), vinculando cada métrica con su objetivo \ID{OB}{01} a \ID{OB}{04}. \\
+0.4 & T2.0.2 & 2026-11-10 & \integranteA & \integranteE & Traslado desde el DRU de las medidas de resultado del servicio de la UAT (\ID{PC}{02} días de entrega de material, \ID{PC}{03} seguimiento entre semestres, difusión de \ID{PC}{04} y \ID{PC}{05} equipos reparados/canalizados) a la sección 1.4 (\textit{Métricas de Éxito}, \ID{ME}{01} a \ID{ME}{04}), vinculando cada métrica con su objetivo \ID{OB}{01} a \ID{OB}{04}. \\
 \addlinespace
-2.0 & T2.0.3 & 2026-11-10 & \integranteE & \integranteG & Reestructuración completa de la tabla de asuntos abiertos (\ID{AA}{01} a \ID{AA}{12}) separando los ID de evidencia en una columna propia e indicando qué decisión espera cada asunto y qué elemento del DRN v2.0 y del DRU modifica. \\
+0.4 & T2.0.3 & 2026-11-10 & \integranteE & \integranteG & Reestructuración completa de la tabla de asuntos abiertos (\ID{AA}{01} a \ID{AA}{12}) separando los ID de evidencia en una columna propia e indicando qué decisión espera cada asunto y qué elemento del DRN v2.0 y del DRU modifica. \\
 \addlinespace
-2.0 & T2.0.4 & 2026-11-11 & \integranteA & \integranteE & Homologación de la descripción de \textit{Prestador de servicio social} entre \ID{ROL}{05} y el glosario; adopción de la definición institucional de \textit{Ajustes razonables} de \ID{DOC}{46}; distinción de las dependencias universitarias como interesadas no actoras; homologación bibliográfica (\ID{DOC}{45} a \ID{DOC}{51}) y de reglas (\RN{01} a \RN{10}) con el DRU. \\
+0.4 & T2.0.4 & 2026-11-11 & \integranteA & \integranteE & Homologación de la descripción de \textit{Prestador de servicio social} entre \ID{ROL}{05} y el glosario; adopción de la definición institucional de \textit{Ajustes razonables} de \ID{DOC}{46}; distinción de las dependencias universitarias como interesadas no actoras; homologación bibliográfica (\ID{DOC}{45} a \ID{DOC}{51}) y de reglas (\RN{01} a \RN{10}) con el DRU. \\
 \end{longtable}
 
 \newpage
@@ -229,12 +226,6 @@
 \Needspace{8\baselineskip}
 \section{Requisitos de Negocio}
 
-\begin{instruccion}
-\textbf{\textcolor{primary}{Fundamentación Metodológica (Wiegers \& Beatty, 2013; Wiegers \& Hokanson, 2023):}}\\[2pt]
-De acuerdo con el modelo de niveles de requisitos de Wiegers y Beatty (\textit{Software Requirements, 3rd Ed.}, Cap. 1 y 5) y las Prácticas Esenciales \#1 y \#2 de Wiegers y Hokanson (\textit{Software Requirements Essentials}, Cap. 2), los \textbf{Requisitos de Negocio} establecen el \textit{porqué} la organización emprende el proyecto antes de converger en una solución técnica. Estos requisitos gobiernan la derivación de los \textbf{Requisitos de Usuario} (especificados en el DRU mediante las necesidades \ID{NU}{01}--\ID{NU}{08} y los casos de uso esenciales \ID{CU}{01}--\ID{CU}{10}) y de los futuros \textbf{Requisitos de Software} (funcionales, de datos y atributos de calidad en el DRS).
-\end{instruccion}
-
-\Needspace{8\baselineskip}
 \subsection{Antecedentes}
 
 La Universidad Veracruzana (UV), en cumplimiento de su marco normativo de derechos humanos, equidad e inclusión, creó en 2009 la Coordinación del Programa para la Inclusión e Integración de Personas con Discapacidad, transformada por acuerdo rectoral en 2017 en el Programa Universitario de Educación Inclusiva (PUEI), adscrito al Centro para el Desarrollo Humano e Integral de los Universitarios (CENDHIU) (\ID{DOC}{46}, Art. 2 frac. IV y V; \ID{DOC}{47}, Sección 2). Posteriormente, mediante el \textit{Reglamento para la Inclusión de Personas con Discapacidad de la Universidad Veracruzana} y el \textit{Protocolo para Garantizar y Promover el Ingreso, Permanencia y Egreso del Alumnado con Discapacidad en la Universidad Veracruzana} (\ID{DOC}{46}), junto con el Programa 6 del \textit{Plan de Apoyos a Población Estudiantil en Condiciones de Vulnerabilidad (PAPECV)}, la institución estableció la instalación de las Unidades de Accesibilidad Tecnológica (UAT) en las regiones universitarias (\ID{DOC}{47}, p.~8).
@@ -427,11 +418,7 @@ En cumplimiento de la alineación entre el DRN v2.0 y la Sección 5 del DRU, se 
 \Needspace{8\baselineskip}
 \subsection{Declaración de la Visión}
 
-Siguiendo la plantilla estándar de visión del producto de Wiegers y Beatty (\textit{Software Requirements, 3rd Ed.}, Cap. 5) y Wiegers y Hokanson (\textit{Software Requirements Essentials}, Práctica \#2, p.~25):
-
-\begin{instruccion}
 \textbf{Para} los \textit{Estudiantes en situación de discapacidad} (\ID{ROL}{01}), los \textit{Docentes} (\ID{ROL}{02}), la \textit{Coordinación de la UAT} (\ID{ROL}{03}), la \textit{Administración de la UAT} (\ID{ROL}{04}) y los \textit{Prestadores de servicio social} (\ID{ROL}{05}) de la Universidad Veracruzana, \textbf{quienes} enfrentan la falta de un procedimiento institucional sistematizado para solicitar, validar directamente, dar seguimiento y mantener la continuidad intersemestral de los ajustes razonables curriculares, la adaptación de materiales didácticos, las asesorías docentes y el control del equipamiento accesible sin perder información ni vulnerar la privacidad estudiantil (\ID{RC}{P05-02}, \ID{RC}{P09-01}, \ID{RC}{R03-01}, \ID{I}{02}), \textbf{el} \textit{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares} \textbf{es una} plataforma web institucional y accesible \textbf{que} articula el registro directo de solicitudes de apoyo (\textbf{CU-01}, \textbf{CU-02}), el resguardo de la \textbf{Autorización de Consentimiento} por escrito sobre datos personales sensibles, la evaluación de viabilidad y validación directa del formato con el estudiante (\textbf{CU-03}), la priorización y delegación con vista técnica restringida (\textbf{CU-04}, \textbf{CU-05}), la evaluación de satisfacción (\textbf{CU-06}), la actualización intersemestral del \textbf{Expediente de Continuidad} con emisión de la \textbf{Notificación Preventiva a Docente} (\textbf{CU-07}), el \textbf{Registro de Bitácora en Sitio} (\textbf{CU-08}), el \textbf{Reporte de Contingencia de Equipo} (\textbf{CU-09}) y la generación automatizada del \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10}). \textbf{A diferencia de} la práctica actual, en la que las peticiones se reciben de forma dispersa por correo electrónico, redes sociales o de manera presencial (\ID{RC}{P03-01}, \ID{RC}{P03-02}), se concentran manualmente en archivos de Microsoft Word (\ID{RC}{R01-02}) y dependen de que el estudiante vuelva a gestionar o mediar sus apoyos con cada nuevo profesor al cambiar de semestre (\ID{RC}{R03-01}, \ID{T}{01}), \textbf{nuestro producto} ofrece un canal institucional estandarizado, trazable y alineado con el \textit{Reglamento y Protocolo de Inclusión} de la UV (\ID{DOC}{46}), la \textit{Guía de Uso de las UAT} (\ID{DOC}{47}), la \textit{Ley General de Protección de Datos Personales} (\ID{DOC}{48}) y las pautas de accesibilidad digital de la W3C.
-\end{instruccion}
 
 \Needspace{8\baselineskip}
 \subsection{Riesgos de Negocio}
@@ -534,8 +521,6 @@ Siguiendo la plantilla estándar de visión del producto de Wiegers y Beatty (\t
 \Needspace{8\baselineskip}
 \subsection{Características Principales}
 
-Siguiendo la Práctica \#3 de Wiegers y Hokanson (\textit{Define the solution's boundaries}), la Tabla~\ref{tab:caracteristicas_in} define las seis características principales (\ID{IN}{01} a \ID{IN}{06}) que delimitan la frontera del sistema, conectando cada una con los objetivos de negocio (\ID{OB}{01} a \ID{OB}{04}) y con las necesidades de usuario (\textbf{NU-01} a \textbf{NU-08}) y casos de uso esenciales (\textbf{CU-01} a \textbf{CU-10}) especificados en el DRU:
-
 \small
 \setlength{\LTleft}{0pt}
 \setlength{\LTright}{0pt}
@@ -584,8 +569,6 @@ Siguiendo la Práctica \#3 de Wiegers y Hokanson (\textit{Define the solution's 
 
 \Needspace{10\baselineskip}
 \subsection{Modelos Visuales de Representación del Alcance}
-
-De acuerdo con Wiegers y Beatty (\textit{Software Requirements, 3rd Ed.}, Cap. 5) y Wiegers y Hokanson (\textit{Software Requirements Essentials}, Práctica \#3, pp.~28--30), el alcance se modela visualmente mediante un \textbf{Diagrama de Contexto} (donde las flechas representan exclusivamente flujos de datos/objetos de información del Diccionario de Datos del DRU entre los actores directos y el sistema) y un \textbf{Mapa de Ecosistema} (que muestra la relación en el dominio con los sistemas e instancias universitarias externas como CENDHIU/PUEI, DGAE, USBI/DGB y DGTI).
 
 \begin{figure}[H]
 \centering

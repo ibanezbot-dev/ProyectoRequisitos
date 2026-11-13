@@ -569,21 +569,22 @@ PC-04 & Usabilidad y Accesibilidad Digital & Tasa de éxito al completar el fluj
 
 \subsection{Registro de Inspección}
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.0cm} p{1.5cm} X p{1.6cm} p{1.2cm} p{1.5cm} X p{1.2cm}}
-\toprule
-\rowcolor{tablebg}
-\textbf{ID} & \textbf{Sección / Requisito} & \textbf{Defecto} & \textbf{Característica fallida} & \textbf{Gravedad} & \textbf{Encontró} & \textbf{Decisión} & \textbf{Estado} \\
-\midrule
-DEF-01 & RS-04-02 & "asignar tiempo estimado" no especifica métrica ni umbral numérico en el caso de uso CU-04. & Completo / No ambiguo & Grave & Ahmed Yamil García Ibañez & Reemplazar texto por un marcador de incertidumbre explícito \texttt{[TBD: Umbrales $\rightarrow$ AA-06]} hasta que UAT defina. & Abierto \\
-\midrule
-DEF-02 & RS-08-01 & El uso de la palabra "horario" sin definir el huso horario en un entorno web podría bloquear el registro si se despliega en un servidor externo. & Correcto / Factible & Menor & Emilio Brito Zeferino & Aclarar que la validación se hace contra la hora local del servidor institucional en Xalapa. & Corregido \\
-\midrule
-\bottomrule
-\end{tabularx}
-\end{table}
+%\begin{table}[H]
+%\centering
+%\scriptsize
+%\begin{tabularx}{\textwidth}{p{1.0cm} p{1.5cm} X p{1.6cm} p{1.2cm} p{1.5cm} X p{1.2cm}}
+%\toprule
+%\rowcolor{tablebg}
+%\textbf{ID} & \textbf{Sección / Requisito} & \textbf{Defecto} & \textbf{Característica fallida} & \textbf{Gravedad} & \textbf{Encontró} & \textbf{Decisión} & \textbf{Estado} \\
+%\midrule
+%DEF-01 & RS-04-02 & "asignar tiempo estimado" no especifica métrica ni umbral numérico en el caso de uso CU-04. & Completo / No ambiguo & Grave & Ahmed Yamil García Ibañez & Reemplazar texto por un marcador de incertidumbre explícito \texttt{[TBD: Umbrales $\rightarrow$ AA-06]} hasta que UAT defina. & Abierto \\
+%\midrule
+%DEF-02 & RS-08-01 & El uso de la palabra "horario" sin definir el huso horario en un entorno web podría bloquear el registro si se despliega en un servidor externo. & Correcto / Factible & Menor & Emilio Brito Zeferino & Aclarar que la validación se hace contra la hora local del servidor institucional en Xalapa. & Corregido \\
+%\midrule
+%\bottomrule
+%\end{tabularx}
+%\end{table}
+Pendiente de verificación.
 
 \subsection{Validación}
 Pendiente: PY-09.
@@ -596,18 +597,21 @@ Pendiente: PY-09.
 
 \subsection{Asuntos Abiertos}
 Los requisitos derivados heredan y están sujetos a las resoluciones de los 12 asuntos abiertos identificados previamente: \\
-Pendiente: Se remite a los asuntos abiertos.
+\input{../../Utiles/Asuntos_Abiertos.tex}
 
 \subsection{Historial de Cambios}
 Pendiente: Ciclo 5.
 
 \appendix
 
+\newpage
 \section{Glosario}
-Pendiente: Se remite al Glosario consolidado del DRU v3.0, Apéndice A.
+\input{../../Utiles/Glosario.tex}
+\newpage
 
 \section{Reglas de Negocio}
 Pendiente: Se remite al Catálogo Unificado de Reglas de Negocio del DRU v3.0, Sección 4.2: RN-01 a RN-10.
+\input{../../Utiles/Reglas_de_Negocio.tex}
 
 \section{Trazabilidad}
 Pendiente

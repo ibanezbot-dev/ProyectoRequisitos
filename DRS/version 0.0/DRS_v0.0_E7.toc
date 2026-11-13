@@ -30,11 +30,11 @@
 \contentsline {section}{\numberline {5}Interfaces Externas}{11}{section.5}%
 \contentsline {section}{\numberline {6}Requisitos de Calidad}{11}{section.6}%
 \contentsline {section}{\numberline {7}Verificación y Validación}{11}{section.7}%
-\contentsline {subsection}{\numberline {7.1}Registro de Inspección}{12}{subsection.7.1}%
-\contentsline {subsection}{\numberline {7.2}Validación}{12}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.1}Registro de Inspección}{11}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Validación}{11}{subsection.7.2}%
 \contentsline {section}{\numberline {8}Asuntos Abiertos y Cambios}{12}{section.8}%
 \contentsline {subsection}{\numberline {8.1}Asuntos Abiertos}{12}{subsection.8.1}%
-\contentsline {subsection}{\numberline {8.2}Historial de Cambios}{12}{subsection.8.2}%
-\contentsline {section}{\numberline {A}Glosario}{12}{appendix.Alph1}%
-\contentsline {section}{\numberline {B}Reglas de Negocio}{12}{appendix.Alph2}%
-\contentsline {section}{\numberline {C}Trazabilidad}{12}{appendix.Alph3}%
+\contentsline {subsection}{\numberline {8.2}Historial de Cambios}{15}{subsection.8.2}%
+\contentsline {section}{\numberline {A}Glosario}{16}{appendix.Alph1}%
+\contentsline {section}{\numberline {B}Reglas de Negocio}{18}{appendix.Alph2}%
+\contentsline {section}{\numberline {C}Trazabilidad}{20}{appendix.Alph3}%

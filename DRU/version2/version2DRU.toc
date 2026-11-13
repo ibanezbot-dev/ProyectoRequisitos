@@ -13,7 +13,7 @@
 \contentsline {subsection}{\numberline {4.1}Datos que usan los casos de uso}{35}{subsection.4.1}%
 \contentsline {subsection}{\numberline {4.2}Catálogo de reglas}{40}{subsection.4.2}%
 \contentsline {section}{\numberline {5}Necesidades de calidad observables}{42}{section.5}%
-\contentsline {section}{\numberline {6}Asuntos abiertos y trazabilidad}{43}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Asuntos abiertos}{43}{subsection.6.1}%
-\contentsline {subsection}{\numberline {6.2}Matriz de Trazabilidad}{45}{subsection.6.2}%
-\contentsline {section}{\numberline {A}Glosario}{47}{appendix.Alph1}%
+\contentsline {section}{\numberline {6}Asuntos abiertos y trazabilidad}{44}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Asuntos abiertos}{44}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Matriz de Trazabilidad}{46}{subsection.6.2}%
+\contentsline {section}{\numberline {A}Glosario}{48}{appendix.Alph1}%
