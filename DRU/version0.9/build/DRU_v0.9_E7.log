@@ -1,0 +1,2194 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.14)  15 NOV 2026 22:38
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**"c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex"
+(c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
+File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count283
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2068.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2070.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2072.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2073.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2074.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2076.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2101.
+\U@D=\dimen149
+\l@unhyphenated=\language79
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count284
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4196.
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/es\babel-spanish.tex)
+Package babel Info: Importing font and identification data for spanish
+(babel)             from babel-es.ini. Reported on input line 4320.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/babel-spanish\spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks17
+\es@quotdepth=\count285
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+))
+LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) on input line 5.
+LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1) on input line 5.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks18
+\inpenc@posthook=\toks19
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.sty
+Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count286
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks20
+)
+\csq@reset=\count287
+\csq@gtype=\count288
+\csq@glevel=\count289
+\csq@qlevel=\count290
+\csq@maxlvl=\count291
+\csq@tshold=\count292
+\csq@ltx@everypar=\toks21
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.def
+File: csquotes.def 2026-05-19 v5.2p csquotes generic definitions (JAW)
+)
+Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
+Package csquotes Info: ... configuration file loaded successfully.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.cfg
+File: csquotes.cfg 
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks22
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks23
+\ex@=\dimen150
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen151
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count293
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count294
+\leftroot@=\count295
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count296
+\DOTSCASE@=\count297
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen152
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count298
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count299
+\dotsspace@=\muskip17
+\c@parentequation=\count300
+\dspbrk@lvl=\count301
+\tag@help=\toks24
+\row@=\count302
+\column@=\count303
+\maxfields@=\count304
+\andhelp@=\toks25
+\eqnshift@=\dimen153
+\alignsep@=\dimen154
+\tagshift@=\dimen155
+\tagwidth@=\dimen156
+\totwidth@=\dimen157
+\lineht@=\dimen158
+\@envbody=\toks26
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks27
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count305
+\Gm@cntv=\count306
+\c@Gm@tempcnt=\count307
+\Gm@bindingoffset=\dimen159
+\Gm@wd@mp=\dimen160
+\Gm@odd@mp=\dimen161
+\Gm@even@mp=\dimen162
+\Gm@layoutwidth=\dimen163
+\Gm@layoutheight=\dimen164
+\Gm@layouthoffset=\dimen165
+\Gm@layoutvoffset=\dimen166
+\Gm@dimlist=\toks28
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\helvet.sty
+Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
+\MT@toks=\toks29
+\MT@tempbox=\box55
+\MT@count=\count308
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
+LaTeX Info: Redefining \leftprotrusion on input line 1085.
+\MT@prot@toks=\toks30
+LaTeX Info: Redefining \rightprotrusion on input line 1104.
+LaTeX Info: Redefining \textls on input line 1449.
+\MT@outer@kern=\dimen167
+LaTeX Info: Redefining \microtypecontext on input line 2053.
+LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
+\MT@listname@count=\count309
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdftex.def
+File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
+LaTeX Info: Redefining \lsstyle on input line 944.
+LaTeX Info: Redefining \lslig on input line 944.
+\MT@outer@space=\skip54
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
+)
+LaTeX Info: Redefining \microtypesetup on input line 3065.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/needspace\needspace.sty
+Package: needspace 2025/03/13 v1.3e reserve vertical space
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen168
+\Gin@req@width=\dimen169
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen170
+\ar@mcellbox=\box56
+\extrarowheight=\dimen171
+\NC@list=\toks31
+\extratabsurround=\skip55
+\backup@length=\skip56
+\ar@cellbox=\box57
+)
+\everycr=\toks32
+\minrowclearance=\skip57
+\rownum=\count310
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/ragged2e\ragged2e.sty
+Package: ragged2e 2023/06/22 v3.6 ragged2e Package
+\CenteringLeftskip=\skip58
+\RaggedLeftLeftskip=\skip59
+\RaggedRightLeftskip=\skip60
+\CenteringRightskip=\skip61
+\RaggedLeftRightskip=\skip62
+\RaggedRightRightskip=\skip63
+\CenteringParfillskip=\skip64
+\RaggedLeftParfillskip=\skip65
+\RaggedRightParfillskip=\skip66
+\JustifyingParfillskip=\skip67
+\CenteringParindent=\skip68
+\RaggedLeftParindent=\skip69
+\RaggedRightParindent=\skip70
+\JustifyingParindent=\skip71
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen172
+\lightrulewidth=\dimen173
+\cmidrulewidth=\dimen174
+\belowrulesep=\dimen175
+\belowbottomsep=\dimen176
+\aboverulesep=\dimen177
+\abovetopsep=\dimen178
+\cmidrulesep=\dimen179
+\cmidrulekern=\dimen180
+\defaultaddspace=\dimen181
+\@cmidla=\count311
+\@cmidlb=\count312
+\@aboverulesep=\dimen182
+\@belowrulesep=\dimen183
+\@thisruleclass=\count313
+\@lastruleclass=\count314
+\@thisrulewidth=\dimen184
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip72
+\multirow@cntb=\count315
+\multirow@dima=\skip73
+\bigstrutjot=\dimen185
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen186
+\TX@old@table=\dimen187
+\TX@old@col=\dimen188
+\TX@target=\dimen189
+\TX@delta=\dimen190
+\TX@cols=\count316
+\TX@ftn=\toks33
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip74
+\LTright=\skip75
+\LTpre=\skip76
+\LTpost=\skip77
+\LTchunksize=\count317
+\LTcapwidth=\dimen191
+\LT@head=\box58
+\LT@firsthead=\box59
+\LT@foot=\box60
+\LT@lastfoot=\box61
+\LT@gbox=\box62
+\LT@cols=\count318
+\LT@rows=\count319
+\c@LT@tables=\count320
+\c@LT@chunks=\count321
+\LT@p@ftn=\toks34
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip78
+\enit@outerparindent=\dimen192
+\enit@toks=\toks35
+\enit@inbox=\box63
+\enit@count@id=\count322
+\enitdp@description=\count323
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+\f@nch@headwidth=\skip79
+\f@nch@offset@elh=\skip80
+\f@nch@offset@erh=\skip81
+\f@nch@offset@olh=\skip82
+\f@nch@offset@orh=\skip83
+\f@nch@offset@elf=\skip84
+\f@nch@offset@erf=\skip85
+\f@nch@offset@olf=\skip86
+\f@nch@offset@orf=\skip87
+\f@nch@height=\skip88
+\f@nch@footalignment=\skip89
+\f@nch@widthL=\skip90
+\f@nch@widthC=\skip91
+\f@nch@widthR=\skip92
+\@temptokenb=\toks36
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box64
+\beforetitleunit=\skip93
+\aftertitleunit=\skip94
+\ttl@plus=\dimen193
+\ttl@minus=\dimen194
+\ttl@toksa=\toks37
+\titlewidth=\dimen195
+\titlewidthlast=\dimen196
+\titlewidthfirst=\dimen197
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/mdframed\mdframed.sty
+Package: mdframed 2013/07/01 1.9b: mdframed
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xparse.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2025-12-24 L3 programming layer (loader) 
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count324
+))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-abspage.sty
+Package: zref-abspage 2026-09-16 v2.38 Module abspage for zref (HO)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-base.sty
+Package: zref-base 2026-09-16 v2.38 Module base for zref (HO)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+Package zref Info: New property list: main on input line 772.
+Package zref Info: New property: default on input line 773.
+Package zref Info: New property: page on input line 774.
+)
+\c@abspage=\count325
+Package zref Info: New property: abspage on input line 68.
+)
+\mdf@templength=\skip95
+\c@mdf@globalstyle@cnt=\count326
+\mdf@skipabove@length=\skip96
+\mdf@skipbelow@length=\skip97
+\mdf@leftmargin@length=\skip98
+\mdf@rightmargin@length=\skip99
+\mdf@innerleftmargin@length=\skip100
+\mdf@innerrightmargin@length=\skip101
+\mdf@innertopmargin@length=\skip102
+\mdf@innerbottommargin@length=\skip103
+\mdf@splittopskip@length=\skip104
+\mdf@splitbottomskip@length=\skip105
+\mdf@outermargin@length=\skip106
+\mdf@innermargin@length=\skip107
+\mdf@linewidth@length=\skip108
+\mdf@innerlinewidth@length=\skip109
+\mdf@middlelinewidth@length=\skip110
+\mdf@outerlinewidth@length=\skip111
+\mdf@roundcorner@length=\skip112
+\mdf@footenotedistance@length=\skip113
+\mdf@userdefinedwidth@length=\skip114
+\mdf@needspace@length=\skip115
+\mdf@frametitleaboveskip@length=\skip116
+\mdf@frametitlebelowskip@length=\skip117
+\mdf@frametitlerulewidth@length=\skip118
+\mdf@frametitleleftmargin@length=\skip119
+\mdf@frametitlerightmargin@length=\skip120
+\mdf@shadowsize@length=\skip121
+\mdf@extratopheight@length=\skip122
+\mdf@subtitleabovelinewidth@length=\skip123
+\mdf@subtitlebelowlinewidth@length=\skip124
+\mdf@subtitleaboveskip@length=\skip125
+\mdf@subtitlebelowskip@length=\skip126
+\mdf@subtitleinneraboveskip@length=\skip127
+\mdf@subtitleinnerbelowskip@length=\skip128
+\mdf@subsubtitleabovelinewidth@length=\skip129
+\mdf@subsubtitlebelowlinewidth@length=\skip130
+\mdf@subsubtitleaboveskip@length=\skip131
+\mdf@subsubtitlebelowskip@length=\skip132
+\mdf@subsubtitleinneraboveskip@length=\skip133
+\mdf@subsubtitleinnerbelowskip@length=\skip134
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/mdframed\md-frame-0.mdf
+File: md-frame-0.mdf 2013/07/01\ 1.9b: md-frame-0
+)
+\mdf@frametitlebox=\box65
+\mdf@footnotebox=\box66
+\mdf@splitbox@one=\box67
+\mdf@splitbox@two=\box68
+\mdf@splitbox@save=\box69
+\mdfsplitboxwidth=\skip135
+\mdfsplitboxtotalwidth=\skip136
+\mdfsplitboxheight=\skip137
+\mdfsplitboxdepth=\skip138
+\mdfsplitboxtotalheight=\skip139
+\mdfframetitleboxwidth=\skip140
+\mdfframetitleboxtotalwidth=\skip141
+\mdfframetitleboxheight=\skip142
+\mdfframetitleboxdepth=\skip143
+\mdfframetitleboxtotalheight=\skip144
+\mdffootnoteboxwidth=\skip145
+\mdffootnoteboxtotalwidth=\skip146
+\mdffootnoteboxheight=\skip147
+\mdffootnoteboxdepth=\skip148
+\mdffootnoteboxtotalheight=\skip149
+\mdftotallinewidth=\skip150
+\mdfboundingboxwidth=\skip151
+\mdfboundingboxtotalwidth=\skip152
+\mdfboundingboxheight=\skip153
+\mdfboundingboxdepth=\skip154
+\mdfboundingboxtotalheight=\skip155
+\mdf@freevspace@length=\skip156
+\mdf@horizontalwidthofbox@length=\skip157
+\mdf@verticalmarginwhole@length=\skip158
+\mdf@horizontalspaceofbox=\skip159
+\mdfsubtitleheight=\skip160
+\mdfsubsubtitleheight=\skip161
+\c@mdfcountframes=\count327
+
+****** mdframed patching \endmdf@trivlist
+
+****** -- success******
+
+\mdf@envdepth=\count328
+\c@mdf@env@i=\count329
+\c@mdf@env@ii=\count330
+\c@mdf@zref@counter=\count331
+Package zref Info: New property: mdf@pagevalue on input line 895.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen198
+\captionmargin=\dimen199
+\caption@leftmargin=\dimen256
+\caption@rightmargin=\dimen257
+\caption@width=\dimen258
+\caption@indent=\dimen259
+\caption@parindent=\dimen260
+\caption@hangindent=\dimen261
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count332
+\c@continuedfloat=\count333
+Package caption Info: longtable package is loaded.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count334
+\float@exts=\toks38
+\float@box=\box70
+\@float@everytoks=\toks39
+\@floatcapt=\box71
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-common.tex
+\pgfutil@everybye=\toks40
+\pgfutil@tempdima=\dimen262
+\pgfutil@tempdimb=\dimen263
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-latex.def
+\pgfutil@abb=\box72
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.code.tex (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks41
+\pgfkeys@temptoks=\toks42
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeyslibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks43
+))
+\pgf@x=\dimen264
+\pgf@y=\dimen265
+\pgf@xa=\dimen266
+\pgf@ya=\dimen267
+\pgf@xb=\dimen268
+\pgf@yb=\dimen269
+\pgf@xc=\dimen270
+\pgf@yc=\dimen271
+\pgf@xd=\dimen272
+\pgf@yd=\dimen273
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count335
+\c@pgf@countb=\count336
+\c@pgf@countc=\count337
+\c@pgf@countd=\count338
+\t@pgf@toka=\toks44
+\t@pgf@tokb=\toks45
+\t@pgf@tokc=\toks46
+\pgf@sys@id@count=\count339
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cfg
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-pdftex.def
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+))) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count340
+\pgfsyssoftpath@bigbuffer@items=\count341
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser.code.tex
+\pgfmath@dimen=\dimen274
+\pgfmath@count=\count342
+\pgfmath@box=\box73
+\pgfmath@toks=\toks47
+\pgfmath@stack@operand=\toks48
+\pgfmath@stack@operation=\toks49
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.random.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.base.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.round.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count343
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen275
+\pgf@picmaxx=\dimen276
+\pgf@picminy=\dimen277
+\pgf@picmaxy=\dimen278
+\pgf@pathminx=\dimen279
+\pgf@pathmaxx=\dimen280
+\pgf@pathminy=\dimen281
+\pgf@pathmaxy=\dimen282
+\pgf@xx=\dimen283
+\pgf@xy=\dimen284
+\pgf@yx=\dimen285
+\pgf@yy=\dimen286
+\pgf@zx=\dimen287
+\pgf@zy=\dimen288
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen289
+\pgf@path@lasty=\dimen290
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen291
+\pgf@shorten@start@additional=\dimen292
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box74
+\pgf@hbox=\box75
+\pgf@layerbox@main=\box76
+\pgf@picture@serial@count=\count344
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen293
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen294
+\pgf@pt@y=\dimen295
+\pgf@pt@temp=\dimen296
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen297
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen298
+\pgf@sys@shading@range@num=\count345
+\pgf@shadingcount=\count346
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box77
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box78
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen299
+\pgf@nodesepend=\dimen300
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.code.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen301
+\pgffor@skip=\dimen302
+\pgffor@stack=\toks50
+\pgffor@toks=\toks51
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count347
+\pgfplotmarksize=\dimen303
+)
+\tikz@lastx=\dimen304
+\tikz@lasty=\dimen305
+\tikz@lastxsaved=\dimen306
+\tikz@lastysaved=\dimen307
+\tikz@lastmovetox=\dimen308
+\tikz@lastmovetoy=\dimen309
+\tikzleveldistance=\dimen310
+\tikzsiblingdistance=\dimen311
+\tikz@figbox=\box79
+\tikz@figbox@bg=\box80
+\tikz@tempbox=\box81
+\tikz@tempbox@bg=\box82
+\tikztreelevel=\count348
+\tikznumberofchildren=\count349
+\tikznumberofcurrentchild=\count350
+\tikz@fig@count=\count351
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count352
+\pgfmatrixcurrentcolumn=\count353
+\pgf@matrix@numberofcolumns=\count354
+)
+\tikz@expandcount=\count355
+
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.geometric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\pgflibraryshapes.geometric.code.tex
+File: pgflibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.multipart.code.tex
+File: tikzlibraryshapes.multipart.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\pgflibraryshapes.multipart.code.tex
+File: pgflibraryshapes.multipart.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodepartlowerbox=\box83
+\pgfnodeparttwobox=\box84
+\pgfnodepartthreebox=\box85
+\pgfnodepartfourbox=\box86
+\pgfnodeparttwentybox=\box87
+\pgfnodepartnineteenbox=\box88
+\pgfnodeparteighteenbox=\box89
+\pgfnodepartseventeenbox=\box90
+\pgfnodepartsixteenbox=\box91
+\pgfnodepartfifteenbox=\box92
+\pgfnodepartfourteenbox=\box93
+\pgfnodepartthirteenbox=\box94
+\pgfnodeparttwelvebox=\box95
+\pgfnodepartelevenbox=\box96
+\pgfnodeparttenbox=\box97
+\pgfnodepartninebox=\box98
+\pgfnodeparteightbox=\box99
+\pgfnodepartsevenbox=\box100
+\pgfnodepartsixbox=\box101
+\pgfnodepartfivebox=\box102
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryarrows.meta.code.tex
+File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowinset=\dimen312
+\pgfarrowlength=\dimen313
+\pgfarrowwidth=\dimen314
+\pgfarrowlinewidth=\dimen315
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryfit.code.tex
+File: tikzlibraryfit.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarycalc.code.tex
+File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarybackgrounds.code.tex
+File: tikzlibrarybackgrounds.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@layerbox@background=\box103
+\pgf@layerboxsaved@background=\box104
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count356
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\@linkdim=\dimen316
+\Hy@linkcounter=\count357
+\Hy@pagecounter=\count358
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count359
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 4066.
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count360
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen317
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count361
+\Field@Width=\dimen318
+\Fld@charsize=\dimen319
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring ON on input line 6096.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count362
+\c@Item=\count363
+\c@Hfootnote=\count364
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
+\HyAnn@Count=\count365
+\Fld@listcount=\count366
+\c@bookmark@seq@number=\count367
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+)
+\Hy@SectionHShift=\skip162
+)
+Package csquotes Info: Checking for multilingual support...
+Package csquotes Info: ... found 'babel' package.
+Package csquotes Info: Adjusting default style.
+Package csquotes Info: Redefining alias 'default' -> 'spanish'.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 115.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
+File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
+) (c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRU\build\DRU_v0.9_E7.aux
+LaTeX Info: Redefining \. on input line 12.
+LaTeX Info: Redefining \% on input line 12.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 12.
+)
+\openout1 = `DRU_v0.9_E7.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 115.
+LaTeX Font Info:    ... okay on input line 115.
+LaTeX Info: Redefining \. on input line 115.
+LaTeX Info: Redefining \% on input line 115.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(42.67912pt, 512.14963pt, 42.67912pt)
+* v-part:(T,H,B)=(42.67912pt, 759.6886pt, 42.67912pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=512.14963pt
+* \textheight=759.6886pt
+* \oddsidemargin=-29.59087pt
+* \evensidemargin=-29.59087pt
+* \topmargin=-78.59087pt
+* \headheight=24.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=50.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+LaTeX Info: Redefining \microtypecontext on input line 115.
+Package microtype Info: Applying patch `item' on input line 115.
+Package microtype Info: Applying patch `toc' on input line 115.
+Package microtype Info: Applying patch `eqnum' on input line 115.
+Package microtype Info: Applying patch `footnote' on input line 115.
+Package microtype Info: Applying patch `verbatim' on input line 115.
+LaTeX Info: Redefining \microtypesetup on input line 115.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+Package microtype Info: Patching command `\showhyphens'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `phv' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count368
+\scratchdimen=\dimen320
+\scratchbox=\box105
+\nofMPsegments=\count369
+\nofMParguments=\count370
+\everyMPshowfont=\toks52
+\MPscratchCnt=\count371
+\MPscratchDim=\dimen321
+\MPnumerator=\count372
+\makeMPintoPDFobject=\count373
+\everyMPtoPDFconversion=\toks53
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: End \AtBeginDocument code.
+Package hyperref Info: Link coloring ON on input line 115.
+ (c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRU\build\DRU_v0.9_E7.out) (c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRU\build\DRU_v0.9_E7.out)
+\@outlinefile=\write4
+\openout4 = `DRU_v0.9_E7.out'.
+
+Package hyperref Info: Option `pageanchor' set `false' on input line 116.
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <12> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 128.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msa on input line 132.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 132.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+) [1
+
+{C:/Users/bzemi/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+Package hyperref Info: Option `pageanchor' set `true' on input line 144.
+
+Overfull \hbox (3.99783pt too wide) in paragraph at lines 165--165
+ []|\T1/phv/b/n/10 (-20) Versión| 
+ []
+
+
+Overfull \hbox (3.99783pt too wide) in paragraph at lines 171--171
+ []|\T1/phv/b/n/10 (-20) Versión| 
+ []
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 182--182
+ []|\T1/phv/m/n/10 (-20) 22/10/2026| 
+ []
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 183--183
+ []|\T1/phv/m/n/10 (-20) 24/10/2026| 
+ []
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 184--184
+ []|\T1/phv/m/n/10 (-20) 26/10/2026| 
+ []
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 185--185
+ []|\T1/phv/m/n/10 (-20) 02/11/2026| 
+ []
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 186--186
+ []|\T1/phv/m/n/10 (-20) 03/11/2026| 
+ []
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 187--187
+ []|\T1/phv/m/n/10 (-20) 04/11/2026| 
+ []
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 188--188
+ []|\T1/phv/m/n/10 (-20) 08/11/2026| 
+ []
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 189--189
+ []|\T1/phv/m/n/10 (-20) 11/11/2026| 
+ []
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 190--190
+ []|\T1/phv/m/n/10 (-20) 11/11/2026| 
+ []
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 191--191
+ []|\T1/phv/m/n/10 (-20) 15/11/2026| 
+ []
+
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 191.
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 192--192
+ []|\T1/phv/m/n/10 (-20) 15/11/2026| 
+ []
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 1 undefined on input line 192.
+
+
+LaTeX Warning: Hyper reference `rn:10' on page 1 undefined on input line 192.
+
+
+Overfull \hbox (0.66884pt too wide) in paragraph at lines 193--193
+ []|\T1/phv/m/n/10 (-20) 15/11/2026| 
+ []
+
+
+Overfull \hbox (1.73729pt too wide) in paragraph at lines 193--193
+ []|\T1/phv/m/n/10 (-20) Coherencia| 
+ []
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:194: ignored error: Infinite glue shrinkage found in box being split [1] [2] (c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRU\build\DRU_v0.9_E7.toc
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+)
+\tf@toc=\write5
+\openout5 = `DRU_v0.9_E7.toc'.
+
+LaTeX Info: Redefining \. on input line 198.
+LaTeX Info: Redefining \% on input line 198.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 198.
+ [3]
+Overfull \hbox (512.14963pt too wide) detected at line 234
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 241
+[]
+ []
+
+LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10> not available
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 255.
+
+LaTeX Warning: Hyper reference `rn:04' on page 4 undefined on input line 269.
+
+LaTeX Info: Redefining \. on input line 288.
+LaTeX Info: Redefining \% on input line 288.
+[4]
+LaTeX Info: Redefining \. on input line 354.
+LaTeX Info: Redefining \% on input line 354.
+ [5]
+Overfull \hbox (512.14963pt too wide) detected at line 378
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 385
+[]
+ []
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:413: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 413.
+LaTeX Info: Redefining \% on input line 413.
+ [6]
+Overfull \hbox (512.14963pt too wide) detected at line 427
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 434
+[]
+ []
+
+LaTeX Info: Redefining \. on input line 464.
+LaTeX Info: Redefining \% on input line 464.
+[7]
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:464: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 464.
+LaTeX Info: Redefining \% on input line 464.
+ [8]
+Overfull \hbox (512.14963pt too wide) detected at line 478
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 485
+[]
+ []
+
+LaTeX Info: Redefining \. on input line 519.
+LaTeX Info: Redefining \% on input line 519.
+[9]
+<CasosDeUso.jpeg, id=294, 1002.74625pt x 1606.0pt>
+File: CasosDeUso.jpeg Graphic file (type jpg)
+<use CasosDeUso.jpeg>
+Package pdftex.def Info: CasosDeUso.jpeg  used on input line 529.
+(pdftex.def)             Requested size: 512.14963pt x 820.29897pt.
+
+
+LaTeX Warning: Float too large for page by 97.81036pt on input line 619.
+
+LaTeX Info: Redefining \. on input line 621.
+LaTeX Info: Redefining \% on input line 621.
+[10]
+LaTeX Info: Redefining \. on input line 621.
+LaTeX Info: Redefining \% on input line 621.
+ [11 <./CasosDeUso.jpeg>]
+Overfull \hbox (512.14963pt too wide) detected at line 636
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 643
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 12 undefined on input line 671.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 12 undefined on input line 671.
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 12 undefined on input line 673.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 12 undefined on input line 675.
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 12 undefined on input line 675.
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 12 undefined on input line 689.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 12 undefined on input line 697.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 12 undefined on input line 697.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 12 undefined on input line 714.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 12 undefined on input line 714.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 12 undefined on input line 714.
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 12 undefined on input line 714.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:719: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 719.
+LaTeX Info: Redefining \% on input line 719.
+ [12]
+LaTeX Info: Redefining \. on input line 723.
+LaTeX Info: Redefining \% on input line 723.
+ [13]
+Overfull \hbox (512.14963pt too wide) detected at line 734
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 741
+[]
+ []
+
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <9> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 761.
+LaTeX Font Info:    Font shape `T1/phv/b/it' in size <9> not available
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 761.
+
+LaTeX Warning: Hyper reference `rn:01' on page 14 undefined on input line 771.
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 14 undefined on input line 771.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 14 undefined on input line 773.
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 14 undefined on input line 773.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 14 undefined on input line 778.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 14 undefined on input line 778.
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 14 undefined on input line 785.
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 14 undefined on input line 792.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 14 undefined on input line 806.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 14 undefined on input line 806.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 14 undefined on input line 806.
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 14 undefined on input line 806.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:812: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 812.
+LaTeX Info: Redefining \% on input line 812.
+ [14]
+LaTeX Info: Redefining \. on input line 816.
+LaTeX Info: Redefining \% on input line 816.
+ [15]
+Overfull \hbox (512.14963pt too wide) detected at line 826
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 833
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:06' on page 16 undefined on input line 862.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 16 undefined on input line 863.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 16 undefined on input line 864.
+
+
+LaTeX Warning: Hyper reference `rn:06' on page 16 undefined on input line 868.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 16 undefined on input line 882.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 16 undefined on input line 889.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 16 undefined on input line 889.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 16 undefined on input line 889.
+
+
+LaTeX Warning: Hyper reference `rn:06' on page 16 undefined on input line 889.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:895: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 895.
+LaTeX Info: Redefining \% on input line 895.
+ [16]
+LaTeX Info: Redefining \. on input line 899.
+LaTeX Info: Redefining \% on input line 899.
+ [17]
+Overfull \hbox (512.14963pt too wide) detected at line 909
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 916
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:05' on page 18 undefined on input line 934.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 18 undefined on input line 934.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 18 undefined on input line 942.
+
+
+LaTeX Warning: Hyper reference `rn:05' on page 18 undefined on input line 946.
+
+
+LaTeX Warning: Hyper reference `rn:05' on page 18 undefined on input line 947.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 18 undefined on input line 950.
+
+
+LaTeX Warning: Hyper reference `rn:05' on page 18 undefined on input line 953.
+
+
+LaTeX Warning: Hyper reference `rn:05' on page 18 undefined on input line 955.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 18 undefined on input line 961.
+
+
+LaTeX Warning: Hyper reference `rn:05' on page 18 undefined on input line 961.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:967: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 967.
+LaTeX Info: Redefining \% on input line 967.
+ [18]
+LaTeX Info: Redefining \. on input line 972.
+LaTeX Info: Redefining \% on input line 972.
+ [19]
+Overfull \hbox (512.14963pt too wide) detected at line 983
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 990
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 20 undefined on input line 1018.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 20 undefined on input line 1027.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 20 undefined on input line 1033.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 20 undefined on input line 1035.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 20 undefined on input line 1039.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 20 undefined on input line 1039.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 20 undefined on input line 1039.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1045: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1045.
+LaTeX Info: Redefining \% on input line 1045.
+ [20]
+LaTeX Info: Redefining \. on input line 1050.
+LaTeX Info: Redefining \% on input line 1050.
+ [21]
+Overfull \hbox (512.14963pt too wide) detected at line 1061
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1068
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 22 undefined on input line 1097.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 22 undefined on input line 1098.
+
+
+LaTeX Warning: Hyper reference `rn:07' on page 22 undefined on input line 1099.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 22 undefined on input line 1101.
+
+
+LaTeX Warning: Hyper reference `rn:07' on page 22 undefined on input line 1101.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 22 undefined on input line 1104.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 22 undefined on input line 1119.
+
+
+LaTeX Warning: Hyper reference `rn:07' on page 22 undefined on input line 1119.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1125: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1125.
+LaTeX Info: Redefining \% on input line 1125.
+ [22]
+LaTeX Info: Redefining \. on input line 1130.
+LaTeX Info: Redefining \% on input line 1130.
+ [23]
+Overfull \hbox (512.14963pt too wide) detected at line 1140
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1147
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 24 undefined on input line 1177.
+
+
+LaTeX Warning: Hyper reference `rn:09' on page 24 undefined on input line 1177.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 24 undefined on input line 1179.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 24 undefined on input line 1181.
+
+
+LaTeX Warning: Hyper reference `rn:09' on page 24 undefined on input line 1181.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 24 undefined on input line 1189.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 24 undefined on input line 1198.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 24 undefined on input line 1198.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 24 undefined on input line 1198.
+
+
+LaTeX Warning: Hyper reference `rn:09' on page 24 undefined on input line 1198.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1204: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1204.
+LaTeX Info: Redefining \% on input line 1204.
+ [24]
+LaTeX Info: Redefining \. on input line 1208.
+LaTeX Info: Redefining \% on input line 1208.
+ [25]
+Overfull \hbox (512.14963pt too wide) detected at line 1218
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1225
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:10' on page 26 undefined on input line 1253.
+
+
+LaTeX Warning: Hyper reference `rn:10' on page 26 undefined on input line 1256.
+
+
+LaTeX Warning: Hyper reference `rn:10' on page 26 undefined on input line 1259.
+
+
+LaTeX Warning: Hyper reference `rn:10' on page 26 undefined on input line 1276.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1282: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1282.
+LaTeX Info: Redefining \% on input line 1282.
+ [26]
+LaTeX Info: Redefining \. on input line 1286.
+LaTeX Info: Redefining \% on input line 1286.
+ [27]
+Overfull \hbox (512.14963pt too wide) detected at line 1297
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1304
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 28 undefined on input line 1334.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 28 undefined on input line 1338.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 28 undefined on input line 1350.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1356: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1356.
+LaTeX Info: Redefining \% on input line 1356.
+ [28]
+LaTeX Info: Redefining \. on input line 1361.
+LaTeX Info: Redefining \% on input line 1361.
+ [29]
+Overfull \hbox (512.14963pt too wide) detected at line 1371
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1378
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 30 undefined on input line 1408.
+
+
+LaTeX Warning: Hyper reference `rn:07' on page 30 undefined on input line 1408.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 30 undefined on input line 1417.
+
+
+LaTeX Warning: Hyper reference `rn:07' on page 30 undefined on input line 1417.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 30 undefined on input line 1431.
+
+
+LaTeX Warning: Hyper reference `rn:07' on page 30 undefined on input line 1431.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1437: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1437.
+LaTeX Info: Redefining \% on input line 1437.
+ [30]
+LaTeX Info: Redefining \. on input line 1438.
+LaTeX Info: Redefining \% on input line 1438.
+ [31]
+Overfull \hbox (512.14963pt too wide) detected at line 1461
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1464--1464
+[]|\T1/phv/b/n/10 (+20) Respuesta Es-pe-ra-da
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1460--1466
+[] [] [] [] [] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1468
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1471--1471
+[]|\T1/phv/b/n/10 (+20) Respuesta Es-pe-ra-da
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1466--1473
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1473--1477
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1477--1480
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1482--1482
+[]|\T1/phv/m/n/10 (+20) Un ES-TU-DIAN-TE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1482--1482
+\T1/phv/m/n/10 (+20) DIS-CA-PA-CI-DAD
+ []
+
+
+Underfull \hbox (badness 1024) in paragraph at lines 1482--1482
+\T1/phv/m/n/10 (+20) re-quie-re la adap-ta-
+ []
+
+
+Underfull \hbox (badness 3746) in paragraph at lines 1482--1482
+[]|\T1/phv/m/n/10 (+20) Registrar la \T1/phv/b/n/10 (+20) Au-to-ri-za-
+ []
+
+
+Underfull \hbox (badness 4467) in paragraph at lines 1484--1484
+[]|\T1/phv/m/n/10 (+20) Un DO-CEN-TE re-
+ []
+
+
+Underfull \hbox (badness 1748) in paragraph at lines 1484--1484
+\T1/phv/b/n/10 (+20) de Ori-gen \T1/phv/m/n/10 (+20) en es-ta-do
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1488--1488
+[]|\T1/phv/m/n/10 (+20) La AD-MI-NIS-TRA-
+ []
+
+
+Underfull \hbox (badness 1430) in paragraph at lines 1488--1488
+\T1/phv/m/n/10 (+20) CIÓN DE LA UAT
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1488--1488
+\T1/phv/m/n/10 (+20) se-lec-cio-na una
+ []
+
+
+Underfull \hbox (badness 3826) in paragraph at lines 1488--1488
+\T1/phv/m/n/10 (+20) por el es-tu-dian-te^^T
+ []
+
+
+Underfull \hbox (badness 4927) in paragraph at lines 1488--1488
+[]|\T1/phv/m/n/10 (+20) Registrar el \T1/phv/b/n/10 (+20) Acuer-do
+ []
+
+
+Underfull \hbox (badness 2042) in paragraph at lines 1490--1490
+\T1/phv/m/n/10 (+20) so-li-ci-ta re-gis-trar el
+ []
+
+
+Underfull \hbox (badness 1077) in paragraph at lines 1490--1490
+[]|\T1/phv/m/n/10 (+20) Almacenar el \T1/phv/b/n/10 (+20) Ma-te-rial
+ []
+
+
+Underfull \hbox (badness 1888) in paragraph at lines 1490--1490
+\T1/phv/b/n/10 (+20) Adap-ta-do\T1/phv/m/n/10 (+20) , cam-biar el
+ []
+
+
+Underfull \hbox (badness 1163) in paragraph at lines 1492--1492
+\T1/phv/m/n/10 (+20) CA-PA-CI-DAD re-vi-sa
+ []
+
+
+Underfull \hbox (badness 1163) in paragraph at lines 1492--1492
+\T1/phv/b/n/10 (+20) do \T1/phv/m/n/10 (+20) de su so-li-ci-tud
+ []
+
+
+Underfull \hbox (badness 1147) in paragraph at lines 1496--1496
+\T1/phv/m/n/10 (+20) tra-da, equi-po uti-li-za-do,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1498--1498
+[]|\T1/phv/m/n/10 (+20) Un SO-LI-CI-TAN-TE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1498--1498
+\T1/phv/m/n/10 (+20) EX-TERNO so-li-ci-ta
+ []
+
+
+Underfull \hbox (badness 1033) in paragraph at lines 1500--1500
+\T1/phv/m/n/10 (+20) o la AD-MI-NIS-TRA-
+ []
+
+
+Underfull \hbox (badness 1430) in paragraph at lines 1500--1500
+\T1/phv/m/n/10 (+20) CIÓN DE LA UAT
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1500--1500
+\T1/phv/m/n/10 (+20) re-que-ri-mien-to de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1502--1502
+[]|\T1/phv/m/sl/10 (+20) (Propuesta su-je-ta
+ []
+
+
+Underfull \hbox (badness 2158) in paragraph at lines 1502--1502
+\T1/phv/m/sl/10 (+20) a con-fir-ma-ción) \T1/phv/m/n/10 (+20) El
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1502--1502
+\T1/phv/b/n/10 (+20) en coor-di-na-ción
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1502--1502
+\T1/phv/b/n/10 (+20) CENDHIU/PUEI
+ []
+
+
+Underfull \hbox (badness 3271) in paragraph at lines 1502--1502
+\T1/phv/m/n/10 (+20) ad-mi-ti-dos con dis-
+ []
+
+
+Underfull \hbox (badness 7740) in paragraph at lines 1502--1502
+\T1/phv/m/n/10 (+20) ca-pa-ci-dad tras el
+ []
+
+
+Underfull \hbox (badness 3977) in paragraph at lines 1504--1504
+[]|\T1/phv/m/n/10 (+20) Al ini-ciar un nue-
+ []
+
+
+Underfull \hbox (badness 1728) in paragraph at lines 1504--1504
+\T1/phv/m/n/10 (+20) DE LA UAT so-li-ci-
+ []
+
+
+Underfull \hbox (badness 1019) in paragraph at lines 1506--1506
+[]|\T1/phv/m/n/10 (+20) Durante el pe-rio-do
+ []
+
+
+Underfull \hbox (badness 1789) in paragraph at lines 1506--1506
+\T1/phv/m/n/10 (+20) la con-vo-ca-to-ria de
+ []
+
+
+Underfull \hbox (badness 1546) in paragraph at lines 1508--1508
+\T1/phv/m/n/10 (+20) si-tio, con-tin-gen-cias de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1508--1508
+\T1/phv/b/n/10 (+20) cen-tra-do Es-ta-dís-ti-co
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1510--1510
+\T1/phv/m/n/10 (+20) de se-mes-tre, la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1510--1510
+\T1/phv/m/n/10 (+20) COOR-DI-NA-CIÓN
+ []
+
+
+Underfull \hbox (badness 1701) in paragraph at lines 1510--1510
+\T1/phv/m/n/10 (+20) ge-ne-rar el in-for-me
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1510--1510
+\T1/phv/m/n/10 (+20) es-ta-dís-ti-co se-mes-
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1480--1512
+[] [] [] [] [] []
+ []
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1512: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1512.
+LaTeX Info: Redefining \% on input line 1512.
+ [32]
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1512: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1512.
+LaTeX Info: Redefining \% on input line 1512.
+ [33]
+LaTeX Info: Redefining \. on input line 1518.
+LaTeX Info: Redefining \% on input line 1518.
+ [34]
+Overfull \hbox (512.14963pt too wide) detected at line 1540
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1547
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 35 undefined on input line 1561.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 35 undefined on input line 1561.
+
+
+LaTeX Warning: Hyper reference `rn:06' on page 35 undefined on input line 1565.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 35 undefined on input line 1567.
+
+
+LaTeX Warning: Hyper reference `rn:05' on page 35 undefined on input line 1569.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 35 undefined on input line 1569.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 35 undefined on input line 1571.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 35 undefined on input line 1575.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 35 undefined on input line 1581.
+
+
+LaTeX Warning: Hyper reference `rn:10' on page 35 undefined on input line 1583.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 35 undefined on input line 1585.
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1601
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1608
+[]
+ []
+
+LaTeX Info: Redefining \. on input line 1644.
+LaTeX Info: Redefining \% on input line 1644.
+[35]
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1644: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1644.
+LaTeX Info: Redefining \% on input line 1644.
+ [36]
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1644: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1644.
+LaTeX Info: Redefining \% on input line 1644.
+ [37]
+LaTeX Info: Redefining \. on input line 1646.
+LaTeX Info: Redefining \% on input line 1646.
+ [38]
+Overfull \hbox (512.14963pt too wide) detected at line 1666
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1673
+[]
+ []
+
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+LaTeX Warning: Hyper reference `rn:02' on page 39 undefined on input line 1688.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 39 undefined on input line 1689.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 39 undefined on input line 1692.
+
+<ModeloConceptual.jpg, id=780, 1314.71175pt x 846.7635pt>
+File: ModeloConceptual.jpg Graphic file (type jpg)
+<use ModeloConceptual.jpg>
+Package pdftex.def Info: ModeloConceptual.jpg  used on input line 1706.
+(pdftex.def)             Requested size: 512.14963pt x 329.86174pt.
+LaTeX Info: Redefining \. on input line 1774.
+LaTeX Info: Redefining \% on input line 1774.
+[39]
+
+LaTeX Warning: Hyper reference `rn:01' on page 40 undefined on input line 1781.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 40 undefined on input line 1781.
+
+
+LaTeX Warning: Hyper reference `rn:05' on page 40 undefined on input line 1781.
+
+
+LaTeX Warning: Hyper reference `rn:06' on page 40 undefined on input line 1781.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 40 undefined on input line 1781.
+
+
+LaTeX Warning: Hyper reference `rn:09' on page 40 undefined on input line 1781.
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1796
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1795--1801
+[] [] [] [] [] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1803
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1801--1808
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1808--1811
+[] [] [] [] [] []
+ []
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 40 undefined on input line 1813.
+
+
+LaTeX Warning: Hyper reference `rn:06' on page 40 undefined on input line 1814.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 40 undefined on input line 1815.
+
+
+LaTeX Warning: Hyper reference `rn:05' on page 40 undefined on input line 1816.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 40 undefined on input line 1821.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 40 undefined on input line 1822.
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1811--1823
+[] [] [] [] [] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1837
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1836--1842
+[] [] [] [] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1844
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1842--1849
+[] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1849--1852
+[] [] [] [] []
+ []
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 40 undefined on input line 1856.
+
+
+LaTeX Warning: Hyper reference `rn:09' on page 40 undefined on input line 1856.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 40 undefined on input line 1859.
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1852--1862
+[] [] [] [] []
+ []
+
+LaTeX Info: Redefining \. on input line 1862.
+LaTeX Info: Redefining \% on input line 1862.
+[40 <./ModeloConceptual.jpg>]
+Overfull \hbox (512.14963pt too wide) detected at line 1887
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1894
+[]
+ []
+
+
+Overfull \hbox (3.49448pt too wide) in paragraph at lines 1910--1910
+\T1/phv/m/n/9 (-20) Accesibilidad. 
+ []
+
+LaTeX Info: Redefining \. on input line 1912.
+LaTeX Info: Redefining \% on input line 1912.
+[41]
+LaTeX Info: Redefining \. on input line 1919.
+LaTeX Info: Redefining \% on input line 1919.
+ [42] (Asuntos_Abiertos.tex
+Overfull \hbox (512.14963pt too wide) detected at line 13
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 20
+[]
+ []
+
+Asuntos_Abiertos.tex:60: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 60.
+LaTeX Info: Redefining \% on input line 60.
+ [43]
+Asuntos_Abiertos.tex:60: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 60.
+LaTeX Info: Redefining \% on input line 60.
+ [44])
+Overfull \hbox (512.14963pt too wide) detected at line 1944
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1951
+[]
+ []
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 45 undefined on input line 1965.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 45 undefined on input line 1967.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 45 undefined on input line 1967.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 45 undefined on input line 1969.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 45 undefined on input line 1971.
+
+
+LaTeX Warning: Hyper reference `rn:05' on page 45 undefined on input line 1971.
+
+
+LaTeX Warning: Hyper reference `rn:06' on page 45 undefined on input line 1971.
+
+
+LaTeX Warning: Hyper reference `rn:01' on page 45 undefined on input line 1973.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 45 undefined on input line 1973.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 45 undefined on input line 1973.
+
+
+LaTeX Warning: Hyper reference `rn:09' on page 45 undefined on input line 1973.
+
+
+LaTeX Warning: Hyper reference `rn:02' on page 45 undefined on input line 1975.
+
+
+LaTeX Warning: Hyper reference `rn:04' on page 45 undefined on input line 1975.
+
+
+LaTeX Warning: Hyper reference `rn:09' on page 45 undefined on input line 1975.
+
+
+LaTeX Warning: Hyper reference `rn:08' on page 45 undefined on input line 1977.
+
+
+LaTeX Warning: Hyper reference `rn:03' on page 45 undefined on input line 1979.
+
+
+LaTeX Warning: Hyper reference `rn:07' on page 45 undefined on input line 1979.
+
+
+LaTeX Warning: Hyper reference `rn:10' on page 45 undefined on input line 1979.
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRU/DRU_v0.9_E7.tex:1981: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1981.
+LaTeX Info: Redefining \% on input line 1981.
+ [45]
+LaTeX Info: Redefining \. on input line 1984.
+LaTeX Info: Redefining \% on input line 1984.
+ [46] (Glosario.tex
+Overfull \hbox (512.14963pt too wide) detected at line 5
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 4--8
+[] [] [] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 9
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 8--12
+[] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 12--13
+[] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 13--14
+[] [] [] []
+ []
+
+
+Overfull \hbox (12.2468pt too wide) in paragraph at lines 21--21
+[]|\T1/phv/b/n/9 (-20) Autoidentificación 
+ []
+
+
+Overfull \hbox (2.25026pt too wide) in paragraph at lines 45--45
+[]|\T1/phv/b/n/9 (-20) Discapacidades 
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 14--82
+[] [] [] []
+ []
+
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [47]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [48]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [49]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [50]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [51]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [52])
+LaTeX Info: Redefining \. on input line 1995.
+LaTeX Info: Redefining \% on input line 1995.
+ [53] (c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRU\build\DRU_v0.9_E7.aux
+LaTeX Info: Redefining \. on input line 12.
+LaTeX Info: Redefining \% on input line 12.
+)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+Package rerunfilecheck Info: File `DRU_v0.9_E7.out' has not changed.
+(rerunfilecheck)             Checksum: CBBCB9C5C4061E7332692AEB37744E14;3119.
+ ) 
+Here is how much of TeX's memory you used:
+ 31292 strings out of 467871
+ 585498 string characters out of 5418375
+ 1280332 words of memory out of 5000000
+ 58816 multiletter control sequences out of 15000+600000
+ 716806 words of font info for 525 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 88i,13n,94p,2167b,847s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\bzemi\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on "c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRU\build\DRU_v0.9_E7.pdf" (54 pages, 906104 bytes).
+PDF statistics:
+ 1068 PDF objects out of 1200 (max. 8388607)
+ 174 named destinations out of 1000 (max. 500000)
+ 88743 words of extra memory for PDF output out of 89155 (max. 10000000)
+

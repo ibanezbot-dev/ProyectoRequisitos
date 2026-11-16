@@ -1,0 +1,60 @@
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\centering\arraybackslash}p{1.1cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-1.1cm-2.4cm-3.4cm-2.5cm-8\tabcolsep\relax}
+    >{\raggedright\arraybackslash}p{2.4cm}
+    >{\raggedright\arraybackslash}p{3.4cm}
+    >{\raggedright\arraybackslash}p{2.5cm}
+    @{}
+}
+\caption{Tabla de asuntos abiertos del DRU} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Asunto Abierto y Decisión que Espera} & \textbf{A Quién se le Consultará} & \textbf{Impacto en el DRU (Caso, Paso, Regla o PC que cambia)} & \textbf{Evidencia}\\
+\midrule
+\endfirsthead
+
+\caption[]{Tabla de asuntos abiertos del DRU (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Asunto Abierto y Decisión que Espera} & \textbf{A Quién se le Consultará} & \textbf{Impacto en el DRU (Caso, Paso, Regla o PC que cambia)} & \textbf{Evidencia}\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{5}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\textbf{AA-01} \label{id:AA-01} & \textbf{Pregunta:} ¿Cuál es el mecanismo técnico y administrativo mediante el cual la DGAE y el CENDHIU/PUEI notificarán preventivamente a la UAT sobre los aspirantes admitidos con discapacidad tras el examen de ingreso, y qué áreas de la Facultad intervienen cuando un caso requiere gestión externa? \newline \textbf{Decisión que espera:} Confirmar si existirá un envío electrónico o archivo desde el sistema de la DGAE/CENDHIU y el listado oficial de áreas externas. & CENDHIU / Coordinación PUEI y Coordinación de la UAT & Desbloquea el evento propuesto EV-09 en el cuadro 16, define si se incorpora un flujo de pre-registro antes de CU-07 y precisa el catálogo de dependencias en FA-02 de CU-03. & RC-P04-02, RC-P04-03, RC-P05-02, RC-CIE-01, PY-01 AA-01, DOC-46 \\
+\addlinespace
+\textbf{AA-02} \label{id:AA-02} & \textbf{Pregunta:} ¿Qué proporción estimada de estudiantes con discapacidades invisibles o psicosociales no recibe apoyo hoy por falta de un proceso formal, y cómo se vinculará el cuestionario del Censo universitario con la UAT? \newline \textbf{Decisión que espera:} Autorizar el cuestionario de autoidentificación voluntaria al iniciar el registro. & CENDHIU / Coordinación PUEI y Coordinación de la UAT & Modifica el evento EV-11, el flujo alterno FA-03 de CU-01 y el umbral de cobertura de la métrica ME-02 en el DRN v0.5. & RC-R03-01, RC-CIE-01, E-10, I-02, PY-01 AA-02, DOC-46 \\
+\addlinespace
+\textbf{AA-03} \label{id:AA-03} & \textbf{Pregunta:} Cuando una impresora Braille o 3D falla a mitad de un trabajo, ¿bajo qué protocolo y tiempos de respuesta recibe la USBI los trabajos canalizados por la UAT y cómo se rastrean las impresoras prestadas en otras facultades? \newline \textbf{Decisión que espera:} Definir los datos de canalización a la USBI y de préstamo interfacultades. & USBI y Coordinación de la UAT & Modifica los datos capturados en el paso 4 de CU-09, la excepción EX-01 de CU-05, el concepto \textbf{Reporte de Contingencia de Equipo} y la regla RN-08. & RC-P10-02, RC-R02-02, E-11, I-01, PY-01 AA-03 \\
+\addlinespace
+\textbf{AA-04} \label{id:AA-04} & \textbf{Pregunta:} ¿Qué campos exactos del expediente y de la solicitud puede visualizar cada rol, cómo se resguarda el consentimiento escrito y cómo lo firma el estudiante cuando quien inicia la solicitud es su profesor? \newline \textbf{Decisión que espera:} Aprobar la lista exacta de campos visibles/ocultos por rol y el mecanismo de firma del estudiante. & Administración de la UAT y Coordinación de la UAT & Define los campos de la vista restringida en el paso 7 de CU-04 y el paso 1 de CU-05, la captura de consentimiento en FA-03 de CU-03, la regla RN-03 y la prueba de PC-01. & RC-P03-01, RC-P09-01, RC-P09-02, T-01 \\
+\addlinespace
+\textbf{AA-05} \label{id:AA-05} & \textbf{Pregunta:} Al cambiar de semestre, ¿cómo obtiene la UAT la lista de nuevas Experiencias Educativas y profesores de un estudiante en seguimiento, y con cuántos días de anticipación al inicio de clases debe notificarse al docente? \newline \textbf{Decisión que espera:} Decidir si el alumno registra su carga o se importa de control escolar, y fijar los días de anticipación del aviso docente. & Coordinación de la UAT y Estudiantes en situación de discapacidad & Modifica los pasos 4 y 7 de CU-07 (\textit{Dar continuidad intersemestral a ajustes razonables}), el evento EV-10 y la regla RN-09. & RC-P04-03, RC-R03-01, RC-R03-02, RC-CIE-01, NC-01 \\
+\addlinespace
+\textbf{AA-06} \label{id:AA-06} & \textbf{Pregunta:} ¿Cuál es el tiempo promedio actual y el plazo máximo aceptable para materiales extensos (libros, tesis, modelos 3D, evaluación de plataformas web) antes de considerar que hay retraso? \newline \textbf{Decisión que espera:} Fijar los plazos máximos en días hábiles por tipo de material. & Coordinación de la UAT, Administración de la UAT y Prestadores de servicio social & Define el catálogo de tiempos estimados en el paso 4 de CU-04, la regla RN-05 y el umbral de la métrica ME-01 en el DRN v0.5. & RC-P05-01, RC-R02-03, E-05 \\
+\addlinespace
+\textbf{AA-07} \label{id:AA-07} & \textbf{Pregunta:} ¿Cuáles son los campos exactos que hoy llenan en los documentos de Word donde hacen el concentrado general y cuáles son las preguntas específicas de la Encuesta de Satisfacción? \newline \textbf{Decisión que espera:} Entregar los reactivos de la encuesta y las columnas del archivo de Word actual. & Coordinación de la UAT y Administración de la UAT & Modifica los pasos 4 y 5 y FA-02 de CU-06, el paso 3 de CU-10, los conceptos \textbf{Encuesta de Satisfacción} y \textbf{Concentrado Estadístico de Servicios}, y la regla RN-07. & RC-P10-01, RC-R01-02, RC-R05-01 \\
+\addlinespace
+\textbf{AA-08} \label{id:AA-08} & \textbf{Pregunta:} ¿Cuáles son las cifras históricas mensuales y semestrales de usuarios atendidos, servicios más solicitados y talleres impartidos que la Coordinación de la UAT ofreció extraer tentativamente? \newline \textbf{Decisión que espera:} Confirmar las cifras base históricas y las fechas de corte mensual y semestral. & Coordinación de la UAT & Precisa los eventos EV-12a y EV-12b, los pasos 1 y 2 de CU-10 y la línea base de las métricas ME-03 y ME-04 en el DRN v0.5. & RC-CIE-02, RC-CIE-03 \\
+\addlinespace
+\textbf{AA-09} \label{id:AA-09} & \textbf{Pregunta:} Para usar equipos en la UAT de 8:00 a 16:00 h, ¿se requiere habilitar reservación previa en línea o basta con el registro en bitácora al llegar, y cómo se determina si el usuario ya sabe usar el equipo sin acompañamiento? \newline \textbf{Decisión que espera:} Definir si habrá reserva anticipada y el criterio para marcar autonomía del usuario. & Administración de la UAT & Modifica los pasos 1 a 3 y FA-01 de CU-08 (\textit{Registrar uso presencial de equipo en bitácora en sitio}), el evento EV-06 y la regla RN-10. & RC-R07-01, RC-R07-02, DOC-47 \\
+\addlinespace
+\textbf{AA-10} \label{id:AA-10} & \textbf{Pregunta:} Las solicitudes de personas o entidades externas (como cuentos de colegios externos o menús en Braille de restaurantes), ¿se registrarán en el sistema o quedan fuera de la plataforma curricular? \newline \textbf{Decisión que espera:} Confirmar si ROL-07 y EV-07 entran al alcance de entregas subsecuentes o se excluyen definitivamente. & Coordinación de la UAT & Define si se activa EV-07 en el cuadro 16 y si se habilita a ROL-07 en CU-01 y CU-08. & RC-P01-01, RC-P01-02, RC-P06-01, E-01, DOC-47 \\
+\addlinespace
+\textbf{AA-11} \label{id:AA-11} & \textbf{Pregunta:} Cuando un equipo requiere mantenimiento correctivo mayor, ¿qué dependencias además del CENDHIU intervienen y qué datos técnicos requiere exportar la UAT para respaldar su solicitud de apoyo institucional? \newline \textbf{Decisión que espera:} Definir los campos técnicos de comprobación para solicitar recursos de mantenimiento. & Coordinación de la UAT & Modifica el paso 4 de CU-09 y los atributos del concepto \textbf{Reporte de Contingencia de Equipo} en el cuadro 18. & RC-P06-01, RC-P06-02, RC-R02-02 \\
+\addlinespace
+\textbf{AA-12} \label{id:AA-12} & \textbf{Pregunta:} ¿Cómo participarán los estudiantes usuarios en la validación de prototipos y qué nivel exacto de pautas W3C y umbral de éxito con lector de pantalla se evaluará? \newline \textbf{Decisión que espera:} Fijar el umbral cuantitativo de tiempo/éxito para la prueba de CU-01 con teclado y lector de pantalla. & Coordinación de la UAT y Estudiantes en situación de discapacidad & Define el umbral cuantitativo de aceptación en la columna \textit{Umbral / Meta} de PC-04 (Cuadro 22). & RC-P05-01, RC-CIE-05, RC-CIE-06, DOC-46 \\
+\addlinespace
+\textbf{AA-13} \label{id:AA-13} & \textbf{Pregunta:} ¿El equipo utilizado y las notas técnicas son obligatorios al registrar el Material Adaptado, o son registro complementario? \newline \textbf{Decisión que espera:} Confirmar la obligatoriedad de ambos datos. & Administración de la UAT & Modifica el paso 3 de CU-05 (\textit{Elaborar y registrar material adaptado}), así como la característica IN-06 y la métrica ME-04 en el DRN v0.5. & Inspección formal del DRS (RS-05-01); CU-05 pasos 3 a 5 \\
+\addlinespace
+\end{longtable}
