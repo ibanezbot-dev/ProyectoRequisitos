@@ -1,0 +1,3213 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.14)  15 NOV 2026 22:45
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**"c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex"
+(c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
+File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count283
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2068.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2070.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2072.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2073.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2074.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2076.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2101.
+\U@D=\dimen149
+\l@unhyphenated=\language79
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count284
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4196.
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/es\babel-spanish.tex)
+Package babel Info: Importing font and identification data for spanish
+(babel)             from babel-es.ini. Reported on input line 4320.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/babel-spanish\spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks17
+\es@quotdepth=\count285
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+))
+LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) on input line 5.
+LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1) on input line 5.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks18
+\inpenc@posthook=\toks19
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks20
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks21
+\ex@=\dimen150
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen151
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count286
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count287
+\leftroot@=\count288
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count289
+\DOTSCASE@=\count290
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen152
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count291
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count292
+\dotsspace@=\muskip17
+\c@parentequation=\count293
+\dspbrk@lvl=\count294
+\tag@help=\toks22
+\row@=\count295
+\column@=\count296
+\maxfields@=\count297
+\andhelp@=\toks23
+\eqnshift@=\dimen153
+\alignsep@=\dimen154
+\tagshift@=\dimen155
+\tagwidth@=\dimen156
+\totwidth@=\dimen157
+\lineht@=\dimen158
+\@envbody=\toks24
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks25
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.sty
+Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count298
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks26
+)
+\csq@reset=\count299
+\csq@gtype=\count300
+\csq@glevel=\count301
+\csq@qlevel=\count302
+\csq@maxlvl=\count303
+\csq@tshold=\count304
+\csq@ltx@everypar=\toks27
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.def
+File: csquotes.def 2026-05-19 v5.2p csquotes generic definitions (JAW)
+)
+Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
+Package csquotes Info: ... configuration file loaded successfully.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.cfg
+File: csquotes.cfg 
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count305
+\Gm@cntv=\count306
+\c@Gm@tempcnt=\count307
+\Gm@bindingoffset=\dimen159
+\Gm@wd@mp=\dimen160
+\Gm@odd@mp=\dimen161
+\Gm@even@mp=\dimen162
+\Gm@layoutwidth=\dimen163
+\Gm@layoutheight=\dimen164
+\Gm@layouthoffset=\dimen165
+\Gm@layoutvoffset=\dimen166
+\Gm@dimlist=\toks28
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\helvet.sty
+Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
+\MT@toks=\toks29
+\MT@tempbox=\box55
+\MT@count=\count308
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
+LaTeX Info: Redefining \leftprotrusion on input line 1085.
+\MT@prot@toks=\toks30
+LaTeX Info: Redefining \rightprotrusion on input line 1104.
+LaTeX Info: Redefining \textls on input line 1449.
+\MT@outer@kern=\dimen167
+LaTeX Info: Redefining \microtypecontext on input line 2053.
+LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
+\MT@listname@count=\count309
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdftex.def
+File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
+LaTeX Info: Redefining \lsstyle on input line 944.
+LaTeX Info: Redefining \lslig on input line 944.
+\MT@outer@space=\skip54
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
+)
+LaTeX Info: Redefining \microtypesetup on input line 3065.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen168
+\Gin@req@width=\dimen169
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen170
+\ar@mcellbox=\box56
+\extrarowheight=\dimen171
+\NC@list=\toks31
+\extratabsurround=\skip55
+\backup@length=\skip56
+\ar@cellbox=\box57
+)
+\everycr=\toks32
+\minrowclearance=\skip57
+\rownum=\count310
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/ragged2e\ragged2e.sty
+Package: ragged2e 2023/06/22 v3.6 ragged2e Package
+\CenteringLeftskip=\skip58
+\RaggedLeftLeftskip=\skip59
+\RaggedRightLeftskip=\skip60
+\CenteringRightskip=\skip61
+\RaggedLeftRightskip=\skip62
+\RaggedRightRightskip=\skip63
+\CenteringParfillskip=\skip64
+\RaggedLeftParfillskip=\skip65
+\RaggedRightParfillskip=\skip66
+\JustifyingParfillskip=\skip67
+\CenteringParindent=\skip68
+\RaggedLeftParindent=\skip69
+\RaggedRightParindent=\skip70
+\JustifyingParindent=\skip71
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen172
+\lightrulewidth=\dimen173
+\cmidrulewidth=\dimen174
+\belowrulesep=\dimen175
+\belowbottomsep=\dimen176
+\aboverulesep=\dimen177
+\abovetopsep=\dimen178
+\cmidrulesep=\dimen179
+\cmidrulekern=\dimen180
+\defaultaddspace=\dimen181
+\@cmidla=\count311
+\@cmidlb=\count312
+\@aboverulesep=\dimen182
+\@belowrulesep=\dimen183
+\@thisruleclass=\count313
+\@lastruleclass=\count314
+\@thisrulewidth=\dimen184
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip72
+\multirow@cntb=\count315
+\multirow@dima=\skip73
+\bigstrutjot=\dimen185
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen186
+\TX@old@table=\dimen187
+\TX@old@col=\dimen188
+\TX@target=\dimen189
+\TX@delta=\dimen190
+\TX@cols=\count316
+\TX@ftn=\toks33
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip74
+\LTright=\skip75
+\LTpre=\skip76
+\LTpost=\skip77
+\LTchunksize=\count317
+\LTcapwidth=\dimen191
+\LT@head=\box58
+\LT@firsthead=\box59
+\LT@foot=\box60
+\LT@lastfoot=\box61
+\LT@gbox=\box62
+\LT@cols=\count318
+\LT@rows=\count319
+\c@LT@tables=\count320
+\c@LT@chunks=\count321
+\LT@p@ftn=\toks34
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip78
+\enit@outerparindent=\dimen192
+\enit@toks=\toks35
+\enit@inbox=\box63
+\enit@count@id=\count322
+\enitdp@description=\count323
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+\f@nch@headwidth=\skip79
+\f@nch@offset@elh=\skip80
+\f@nch@offset@erh=\skip81
+\f@nch@offset@olh=\skip82
+\f@nch@offset@orh=\skip83
+\f@nch@offset@elf=\skip84
+\f@nch@offset@erf=\skip85
+\f@nch@offset@olf=\skip86
+\f@nch@offset@orf=\skip87
+\f@nch@height=\skip88
+\f@nch@footalignment=\skip89
+\f@nch@widthL=\skip90
+\f@nch@widthC=\skip91
+\f@nch@widthR=\skip92
+\@temptokenb=\toks36
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box64
+\beforetitleunit=\skip93
+\aftertitleunit=\skip94
+\ttl@plus=\dimen193
+\ttl@minus=\dimen194
+\ttl@toksa=\toks37
+\titlewidth=\dimen195
+\titlewidthlast=\dimen196
+\titlewidthfirst=\dimen197
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/mdframed\mdframed.sty
+Package: mdframed 2013/07/01 1.9b: mdframed
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xparse.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2025-12-24 L3 programming layer (loader) 
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count324
+))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-abspage.sty
+Package: zref-abspage 2026-09-16 v2.38 Module abspage for zref (HO)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-base.sty
+Package: zref-base 2026-09-16 v2.38 Module base for zref (HO)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+Package zref Info: New property list: main on input line 772.
+Package zref Info: New property: default on input line 773.
+Package zref Info: New property: page on input line 774.
+)
+\c@abspage=\count325
+Package zref Info: New property: abspage on input line 68.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/needspace\needspace.sty
+Package: needspace 2025/03/13 v1.3e reserve vertical space
+)
+\mdf@templength=\skip95
+\c@mdf@globalstyle@cnt=\count326
+\mdf@skipabove@length=\skip96
+\mdf@skipbelow@length=\skip97
+\mdf@leftmargin@length=\skip98
+\mdf@rightmargin@length=\skip99
+\mdf@innerleftmargin@length=\skip100
+\mdf@innerrightmargin@length=\skip101
+\mdf@innertopmargin@length=\skip102
+\mdf@innerbottommargin@length=\skip103
+\mdf@splittopskip@length=\skip104
+\mdf@splitbottomskip@length=\skip105
+\mdf@outermargin@length=\skip106
+\mdf@innermargin@length=\skip107
+\mdf@linewidth@length=\skip108
+\mdf@innerlinewidth@length=\skip109
+\mdf@middlelinewidth@length=\skip110
+\mdf@outerlinewidth@length=\skip111
+\mdf@roundcorner@length=\skip112
+\mdf@footenotedistance@length=\skip113
+\mdf@userdefinedwidth@length=\skip114
+\mdf@needspace@length=\skip115
+\mdf@frametitleaboveskip@length=\skip116
+\mdf@frametitlebelowskip@length=\skip117
+\mdf@frametitlerulewidth@length=\skip118
+\mdf@frametitleleftmargin@length=\skip119
+\mdf@frametitlerightmargin@length=\skip120
+\mdf@shadowsize@length=\skip121
+\mdf@extratopheight@length=\skip122
+\mdf@subtitleabovelinewidth@length=\skip123
+\mdf@subtitlebelowlinewidth@length=\skip124
+\mdf@subtitleaboveskip@length=\skip125
+\mdf@subtitlebelowskip@length=\skip126
+\mdf@subtitleinneraboveskip@length=\skip127
+\mdf@subtitleinnerbelowskip@length=\skip128
+\mdf@subsubtitleabovelinewidth@length=\skip129
+\mdf@subsubtitlebelowlinewidth@length=\skip130
+\mdf@subsubtitleaboveskip@length=\skip131
+\mdf@subsubtitlebelowskip@length=\skip132
+\mdf@subsubtitleinneraboveskip@length=\skip133
+\mdf@subsubtitleinnerbelowskip@length=\skip134
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/mdframed\md-frame-0.mdf
+File: md-frame-0.mdf 2013/07/01\ 1.9b: md-frame-0
+)
+\mdf@frametitlebox=\box65
+\mdf@footnotebox=\box66
+\mdf@splitbox@one=\box67
+\mdf@splitbox@two=\box68
+\mdf@splitbox@save=\box69
+\mdfsplitboxwidth=\skip135
+\mdfsplitboxtotalwidth=\skip136
+\mdfsplitboxheight=\skip137
+\mdfsplitboxdepth=\skip138
+\mdfsplitboxtotalheight=\skip139
+\mdfframetitleboxwidth=\skip140
+\mdfframetitleboxtotalwidth=\skip141
+\mdfframetitleboxheight=\skip142
+\mdfframetitleboxdepth=\skip143
+\mdfframetitleboxtotalheight=\skip144
+\mdffootnoteboxwidth=\skip145
+\mdffootnoteboxtotalwidth=\skip146
+\mdffootnoteboxheight=\skip147
+\mdffootnoteboxdepth=\skip148
+\mdffootnoteboxtotalheight=\skip149
+\mdftotallinewidth=\skip150
+\mdfboundingboxwidth=\skip151
+\mdfboundingboxtotalwidth=\skip152
+\mdfboundingboxheight=\skip153
+\mdfboundingboxdepth=\skip154
+\mdfboundingboxtotalheight=\skip155
+\mdf@freevspace@length=\skip156
+\mdf@horizontalwidthofbox@length=\skip157
+\mdf@verticalmarginwhole@length=\skip158
+\mdf@horizontalspaceofbox=\skip159
+\mdfsubtitleheight=\skip160
+\mdfsubsubtitleheight=\skip161
+\c@mdfcountframes=\count327
+
+****** mdframed patching \endmdf@trivlist
+
+****** -- success******
+
+\mdf@envdepth=\count328
+\c@mdf@env@i=\count329
+\c@mdf@env@ii=\count330
+\c@mdf@zref@counter=\count331
+Package zref Info: New property: mdf@pagevalue on input line 895.
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen198
+\captionmargin=\dimen199
+\caption@leftmargin=\dimen256
+\caption@rightmargin=\dimen257
+\caption@width=\dimen258
+\caption@indent=\dimen259
+\caption@parindent=\dimen260
+\caption@hangindent=\dimen261
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count332
+\c@continuedfloat=\count333
+Package caption Info: longtable package is loaded.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count334
+\float@exts=\toks38
+\float@box=\box70
+\@float@everytoks=\toks39
+\@floatcapt=\box71
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-common.tex
+\pgfutil@everybye=\toks40
+\pgfutil@tempdima=\dimen262
+\pgfutil@tempdimb=\dimen263
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-latex.def
+\pgfutil@abb=\box72
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.code.tex (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks41
+\pgfkeys@temptoks=\toks42
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeyslibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks43
+))
+\pgf@x=\dimen264
+\pgf@y=\dimen265
+\pgf@xa=\dimen266
+\pgf@ya=\dimen267
+\pgf@xb=\dimen268
+\pgf@yb=\dimen269
+\pgf@xc=\dimen270
+\pgf@yc=\dimen271
+\pgf@xd=\dimen272
+\pgf@yd=\dimen273
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count335
+\c@pgf@countb=\count336
+\c@pgf@countc=\count337
+\c@pgf@countd=\count338
+\t@pgf@toka=\toks44
+\t@pgf@tokb=\toks45
+\t@pgf@tokc=\toks46
+\pgf@sys@id@count=\count339
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cfg
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-pdftex.def
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+))) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count340
+\pgfsyssoftpath@bigbuffer@items=\count341
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser.code.tex
+\pgfmath@dimen=\dimen274
+\pgfmath@count=\count342
+\pgfmath@box=\box73
+\pgfmath@toks=\toks47
+\pgfmath@stack@operand=\toks48
+\pgfmath@stack@operation=\toks49
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.random.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.base.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.round.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count343
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.tex) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen275
+\pgf@picmaxx=\dimen276
+\pgf@picminy=\dimen277
+\pgf@picmaxy=\dimen278
+\pgf@pathminx=\dimen279
+\pgf@pathmaxx=\dimen280
+\pgf@pathminy=\dimen281
+\pgf@pathmaxy=\dimen282
+\pgf@xx=\dimen283
+\pgf@xy=\dimen284
+\pgf@yx=\dimen285
+\pgf@yy=\dimen286
+\pgf@zx=\dimen287
+\pgf@zy=\dimen288
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen289
+\pgf@path@lasty=\dimen290
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen291
+\pgf@shorten@start@additional=\dimen292
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box74
+\pgf@hbox=\box75
+\pgf@layerbox@main=\box76
+\pgf@picture@serial@count=\count344
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen293
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen294
+\pgf@pt@y=\dimen295
+\pgf@pt@temp=\dimen296
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen297
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen298
+\pgf@sys@shading@range@num=\count345
+\pgf@shadingcount=\count346
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box77
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box78
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen299
+\pgf@nodesepend=\dimen300
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.code.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen301
+\pgffor@skip=\dimen302
+\pgffor@stack=\toks50
+\pgffor@toks=\toks51
+))
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count347
+\pgfplotmarksize=\dimen303
+)
+\tikz@lastx=\dimen304
+\tikz@lasty=\dimen305
+\tikz@lastxsaved=\dimen306
+\tikz@lastysaved=\dimen307
+\tikz@lastmovetox=\dimen308
+\tikz@lastmovetoy=\dimen309
+\tikzleveldistance=\dimen310
+\tikzsiblingdistance=\dimen311
+\tikz@figbox=\box79
+\tikz@figbox@bg=\box80
+\tikz@tempbox=\box81
+\tikz@tempbox@bg=\box82
+\tikztreelevel=\count348
+\tikznumberofchildren=\count349
+\tikznumberofcurrentchild=\count350
+\tikz@fig@count=\count351
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count352
+\pgfmatrixcurrentcolumn=\count353
+\pgf@matrix@numberofcolumns=\count354
+)
+\tikz@expandcount=\count355
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.geometric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\pgflibraryshapes.geometric.code.tex
+File: pgflibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryarrows.meta.code.tex
+File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowinset=\dimen312
+\pgfarrowlength=\dimen313
+\pgfarrowwidth=\dimen314
+\pgfarrowlinewidth=\dimen315
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytrees.code.tex
+File: tikzlibrarytrees.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count356
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\@linkdim=\dimen316
+\Hy@linkcounter=\count357
+\Hy@pagecounter=\count358
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count359
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 4066.
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count360
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen317
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count361
+\Field@Width=\dimen318
+\Fld@charsize=\dimen319
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring ON on input line 6096.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count362
+\c@Item=\count363
+\c@Hfootnote=\count364
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
+\HyAnn@Count=\count365
+\Fld@listcount=\count366
+\c@bookmark@seq@number=\count367
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+)
+\Hy@SectionHShift=\skip162
+)
+Package csquotes Info: Checking for multilingual support...
+Package csquotes Info: ... found 'babel' package.
+Package csquotes Info: Adjusting default style.
+Package csquotes Info: Redefining alias 'default' -> 'spanish'.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 90.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
+File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
+) (c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRS\build\DRS_v0.2_E7.aux
+LaTeX Info: Redefining \. on input line 12.
+LaTeX Info: Redefining \% on input line 12.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 12.
+)
+\openout1 = `DRS_v0.2_E7.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 90.
+LaTeX Font Info:    ... okay on input line 90.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 90.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 90.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 90.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 90.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 90.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 90.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 90.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 90.
+LaTeX Font Info:    ... okay on input line 90.
+LaTeX Info: Redefining \. on input line 90.
+LaTeX Info: Redefining \% on input line 90.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
+* v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=455.24411pt
+* \textheight=702.78308pt
+* \oddsidemargin=-1.1381pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-50.1381pt
+* \headheight=24.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=50.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+LaTeX Info: Redefining \microtypecontext on input line 90.
+Package microtype Info: Applying patch `item' on input line 90.
+Package microtype Info: Applying patch `toc' on input line 90.
+Package microtype Info: Applying patch `eqnum' on input line 90.
+Package microtype Info: Applying patch `footnote' on input line 90.
+Package microtype Info: Applying patch `verbatim' on input line 90.
+LaTeX Info: Redefining \microtypesetup on input line 90.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+Package microtype Info: Patching command `\showhyphens'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `phv' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+(C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count368
+\scratchdimen=\dimen320
+\scratchbox=\box83
+\nofMPsegments=\count369
+\nofMParguments=\count370
+\everyMPshowfont=\toks52
+\MPscratchCnt=\count371
+\MPscratchDim=\dimen321
+\MPnumerator=\count372
+\makeMPintoPDFobject=\count373
+\everyMPtoPDFconversion=\toks53
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: End \AtBeginDocument code.
+Package hyperref Info: Link coloring ON on input line 90.
+ (c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRS\build\DRS_v0.2_E7.out) (c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRS\build\DRS_v0.2_E7.out)
+\@outlinefile=\write4
+\openout4 = `DRS_v0.2_E7.out'.
+
+Package hyperref Info: Option `pageanchor' set `false' on input line 91.
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <12> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 103.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msa on input line 107.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 107.
+ (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+) (C:\Users\bzemi\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+) [1
+
+{C:/Users/bzemi/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+Package hyperref Info: Option `pageanchor' set `true' on input line 119.
+
+Overfull \hbox (3.99783pt too wide) in paragraph at lines 152--152
+ []|\T1/phv/b/n/10 (-20) Versión| 
+ []
+
+
+Overfull \hbox (1.73729pt too wide) in paragraph at lines 152--152
+ []|\T1/phv/m/n/10 (-20) Coherencia| 
+ []
+
+[1] (c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRS\build\DRS_v0.2_E7.toc
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+)
+\tf@toc=\write5
+\openout5 = `DRS_v0.2_E7.toc'.
+
+LaTeX Info: Redefining \. on input line 157.
+LaTeX Info: Redefining \% on input line 157.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 157.
+ [2]
+Overfull \hbox (455.24411pt too wide) detected at line 179
+[]
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 186
+[]
+ []
+
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 200.
+LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10> not available
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 232.
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex:234: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 234.
+LaTeX Info: Redefining \% on input line 234.
+ [3]
+LaTeX Info: Redefining \. on input line 311.
+LaTeX Info: Redefining \% on input line 311.
+ [4]
+Underfull \hbox (badness 1205) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) be pre-sen-tar el
+ []
+
+
+Underfull \hbox (badness 4913) in paragraph at lines 367--367
+[]|\T1/phv/m/n/8 (+20) CU-01, Pa-so
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+[]|\T1/phv/m/n/8 (+20) Alta (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 4205) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) Au-to-ri-za-ción de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) Con-sen-ti-mien-to,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) el SIS-TE-MA
+ []
+
+
+Underfull \hbox (badness 2253) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) ca-na-les pre-sen-
+ []
+
+
+Underfull \hbox (badness 1242) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) la UAT (8:00 a
+ []
+
+
+Underfull \hbox (badness 2384) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) va-ci-dad; De-ci-de:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+[]|\T1/phv/m/n/8 (+20) Rechazar el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) con-sen-ti-mien-to.
+ []
+
+
+Underfull \hbox (badness 8189) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) El sis-te-ma no
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) per-so-na-les, y
+ []
+
+
+Underfull \hbox (badness 5607) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) nin-gún flu-jo la
+ []
+
+
+Underfull \hbox (badness 4846) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) car-ga de diag-
+ []
+
+
+Underfull \hbox (badness 5077) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) nós-ti-cos, cer-ti-fi-
+ []
+
+
+Underfull \hbox (badness 5388) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) ca-dos mé-di-cos,
+ []
+
+
+Underfull \hbox (badness 1152) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) fo-to-gra-fías o vi-
+ []
+
+
+Underfull \hbox (badness 4913) in paragraph at lines 367--367
+[]|\T1/phv/m/n/8 (+20) CU-01, Pa-so
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) la-rio com-ple-to.
+ []
+
+
+Underfull \hbox (badness 3930) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) pos pa-ra su-bir
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) ex-pe-dien-tes
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+[]|\T1/phv/m/n/8 (+20) Alta (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 2529) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) Re-gla de da-tos
+ []
+
+
+Underfull \hbox (badness 6775) in paragraph at lines 367--367
+[]|\T1/phv/m/n/8 (+20) Dejar va-cío el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+[]|\T1/phv/m/n/8 (+20) Cuando un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) es-tu-dian-te res-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) Anual (EV-11),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) el SIS-TE-MA
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) de-be per-mi-tir-le
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) au-to-iden-ti-fi-ca-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) ción vo-lun-ta-ria
+ []
+
+
+Underfull \hbox (badness 2435) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) y crear su Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) pe-dien-te de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) Con-ti-nui-dad
+ []
+
+
+Underfull \hbox (badness 8189) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) ini-cial, con su
+ []
+
+
+Underfull \hbox (badness 4205) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) Au-to-ri-za-ción de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) Con-sen-ti-mien-to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+[]|\T1/phv/m/n/8 (+20) Responder al
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) Cen-so Anual:
+ []
+
+
+Underfull \hbox (badness 2735) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) se crea el Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) pe-dien-te de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) Con-ti-nui-dad
+ []
+
+
+Underfull \hbox (badness 2608) in paragraph at lines 367--367
+\T1/phv/m/n/8 (+20) ini-cial con con-
+ []
+
+LaTeX Info: Redefining \. on input line 369.
+LaTeX Info: Redefining \% on input line 369.
+[5]
+Underfull \hbox (badness 1721) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) CEN-TE re-gis-tra
+ []
+
+
+Underfull \hbox (badness 3250) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) SIS-TE-MA de-be
+ []
+
+
+Underfull \hbox (badness 1400) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) asig-nar-le el es-
+ []
+
+
+Underfull \hbox (badness 4913) in paragraph at lines 389--389
+[]|\T1/phv/m/n/8 (+20) CU-02, Pa-so
+ []
+
+
+Underfull \hbox (badness 4899) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) la So-li-ci-tud de
+ []
+
+
+Underfull \hbox (badness 3078) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) te de con-sen-ti-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+[]|\T1/phv/m/n/8 (+20) Media (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) Flu-jo ope-ra-ti-vo;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) Pro-pues-ta del
+ []
+
+
+Underfull \hbox (badness 3281) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) li-ci-tud de ta-ller
+ []
+
+
+Underfull \hbox (badness 2617) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) en es-ta-do ^^S  En
+ []
+
+
+Underfull \hbox (badness 2662) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) es-pe-ra de eva-
+ []
+
+
+Underfull \hbox (badness 1057) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) cap-tu-ran-do con-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+[]|\T1/phv/m/n/8 (+20) Media (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) OB-03; De-ci-de:
+ []
+
+
+Underfull \hbox (badness 7888) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) de Ori-gen: se
+ []
+
+
+Underfull \hbox (badness 6910) in paragraph at lines 389--389
+[]|\T1/phv/m/n/8 (+20) CU-02, pa-so
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) 11; RN-01;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+[]|\T1/phv/m/n/8 (+20) Confirmar una
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) so-li-ci-tud de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) adap-ta-ción: la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) Coor-di-na-ción
+ []
+
+
+Underfull \hbox (badness 2626) in paragraph at lines 389--389
+\T1/phv/m/n/8 (+20) y el es-tu-dian-te
+ []
+
+LaTeX Info: Redefining \. on input line 390.
+LaTeX Info: Redefining \% on input line 390.
+[6]
+Underfull \hbox (badness 4254) in paragraph at lines 411--411
+[]|\T1/phv/m/n/8 (+20) Si el dic-ta-men
+ []
+
+
+Underfull \hbox (badness 1484) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) de la COOR-DI-
+ []
+
+
+Underfull \hbox (badness 6725) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) NA-CIÓN in-di-ca
+ []
+
+
+Underfull \hbox (badness 1496) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) que la so-li-ci-tud
+ []
+
+
+Underfull \hbox (badness 1496) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) ci-dad fí-si-ca del
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) equi-pa-mien-to
+ []
+
+
+Underfull \hbox (badness 6032) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) de la UAT, el
+ []
+
+
+Underfull \hbox (badness 3250) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) SIS-TE-MA de-be
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) de orien-ta-ción,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) téc-ni-ca-men-te
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) / Orien-ta-da^^T
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) e in-for-mar de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+[]|\T1/phv/m/n/8 (+20) Alta (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) Trans-pa-ren-cia;
+ []
+
+
+Underfull \hbox (badness 4967) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) ta-men ne-ga-ti-vo
+ []
+
+
+Underfull \hbox (badness 2035) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) yo a ^^S  Va-li-da-da
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+[]|\T1/phv/m/n/8 (+20) Alta (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) Ries-go de re-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) tra-ba-jo RI-04;
+ []
+
+
+Underfull \hbox (badness 1762) in paragraph at lines 411--411
+[]|\T1/phv/m/n/8 (+20) Intentar de-le-gar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+[]|\T1/phv/m/n/8 (+20) Si la so-li-ci-tud
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) ^^S  Pen-dien-te de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) con-sen-ti-mien-to
+ []
+
+
+Underfull \hbox (badness 2680) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) del es-tu-dian-te^^T,
+ []
+
+
+Underfull \hbox (badness 1205) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) be pre-sen-tar el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) y re-ca-bar su
+ []
+
+
+Underfull \hbox (badness 4205) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) Au-to-ri-za-ción de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) Con-sen-ti-mien-to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) del dic-ta-men
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) téc-ni-co. [TBD:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) ¾Me-ca-nis-mo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) de fir-ma? $\OMS/cmsy/m/n/8 !$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+[]|\T1/phv/m/n/8 (+20) Alta (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 7888) in paragraph at lines 411--411
+[]|\T1/phv/m/n/8 (+20) Abrir una so-li-
+ []
+
+
+Underfull \hbox (badness 5771) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) ci-tud pen-dien-te
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+[]|\T1/phv/m/n/8 (+20) El SIS-TE-MA
+ []
+
+
+Underfull \hbox (badness 1092) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) de-be per-mi-tir a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) la COOR-DI-NA-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) CIÓN re-gis-trar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) el con-tac-to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) con de-pen-den-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) cias ex-ter-nas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) (de-pen-den-cia,
+ []
+
+
+Underfull \hbox (badness 6775) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) vin-cu-la-do a la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) so-li-ci-tud, y al
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) con-fir-mar-se el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+[]|\T1/phv/m/n/8 (+20) Media (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 1303) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) Tra-za-bi-li-dad; De-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+[]|\T1/phv/m/n/8 (+20) Registrar con-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) tac-to con el
+ []
+
+
+Underfull \hbox (badness 2277) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) CENDHIU: que-
+ []
+
+
+Underfull \hbox (badness 2744) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) da li-ga-do a la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\T1/phv/m/n/8 (+20) ción re-ci-be el
+ []
+
+LaTeX Info: Redefining \. on input line 413.
+LaTeX Info: Redefining \% on input line 413.
+[7]
+Overfull \vbox (19.38164pt too high) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 413.
+LaTeX Info: Redefining \% on input line 413.
+ [8]
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+[]|\T1/phv/m/n/8 (+20) El SIS-TE-MA
+ []
+
+
+Underfull \hbox (badness 1092) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) de-be per-mi-tir a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) CIÓN asig-nar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) un ni-vel de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) prio-ri-dad (Al-
+ []
+
+
+Underfull \hbox (badness 4913) in paragraph at lines 431--431
+[]|\T1/phv/m/n/8 (+20) CU-04, Pa-so
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+[]|\T1/phv/m/n/8 (+20) Media (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) Ope-ra-ti-vi-dad;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) de-le-ga-ción, se
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) se-lec-cio-na un
+ []
+
+
+Underfull \hbox (badness 2181) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) de asig-nar res-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+[]|\T1/phv/m/n/8 (+20) Al de-le-gar la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) so-li-ci-tud a un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) PRES-TA-DOR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) (ROL-05), el
+ []
+
+
+Underfull \hbox (badness 3250) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) SIS-TE-MA de-be
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) es-pe-ci-fi-ca-cio-nes
+ []
+
+
+Underfull \hbox (badness 2277) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) Ajus-te Va-li-da-do,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) el me-dio de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) con-tac-to y el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) ti-po de con-di-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) ción de-cla-ra-da
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) del es-tu-dian-te.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) [TBD: ¾Qué
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) va-ci-dad RN-03;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+[]|\T1/phv/m/n/8 (+20) Iniciar se-sión
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) co-mo ROL-05
+ []
+
+
+Underfull \hbox (badness 3679) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) y abrir la so-li-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) ci-tud asig-na-da.
+ []
+
+
+Underfull \hbox (badness 1205) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) Nin-guno de los
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) cua-tro da-tos
+ []
+
+
+Underfull \hbox (badness 1009) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) ocul-tos apa-re-ce
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) en pan-ta-lla ni
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) que re-ci-be el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+[]|\T1/phv/m/n/8 (+20) El SIS-TE-MA
+ []
+
+
+Underfull \hbox (badness 1092) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) de-be per-mi-tir a
+ []
+
+
+Underfull \hbox (badness 5592) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) de en-tre-ga en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) días há-bi-les
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) [TBD: ¾Pla-zo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) Coor-di-na-ción y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) Ad-mi-nis-tra-ción
+ []
+
+
+Underfull \hbox (badness 1496) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) 06), cam-biar el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) es-ta-do a ^^S  En
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) ela-bo-ra-ción^^T e
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+[]|\T1/phv/m/n/8 (+20) Media (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/phv/m/n/8 (+20) ME-01; De-ci-de:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) TA-DOR so-li-ci-ta
+ []
+
+
+Underfull \hbox (badness 1881) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) re-gis-trar el Ma-
+ []
+
+
+Underfull \hbox (badness 6978) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) te-rial Adap-ta-do
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) TE-MA de-be
+ []
+
+
+Underfull \hbox (badness 5563) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) ad-jun-te el Ma-
+ []
+
+
+Underfull \hbox (badness 6978) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) te-rial Adap-ta-do
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) dis-po-ni-bi-li-dad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) fí-si-ca) an-tes
+ []
+
+
+Underfull \hbox (badness 8189) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) de cam-biar el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) es-tu-dian-te^^T, y
+ []
+
+
+Underfull \hbox (badness 5147) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) de-be avi-sar al
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) es-tu-dian-te (y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) al DO-CEN-TE,
+ []
+
+
+Underfull \hbox (badness 4205) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) cuan-do la so-li-
+ []
+
+
+Underfull \hbox (badness 1460) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) ci-tud ha-ya si-do
+ []
+
+
+Underfull \hbox (badness 2205) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) ini-cia-da por un
+ []
+
+
+Underfull \hbox (badness 5563) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) 02). El equi-po
+ []
+
+
+Underfull \hbox (badness 8189) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) uti-li-za-do y las
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) no-tas téc-ni-cas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) mis-mo re-gis-tro.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) [TBD: ¾Son
+ []
+
+
+Underfull \hbox (badness 1783) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) obli-ga-to-rios? $\OMS/cmsy/m/n/8 !$
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) Ad-mi-nis-tra-ción
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+[]|\T1/phv/m/n/8 (+20) Media (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) In-te-gri-dad de
+ []
+
+
+Underfull \hbox (badness 2495) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) dís-ti-cas; De-ci-de:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) sin Ma-te-rial
+ []
+
+
+Underfull \hbox (badness 1728) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) te-ma lo im-pi-de.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) re-gis-tra-do, el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) es-ta-do cam-bia
+ []
+
+
+Underfull \hbox (badness 2626) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) y el es-tu-dian-te
+ []
+
+
+Underfull \hbox (badness 1082) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) fa-lla del equi-po
+ []
+
+
+Underfull \hbox (badness 4967) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) du-ran-te la ela-
+ []
+
+
+Underfull \hbox (badness 7238) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) cia de Equi-po
+ []
+
+
+Underfull \hbox (badness 3942) in paragraph at lines 449--449
+\T1/phv/m/n/8 (+20) CU-09, POS-
+ []
+
+LaTeX Info: Redefining \. on input line 451.
+LaTeX Info: Redefining \% on input line 451.
+[9]
+Underfull \hbox (badness 1478) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) cio-nes al ma-te-
+ []
+
+
+Underfull \hbox (badness 3250) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) SIS-TE-MA de-be
+ []
+
+
+Underfull \hbox (badness 7433) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) li-dad del ser-vi-
+ []
+
+
+Underfull \hbox (badness 2269) in paragraph at lines 467--467
+[]|\T1/phv/m/n/8 (+20) Rechazar ma-te-
+ []
+
+
+Underfull \hbox (badness 8113) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) tar la En-cues-
+ []
+
+
+Underfull \hbox (badness 5217) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) ta de Sa-tis-fac-
+ []
+
+
+Underfull \hbox (badness 6047) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) pri-va-ci-dad, que
+ []
+
+
+Underfull \hbox (badness 5431) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) co-men-ta-rios se
+ []
+
+
+Underfull \hbox (badness 1502) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) biar la so-li-ci-tud
+ []
+
+
+Underfull \hbox (badness 2134) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) va-li-da-da^^T y ac-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 467--467
+[]|\T1/phv/m/n/8 (+20) Media (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 4569) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) Me-jo-ra con-ti-nua
+ []
+
+
+Underfull \hbox (badness 1184) in paragraph at lines 467--467
+\T1/phv/m/n/8 (+20) pe-dien-te se ac-
+ []
+
+LaTeX Info: Redefining \. on input line 469.
+LaTeX Info: Redefining \% on input line 469.
+[10]
+Underfull \hbox (badness 5563) in paragraph at lines 485--485
+[]|\T1/phv/m/n/8 (+20) Si el es-tu-dian-
+ []
+
+
+Underfull \hbox (badness 2600) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) te de-ci-de man-
+ []
+
+
+Underfull \hbox (badness 3250) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) SIS-TE-MA de-be
+ []
+
+
+Underfull \hbox (badness 2181) in paragraph at lines 485--485
+[]|\T1/phv/m/n/8 (+20) El alumno des-
+ []
+
+
+Underfull \hbox (badness 3179) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) mar-ca "no-ti-fi-car
+ []
+
+
+Underfull \hbox (badness 2173) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) pe-dien-te se re-
+ []
+
+
+Underfull \hbox (badness 4316) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) nue-va, pe-ro el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+[]|\T1/phv/m/n/8 (+20) El SIS-TE-MA
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) de-be re-gis-trar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) y con-ser-var
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) el his-to-rial de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) Acuer-dos de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) de se-mes-tres
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) an-te-rio-res aso-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) cia-dos a la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) Ma-trí-cu-la del
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) Ex-pe-dien-te de
+ []
+
+
+Underfull \hbox (badness 4913) in paragraph at lines 485--485
+[]|\T1/phv/m/n/8 (+20) CU-07, Pa-so
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+[]|\T1/phv/m/n/8 (+20) Alta (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) Con-ti-nui-dad de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--485
+\T1/phv/m/n/8 (+20) ser-vi-cio OB-02;
+ []
+
+
+Underfull \hbox (badness 1824) in paragraph at lines 503--503
+\T1/phv/m/n/8 (+20) Si-tio cuan-do la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 503--503
+[]|\T1/phv/m/n/8 (+20) Media (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 503--503
+\T1/phv/m/n/8 (+20) Re-gla ope-ra-ti-va
+ []
+
+
+Underfull \hbox (badness 3872) in paragraph at lines 503--503
+\T1/phv/m/n/8 (+20) 16:05: el sis-te-
+ []
+
+
+Underfull \hbox (badness 3769) in paragraph at lines 503--503
+\T1/phv/m/n/8 (+20) be re-que-rir ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 503--503
+[]|\T1/phv/m/n/8 (+20) Intentar ce-rrar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 503--503
+\T1/phv/m/n/8 (+20) se-sión pre-sen-
+ []
+
+
+Underfull \hbox (badness 2790) in paragraph at lines 503--503
+\T1/phv/m/n/8 (+20) cial sin mar-car
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 503--503
+\T1/phv/m/n/8 (+20) "ve-ri-fi-ca-do". El
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 503--503
+\T1/phv/m/n/8 (+20) el re-gis-tro de
+ []
+
+LaTeX Info: Redefining \. on input line 504.
+LaTeX Info: Redefining \% on input line 504.
+[11]
+Underfull \hbox (badness 5036) in paragraph at lines 523--523
+[]|\T1/phv/m/n/8 (+20) Al re-gis-trar un
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) Re-por-te de
+ []
+
+
+Underfull \hbox (badness 3250) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) SIS-TE-MA de-be
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) cam-biar au-to-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) má-ti-ca-men-te
+ []
+
+
+Underfull \hbox (badness 2181) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) a .[] re-vi-sión /
+ []
+
+
+Underfull \hbox (badness 1077) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) po Afec-ta-do en
+ []
+
+
+Underfull \hbox (badness 4913) in paragraph at lines 523--523
+[]|\T1/phv/m/n/8 (+20) CU-09, Pa-so
+ []
+
+
+Underfull \hbox (badness 2088) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) he-ren-cia de da-
+ []
+
+
+Underfull \hbox (badness 2635) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) cia es re-suel-ta
+ []
+
+
+Underfull \hbox (badness 1173) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) el Pres-ta-dor, el
+ []
+
+
+Underfull \hbox (badness 3250) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) SIS-TE-MA de-be
+ []
+
+
+Underfull \hbox (badness 3354) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) la re-so-lu-ción y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 523--523
+[]|\T1/phv/m/n/8 (+20) Media (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) Au-to-no-mía ope-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) equi-po vuel-ve
+ []
+
+
+Underfull \hbox (badness 7433) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) be re-gis-trar si
+ []
+
+
+Underfull \hbox (badness 1546) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) el equi-po en-tra
+ []
+
+
+Underfull \hbox (badness 7379) in paragraph at lines 523--523
+\T1/phv/m/n/8 (+20) a man-te-ni-mien-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+[]|\T1/phv/m/n/8 (+20) Al ge-ne-rar el
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) Con-cen-tra-do
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) Es-ta-dís-ti-co, el
+ []
+
+
+Underfull \hbox (badness 3250) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) SIS-TE-MA de-be
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) omi-tir sis-te-má-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) ti-ca-men-te to-do
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) bre, ma-trí-cu-la
+ []
+
+
+Underfull \hbox (badness 8170) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) o con-tac-to de
+ []
+
+
+Underfull \hbox (badness 2027) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) bi-tá-co-ras ex-por-
+ []
+
+
+Underfull \hbox (badness 4913) in paragraph at lines 541--541
+[]|\T1/phv/m/n/8 (+20) CU-10, Pa-so
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+[]|\T1/phv/m/n/8 (+20) Alta (Cri-te-rio:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) Pri-va-ci-dad y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+[]|\T1/phv/m/n/8 (+20) Exportar re-por-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) te se-mes-tral
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) en CSV. Se
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) ins-pec-cio-nan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) las co-lum-nas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) con-fir-man-do la
+ []
+
+
+Underfull \hbox (badness 4193) in paragraph at lines 541--541
+[]|\T1/phv/m/n/8 (+20) Si una ca-te-go-
+ []
+
+
+Underfull \hbox (badness 4556) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) ría de ser-vi-cio
+ []
+
+
+Underfull \hbox (badness 1472) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) no pre-sen-ta re-
+ []
+
+
+Underfull \hbox (badness 2173) in paragraph at lines 541--541
+\T1/phv/m/n/8 (+20) ta-men-te en ce-
+ []
+
+LaTeX Info: Redefining \. on input line 542.
+LaTeX Info: Redefining \% on input line 542.
+[12]
+<ModeloConceptual.jpg, id=282, 1314.71175pt x 846.7635pt>
+File: ModeloConceptual.jpg Graphic file (type jpg)
+<use ModeloConceptual.jpg>
+Package pdftex.def Info: ModeloConceptual.jpg  used on input line 557.
+(pdftex.def)             Requested size: 455.24411pt x 293.20613pt.
+LaTeX Info: Redefining \. on input line 560.
+LaTeX Info: Redefining \% on input line 560.
+ [13]
+Underfull \hbox (badness 10000) in paragraph at lines 582--582
+[]|\T1/phv/m/n/10 (+20) CU-01, CU-03,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 582--582
+[]|\T1/phv/m/n/10 (+20) CU-01, CU-02,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 582--582
+[]|\T1/phv/m/n/10 (+20) CU-05, CU-08,
+ []
+
+(Diccionario_Datos.tex
+Overfull \hbox (455.24411pt too wide) detected at line 7
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 6--10
+[] [] [] [] [] []
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 11
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 10--14
+[] [] [] [] [] []
+ []
+
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <8> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 15.
+
+Underfull \hbox (badness 10000) in alignment at lines 14--15
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 15--16
+[] [] [] [] [] []
+ []
+
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+Overfull \hbox (5.01157pt too wide) in paragraph at lines 23--23
+[]|\T1/phv/b/n/8 (-20) Autorización 
+ []
+
+
+Overfull \hbox (5.69052pt too wide) in paragraph at lines 27--27
+[]|\T1/phv/b/n/8 (-20) Comentarios 
+ []
+
+
+Overfull \hbox (8.30128pt too wide) in paragraph at lines 28--28
+[]|\T1/phv/b/n/8 (-20) Confirmación 
+ []
+
+
+Overfull \hbox (6.39302pt too wide) in paragraph at lines 29--29
+[]|\T1/phv/b/n/8 (-20) Conformidad 
+ []
+
+
+Overfull \hbox (6.56868pt too wide) in paragraph at lines 30--30
+[]|\T1/phv/b/n/8 (-20) Dependencia 
+ []
+
+
+Overfull \hbox (2.64859pt too wide) in paragraph at lines 31--31
+[]|\T1/phv/b/n/8 (-20) Descripción 
+ []
+
+
+Overfull \hbox (21.39388pt too wide) in paragraph at lines 34--34
+[]|\T1/phv/b/n/8 (-20) Especificaciones 
+ []
+
+
+Overfull \hbox (21.39388pt too wide) in paragraph at lines 35--35
+[]|\T1/phv/b/n/8 (-20) Especificaciones 
+ []
+
+
+Overfull \hbox (1.78613pt too wide) in paragraph at lines 39--39
+[]|\T1/phv/b/n/8 (-20) Experiencia 
+ []
+
+
+Overfull \hbox (4.60005pt too wide) in paragraph at lines 40--40
+\T1/cmtt/m/n/8 AAAA-MM-DD 
+ []
+
+
+Overfull \hbox (7.42319pt too wide) in paragraph at lines 40--40
+\T1/cmtt/m/n/8 DD/MM/AAAA\T1/phv/m/n/8 (-20) )|  
+ []
+
+
+Overfull \hbox (4.60005pt too wide) in paragraph at lines 41--41
+\T1/cmtt/m/n/8 AAAA-MM-DD 
+ []
+
+
+Overfull \hbox (7.42319pt too wide) in paragraph at lines 41--41
+\T1/cmtt/m/n/8 DD/MM/AAAA\T1/phv/m/n/8 (-20) )|  
+ []
+
+
+Overfull \hbox (4.60005pt too wide) in paragraph at lines 42--42
+\T1/cmtt/m/n/8 AAAA-MM-DD 
+ []
+
+
+Overfull \hbox (7.42319pt too wide) in paragraph at lines 42--42
+\T1/cmtt/m/n/8 DD/MM/AAAA\T1/phv/m/n/8 (-20) )|  
+ []
+
+
+Overfull \hbox (4.60005pt too wide) in paragraph at lines 44--44
+\T1/cmtt/m/n/8 AAAA-MM-DD 
+ []
+
+
+Overfull \hbox (7.42319pt too wide) in paragraph at lines 44--44
+\T1/cmtt/m/n/8 DD/MM/AAAA\T1/phv/m/n/8 (-20) )|  
+ []
+
+
+Overfull \hbox (4.60005pt too wide) in paragraph at lines 46--46
+\T1/cmtt/m/n/8 AAAA-MM-DD 
+ []
+
+
+Overfull \hbox (7.42319pt too wide) in paragraph at lines 46--46
+\T1/cmtt/m/n/8 DD/MM/AAAA\T1/phv/m/n/8 (-20) )|  
+ []
+
+
+Overfull \hbox (4.60005pt too wide) in paragraph at lines 47--47
+\T1/cmtt/m/n/8 AAAA-MM-DD 
+ []
+
+
+Overfull \hbox (7.42319pt too wide) in paragraph at lines 47--47
+\T1/cmtt/m/n/8 DD/MM/AAAA\T1/phv/m/n/8 (-20) )|  
+ []
+
+
+Underfull \hbox (badness 2503) in paragraph at lines 50--50
+\T1/cmtt/m/n/8 y ajuste de 
+ []
+
+
+Overfull \hbox (8.30904pt too wide) in paragraph at lines 54--54
+[]|\T1/phv/b/n/8 (-20) Identificación 
+ []
+
+
+Overfull \hbox (8.30904pt too wide) in paragraph at lines 55--55
+[]|\T1/phv/b/n/8 (-20) Identificación 
+ []
+
+
+Overfull \hbox (4.66829pt too wide) in paragraph at lines 56--56
+[]|\T1/phv/b/n/8 (-20) Identificador 
+ []
+
+
+Overfull \hbox (4.66829pt too wide) in paragraph at lines 57--57
+[]|\T1/phv/b/n/8 (-20) Identificador 
+ []
+
+
+Overfull \hbox (4.66829pt too wide) in paragraph at lines 58--58
+[]|\T1/phv/b/n/8 (-20) Identificador 
+ []
+
+
+Overfull \hbox (4.66829pt too wide) in paragraph at lines 59--59
+[]|\T1/phv/b/n/8 (-20) Identificador 
+ []
+
+
+Overfull \hbox (4.66829pt too wide) in paragraph at lines 60--60
+[]|\T1/phv/b/n/8 (-20) Identificador 
+ []
+
+
+Overfull \hbox (4.66829pt too wide) in paragraph at lines 61--61
+[]|\T1/phv/b/n/8 (-20) Identificador 
+ []
+
+
+Overfull \hbox (4.66829pt too wide) in paragraph at lines 62--62
+[]|\T1/phv/b/n/8 (-20) Identificador 
+ []
+
+
+Overfull \hbox (4.66829pt too wide) in paragraph at lines 63--63
+[]|\T1/phv/b/n/8 (-20) Identificador 
+ []
+
+
+Overfull \hbox (4.66829pt too wide) in paragraph at lines 64--64
+[]|\T1/phv/b/n/8 (-20) Identificador 
+ []
+
+
+Overfull \hbox (4.66829pt too wide) in paragraph at lines 65--65
+[]|\T1/phv/b/n/8 (-20) Identificador 
+ []
+
+
+Overfull \hbox (13.90515pt too wide) in paragraph at lines 88--88
+[]|\T1/phv/b/n/8 (-20) Observaciones 
+ []
+
+
+Overfull \hbox (13.90515pt too wide) in paragraph at lines 89--89
+[]|\T1/phv/b/n/8 (-20) Observaciones 
+ []
+
+
+Overfull \hbox (13.90515pt too wide) in paragraph at lines 90--90
+[]|\T1/phv/b/n/8 (-20) Observaciones 
+ []
+
+
+Overfull \hbox (4.75584pt too wide) in paragraph at lines 93--93
+[]|\T1/phv/b/n/8 (-20) Preferencias 
+ []
+
+
+Underfull \hbox (badness 1286) in paragraph at lines 95--95
+\T1/cmtt/m/n/8 en Tecnologías 
+ []
+
+
+Underfull \hbox (badness 1286) in paragraph at lines 101--101
+[]|\T1/cmtt/m/n/8 ^^SGeneración de 
+ []
+
+
+Overfull \hbox (1.81735pt too wide) in paragraph at lines 112--112
+[]|\T1/phv/b/n/8 (-20) Verificación 
+ []
+
+
+Underfull \hbox (badness 1043) in paragraph at lines 112--112
+\T1/cmtt/m/n/8 ^^SCon anomalía o 
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 16--114
+[] [] [] [] [] []
+ []
+
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+[14 <./ModeloConceptual.jpg>]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [15]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [16]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [17]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [18]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [19]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [20]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [21]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [22]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [23]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [24]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [25]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [26]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [27]
+Diccionario_Datos.tex:114: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 114.
+LaTeX Info: Redefining \% on input line 114.
+ [28])
+LaTeX Info: Redefining \. on input line 592.
+LaTeX Info: Redefining \% on input line 592.
+ [29]
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+[]|\T1/phv/m/n/10 (+20) Privacidad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) y Se-gu-ri-dad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) (Con-trol de
+ []
+
+
+Underfull \hbox (badness 3138) in paragraph at lines 635--635
+[]|\T1/phv/m/n/10 (+20) Resultados ob-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) ROL-05 in-ten-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) 02 in-ten-tan-do
+ []
+
+
+Underfull \hbox (badness 4886) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) ver ex-pe-dien-te
+ []
+
+
+Underfull \hbox (badness 5490) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) ajeno; ROL-04
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) de-le-gan-do sin
+ []
+
+
+Underfull \hbox (badness 7451) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) can-do PII en
+ []
+
+
+Underfull \hbox (badness 1796) in paragraph at lines 635--635
+[]|\T1/phv/m/n/10 (+20) DRU v0.9 PC-
+ []
+
+
+Underfull \hbox (badness 1112) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) DOC-46, DOC-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+[]|\T1/phv/m/n/10 (+20) Usabilidad y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) Ac-ce-si-bi-li-dad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+[]|\T1/phv/m/n/10 (+20) Operabilidad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) de con-tro-les
+ []
+
+
+Underfull \hbox (badness 4779) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) (Tab, En-ter) y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+\T1/phv/m/n/10 (+20) na-rra-ción co-
+ []
+
+
+Underfull \hbox (badness 1796) in paragraph at lines 635--635
+[]|\T1/phv/m/n/10 (+20) DRU v0.9 PC-
+ []
+
+LaTeX Info: Redefining \. on input line 637.
+LaTeX Info: Redefining \% on input line 637.
+[30]
+Overfull \hbox (455.24411pt too wide) detected at line 661
+[]
+ []
+
+
+Overfull \hbox (11.0122pt too wide) in paragraph at lines 683--683
+[]|\T1/phv/m/n/8 (-20) ^^SPermanentemente^^T 
+ []
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex:708: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 708.
+LaTeX Info: Redefining \% on input line 708.
+ [31]
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex:708: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 708.
+LaTeX Info: Redefining \% on input line 708.
+ [32]
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex:708: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 708.
+LaTeX Info: Redefining \% on input line 708.
+ [33]
+LaTeX Info: Redefining \. on input line 718.
+LaTeX Info: Redefining \% on input line 718.
+ [34]
+Overfull \hbox (455.24411pt too wide) detected at line 734
+[]
+ []
+
+
+Underfull \hbox (badness 1478) in paragraph at lines 737--737
+[]|\T1/phv/b/n/10 (+20) Asunto Abier-to y De-ci-sión
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 741
+[]
+ []
+
+
+Underfull \hbox (badness 1478) in paragraph at lines 744--744
+[]|\T1/phv/b/n/10 (+20) Asunto Abier-to y De-ci-sión
+ []
+
+
+Underfull \hbox (badness 2644) in paragraph at lines 777--777
+\T1/phv/b/n/10 (+20) Decisión que es-pe-ra: \T1/phv/m/n/10 (+20) Fi-jar
+ []
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex:780: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 780.
+LaTeX Info: Redefining \% on input line 780.
+ [35]
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex:780: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 780.
+LaTeX Info: Redefining \% on input line 780.
+ [36]
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex:780: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 780.
+LaTeX Info: Redefining \% on input line 780.
+ [37]
+LaTeX Info: Redefining \. on input line 787.
+LaTeX Info: Redefining \% on input line 787.
+ [38] (Glosario.tex
+Overfull \hbox (455.24411pt too wide) detected at line 5
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 4--8
+[] [] [] []
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 9
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 8--12
+[] [] [] []
+ []
+
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <9> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 13.
+
+Underfull \hbox (badness 10000) in alignment at lines 12--13
+[] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 13--14
+[] [] [] []
+ []
+
+
+Overfull \hbox (0.97792pt too wide) in paragraph at lines 15--15
+[]|\T1/phv/b/n/9 (-20) Accesibilidad|  
+ []
+
+
+Overfull \hbox (0.97792pt too wide) in paragraph at lines 16--16
+[]|\T1/phv/b/n/9 (-20) Accesibilidad 
+ []
+
+
+Overfull \hbox (8.31612pt too wide) in paragraph at lines 18--18
+[]|\T1/phv/b/n/9 (-20) Administración 
+ []
+
+
+Overfull \hbox (6.84335pt too wide) in paragraph at lines 20--20
+[]|\T1/phv/b/n/9 (-20) Anonimización 
+ []
+
+
+Overfull \hbox (20.78227pt too wide) in paragraph at lines 21--21
+[]|\T1/phv/b/n/9 (-20) Autoidentificación 
+ []
+
+
+Overfull \hbox (0.7805pt too wide) in paragraph at lines 30--30
+[]|\T1/phv/b/n/9 (-20) Coordinación 
+ []
+
+
+Overfull \hbox (0.97803pt too wide) in paragraph at lines 38--38
+[]|\T1/phv/b/n/9 (-20) Discapacidad 
+ []
+
+
+Overfull \hbox (0.97803pt too wide) in paragraph at lines 39--39
+[]|\T1/phv/b/n/9 (-20) Discapacidad 
+ []
+
+
+Overfull \hbox (0.97803pt too wide) in paragraph at lines 40--40
+[]|\T1/phv/b/n/9 (-20) Discapacidad 
+ []
+
+
+Overfull \hbox (0.97803pt too wide) in paragraph at lines 41--41
+[]|\T1/phv/b/n/9 (-20) Discapacidad 
+ []
+
+
+Overfull \hbox (0.97803pt too wide) in paragraph at lines 42--42
+[]|\T1/phv/b/n/9 (-20) Discapacidad 
+ []
+
+
+Overfull \hbox (0.97803pt too wide) in paragraph at lines 43--43
+[]|\T1/phv/b/n/9 (-20) Discapacidad 
+ []
+
+
+Overfull \hbox (0.97803pt too wide) in paragraph at lines 44--44
+[]|\T1/phv/b/n/9 (-20) Discapacidad 
+ []
+
+
+Overfull \hbox (10.78574pt too wide) in paragraph at lines 45--45
+[]|\T1/phv/b/n/9 (-20) Discapacidades 
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 14--82
+[] [] [] []
+ []
+
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [39]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [40]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [41]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [42]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [43]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [44]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [45]
+Glosario.tex:82: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 82.
+LaTeX Info: Redefining \% on input line 82.
+ [46])
+LaTeX Info: Redefining \. on input line 790.
+LaTeX Info: Redefining \% on input line 790.
+ [47]
+Overfull \hbox (455.24411pt too wide) detected at line 806
+[]
+ []
+
+
+Overfull \hbox (5.97885pt too wide) in paragraph at lines 809--809
+[]|\T1/phv/b/n/10 (-20) Volatilidad|  
+ []
+
+
+Overfull \hbox (455.24411pt too wide) detected at line 813
+[]
+ []
+
+
+Overfull \hbox (5.97885pt too wide) in paragraph at lines 816--816
+[]|\T1/phv/b/n/10 (-20) Volatilidad|  
+ []
+
+
+Underfull \hbox (badness 3386) in paragraph at lines 827--827
+[]|\T1/phv/m/n/10 (+20) Todo apo-yo, for-ma-to de
+ []
+
+
+Underfull \hbox (badness 1033) in paragraph at lines 837--837
+\T1/phv/m/n/10 (+20) rac-te-rís-ti-cas téc-ni-cas que
+ []
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex:847: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 847.
+LaTeX Info: Redefining \% on input line 847.
+ [48]
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex:847: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 847.
+LaTeX Info: Redefining \% on input line 847.
+ [49]
+Underfull \hbox (badness 10000) in alignment at lines 851--856
+[] [] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 860--860
+[]|\T1/phv/m/n/10 (+20) OB-01,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 860--860
+[]|\T1/phv/m/n/10 (+20) RN-03,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 861--861
+[]|\T1/phv/m/n/10 (+20) OB-02,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 861--861
+[]|\T1/phv/m/n/10 (+20) RN-02,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 863--863
+[]|\T1/phv/m/n/10 (+20) IN-01,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 865--865
+[]|\T1/phv/m/n/10 (+20) RN-01,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 868--868
+[]|\T1/phv/m/n/10 (+20) IN-01,
+ []
+
+
+Underfull \hbox (badness 2626) in paragraph at lines 871--871
+[]|\T1/phv/m/n/10 (+20) CU-04 p.7; CU-05
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 873--873
+[]|\T1/phv/m/n/10 (+20) OB-01,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 876--876
+[]|\T1/phv/m/n/10 (+20) OB-01,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 879--879
+[]|\T1/phv/m/n/10 (+20) OB-02,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 879--879
+[]|\T1/phv/m/n/10 (+20) RN-09,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 880--880
+[]|\T1/phv/m/n/10 (+20) RN-02,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 887--888
+[]|\T1/phv/m/n/10 (+20) AA-03,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 888--888
+[]|\T1/phv/m/n/10 (+20) RN-02,
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 856--892
+[] [] [] [] [] [] []
+ []
+
+c:/Users/bzemi/Desktop/SEMESTRE LIS/LaTex/DRS_DRN_DRU/DRS/DRS_v0.2_E7.tex:892: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 892.
+LaTeX Info: Redefining \% on input line 892.
+ [50]
+LaTeX Info: Redefining \. on input line 935.
+LaTeX Info: Redefining \% on input line 935.
+ [51]
+LaTeX Info: Redefining \. on input line 936.
+LaTeX Info: Redefining \% on input line 936.
+ [52] (c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRS\build\DRS_v0.2_E7.aux
+LaTeX Info: Redefining \. on input line 12.
+LaTeX Info: Redefining \% on input line 12.
+)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+ ***********
+Package rerunfilecheck Info: File `DRS_v0.2_E7.out' has not changed.
+(rerunfilecheck)             Checksum: 9C71D56213DB5C51EB54AA3B13580843;8161.
+ ) 
+Here is how much of TeX's memory you used:
+ 30521 strings out of 467871
+ 562881 string characters out of 5418375
+ 1521583 words of memory out of 5000000
+ 58142 multiletter control sequences out of 15000+600000
+ 722959 words of font info for 501 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 88i,14n,94p,1397b,848s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\bzemi\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt0800.pk><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/bzemi/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on "c:\Users\bzemi\Desktop\SEMESTRE LIS\LaTex\DRS_DRN_DRU\DRS\build\DRS_v0.2_E7.pdf" (53 pages, 782480 bytes).
+PDF statistics:
+ 612 PDF objects out of 1000 (max. 8388607)
+ 125 named destinations out of 1000 (max. 500000)
+ 101194 words of extra memory for PDF output out of 106986 (max. 10000000)
+
