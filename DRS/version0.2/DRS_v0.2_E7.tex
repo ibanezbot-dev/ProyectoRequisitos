@@ -28,6 +28,8 @@
 \usepackage{caption}
 \usepackage{float}
 \usepackage{tikz}
+\usepackage{xltabular}
+
 \usetikzlibrary{shapes.geometric, arrows.meta, positioning, trees}
 \setlength{\emergencystretch}{3em}
 
@@ -148,6 +150,8 @@
 0.2 & 15/11/26 & Catálogo de reglas con tablas de decisión (Apéndice B) y matriz de trazabilidad (Apéndice C). & T3.4 & Emilio Brito Zeferino & Ahmed Yamil García Ibáñez \\
 \midrule
 0.2 & 15/11/26 & Revisión de coherencia con DRU v0.9 y DRN v0.5; versiones y referencias unificadas. & Coherencia & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+\midrule
+0.3 & 22/11/26 & Reescritura de la verificación de los requisitos funcionales como criterios de aceptación verificables usando el patrón Given-When-Then en los requisitos de prioridad alta en sección 3 y elaboración del recorrido paso a paso del caso de uso CU-01 listo para validación con interesados en sección 7.2. & T4.2 & German Uriel Marcial Carrasco & [pendiente] \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -346,201 +350,250 @@ Se remite íntegramente al catálogo de Supuestos (SU-01 a SU-04) y Dependencias
 \subsection{CU-01: Solicitar apoyo o ajuste razonable curricular}
 Permite al Estudiante registrar solicitudes de adaptación de material y otorgar consentimiento informado.
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
+{\scriptsize
+\begin{xltabular}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
-RS-01-01 & El SISTEMA debe presentar el aviso de privacidad institucional antes de habilitar la captura de datos de la Solicitud de Apoyo. & CU-01, Paso 1; RN-02 & Alta (Criterio: Restricción legal DOC-48; Decide: ROL-04) & Propuesto & El formulario de registro no permite ingreso de datos sin mostrar el aviso de privacidad. & Sin validar \\
+\endfirsthead
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
-RS-01-02 & Si el ESTUDIANTE no otorga la Autorización de Consentimiento, el SISTEMA debe bloquear el guardado de sus datos personales e informarle los canales presenciales y el horario de orientación de la UAT (8:00 a 16:00 h). & CU-01, FA-01 (pasos 1 y 2); RN-02 & Alta (Criterio: Privacidad; Decide: ROL-03) & Propuesto & Rechazar el consentimiento. El sistema no crea ninguna Solicitud de Apoyo ni guarda datos personales, y muestra los canales presenciales y el horario. & Sin validar \\
-\midrule
-RS-01-03 & El SISTEMA no debe solicitar en ningún flujo la carga de diagnósticos, certificados médicos, fotografías o videos de la discapacidad. & CU-01, Paso 5; RN-03 & Alta (Criterio: Política institucional DOC-46; Decide: ROL-03) & Propuesto & Revisar el formulario completo. No existen campos para subir expedientes médicos. & Sin validar \\
-\midrule
-RS-01-04 & El SISTEMA debe validar que la Solicitud de Apoyo incluya identificación o nombre, medio de contacto, servicio requerido y descripción de la necesidad, e indicar qué dato falta. Debe permitir adjuntar Material de Origen u omitirlo en solicitudes de orientación o de ajuste en aula. & CU-01, pasos 3 a 7, FA-02 y FA-04; RN-03; RN-04 & Alta (Criterio: Regla de datos mínimos; Decide: ROL-03) & Propuesto & Dejar vacío el medio de contacto: el sistema indica qué dato falta. Registrar una solicitud de orientación sin archivo: se acepta sin Material de Origen. & Sin validar \\
-\midrule
-RS-01-05 & Cuando un estudiante responda al Censo Anual (EV-11), el SISTEMA debe permitirle incorporarse por autoidentificación voluntaria y crear su Expediente de Continuidad inicial, con su Autorización de Consentimiento y sin exigir certificado médico. & CU-01, FA-03; RN-02; RN-03; IN-03 & Alta (Criterio: OB-03; Decide: ROL-03) & Propuesto & Responder al Censo Anual: se crea el Expediente de Continuidad inicial con consentimiento y sin campos de diagnóstico médico. & Sin validar \\
+\endhead
 \bottomrule
-\end{tabularx}
-\end{table}
+\endfoot
+RS-01-01 & El SISTEMA debe presentar el aviso de privacidad institucional antes de habilitar la captura de datos de la Solicitud de Apoyo. & CU-01, Paso 1; RN-02 & Alta (Criterio: Restricción legal DOC-48; Decide: ROL-04) & Propuesto & Dado que un ESTUDIANTE (ROL-01) autenticado inicia el registro de una Solicitud de Apoyo (CU-01), cuando accede a la vista de registro, entonces el sistema muestra primero el aviso de privacidad institucional y mantiene deshabilitada la captura de datos de la solicitud hasta presentar dicho aviso. & Sin validar \\
+\midrule
+RS-01-02 & Si el ESTUDIANTE no otorga la Autorización de Consentimiento, el SISTEMA debe bloquear el guardado de sus datos personales e informarle los canales presenciales y el horario de orientación de la UAT (8:00 a 16:00 h). & CU-01, FA-01 (pasos 1 y 2); RN-02 & Alta (Criterio: Privacidad; Decide: ROL-03) & Propuesto & Dado que el ESTUDIANTE visualiza el aviso de privacidad en CU-01, cuando rechaza otorgar la Autorización de Consentimiento (FA-01), entonces el sistema bloquea el guardado de datos personales, no crea ninguna Solicitud de Apoyo ni genera folio, y muestra los canales presenciales y el horario de orientación de la UAT. & Sin validar \\
+\midrule
+RS-01-03 & El SISTEMA no debe solicitar en ningún flujo la carga de diagnósticos, certificados médicos, fotografías o videos de la discapacidad. & CU-01, Paso 5; RN-03 & Alta (Criterio: Política institucional DOC-46; Decide: ROL-03) & Propuesto & Dado cualquier flujo de registro o actualización de solicitudes y expedientes (CU-01, CU-02, CU-03 y CU-07), cuando se inspeccionan todos los campos y controles de captura disponibles, entonces no existe ningún campo obligatorio ni opcional para capturar diagnósticos, adjuntar certificados médicos ni cargar fotografías o videos de la discapacidad. & Sin validar \\
+\midrule
+RS-01-04 & El SISTEMA debe validar que la Solicitud de Apoyo incluya identificación o nombre, medio de contacto, servicio requerido y descripción de la necesidad, e indicar qué dato falta. Debe permitir adjuntar Material de Origen u omitirlo en solicitudes de orientación o de ajuste en aula. & CU-01, pasos 3 a 7, FA-02 y FA-04; RN-03; RN-04 & Alta (Criterio: Regla de datos mínimos; Decide: ROL-03) & Propuesto & \textbf{Caso 1:} Dado que el ESTUDIANTE otorgó su Autorización de Consentimiento en CU-01, cuando intenta continuar omitiendo identificación/nombre, medio de contacto, servicio requerido o descripción de la necesidad (FA-02), entonces el sistema impide avanzar e indica exactamente qué dato falta. \textbf{Caso 2:} Dado que ROL-01 captura los datos obligatorios para orientación o ajuste en aula, cuando indica que no adjunta Material de Origen (FA-04) y confirma, entonces la Solicitud de Apoyo se registra sin exigir archivo en estado \enquote{En espera de evaluación y validación}. & Sin validar \\
+\midrule
+RS-01-05 & Cuando un estudiante responda al Censo Anual (EV-11), el SISTEMA debe permitirle incorporarse por autoidentificación voluntaria y crear su Expediente de Continuidad inicial, con su Autorización de Consentimiento y sin exigir certificado médico. & CU-01, FA-03; RN-02; RN-03; IN-03 & Alta (Criterio: OB-03; Decide: ROL-03) & Propuesto & Dado un ESTUDIANTE sin Expediente de Continuidad previo que ingresa desde la convocatoria del Censo Anual (EV-11), cuando otorga su Autorización de Consentimiento y selecciona la incorporación voluntaria (FA-03), entonces el sistema crea su Expediente de Continuidad inicial sin exigir certificado ni diagnóstico médico y permite vincular en él su primera Solicitud de Apoyo. & Sin validar \\
+\end{xltabular}
+}
 
 \subsection{CU-02: Solicitar adaptación de material o taller de accesibilidad docente}
 Permite al Docente registrar solicitudes entregando material o solicitando talleres.
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
+{\scriptsize
+\begin{xltabular}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
-RS-02-01 & Cuando un DOCENTE registra una solicitud para un estudiante, el SISTEMA debe asignarle el estado inicial \enquote{Pendiente de consentimiento del estudiante}. & CU-02, Paso 10; RN-02 & Alta (Criterio: Protección de datos; Decide: ROL-03) & Propuesto & Registrar una solicitud de adaptación como docente. Verificar que la Solicitud de Apoyo queda en estado \enquote{Pendiente de consentimiento del estudiante}. & Sin validar \\
+\endfirsthead
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+RS-02-01 & Cuando un DOCENTE registra una solicitud para un estudiante, el SISTEMA debe asignarle el estado inicial \enquote{Pendiente de consentimiento del estudiante}. & CU-02, Paso 10; RN-02 & Alta (Criterio: Protección de datos; Decide: ROL-03) & Propuesto & Dado que un DOCENTE (ROL-02) autenticado acepta el aviso de privacidad, captura los datos obligatorios (incluido el medio de contacto del estudiante) y adjunta el Material de Origen en CU-02, cuando confirma el registro, entonces el sistema crea la Solicitud de Apoyo con folio único en estado \enquote{Pendiente de consentimiento del estudiante}. & Sin validar \\
 \midrule
 RS-02-02 & Cuando la solicitud es de modalidad taller o asesoría (no asociada a un estudiante), el SISTEMA debe asignarle directamente el estado \enquote{En espera de evaluación y validación}. & CU-02, FA-01, Paso 6 & Media (Criterio: Flujo operativo; Propuesta del equipo; Confirma: ROL-03) & Propuesto & Registrar una solicitud de taller o asesoría como docente. Verificar que la Solicitud de Apoyo queda en estado \enquote{En espera de evaluación y validación}. & Sin validar \\
 \midrule
 RS-02-03 & El SISTEMA debe permitir al DOCENTE registrar una solicitud de taller o asesoría capturando contacto, entidad o programa, temática y propuesta de fecha o grupo, sin pedir Material de Origen ni datos de estudiantes, y validando los datos obligatorios. & CU-02, FA-01 y FA-02; RN-04 & Media (Criterio: OB-03; Decide: ROL-03) & Propuesto & Registrar un taller sin Material de Origen: se acepta. Omitir la temática: el sistema indica el dato faltante. & Sin validar \\
 \midrule
-RS-02-04 & Al confirmar el registro de una solicitud, el SISTEMA debe notificar a la COORDINACIÓN y, si la solicitud es de adaptación para un estudiante, también al estudiante. & CU-02, paso 11; RN-01; RN-02 & Alta (Criterio: Sin aviso no inicia CU-03; Decide: ROL-03) & Propuesto & Confirmar una solicitud de adaptación: la Coordinación y el estudiante reciben el aviso. & Sin validar \\
-\bottomrule
-\end{tabularx}
-\end{table}
+RS-02-04 & Al confirmar el registro de una solicitud, el SISTEMA debe notificar a la COORDINACIÓN y, si la solicitud es de adaptación para un estudiante, también al estudiante. & CU-02, paso 11; RN-01; RN-02 & Alta (Criterio: Sin aviso no inicia CU-03; Decide: ROL-03) & Propuesto & Dado que el DOCENTE completa el registro en CU-02, cuando confirma una solicitud de adaptación para un estudiante, entonces el sistema envía notificación con el folio a la COORDINACIÓN y a el ESTUDIANTE; cuando confirma una solicitud de taller o asesoría docente (FA-01), entonces se notifica únicamente a la COORDINACIÓN y al DOCENTE solicitante. & Sin validar \\
+\end{xltabular}
+}
 
 \subsection{CU-03: Evaluar viabilidad y validar acuerdo de ajuste con el estudiante}
 Permite a la Coordinación evaluar la factibilidad y validar directamente con el estudiante.
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
+{\scriptsize
+\begin{xltabular}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
-RS-03-01 & Si el dictamen de la COORDINACIÓN indica que la solicitud excede la capacidad física del equipamiento de la UAT, el SISTEMA debe permitir registrar el motivo técnico y las alternativas de orientación, cambiar el estado a \enquote{No viable técnicamente / Orientada} e informar de inmediato al solicitante el motivo y las alternativas. & CU-03, FA-01 (pasos 1 y 2); RN-06 & Alta (Criterio: Transparencia; Decide: ROL-03) & Propuesto & Ingresar un dictamen negativo con motivo y alternativas. El estado cambia y el solicitante recibe el aviso con ambos datos. & Sin validar \\
+\endfirsthead
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
-RS-03-02 & El SISTEMA debe cambiar una Solicitud de Apoyo a \enquote{Validada por el estudiante} solo cuando el ESTUDIANTE confirme directamente el formato del apoyo, y no debe ofrecerla en CU-04 sin ese estado. & CU-03, pasos 3 a 5; RN-01 & Alta (Criterio: Riesgo de retrabajo RI-04; Decide: ROL-03) & Propuesto & Intentar delegar en CU-04 una solicitud \enquote{En espera de evaluación y validación}. La solicitud no aparece en la lista de delegación. & Sin validar \\
+\endhead
+\bottomrule
+\endfoot
+RS-03-01 & Si el dictamen de la COORDINACIÓN indica que la solicitud excede la capacidad física del equipamiento de la UAT, el SISTEMA debe permitir registrar el motivo técnico y las alternativas de orientación, cambiar el estado a \enquote{No viable técnicamente / Orientada} e informar de inmediato al solicitante el motivo y las alternativas. & CU-03, FA-01 (pasos 1 y 2); RN-06 & Alta (Criterio: Transparencia; Decide: ROL-03) & Propuesto & Dado que la COORDINACIÓN evalúa una Solicitud de Apoyo en estado \enquote{En espera de evaluación y validación} (CU-03), cuando registra un dictamen de inviabilidad técnica con motivo y alternativas de orientación (FA-01), entonces el estado cambia a \enquote{No viable técnicamente / Orientada} y el solicitante recibe de inmediato una notificación que contiene tanto el motivo técnico como las alternativas sugeridas. & Sin validar \\
 \midrule
-RS-03-03 & Si la solicitud la inició un DOCENTE y está en \enquote{Pendiente de consentimiento del estudiante}, el SISTEMA debe presentar el aviso de privacidad al estudiante y recabar su Autorización de Consentimiento por escrito antes del dictamen técnico. [TBD: ¿Mecanismo de firma? $\rightarrow$ Administración y Coordinación de la UAT] (AA-04) & CU-03, FA-03; RN-02 & Alta (Criterio: Restricción legal DOC-48; Decide: ROL-04) & Propuesto & Abrir una solicitud pendiente de consentimiento: se muestra el aviso al estudiante y no se permite el dictamen hasta recabar su autorización. & Sin validar \\
+RS-03-02 & El SISTEMA debe cambiar una Solicitud de Apoyo a \enquote{Validada por el estudiante} solo cuando el ESTUDIANTE confirme directamente el formato del apoyo, y no debe ofrecerla en CU-04 sin ese estado. & CU-03, pasos 3 a 5; RN-01 & Alta (Criterio: Riesgo de retrabajo RI-04; Decide: ROL-03) & Propuesto & \textbf{Caso 1:} Dado una Solicitud de Apoyo en estado \enquote{En espera de evaluación y validación}, cuando la Administración de la UAT (ROL-04) consulta la lista de delegación en CU-04, entonces la solicitud no aparece disponible. \textbf{Caso 2:} Dado que ROL-03 registró la sugerencia técnica en CU-03, cuando ROL-01 confirma directamente el formato requerido, entonces el estado cambia a \enquote{Validada por el estudiante} y la solicitud aparece en la lista de delegación de CU-04. & Sin validar \\
+\midrule
+RS-03-03 & Si la solicitud la inició un DOCENTE y está en \enquote{Pendiente de consentimiento del estudiante}, el SISTEMA debe presentar el aviso de privacidad al estudiante y recabar su Autorización de Consentimiento por escrito antes del dictamen técnico. [TBD: ¿Mecanismo de firma? $\rightarrow$ Administración y Coordinación de la UAT] (AA-04) & CU-03, FA-03; RN-02 & Alta (Criterio: Restricción legal DOC-48; Decide: ROL-04) & Propuesto & Dado una Solicitud de Apoyo en estado \enquote{Pendiente de consentimiento del estudiante} (CU-02), cuando la COORDINACIÓN intenta emitir el dictamen técnico en CU-03 sin consentimiento del alumno, entonces el sistema bloquea el dictamen; cuando se presenta el aviso de privacidad al ESTUDIANTE y este otorga su Autorización de Consentimiento por escrito (FA-03), entonces la autorización queda vinculada, el estado cambia a \enquote{En espera de evaluación y validación} y se habilita el dictamen técnico. & Sin validar \\
 \midrule
 RS-03-04 & El SISTEMA debe permitir a la COORDINACIÓN registrar el contacto con dependencias externas (dependencia, medio y acuerdo) vinculado a la solicitud, y al confirmarse el acuerdo cambiar a \enquote{Validada por el estudiante} y avisar a la ADMINISTRACIÓN. & CU-03, FA-02 y paso 5; RN-01; AA-01 & Media (Criterio: Trazabilidad; Decide: ROL-03) & Propuesto & Registrar contacto con el CENDHIU: queda ligado a la solicitud. Al confirmar el acuerdo el estado cambia y la Administración recibe el aviso. & Sin validar \\
-\bottomrule
-\end{tabularx}
-\end{table}
+\end{xltabular}
+}
 
 \subsection{CU-04: Asignar prioridad y delegar solicitud de apoyo}
 La Administración prioriza, estima y asigna el trabajo al Prestador de Servicio Social.
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
+{\scriptsize
+\begin{xltabular}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
+\endfirsthead
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
 RS-04-01 & El SISTEMA debe permitir a la ADMINISTRACIÓN asignar un nivel de prioridad (Alta/Media/Baja) a cada solicitud en estado "Validada por el estudiante". & CU-04, Paso 4; RN-05 & Media (Criterio: Operatividad; Decide: ROL-04) & Propuesto & En la pantalla de delegación, se selecciona un nivel de prioridad de la lista antes de asignar responsable. & Sin validar \\
 \midrule
-RS-04-02 & Al delegar la solicitud a un PRESTADOR (ROL-05), el SISTEMA debe mostrarle solo el folio, el Material de Origen y las especificaciones del Acuerdo de Ajuste Validado, y ocultar el nombre, la matrícula, el medio de contacto y el tipo de condición declarada del estudiante. [TBD: ¿Qué campos exactos ve cada rol? $\rightarrow$ Administración y Coordinación de la UAT] (AA-04) & CU-04, paso 7; CU-05, paso 1; RN-03; PC-01 & Alta (Criterio: Privacidad RN-03; Decide: ROL-04) & Propuesto & Iniciar sesión como ROL-05 y abrir la solicitud asignada. Ninguno de los cuatro datos ocultos aparece en pantalla ni en la respuesta que recibe el navegador. & Sin validar \\
+RS-04-02 & Al delegar la solicitud a un PRESTADOR (ROL-05), el SISTEMA debe mostrarle solo el folio, el Material de Origen y las especificaciones del Acuerdo de Ajuste Validado, y ocultar el nombre, la matrícula, el medio de contacto y el tipo de condición declarada del estudiante. [TBD: ¿Qué campos exactos ve cada rol? $\rightarrow$ Administración y Coordinación de la UAT] (AA-04) & CU-04, paso 7; CU-05, paso 1; RN-03; PC-01 & Alta (Criterio: Privacidad RN-03; Decide: ROL-04) & Propuesto & Dado una Solicitud de Apoyo delegada en estado \enquote{En elaboración} a un PRESTADOR, cuando el PRESTADOR inicia sesión y abre la solicitud en CU-05, entonces visualiza únicamente el folio, el Material de Origen y las especificaciones del Acuerdo de Ajuste Validado, y ninguno de los cuatro datos ocultos (nombre, matrícula, medio de contacto y tipo de condición) aparece en pantalla ni en la respuesta que recibe el navegador (conforme a PC-01). & Sin validar \\
 \midrule
 RS-04-03 & El SISTEMA debe permitir a la ADMINISTRACIÓN registrar el tiempo estimado de entrega en días hábiles [TBD: ¿Plazo máximo por tipo de material? $\rightarrow$ Coordinación y Administración de la UAT] (AA-06), cambiar el estado a \enquote{En elaboración} e informar el plazo al estudiante. & CU-04, pasos 4 y 7; RN-05 & Media (Criterio: ME-01; Decide: ROL-04) & Propuesto & Delegar con tiempo estimado registrado: el estado cambia a \enquote{En elaboración} y el estudiante recibe el plazo. & Sin validar \\
-\bottomrule
-\end{tabularx}
-\end{table}
+\end{xltabular}
+}
 
 \subsection{CU-05: Elaborar y registrar material adaptado}
 El prestador consulta la vista técnica, elabora el apoyo y registra la entrega.
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
+{\scriptsize
+\begin{xltabular}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
+\endfirsthead
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
 RS-05-01 & Cuando el PRESTADOR solicita registrar el Material Adaptado (EV-03), el SISTEMA debe requerir que se adjunte el Material Adaptado (o se indique su disponibilidad física) antes de cambiar el estado a \enquote{Lista para revisión del estudiante}, y debe avisar al estudiante (y al DOCENTE, cuando la solicitud haya sido iniciada por un docente en CU-02). El equipo utilizado y las notas técnicas se solicitan en el mismo registro. [TBD: ¿Son obligatorios? $\rightarrow$ Administración de la UAT] (AA-13) & CU-05, pasos 3 a 7 & Media (Criterio: Integridad de datos para estadísticas; Decide: ROL-04) & Propuesto & Intentar finalizar sin Material Adaptado: el sistema lo impide. Con el material registrado, el estado cambia y el estudiante (y el docente, si aplica) recibe el aviso. & Sin validar \\
 \midrule
-RS-05-02 & Si se reporta una falla del equipo durante la elaboración (EX-01), el SISTEMA debe invocar el registro del Reporte de Contingencia de Equipo (CU-09), cambiar el estado a \enquote{En contingencia por falla de equipo} y notificar de inmediato al estudiante el contratiempo. & CU-05, EX-01; CU-09, POS-02; RN-08 & Alta (Criterio: Mitigación riesgo RI-02; Decide: ROL-03) & Propuesto & Reportar una falla sobre una solicitud activa. Cambia el estado, se abre el reporte y el estudiante recibe la notificación. & Sin validar \\
-\bottomrule
-\end{tabularx}
-\end{table}
+RS-05-02 & Si se reporta una falla del equipo durante la elaboración (EX-01), el SISTEMA debe invocar el registro del Reporte de Contingencia de Equipo (CU-09), cambiar el estado a \enquote{En contingencia por falla de equipo} y notificar de inmediato al estudiante el contratiempo. & CU-05, EX-01; CU-09, POS-02; RN-08 & Alta (Criterio: Mitigación riesgo RI-02; Decide: ROL-03) & Propuesto & Dado que el PRESTADOR trabaja una Solicitud de Apoyo en estado \enquote{En elaboración} en CU-05, cuando reporta una falla del equipo especializado (EX-01), entonces el sistema invoca el registro del Reporte de Contingencia de Equipo (CU-09), cambia la solicitud al estado \enquote{En contingencia por falla de equipo} (sin marcarla lista para revisión) y envía de inmediato al estudiante la notificación del contratiempo. & Sin validar \\
+\end{xltabular}
+}
 
 \subsection{CU-06: Revisar material adaptado y registrar satisfacción}
 El estudiante revisa el producto y llena la encuesta.
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
+{\scriptsize
+\begin{xltabular}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
-RS-06-01 & Si el ESTUDIANTE solicita correcciones al material entregado, el SISTEMA debe requerir un texto de retroalimentación y devolver el estado a "En reajuste por retroalimentación". & CU-06, FA-01; RN-01 & Alta (Criterio: Calidad del servicio; Decide: ROL-01/03) & Propuesto & Rechazar material en revisión. El sistema exige comentario y notifica al Prestador. & Sin validar \\
+\endfirsthead
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+RS-06-01 & Si el ESTUDIANTE solicita correcciones al material entregado, el SISTEMA debe requerir un texto de retroalimentación y devolver el estado a \enquote{En reajuste por retroalimentación}. & CU-06, FA-01; RN-01 & Alta (Criterio: Calidad del servicio; Decide: ROL-01/03) & Propuesto & Dado que el ESTUDIANTE revisa un Material Adaptado en estado \enquote{Lista para revisión del estudiante} (CU-06), cuando solicita correcciones dejando vacío el texto de retroalimentación (FA-01), entonces el sistema impide confirmar la devolución y exige el comentario; cuando captura las observaciones y confirma, entonces el estado cambia a \enquote{En reajuste por retroalimentación} y las observaciones quedan disponibles para su atención en CU-05. & Sin validar \\
 \midrule
 RS-06-02 & Al aceptar el material, el SISTEMA debe presentar la Encuesta de Satisfacción advirtiendo, bajo el aviso de privacidad, que las respuestas y comentarios se usan solo con fines estadísticos y de mejora continua; debe cambiar la solicitud a \enquote{Entregada y validada} y actualizar el Expediente de Continuidad aunque el estudiante omita la encuesta [Supuesto: encuesta opcional $\rightarrow$ AA-07]. & CU-06, pasos 4 a 6 y FA-02; RN-07 & Media (Criterio: Mejora continua vs Fricción; Decide: ROL-03) & Propuesto & Aceptar el material y omitir la encuesta. El estado es \enquote{Entregada y validada}, el Expediente se actualiza y el aviso se mostró antes de la encuesta. & Sin validar \\
-\bottomrule
-\end{tabularx}
-\end{table}
+\end{xltabular}
+}
 
 \subsection{CU-07: Dar continuidad intersemestral a ajustes razonables}
 Renovación de acuerdos entre semestres.
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
+{\scriptsize
+\begin{xltabular}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
-RS-07-01 & Si el estudiante decide mantener en reserva su situación ante sus docentes, el SISTEMA debe cambiar el Expediente al estado "Continuidad activa (reserva ante docentes)". & CU-07, FA-02; RN-02 & Alta (Criterio: Privacidad y confianza RI-01; Decide: ROL-01) & Propuesto & El alumno desmarca "notificar docentes". El expediente se renueva, pero el sistema no emite Notificación Preventiva. & Sin validar \\
+\endfirsthead
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
-RS-07-02 & El SISTEMA debe registrar y conservar el historial de Acuerdos de Ajuste Validados de semestres anteriores asociados a la Matrícula del estudiante en su Expediente de Continuidad. & CU-07, Paso 3; RN-09 & Alta (Criterio: Continuidad de servicio OB-02; Decide: ROL-03) & Propuesto & Al iniciar semestre, cargar expediente de alumno antiguo; el sistema muestra ajustes del ciclo previo. & Sin validar \\
+\endhead
 \bottomrule
-\end{tabularx}
-\end{table}
+\endfoot
+RS-07-01 & Si el ESTUDIANTE decide mantener en reserva su situación ante sus docentes, el SISTEMA debe cambiar el Expediente al estado \enquote{Continuidad activa (reserva ante docentes)}. & CU-07, FA-02; RN-02 & Alta (Criterio: Privacidad y confianza RI-01; Decide: ROL-01) & Propuesto & Dado que el ESTUDIANTE realiza la revisión de su Expediente de Continuidad al iniciar el semestre en CU-07, cuando indica que reserva la notificación ante sus docentes (FA-02), entonces el sistema actualiza el expediente al estado \enquote{Continuidad activa (reserva ante docentes)} y no emite ninguna Notificación Preventiva a Docente para ese estudiante en el periodo vigente. & Sin validar \\
+\midrule
+RS-07-02 & El SISTEMA debe registrar y conservar el historial de Acuerdos de Ajuste Validados de semestres anteriores asociados a la Matrícula del estudiante en su Expediente de Continuidad. & CU-07, Paso 3; RN-09 & Alta (Criterio: Continuidad de servicio OB-02; Decide: ROL-03) & Propuesto & Dado un ESTUDIANTE con al menos un Acuerdo de Ajuste Validado en un semestre previo asociado a su Matrícula, cuando la COORDINACIÓN inicia la revisión intersemestral en CU-07 y el estudiante consulta su Expediente de Continuidad en el nuevo periodo escolar, entonces el sistema recupera y muestra íntegramente el historial de Acuerdos de Ajuste Validados de semestres anteriores vinculados a dicha Matrícula. & Sin validar \\
+\end{xltabular}
+}
 
 \subsection{CU-08: Registrar uso presencial de equipo en bitácora en sitio}
 Gestión del uso de instalaciones físicas de la UAT.
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
+{\scriptsize
+\begin{xltabular}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
+\endfirsthead
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
 RS-08-01 & El SISTEMA debe bloquear el registro de entrada en la Bitácora en Sitio cuando la hora local de la UAT (Xalapa) esté fuera del rango de 8:00 a 16:00 horas [Supuesto: límites inclusivos $\rightarrow$ AA-09]. & CU-08, paso 4; RN-10 & Media (Criterio: Regla operativa DOC-47; Decide: ROL-04) & Propuesto & Intentar registrar la entrada a las 16:05: el sistema muestra error de horario. A las 8:00 y a las 16:00 se acepta. & Sin validar \\
 \midrule
-RS-08-02 & El SISTEMA debe requerir explícitamente marcar la verificación de devolución íntegra del equipo al registrar la hora de salida de la bitácora. & CU-08, Paso 5 y 6; RN-10 & Alta (Criterio: Cuidado patrimonial DOC-50; Decide: ROL-04) & Propuesto & Intentar cerrar sesión presencial sin marcar "verificado". El sistema bloquea el registro de salida. & Sin validar \\
-\bottomrule
-\end{tabularx}
-\end{table}
+RS-08-02 & El SISTEMA debe requerir explícitamente marcar la verificación de devolución íntegra del equipo al registrar la hora de salida de la bitácora. & CU-08, Paso 5 y 6; RN-10 & Alta (Criterio: Cuidado patrimonial DOC-50; Decide: ROL-04) & Propuesto & Dado un Registro de Bitácora en Sitio activo en CU-08, cuando la ADMINISTRACIÓN o el PRESTADOR intenta registrar la hora de salida sin marcar la verificación de devolución íntegra del equipo, entonces el sistema bloquea el registro de salida; cuando marca la verificación sin anomalías y confirma, entonces guarda la hora de salida y restablece el equipo al estado \enquote{Disponible}. & Sin validar \\
+\end{xltabular}
+}
 
 \subsection{CU-09: Registrar falla y gestionar contingencia de equipo especializado}
 Gestión de desperfectos e interrupciones.
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
+{\scriptsize
+\begin{xltabular}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
-RS-09-01 & Al registrar un Reporte de Contingencia, el SISTEMA debe cambiar automáticamente a "En revisión / mantenimiento" el estado del Equipo Afectado en el inventario. & CU-09, Paso 3; RN-08 & Alta (Criterio: Coherencia de datos; Decide: ROL-04) & Propuesto & Crear reporte para 'Impresora 3D'. En el módulo de bitácora, la impresora ya no aparece 'Disponible'. & Sin validar \\
+\endfirsthead
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+RS-09-01 & Al registrar un Reporte de Contingencia, el SISTEMA debe cambiar automáticamente a \enquote{En revisión / mantenimiento} el estado del Equipo Afectado en el inventario. & CU-09, Paso 3; RN-08 & Alta (Criterio: Coherencia de datos; Decide: ROL-04) & Propuesto & Dado un Equipo Especializado (p.\,ej., Impresora 3D) en estado \enquote{Disponible} en el inventario de la UAT, cuando ROL-05 o ROL-04 registra un Reporte de Contingencia de Equipo seleccionando dicho equipo en CU-09, entonces el sistema cambia automáticamente su estado en el inventario a \enquote{En revisión / mantenimiento} y deja de ofrecerlo como \enquote{Disponible} en CU-08. & Sin validar \\
 \midrule
 RS-09-02 & Si una contingencia es resuelta internamente por el Prestador, el SISTEMA debe permitir registrar la resolución y restablecer el estado del equipo a "Disponible". & CU-09, FA-01; RN-08 & Media (Criterio: Autonomía operativa; Propuesta del equipo; Confirma ROL-03) & Propuesto & Prestador cierra contingencia con nota técnica. El equipo vuelve a listarse como 'Disponible' en la bitácora. & Sin validar \\
 \midrule
-RS-09-03 & El SISTEMA debe registrar si el equipo entra a mantenimiento mayor ante el CENDHIU o si el trabajo se canaliza a la USBI o a una facultad prestadora, y avisar a los estudiantes afectados. [TBD $\rightarrow$ AA-03, AA-11] & CU-09, pasos 4 y 7; RN-08 & Alta (Criterio: RI-02; Decide: ROL-03) & Propuesto & Registrar canalización a la USBI: queda en el reporte y los estudiantes afectados reciben aviso. & Sin validar \\
-\bottomrule
-\end{tabularx}
-\end{table}
+RS-09-03 & El SISTEMA debe registrar si el equipo entra a mantenimiento mayor ante el CENDHIU o si el trabajo se canaliza a la USBI o a una facultad prestadora, y avisar a los estudiantes afectados. [TBD $\rightarrow$ AA-03, AA-11] & CU-09, pasos 4 y 7; RN-08 & Alta (Criterio: RI-02; Decide: ROL-03) & Propuesto & Dado un Reporte de Contingencia de Equipo en CU-09 con Solicitudes de Apoyo activas asociadas, cuando la COORDINACIÓN o la ADMINISTRACIÓN registra la gestión de mantenimiento mayor ante el CENDHIU o la acción de contingencia (canalización a la USBI o recuperación de impresora en otra facultad) y confirma el reporte, entonces dichos datos quedan almacenados en el reporte, las solicitudes afectadas pasan a \enquote{En contingencia por falla de equipo} y todos los estudiantes afectados reciben la notificación del contratiempo y la medida adoptada. & Sin validar \\
+\end{xltabular}
+}
 
 \subsection{CU-10: Generar concentrado estadístico de servicios}
 Cortes mensuales y semestrales para informes.
 
-\begin{table}[H]
-\centering
-\scriptsize
-\begin{tabularx}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
+{\scriptsize
+\begin{xltabular}{\textwidth}{p{1.5cm} X p{1.8cm} p{2.2cm} p{1.5cm} X p{1.8cm}}
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
 \midrule
-RS-10-01 & Al generar el Concentrado Estadístico, el SISTEMA debe omitir sistemáticamente todo campo de nombre, matrícula o contacto de las solicitudes y bitácoras exportadas. & CU-10, Paso 3; RN-02, RN-07, PC-01 & Alta (Criterio: Privacidad y anonimización de reportes; Decide: ROL-03) & Propuesto & Exportar reporte semestral en CSV. Se inspeccionan las columnas confirmando la ausencia de PII. & Sin validar \\
+\endfirsthead
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Requisito} & \textbf{Origen} & \textbf{Prioridad} & \textbf{Estado} & \textbf{Verificación} & \textbf{Validación} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+RS-10-01 & Al generar el Concentrado Estadístico, el SISTEMA debe omitir sistemáticamente todo campo de nombre, matrícula o contacto de las solicitudes y bitácoras exportadas. & CU-10, Paso 3; RN-02, RN-07, PC-01 & Alta (Criterio: Privacidad y anonimización de reportes; Decide: ROL-03) & Propuesto & Dado que existen Solicitudes de Apoyo y Registros de Bitácora en Sitio en el periodo consultado, cuando la ADMINISTRACIÓN genera el Concentrado Estadístico de Servicios mensual (EV-12a) o la COORDINACIÓN genera el corte semestral (EV-12b) en CU-10, entonces al inspeccionar el archivo exportado se comprueba que contiene cero nombres, matrículas o medios de contacto de los usuarios (conforme a PC-01). & Sin validar \\
 \midrule
 RS-10-02 & Si una categoría de servicio no presenta registros en el mes evaluado, el SISTEMA debe contabilizarla explícitamente en cero e incluir nota aclaratoria en la exportación. & CU-10, FA-02 & Baja (Criterio: Formato de reporte; Decide: ROL-04) & Propuesto & Generar reporte en mes sin uso de Impresora 3D. El reporte muestra "Impresión 3D: 0 (Sin registros)". & Sin validar \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
+\end{xltabular}
+}
 
 % =========================================================================
 % 4. Requisitos de Datos
@@ -825,7 +878,100 @@ DEF-23 & CU-03 FA-02, FA-03 y paso 5 & Sin RS para el consentimiento del estudia
 
 
 \subsection{Validación}
-Pendiente: PY-09.
+\subsubsection{Recorrido del Caso de Uso CU-01 frente a los Requisitos de Software}
+
+Para el recorrido del caso de uso se seleccionó CU-01 por concentrar el mayor número de requisitos de prioridad alta vinculados a privacidad, consentimiento informado, no exigencia de diagnósticos médicos y autoidentificación voluntaria (RN-01 a RN-04, OB-01 y OB-03).
+
+{\scriptsize
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\raggedright\arraybackslash}p{1.6cm}
+    >{\raggedright\arraybackslash}p{5.5cm}
+    >{\raggedright\arraybackslash}p{2.3cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.6cm-5.5cm-2.3cm-6\tabcolsep\relax}
+    @{}
+}
+\caption{Recorrido paso a paso de CU-01 (Flujo normal, flujos alternos y excepciones) frente a los requisitos funcionales} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Flujo / Paso} & \textbf{Descripción del paso} & \textbf{RS que responde} & \textbf{Resultado de la comprobación y observaciones} \\
+\midrule
+\endfirsthead
+
+\caption[]{Recorrido paso a paso de CU-01 frente a los requisitos del DRS (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Flujo / Paso} & \textbf{Descripción del paso } & \textbf{RS que responde} & \textbf{Resultado de la comprobación y observaciones} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{4}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\multicolumn{4}{@{}l}{\textbf{\textcolor{primary}{A. Flujo normal (Pasos 1 a 12)}}} \\
+\midrule
+FN, Paso 1 & El SISTEMA presenta el aviso de privacidad institucional y solicita la Autorización de Consentimiento por escrito (aplica RN-02, RN-03). & RS-01-01 (y PC-04 transversal) & \textbf{Cubierto parcialmente.} RS-01-01 exige mostrar el aviso antes de capturar datos, pero no explicita la solicitud formal de la Autorización de Consentimiento por escrito. \\
+\addlinespace
+FN, Paso 2 & El ESTUDIANTE otorga su Autorización de Consentimiento e indica si autoriza compartir los ajustes razonables con sus docentes (ver FA-01, FA-03). & \textit{Sin RS específico} (FA-01 en RS-01-02; FA-03 en RS-01-05) & \textbf{Vacío detectado.} Ningún RS especifica registrar la aceptación del consentimiento ni la preferencia de compartir o reservar ajustes ante docentes en el flujo normal (vinculado a AA-04). \\
+\addlinespace
+FN, Paso 3 & El SISTEMA solicita datos de contacto, entidad académica y programa educativo, tipo de servicio o ajuste y descripción de necesidades (aplica RN-04). & RS-01-04 (parcial) & \textbf{Cubierto parcialmente.} RS-01-04 exige identificación/nombre, contacto, servicio y descripción; omite mencionar entidad académica y programa educativo. \\
+\addlinespace
+FN, Paso 4 & El ESTUDIANTE proporciona datos de contacto, tipo de servicio y descripción detallada de su necesidad funcional. & RS-01-04 & \textbf{Cubierto.} Acción del actor respaldada por los campos de captura definidos en RS-01-04. \\
+\addlinespace
+FN, Paso 5 & El SISTEMA valida medio de contacto, servicio y descripción sin exigir diagnósticos médicos ni fotografías o videos (aplica RN-03, RN-04) (ver FA-02). & RS-01-03, RS-01-04 & \textbf{Cubierto.} RS-01-03 prohíbe solicitar diagnósticos, certificados médicos, fotos o videos; RS-01-04 exige validar los datos obligatorios. \\
+\addlinespace
+FN, Paso 6 & El SISTEMA solicita el Material de Origen y las preferencias iniciales de formato del estudiante. & RS-01-04 (parcial) & \textbf{Cubierto parcialmente.} RS-01-04 cubre adjuntar u omitir el Material de Origen, pero no menciona la captura de preferencias iniciales de formato. \\
+\addlinespace
+FN, Paso 7 & El ESTUDIANTE proporciona el Material de Origen y sus preferencias de formato (ver FA-04). & RS-01-04 (parcial) & \textbf{Cubierto parcialmente.} Acción del actor cubierta para Material de Origen; preferencias iniciales de formato sin RS explícito. \\
+\addlinespace
+FN, Paso 8 & El SISTEMA presenta el resumen de la Solicitud de Apoyo y de la Autorización de Consentimiento para confirmación. & \textit{Sin RS} & \textbf{Vacío detectado.} Ningún RS exige mostrar una vista de resumen previo antes de confirmar el registro. \\
+\addlinespace
+FN, Paso 9 & El ESTUDIANTE confirma el registro de la Solicitud de Apoyo (ver FA-05). & \textit{Sin RS} & \textbf{Vacío detectado.} No existe un RS que condicione el guardado definitivo a la confirmación explícita del estudiante. \\
+\addlinespace
+FN, Paso 10 & El SISTEMA registra la Solicitud de Apoyo en estado \enquote{En espera de evaluación y validación}, vincula la Autorización de Consentimiento y asigna identificador único (POS-01, POS-02). & \textit{Sin RS} & \textbf{Vacío crítico detectado.} Ningún RS de la Sección 3.1 exige asignar el estado inicial \enquote{En espera de evaluación y validación}, vincular el consentimiento ni generar el folio único. \\
+\addlinespace
+FN, Paso 11 & El SISTEMA informa al ESTUDIANTE el identificador de su Solicitud de Apoyo y genera el aviso interno para que ROL-03 la evalúe en CU-03. & \textit{Sin RS} (mención parcial en PC-04) & \textbf{Vacío crítico detectado.} Ningún RS de la Sección 3.1 exige informar el folio al estudiante ni enviar aviso a la Coordinación de la UAT (a diferencia de RS-02-04 en CU-02). \\
+\addlinespace
+FN, Paso 12 & Termina el caso de uso. & No aplica & Cierre formal del flujo normal. \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{\textcolor{primary}{B. Flujos alternos (FA-01 a FA-05)}}} \\
+\midrule
+FA-01 (Pasos 1--2) & Consentimiento no otorgado (origen Paso 2): bloquea guardado de datos personales, informa canales presenciales y horario de 8:00 a 16:00 h; termina sin POS-01 ni POS-02. & RS-01-02 & \textbf{Cubierto.} RS-01-02 responde de forma completa a ambos pasos del flujo alterno. \\
+\addlinespace
+FA-02 (Pasos 1--3) & Falta dato obligatorio (origen Paso 5): indica qué dato falta, el estudiante lo proporciona y regresa al paso 5. & RS-01-04 & \textbf{Cubierto.} RS-01-04 exige validar los datos obligatorios e indicar exactamente qué dato falta. \\
+\addlinespace
+FA-03 (Pasos 1--3) & Autoidentificación voluntaria en Censo Anual EV-11 (origen Paso 2): otorga consentimiento sin diagnóstico médico, crea Expediente de Continuidad inicial y continúa en paso 3. & RS-01-05, RS-01-03 & \textbf{Cubierto.} RS-01-05 cubre la incorporación voluntaria y creación del Expediente de Continuidad inicial; RS-01-03 refuerza la no exigencia de diagnóstico médico (sujeto a AA-02). \\
+\addlinespace
+FA-04 (Pasos 1--2) & Solicitud de orientación o ajuste curricular sin Material de Origen (origen Paso 7): permite omitir archivo y continúa en paso 8. & RS-01-04 & \textbf{Cubierto.} RS-01-04 permite explícitamente omitir el Material de Origen en solicitudes de orientación o ajuste en aula. \\
+\addlinespace
+FA-05 (Pasos 1--2) & Registro cancelado por el estudiante (origen Paso 9): descarta toda la información capturada sin almacenar datos personales y termina sin POS-01 ni POS-02. & \textit{Sin RS} & \textbf{Vacío detectado.} Ningún RS especifica la opción de cancelar el registro ni la obligación de descartar sin almacenamiento todos los datos capturados. \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{\textcolor{primary}{C. Excepciones}}} \\
+\midrule
+Excepciones & El DRU v0.9 declara \enquote{Ninguna} para CU-01. & No aplica & No existen excepciones especificadas en CU-01. Queda como punto de validación con el interesado confirmar si deben agregarse excepciones. \\
+\end{longtable}
+}
+
+\subsubsection{Resumen de Hallazgos del Recorrido para Validación}
+
+\begin{itemize}
+    \item \textbf{Pasos de CU-01 sin requisito de software asociado (vacíos):}
+    \begin{enumerate}
+        \item \textbf{Flujo normal, Paso 2:} No existe un RS para registrar la aceptación de la Autorización de Consentimiento y la preferencia de compartir o reservar ajustes con docentes en el flujo normal (pendiente de confirmar mecanismo de firma en \textbf{AA-04}).
+        \item \textbf{Flujo normal, Pasos 3, 6 y 7 (parcial):} RS-01-04 no explicita la captura de entidad académica, programa educativo ni preferencias iniciales de formato.
+        \item \textbf{Flujo normal, Pasos 8 y 9:} No existe un RS para presentar el resumen previo y requerir la confirmación explícita antes del guardado.
+        \item \textbf{Flujo normal, Pasos 10 y 11 (vacío prioritario):} No existe un RS que exija guardar la Solicitud de Apoyo con folio único en estado \enquote{En espera de evaluación y validación}, vincular la Autorización de Consentimiento, mostrar el folio al estudiante y notificar a la Coordinación de la UAT para iniciar CU-03.
+        \item \textbf{Flujo alterno FA-05 (Pasos 1 y 2):} No existe un RS que garantice el descarte total de datos personales sin almacenamiento cuando el estudiante cancela el registro.
+    \end{enumerate}
+    \item \textbf{Requisitos de CU-01 que no corresponden a ningún paso:} \textbf{Ninguno (0 requisitos huérfanos).} Los cinco requisitos de la Sección 3.1 (\textbf{RS-01-01} a \textbf{RS-01-05}) trazan a pasos o flujos alternos concretos de CU-01, y \textbf{PC-04} cubre transversalmente la accesibilidad de los pasos 1 a 11.
+    \item \textbf{Puntos a validar con el interesado (ROL-03, ROL-04 y ROL-01):} (a) Confirmar si se incorporan nuevos requisitos funcionales en la Sección 3.1 para cubrir los vacíos detectados en los pasos 2, 8--11 y FA-05; (b) Confirmar si CU-01 debe incluir excepciones operativas (p.\,ej., formato o tamaño no permitido del Material de Origen); y (c) Revisar los criterios de aceptación de RS-01-01 a RS-01-05 y el umbral de accesibilidad de PC-04 (\textbf{AA-12}).
+\end{itemize}
 
 % =========================================================================
 % 8. Asuntos Abiertos y Cambios
