@@ -1,7 +1,8 @@
 # Fdb version 4
-["pdflatex"] 1794537688.37068 "./version2DRU.tex" "version2DRU.pdf" "version2DRU" 1794537691.08162 0
-  "./version2DRU.tex" 1794537635 188894 a34da4781d8809b4f693c0c2132815d7 ""
-  "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794440402 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
+["pdflatex"] 1795368810.77553 "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRU/version2/version2DRU.tex" "version2DRU.pdf" "version2DRU" 1795368812.24776 0
+  "../../Utiles/Asuntos_Abiertos.tex" 1794546043 8839 b2ecdab919021e70270e2b9e4cb819a0 ""
+  "../../Utiles/Glosario.tex" 1794546043 4885 d7236da7a9580ad5d6b81a0970d89390 ""
+  "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1795364750 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ectt1000.pk" 1791504455 20028 d362b479ea92413ac7bdf71adceb5a47 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1774489468 13333487 93dcce76164bd62c47fa034c6e15b1c0 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -213,10 +214,11 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
   "CasosDeUso.png" 1794518987 226945 934d045a6761872f60f1751afeb1679c ""
   "ModeloConceptual.png" 1794519174 418045 d6ab2bde117ecb0f76a3c931000cb969 ""
-  "version2DRU.aux" 1794537689 14433 2113425bb177a714e6d2f326377f4876 "pdflatex"
-  "version2DRU.out" 1794537689 3119 cbbcb9c5c4061e7332692aeb37744e14 "pdflatex"
-  "version2DRU.tex" 1794537635 188894 a34da4781d8809b4f693c0c2132815d7 ""
-  "version2DRU.toc" 1794537689 1551 569b5d1f8bb1fdafe74c6ad0cef0abf8 "pdflatex"
+  "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRU/version2/version2DRU.tex" 1795368806 168239 f4789f7b3fccf43b3e66c251adffa8ca ""
+  "version2DRU.aux" 1795368812 13506 ecd1960fedcd164bdf01c679954d5853 "pdflatex"
+  "version2DRU.out" 1795368812 3119 cbbcb9c5c4061e7332692aeb37744e14 "pdflatex"
+  "version2DRU.tex" 1795368806 168239 f4789f7b3fccf43b3e66c251adffa8ca ""
+  "version2DRU.toc" 1795368812 1551 e5e660b4aa33ecdfe8b6fe9a322eac52 "pdflatex"
   (generated)
   "version2DRU.aux"
   "version2DRU.log"

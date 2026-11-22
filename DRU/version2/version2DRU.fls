@@ -1,6 +1,6 @@
-PWD C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\DRU\version2
+PWD c:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\DRU\version2
 INPUT C:\Users\ibane\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT version2DRU.tex
+INPUT c:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\DRU\version2\version2DRU.tex
 OUTPUT version2DRU.log
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
@@ -437,6 +437,12 @@ INPUT .\ModeloConceptual.png
 INPUT .\ModeloConceptual.png
 INPUT .\ModeloConceptual.png
 INPUT .\ModeloConceptual.png
+INPUT ..\..\Utiles\Asuntos_Abiertos.tex
+INPUT ..\..\Utiles\Asuntos_Abiertos.tex
+INPUT ..\..\Utiles\Asuntos_Abiertos.tex
+INPUT ..\..\Utiles\Glosario.tex
+INPUT ..\..\Utiles\Glosario.tex
+INPUT ..\..\Utiles\Glosario.tex
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\ts1phv.fd
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\ts1phv.fd
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\psnfss\ts1phv.fd
