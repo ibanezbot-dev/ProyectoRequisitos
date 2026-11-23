@@ -1,12 +1,20 @@
 \documentclass[11pt,a4paper]{article}
 
-% --- PREÁMBULO UNIVERSAL COMPATIBLE CON LUALATEX ---
+% --- PREÁMBULO COMPATIBLE CON PDFLATEX (COMPILACIÓN RÁPIDA EN LUBUNTU) ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 \usepackage[margin=1.5cm,headheight=24pt]{geometry}
-\usepackage{fontspec}
-\usepackage[spanish, bidi=basic, provide=*]{babel}
-\babelprovide[import, onchar=ids fonts]{spanish}
-\babelprovide[import, onchar=ids fonts]{english}
-\babelfont{rm}{Arial}
+\usepackage[spanish, es-tabla]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+%% --- PREÁMBULO UNIVERSAL COMPATIBLE CON LUALATEX ---
+%\usepackage[margin=1.5cm,headheight=24pt]{geometry}
+%\usepackage{fontspec}
+%\usepackage[spanish, bidi=basic, provide=*]{babel}
+%\babelprovide[import, onchar=ids fonts]{spanish}
+%\babelprovide[import, onchar=ids fonts]{english}
+%\babelfont{rm}{Arial}
 
 \usepackage{enumitem}
 \setlist[itemize]{label=-, noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
@@ -124,7 +132,7 @@
     \rule{\linewidth}{1.8pt}\\[0.8cm]
     
     {\LARGE \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}}\\[0.4cm]
-    {\large \textit{Versión 1.0}}\\[1.5cm]
+    {\large \textit{Versión 0.7}}\\[1.5cm]
 
     \vfill
     
@@ -135,7 +143,7 @@
         \textbf{Equipo:} & 7 \\
         \textbf{Catedrático:} & Dr. Jorge Octavio Ocharán Hernández \\
         \textbf{Fecha de Emisión:} & 22/11/2026 \\
-        \textbf{Estado del Documento:} & Versión 1.0 \\
+        \textbf{Estado del Documento:} & Versión 0.7 \\
         \textbf{Responsable:} & Emilio Brito Zeferino \\
         \textbf{Revisor:} & Germán Uriel Marcial Carrasco \\
     \end{tabular}
@@ -187,13 +195,14 @@
 0.2 & 03/11/2026 & Elaboración del diccionario de datos de interacción, modelo conceptual del dominio y catálogo de reglas de negocio (RN-01 a RN-10). & T2.2 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
 0.2 & 04/11/2026 & Definición de necesidades de calidad observables (PC), tabla de asuntos abiertos (AA), matriz de trazabilidad y glosario. & T2.3 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
 0.3 & 08/11/2026 & Actualización de referencias, diagrama de casos de uso y primera separación de los casos de uso \ID{CU}{01} a \ID{CU}{08}. & T2.4 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
-0.8 & 11/11/2026 & Descomposición de \ID{CU}{01} en \ID{CU}{01} (estudiante) y \ID{CU}{02} (docente), y separación de evaluación/validación (\ID{CU}{03}) respecto de asignación/delegación (\ID{CU}{04}), consolidando los 10 casos de uso (\ID{CU}{01} a \ID{CU}{10}) y alineando con el DRN v0.5 (\ID{IN}{06}). & T3.1 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
-0.8 & 11/11/2026 & Corrección de \ID{EV}{08}, \ID{EV}{09} y \ID{EV}{12a}/\ID{EV}{12b}, traslado de \ID{PC}{02}, \ID{PC}{03}, difusión y \ID{PC}{05} al DRN v0.5, especificación de pruebas en \ID{PC}{01} y \ID{PC}{04}, explicación del modelo conceptual (T2.2), unificación de estados con \enquote{…} y actualización de \ID{AA}{01} a \ID{AA}{12}, matriz y glosario. & T3.2 & Germán Uriel Marcial Carrasco & Emilio Brito Zeferino \\
-0.9 & 15/11/2026 & Homologación del glosario del Anexo A con el glosario unificado del DRN v0.5 (incorporación de \textit{Carga académica semestral}, \textit{Derechos ARCO}, \textit{Navegación por teclado}, \textit{PII} y demás términos del dominio). & T3.3 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
-0.9 & 15/11/2026 & Incorporación de las dos tablas de decisión en la sección 4.2 (evaluación/priorización de solicitudes y gestión de contingencias/continuidad) junto con el catálogo de reglas de negocio. & T3.4 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
-0.9 & 15/11/2026 & Actualización de referencias bibliográficas, incorporación de \ID{AA}{13} y corrección de referencias cruzadas en la tabla de asuntos abiertos. & Coherencia & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
-1.0 & 22/11/2026 & Verificación y validación integral frente al DRN v0.6 y la segunda sesión de licitación (\ID{S2}{P01} a \ID{S2}{R7}): corrección de relación independiente con USBI (recomendación sin seguimiento articulado en \ID{ROL}{06}, \ID{NU}{07}, \ID{CU}{09}, \ID{EV}{08}, diccionario y \RN{08b}); delimitación tecnológica de la UAT frente a ProFA y ajustes no tecnológicos (\ID{OUT}{07}); adición de \textit{Garantía de éxito} y \textit{Garantía mínima} (criterio D3) en \ID{CU}{01}--\ID{CU}{10}; incorporación del Catálogo de Reglas atómicas (\RN{01a} a \RN{10d}, 19 reglas) y separación de Tablas de Decisión (Tablas 1, 2 y 3); homologación de \ID{AA}{01}--\ID{AA}{16} (formato compacto de 5 columnas con \textit{Estado}), Matriz de Trazabilidad y Glosario (retirando citas a DOC-01 e incorporando \textit{ProFA}). & VyV-S2 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
-1.0 & 22/11/2026 & Reducción de los nombres de los diez casos de uso (\ID{CU}{01} a \ID{CU}{10}) a 2--3 palabras en todo el documento (tabla consolidada, diagrama UML, fichas, eventos y \ID{PC}{04}) y unificación del tamaño de letra (\texttt{\textbackslash small}) y anchos de columna en todas las fichas de la sección 2.3. & Estilo-CU & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+0.4 & 11/11/2026 & Descomposición de \ID{CU}{01} en \ID{CU}{01} (estudiante) y \ID{CU}{02} (docente), y separación de evaluación/validación (\ID{CU}{03}) respecto de asignación/delegación (\ID{CU}{04}), consolidando los 10 casos de uso (\ID{CU}{01} a \ID{CU}{10}) y alineando con el DRN v0.5 (\ID{IN}{06}). & T3.1 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
+0.4 & 11/11/2026 & Corrección de \ID{EV}{08}, \ID{EV}{09} y \ID{EV}{12a}/\ID{EV}{12b}, traslado de \ID{PC}{02}, \ID{PC}{03}, difusión y \ID{PC}{05} al DRN v0.5, especificación de pruebas en \ID{PC}{01} y \ID{PC}{04}, explicación del modelo conceptual (T2.2), unificación de estados con \enquote{…} y actualización de \ID{AA}{01} a \ID{AA}{12}, matriz y glosario. & T3.2 & Germán Uriel Marcial Carrasco & Emilio Brito Zeferino \\
+0.5 & 15/11/2026 & Homologación del glosario del Anexo A con el glosario unificado del DRN v0.5 (incorporación de \textit{Carga académica semestral}, \textit{Derechos ARCO}, \textit{Navegación por teclado}, \textit{PII} y demás términos del dominio). & T3.3 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+0.5 & 15/11/2026 & Incorporación de las dos tablas de decisión en la sección 4.2 (evaluación/priorización de solicitudes y gestión de contingencias/continuidad) junto con el catálogo de reglas de negocio. & T3.4 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
+0.5 & 15/11/2026 & Actualización de referencias bibliográficas, incorporación de \ID{AA}{13} y corrección de referencias cruzadas en la tabla de asuntos abiertos. & Coherencia & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
+0.6 & 22/11/2026 & Verificación y validación integral frente al DRN v0.6 y la segunda sesión de licitación (\ID{S2}{P01} a \ID{S2}{R7}): corrección de relación independiente con USBI (recomendación sin seguimiento articulado en \ID{ROL}{06}, \ID{NU}{07}, \ID{CU}{09}, \ID{EV}{08}, diccionario y \RN{08b}); delimitación tecnológica de la UAT frente a ProFA y ajustes no tecnológicos (\ID{OUT}{07}); adición de \textit{Garantía de éxito} y \textit{Garantía mínima} (criterio D3) en \ID{CU}{01}--\ID{CU}{10}; incorporación del Catálogo de Reglas atómicas (\RN{01a} a \RN{10d}, 19 reglas) y separación de Tablas de Decisión (Tablas 1, 2 y 3); homologación de \ID{AA}{01}--\ID{AA}{16} (formato compacto de 5 columnas con \textit{Estado}), Matriz de Trazabilidad y Glosario (retirando citas a DOC-01 e incorporando \textit{ProFA}). & VyV-S2 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+0.6 & 22/11/2026 & Reducción de los nombres de los diez casos de uso (\ID{CU}{01} a \ID{CU}{10}) a 2--3 palabras en todo el documento (tabla consolidada, diagrama UML, fichas, eventos y \ID{PC}{04}) y unificación del tamaño de letra (\texttt{\textbackslash small}) y anchos de columna en todas las fichas de la sección 2.3. & Estilo-CU & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+0.7 & 22/11/2026 & Verificación de coherencia con la validación formal del DRS v0.3 (VAL-01 a VAL-14) y precisión en \ID{CU}{03} (\ID{FA}{02}) para incluir aliados consultivos externos (p.\,ej., Sala Braille de la Escuela Normal, VAL-14 / S2-R12). & T4.4 & German Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
 \end{longtable}
 
 \newpage
@@ -527,96 +536,128 @@ Páginas 8, 13--14, 30--31, 201--202 y 203.
 
 \Needspace{8\baselineskip}
 \subsection{Diagrama de casos de uso}
+%
+%En la Figura~\ref{fig:diagrama-casos-uso} se presenta el diagrama de casos de uso del \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}, el cual delimita la frontera del sistema conforme a los elementos de alcance \textbf{IN-01} a \textbf{IN-06} del \textbf{DRN v0.6}. El diagrama integra los diez casos de uso \textbf{\ID{CU}{01}} a \textbf{\ID{CU}{10}}, los cinco actores directos y las relaciones \textit{include} corregidas en sentido caso base $\rightarrow$ caso incluido. Las dependencias universitarias vinculadas (\textbf{\ID{ROL}{06}}) no figuran como actores porque no interactúan directamente con el sistema.
 
-En la Figura~\ref{fig:diagrama-casos-uso} se presenta el diagrama de casos de uso del \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}, el cual delimita la frontera del sistema conforme a los elementos de alcance \textbf{IN-01} a \textbf{IN-06} del \textbf{DRN v0.6}. El diagrama integra los diez casos de uso \textbf{\ID{CU}{01}} a \textbf{\ID{CU}{10}}, los cinco actores directos y las relaciones \textit{include} corregidas en sentido caso base $\rightarrow$ caso incluido. Las dependencias universitarias vinculadas (\textbf{\ID{ROL}{06}}) no figuran como actores porque no interactúan directamente con el sistema.
+%\begin{figure}[htbp]
+%\centering
+%\begin{tikzpicture}[
+%    scale=0.88, transform shape,
+%    font=\sffamily\small,
+%    usecase/.style={
+%        ellipse, draw=primary, thick, fill=tablebg!60,
+%        minimum width=5.6cm, minimum height=1.1cm,
+%        align=center, text width=4.3cm, inner sep=2pt, font=\sffamily\scriptsize
+%    },
+%    actorlabel/.style={align=center, text width=3.2cm, font=\sffamily\scriptsize\bfseries, text=black},
+%    assoc/.style={-, thick, draw=secondary},
+%    include_rel/.style={-{Latex[length=2.8mm, width=1.8mm]}, dashed, thick, draw=primary},
+%    inclabel/.style={fill=white, inner sep=1.5pt, font=\sffamily\scriptsize\bfseries, text=primary},
+%    pics/umlactor/.style={
+%        code={
+%            \draw[thick, fill=white] (0,0.42) circle (0.20);
+%            \draw[thick] (0,0.22) -- (0,-0.32);
+%            \draw[thick] (-0.32,0.05) -- (0.32,0.05);
+%            \draw[thick] (0,-0.32) -- (-0.26,-0.74);
+%            \draw[thick] (0,-0.32) -- (0.26,-0.74);
+%        }
+%    }
+%]
+%    % --- Casos de uso
+%    \node[usecase] (cu02) at (0,  0.0) {\textbf{CU-02}\\Solicitar apoyo docente};
+%    \node[usecase] (cu01) at (0, -1.9) {\textbf{CU-01}\\Solicitar ajuste razonable};
+%    \node[usecase] (cu07) at (0, -3.9) {\textbf{CU-07}\\Dar continuidad intersemestral};
+%    \node[usecase] (cu03) at (0, -5.8) {\textbf{CU-03}\\Validar solicitud};
+%    \node[usecase] (cu04) at (0, -7.7) {\textbf{CU-04}\\Delegar solicitud};
+%    \node[usecase] (cu05) at (0, -9.6) {\textbf{CU-05}\\Elaborar material adaptado};
+%    \node[usecase] (cu09) at (0,-11.7) {\textbf{CU-09}\\Gestionar contingencia técnica};
+%    \node[usecase] (cu08) at (0,-13.8) {\textbf{CU-08}\\Registrar uso presencial};
+%    \node[usecase] (cu06) at (0,-15.7) {\textbf{CU-06}\\Revisar material adaptado};
+%    \node[usecase] (cu10) at (0,-17.6) {\textbf{CU-10}\\Generar concentrado estadístico};
+%
+%    % --- Frontera del sistema
+%    \begin{scope}[on background layer]
+%        \node[draw=primary, very thick, rounded corners=6pt, fill=lightbg, inner sep=14pt,
+%              fit=(cu02) (cu10),
+%              label={[anchor=south, font=\sffamily\small\bfseries, text=primary, yshift=3pt, align=center]north:Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (UAT)}
+%        ] (boundary) {};
+%    \end{scope}
+%
+%    % --- Actores izquierdos
+%    \pic at (-6.6, -0.2) {umlactor};
+%    \node[actorlabel, anchor=north] (doc) at (-6.6, -1.05) {Docente\\(ROL-02)};
+%    \pic at (-6.6, -9.2) {umlactor};
+%    \node[actorlabel, anchor=north] (est) at (-6.6, -10.05) {Estudiante en situación\\de discapacidad (ROL-01)};
+%
+%    % --- Actores derechos
+%    \pic at (6.6, -3.9) {umlactor};
+%    \node[actorlabel, anchor=north] (coord) at (6.6, -4.75) {Coordinación de la UAT\\(ROL-03)};
+%    \pic at (6.6, -9.6) {umlactor};
+%    \node[actorlabel, anchor=north] (pss) at (6.6, -10.45) {Prestador de servicio\\social (ROL-05)};
+%    \pic at (6.6, -14.8) {umlactor};
+%    \node[actorlabel, anchor=north] (admin) at (6.6, -15.65) {Administración de la UAT\\(ROL-04)};
+%
+%    % --- Asociaciones
+%    \draw[assoc] (-5.9, -0.2) -- (cu02.west);
+%    \draw[assoc] (-5.9, -8.9) -- (cu01.west);
+%    \draw[assoc] (-5.9, -9.05) -- (cu07.west);
+%    \draw[assoc] (-5.9, -9.2) -- (cu03.west);
+%    \draw[assoc] (-5.9, -9.35) -- (cu08.west);
+%    \draw[assoc] (-5.9, -9.5) -- (cu06.west);
+%
+%    \draw[assoc] (5.9, -3.6) -- (cu07.east);
+%    \draw[assoc] (5.9, -3.8) -- (cu03.east);
+%    \draw[assoc] (5.9, -4.0) -- (cu09.east);
+%    \draw[assoc] (5.9, -4.2) -- (cu10.east);
+%
+%    \draw[assoc] (5.9, -9.4) -- (cu05.east);
+%    \draw[assoc] (5.9, -9.6) -- (cu09.east);
+%    \draw[assoc] (5.9, -9.8) -- (cu08.east);
+%
+%    \draw[assoc] (5.9, -14.5) -- (cu04.east);
+%    \draw[assoc] (5.9, -14.7) -- (cu09.east);
+%    \draw[assoc] (5.9, -14.9) -- (cu08.east);
+%    \draw[assoc] (5.9, -15.1) -- (cu10.east);
+%
+%    % --- Relaciones <<include>> (Caso base -> Caso incluido)
+%    \draw[include_rel] (cu07.north) -- node[inclabel, midway] {«include» (FA-01)} (cu01.south);
+%    \draw[include_rel] (cu05.south) -- node[inclabel, midway] {«include» (EX-01)} (cu09.north);
+%    \draw[include_rel] (cu08.north) -- node[inclabel, midway] {«include» (FA-02)} (cu09.south);
+%\end{tikzpicture}
+%\caption{Diagrama de casos de uso del Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (\ID{CU}{01} a \ID{CU}{10}).}
+%\label{fig:diagrama-casos-uso}
+%\end{figure}
 
-\begin{figure}[htbp]
-\centering
-\begin{tikzpicture}[
-    scale=0.88, transform shape,
-    font=\sffamily\small,
-    usecase/.style={
-        ellipse, draw=primary, thick, fill=tablebg!60,
-        minimum width=5.6cm, minimum height=1.1cm,
-        align=center, text width=4.3cm, inner sep=2pt, font=\sffamily\scriptsize
-    },
-    actorlabel/.style={align=center, text width=3.2cm, font=\sffamily\scriptsize\bfseries, text=black},
-    assoc/.style={-, thick, draw=secondary},
-    include_rel/.style={-{Latex[length=2.8mm, width=1.8mm]}, dashed, thick, draw=primary},
-    inclabel/.style={fill=white, inner sep=1.5pt, font=\sffamily\scriptsize\bfseries, text=primary},
-    pics/umlactor/.style={
-        code={
-            \draw[thick, fill=white] (0,0.42) circle (0.20);
-            \draw[thick] (0,0.22) -- (0,-0.32);
-            \draw[thick] (-0.32,0.05) -- (0.32,0.05);
-            \draw[thick] (0,-0.32) -- (-0.26,-0.74);
-            \draw[thick] (0,-0.32) -- (0.26,-0.74);
-        }
-    }
-]
-    % --- Casos de uso
-    \node[usecase] (cu02) at (0,  0.0) {\textbf{CU-02}\\Solicitar apoyo docente};
-    \node[usecase] (cu01) at (0, -1.9) {\textbf{CU-01}\\Solicitar ajuste razonable};
-    \node[usecase] (cu07) at (0, -3.9) {\textbf{CU-07}\\Dar continuidad intersemestral};
-    \node[usecase] (cu03) at (0, -5.8) {\textbf{CU-03}\\Validar solicitud};
-    \node[usecase] (cu04) at (0, -7.7) {\textbf{CU-04}\\Delegar solicitud};
-    \node[usecase] (cu05) at (0, -9.6) {\textbf{CU-05}\\Elaborar material adaptado};
-    \node[usecase] (cu09) at (0,-11.7) {\textbf{CU-09}\\Gestionar contingencia técnica};
-    \node[usecase] (cu08) at (0,-13.8) {\textbf{CU-08}\\Registrar uso presencial};
-    \node[usecase] (cu06) at (0,-15.7) {\textbf{CU-06}\\Revisar material adaptado};
-    \node[usecase] (cu10) at (0,-17.6) {\textbf{CU-10}\\Generar concentrado estadístico};
+\begin{figure}[H]
+    \centering
+    % Reemplazar el framebox por: \includegraphics[width=0.92\textwidth]{prototipo_cu01.png}
+    \includegraphics[width=0.92\textwidth]{../../Utiles/Paquete 1.png}
+    \caption{Paquete 1: Recepción y continuidad.}
+    \label{fig:proto_cu01}
+\end{figure}
 
-    % --- Frontera del sistema
-    \begin{scope}[on background layer]
-        \node[draw=primary, very thick, rounded corners=6pt, fill=lightbg, inner sep=14pt,
-              fit=(cu02) (cu10),
-              label={[anchor=south, font=\sffamily\small\bfseries, text=primary, yshift=3pt, align=center]north:Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (UAT)}
-        ] (boundary) {};
-    \end{scope}
+\begin{figure}[H]
+    \centering
+    % Reemplazar el framebox por: \includegraphics[width=0.92\textwidth]{prototipo_cu01.png}
+    \includegraphics[width=0.92\textwidth]{../../Utiles/Paquete 2.png}
+    \caption{Paquete 2: Producción y validación de materiales.}
+    \label{fig:proto_cu01}
+\end{figure}
 
-    % --- Actores izquierdos
-    \pic at (-6.6, -0.2) {umlactor};
-    \node[actorlabel, anchor=north] (doc) at (-6.6, -1.05) {Docente\\(ROL-02)};
-    \pic at (-6.6, -9.2) {umlactor};
-    \node[actorlabel, anchor=north] (est) at (-6.6, -10.05) {Estudiante en situación\\de discapacidad (ROL-01)};
+\begin{figure}[H]
+    \centering
+    % Reemplazar el framebox por: \includegraphics[width=0.92\textwidth]{prototipo_cu01.png}
+    \includegraphics[width=0.92\textwidth]{../../Utiles/Paquete 3.png}
+    \caption{Paquete 3: Operación en sitio y reportes.}
+    \label{fig:proto_cu01}
+\end{figure}
 
-    % --- Actores derechos
-    \pic at (6.6, -3.9) {umlactor};
-    \node[actorlabel, anchor=north] (coord) at (6.6, -4.75) {Coordinación de la UAT\\(ROL-03)};
-    \pic at (6.6, -9.6) {umlactor};
-    \node[actorlabel, anchor=north] (pss) at (6.6, -10.45) {Prestador de servicio\\social (ROL-05)};
-    \pic at (6.6, -14.8) {umlactor};
-    \node[actorlabel, anchor=north] (admin) at (6.6, -15.65) {Administración de la UAT\\(ROL-04)};
-
-    % --- Asociaciones
-    \draw[assoc] (-5.9, -0.2) -- (cu02.west);
-    \draw[assoc] (-5.9, -8.9) -- (cu01.west);
-    \draw[assoc] (-5.9, -9.05) -- (cu07.west);
-    \draw[assoc] (-5.9, -9.2) -- (cu03.west);
-    \draw[assoc] (-5.9, -9.35) -- (cu08.west);
-    \draw[assoc] (-5.9, -9.5) -- (cu06.west);
-
-    \draw[assoc] (5.9, -3.6) -- (cu07.east);
-    \draw[assoc] (5.9, -3.8) -- (cu03.east);
-    \draw[assoc] (5.9, -4.0) -- (cu09.east);
-    \draw[assoc] (5.9, -4.2) -- (cu10.east);
-
-    \draw[assoc] (5.9, -9.4) -- (cu05.east);
-    \draw[assoc] (5.9, -9.6) -- (cu09.east);
-    \draw[assoc] (5.9, -9.8) -- (cu08.east);
-
-    \draw[assoc] (5.9, -14.5) -- (cu04.east);
-    \draw[assoc] (5.9, -14.7) -- (cu09.east);
-    \draw[assoc] (5.9, -14.9) -- (cu08.east);
-    \draw[assoc] (5.9, -15.1) -- (cu10.east);
-
-    % --- Relaciones <<include>> (Caso base -> Caso incluido)
-    \draw[include_rel] (cu07.north) -- node[inclabel, midway] {«include» (FA-01)} (cu01.south);
-    \draw[include_rel] (cu05.south) -- node[inclabel, midway] {«include» (EX-01)} (cu09.north);
-    \draw[include_rel] (cu08.north) -- node[inclabel, midway] {«include» (FA-02)} (cu09.south);
-\end{tikzpicture}
-\caption{Diagrama de casos de uso del Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (\ID{CU}{01} a \ID{CU}{10}).}
-\label{fig:diagrama-casos-uso}
+\begin{figure}[H]
+    \centering
+    % Reemplazar el framebox por: \includegraphics[width=0.92\textwidth]{prototipo_cu01.png}
+    \includegraphics[width=0.92\textwidth]{../../Utiles/Paquete.png}
+    \caption{Paquetes de casos de uso.}
+    \label{fig:proto_cu01}
 \end{figure}
 
 \newpage
@@ -889,7 +930,7 @@ Flujos alternos & \textbf{\ID{FA}{01}:} El apoyo solicitado no es técnicamente 
     \item El SISTEMA cambia el estado de la \textbf{Solicitud de Apoyo} a \enquote{No viable técnicamente / Orientada} e informa de inmediato al solicitante el motivo técnico y las opciones sugeridas (\ID{RC}{P10-02}) (cumple POS-01).
     \item Termina el caso de uso.
 \end{enumerate} \\
-& \textbf{\ID{FA}{02}:} El caso requiere contacto con otra dependencia universitaria. \textbf{Paso de origen:} 2. \textbf{Condición:} La COORDINACIÓN DE LA UAT identifica que la naturaleza del caso requiere contactar a otra instancia universitaria (CENDHIU, Coordinación/Enlace PUEI o autoridades de la facultad) (\ID{RC}{P04-02}, \ID{RC}{P04-03}, \ID{RC}{R03-01}, \ID{E}{04}, \ID{DOC}{46} $\rightarrow$ Véase \ID{AA}{01}).
+& \textbf{\ID{FA}{02}:} El caso requiere contacto con otra dependencia universitaria o aliado externo. \textbf{Paso de origen:} 2. \textbf{Condición:} La COORDINACIÓN DE LA UAT identifica que la naturaleza del caso requiere contactar a otra instancia universitaria (CENDHIU, Coordinación/Enlace PUEI o autoridades de la facultad) o a un aliado consultivo externo (p.\,ej., Sala Braille de la Escuela Normal, VAL-14 / \ID{S2}{R12}) (\ID{RC}{P04-02}, \ID{RC}{P04-03}, \ID{RC}{R03-01}, \ID{E}{04}, \ID{DOC}{46} $\rightarrow$ Véase \ID{AA}{01}).
 \begin{enumerate}
     \item La COORDINACIÓN DE LA UAT registra en el sistema la dependencia universitaria contactada, el medio de comunicación empleado (correo electrónico o llamada telefónica según la urgencia) y el acuerdo establecido (\ID{RC}{P04-03}, \ID{E}{04}).
     \item El SISTEMA vincula el seguimiento de la dependencia externa a la \textbf{Solicitud de Apoyo} (\ID{RC}{P04-03}, \ID{DOC}{46}).
@@ -2090,7 +2131,7 @@ Las medidas sobre los días de entrega de un material (\ID{PC}{02}), la cantidad
 \addlinespace
 \ID{AA}{07}\label{id:AA-07} & ¿Cuáles son las columnas exactas del concentrado en Word, los reactivos de la Encuesta de Satisfacción y los campos mínimos de identificación frente a \ID{DOC}{47}? [\ID{RC}{R01-02}, \ID{DOC}{47}, \ID{S2}{P03}, \ID{S2}{P10}] & Coordinación de la UAT y Administración de la UAT & Estructura de la encuesta (\textbf{CU-06}) y del concentrado (\textbf{CU-10}), \ID{IN}{05} y regla \RN{07}. & Parcialmente elicitado \\
 \addlinespace
-\ID{AA}{08}\label{id:AA-08} & ¿Cuáles son las cifras históricas desglosadas de usuarios, servicios y talleres, y las fechas definitivas de corte frente a los dos reportes por semestre de \ID{S2}{P04}? [\ID{RC}{R01-02}, \ID{DOC}{47}, \ID{S2}{P04}, \ID{S2}{P05}] & Coordinación UAT, Administración UAT y CENDHIU & Línea base de \ID{ME}{01}--\ID{ME}{04} y periodicidad de \textbf{EV-12a}/\textbf{EV-12b} (base $\approx 150$ solicitudes en \ID{S2}{P05}). & Parcialmente elicitado \\
+\ID{AA}{08}\label{id:AA-08} & ¿Cuáles son las cifras históricas desglosadas de usuarios, servicios y talleres, y las fechas definitivas de corte frente a los dos reportes por semestre de \ID{S2}{P04}? [\ID{RC}{R01-02}, \ID{DOC}{47}, \ID{S2}{P04}, \ID{S2}{P05}] & Coordinación UAT, Administración UAT y CENDHIU & Línea base de \ID{ME}{01}--\ID{ME}{04} y periodicidad de \textbf{EV-12a}/\textbf{EV-12b} (base $\approx$ 150 solicitudes en \ID{S2}{P05}). & Parcialmente elicitado \\
 \addlinespace
 \ID{AA}{09}\label{id:AA-09} & Para usar equipos de 8:00 a 16:00 h (incluyendo exámenes programados), ¿se requiere reservación previa en línea y cómo se determina la autonomía del usuario? [\ID{RC}{R07-01}, \ID{DOC}{47}, \ID{S2}{P06}] & Administración de la UAT & Permanencia de \ID{OUT}{06} o pase a Entrega Subsecuente, regla \RN{10} y flujo de \textbf{CU-08} (\textbf{EV-06}). & No elicitado \\
 \addlinespace

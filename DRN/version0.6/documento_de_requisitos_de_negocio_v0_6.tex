@@ -1,12 +1,20 @@
 \documentclass[11pt,a4paper]{article}
 
-% --- PAQUETES DE CONFIGURACIÓN Y TIPOGRAFÍA (COMPATIBLE CON LUALATEX) ---
+% --- PAQUETES DE CONFIGURACIÓN Y TIPOGRAFÍA (COMPATIBLE CON PDFLATEX EN LUBUNTU) ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 \usepackage[margin=1.5cm,headheight=24pt]{geometry}
-\usepackage{fontspec}
-\usepackage[spanish, bidi=basic, provide=*]{babel}
-\babelprovide[import, onchar=ids fonts]{spanish}
-\babelprovide[import, onchar=ids fonts]{english}
-\babelfont{rm}{Arial}
+\usepackage[spanish, es-tabla]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+% --- PAQUETES DE CONFIGURACIÓN Y TIPOGRAFÍA (COMPATIBLE CON LUALATEX) ---
+%package[margin=1.5cm,headheight=24pt]{geometry}
+%\usepackage{fontspec}
+%\usepackage[spanish, bidi=basic, provide=*]{babel}
+%\babelprovide[import, onchar=ids fonts]{spanish}
+%\babelprovide[import, onchar=ids fonts]{english}
+%\babelfont{rm}{Arial}
 \usepackage{csquotes}
 \usepackage{amssymb}
 \usepackage{amsmath}
@@ -135,7 +143,7 @@
     \rule{\linewidth}{1.8pt}\\[0.8cm]
     
     {\LARGE \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}}\\[0.25cm]
-    {\large \textit{Versión 0.6}}\\[1.5cm]
+    {\large \textit{Versión 0.7}}\\[1.5cm]
 
     \vfill
     
@@ -146,7 +154,7 @@
         \textbf{Equipo:} & 7 \\
         \textbf{Catedrático:} & Dr. Jorge Octavio Ocharán Hernández \\
         \textbf{Fecha de Emisión:} & 22 de Noviembre de 2026 \\
-        \textbf{Estado del Documento:} & Versión 0.6 \\
+        \textbf{Estado del Documento:} & Versión 0.7 \\
         \textbf{Responsable:} & Emilio Brito Zeferino \\
         \textbf{Revisor:} & Germán Uriel Marcial Carrasco \\
     \end{tabular}
@@ -224,6 +232,8 @@
 0.6 & S2-Aud.2 & 2026-11-22 & \integranteE & \integranteG & Actualización de Alcance, Contexto y Glosario con evidencia de la segunda sesión: corrección de la relación con USBI en \ID{IN}{06}, 2.3 (punto 7), 2.4 (punto 3) y \ID{ROL}{06}; distinción entre talleres UAT y cursos ProFA en \ID{IN}{04}, 2.3 (punto 2) y \ID{ROL}{06}; incorporación de la exclusión \ID{OUT}{07} (ajustes pedagógicos no tecnológicos, cronogramas docentes y administración de cursos ProFA) y ratificación definitiva de \ID{OUT}{01}; ajustes en \ID{IN}{01} a \ID{IN}{05}, \ID{ROL}{01} a \ID{ROL}{04}, \ID{ROL}{07}, Tablas~\ref{tab:prioridades_wiegers}--\ref{tab:decisiones_proyecto} y 3.3; actualización de cinco términos y alta de \textit{ProFA} y \textit{WCAG} en el Glosario. \\
 \addlinespace
 0.6 & S2-Aud.3 & 2026-11-22 & \integranteE & \integranteG & Reestructuración del Apéndice B (Tabla~\ref{tab:asuntos_abiertos}) al formato compacto de cinco columnas con columna \textit{Estado} (\textit{No elicitado} / \textit{Parcialmente elicitado}): se conservan sin eliminar los asuntos previos (\ID{AA}{01} a \ID{AA}{13}) redactados de forma concisa, se marcan como \textit{Parcialmente elicitado} los asuntos con hallazgos en la segunda sesión (\ID{AA}{03}, \ID{AA}{04}, \ID{AA}{07}, \ID{AA}{08} y \ID{AA}{12}) y se dan de alta \ID{AA}{14}, \ID{AA}{15} y \ID{AA}{16}. \\
+\addlinespace
+0.7 & T4.4 & 2026-11-22 & \integranteG & \integranteE & Verificación de alineación de objetivos (\ID{OB}{01} a \ID{OB}{04}), alcance (\ID{IN}{01} a \ID{IN}{06}, \ID{OUT}{01} a \ID{OUT}{07}) y asuntos abiertos (\ID{AA}{01} a \ID{AA}{16}) frente al registro formal de validación con interesados del DRS v0.3 (VAL-01 a VAL-14, evidencia S2-P01 a S2-R15); se confirma que no se requieren modificaciones adicionales de alcance ni objetivos. \\
 \end{longtable}
 
 \newpage
@@ -578,24 +588,14 @@ Una solución exitosa sería & Contar con un sistema web institucional y accesib
 
 \begin{figure}[H]
     \centering
-    \framebox{\parbox{0.9\textwidth}{\centering
-        \vspace{2.5cm}
-        \textbf{Marcador de posición: Diagrama de Contexto del Sistema} \\
-        \small\textit{Recurso externo local: \texttt{DiagramaContexto.png} (actores \ID{ROL}{01} a \ID{ROL}{05} y flujos del DRU).}
-        \vspace{2.5cm}
-    }}
+    \includegraphics[width=0.92\textwidth]{../../Utiles/Diagrama 1.jpeg}
     \caption{Diagrama de Contexto del Sistema (homologado con los objetos de datos y actores \ID{ROL}{01} a \ID{ROL}{05} del DRU).}
     \label{fig:diagrama_contexto}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \framebox{\parbox{0.9\textwidth}{\centering
-        \vspace{2.5cm}
-        \textbf{Marcador de posición: Mapa de Ecosistema Institucional} \\
-        \small\textit{Recurso externo local: \texttt{MapaEcosistema0.2.png} (entidades externas, \ID{ROL}{06} y relación independiente con la USBI).}
-        \vspace{2.5cm}
-    }}
+    \includegraphics[width=0.92\textwidth]{../../Utiles/Diagrama 2.jpeg}
     \caption{Mapa de Ecosistema Institucional del Sistema de Apoyo a la UAT (distinguiendo flujos directos, gestiones mediadas por la Coordinación y enlaces diferidos).}
     \label{fig:diagrama_ecosistema}
 \end{figure}

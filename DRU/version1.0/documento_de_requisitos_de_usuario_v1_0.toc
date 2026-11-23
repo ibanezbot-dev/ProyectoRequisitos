@@ -8,10 +8,10 @@
 \contentsline {subsection}{\numberline {2.1}Clases de usuario}{6}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Diagrama de casos de uso}{11}{subsection.2.2}%
 \contentsline {subsection}{\numberline {2.3}Descripción de cada caso}{13}{subsection.2.3}%
-\contentsline {section}{\numberline {3}Eventos y Tabla Evento-Respuesta}{34}{section.3}%
-\contentsline {section}{\numberline {4}Información y Reglas de Negocio}{37}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Datos que usan los casos de uso}{37}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Catálogo de reglas}{43}{subsection.4.2}%
-\contentsline {section}{\numberline {5}Necesidades de calidad observables}{46}{section.5}%
-\contentsline {section}{\numberline {6}Asuntos abiertos y trazabilidad}{47}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Asuntos abiertos}{47}{subsection.6.1}%
+\contentsline {section}{\numberline {3}Eventos y Tabla Evento-Respuesta}{35}{section.3}%
+\contentsline {section}{\numberline {4}Información y Reglas de Negocio}{38}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Datos que usan los casos de uso}{38}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Catálogo de reglas}{44}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Necesidades de calidad observables}{47}{section.5}%
+\contentsline {section}{\numberline {6}Asuntos abiertos y trazabilidad}{48}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Asuntos abiertos}{48}{subsection.6.1}%

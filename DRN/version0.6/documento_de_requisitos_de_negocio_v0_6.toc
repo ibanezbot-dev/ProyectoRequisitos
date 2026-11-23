@@ -1,22 +1,22 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {section}{Control de Revisiones y cambios}{1}{Doc-Start}%
-\contentsline {section}{\numberline {1}Requisitos de Negocio}{5}{section.1}%
-\contentsline {subsection}{\numberline {1.1}Antecedentes}{5}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}Problema u Oportunidad de Negocio}{6}{subsection.1.2}%
-\contentsline {subsection}{\numberline {1.3}Objetivos de Negocio}{7}{subsection.1.3}%
-\contentsline {subsection}{\numberline {1.4}Métricas de Éxito}{8}{subsection.1.4}%
-\contentsline {subsection}{\numberline {1.5}Declaración de la Visión}{10}{subsection.1.5}%
-\contentsline {subsection}{\numberline {1.6}Riesgos de Negocio}{10}{subsection.1.6}%
-\contentsline {subsection}{\numberline {1.7}Supuestos y Dependencias de Negocio}{12}{subsection.1.7}%
-\contentsline {section}{\numberline {2}Alcance y Limitaciones}{14}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Características Principales}{14}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Modelos Visuales de Representación del Alcance}{16}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Alcance de la Entrega Inicial}{16}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Alcance de Entregas Subsecuentes}{17}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Limitaciones y Exclusiones}{17}{subsection.2.5}%
-\contentsline {section}{\numberline {3}Contexto del Negocio}{19}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Perfiles de los Interesados y Clases de Usuario}{19}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Prioridades del Proyecto y Toma de Decisiones}{21}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Consideraciones de Despliegue y Operación}{22}{subsection.3.3}%
-\contentsline {section}{\numberline {A}Glosario}{24}{appendix.A}%
-\contentsline {section}{\numberline {B}Asuntos Abiertos}{26}{appendix.B}%
+\contentsline {section}{\numberline {1}Requisitos de Negocio}{6}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Antecedentes}{6}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Problema u Oportunidad de Negocio}{7}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Objetivos de Negocio}{8}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Métricas de Éxito}{9}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Declaración de la Visión}{11}{subsection.1.5}%
+\contentsline {subsection}{\numberline {1.6}Riesgos de Negocio}{11}{subsection.1.6}%
+\contentsline {subsection}{\numberline {1.7}Supuestos y Dependencias de Negocio}{13}{subsection.1.7}%
+\contentsline {section}{\numberline {2}Alcance y Limitaciones}{15}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Características Principales}{15}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Modelos Visuales de Representación del Alcance}{17}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Alcance de la Entrega Inicial}{18}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Alcance de Entregas Subsecuentes}{18}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Limitaciones y Exclusiones}{19}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Contexto del Negocio}{20}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Perfiles de los Interesados y Clases de Usuario}{20}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Prioridades del Proyecto y Toma de Decisiones}{22}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Consideraciones de Despliegue y Operación}{23}{subsection.3.3}%
+\contentsline {section}{\numberline {A}Glosario}{25}{appendix.Alph1}%
+\contentsline {section}{\numberline {B}Asuntos Abiertos}{27}{appendix.Alph2}%
