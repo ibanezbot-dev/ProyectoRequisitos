@@ -1,0 +1,1094 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- PREÁMBULO COMPATIBLE CON PDFLATEX ---
+\usepackage[a4paper, margin=1.5cm, headheight=24pt]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish, es-nodecimaldot]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\AtBeginDocument{\renewcommand{\tablename}{Tabla}}
+
+\usepackage{csquotes}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{microtype}
+\usepackage{needspace}
+
+% --- PAQUETES DE TABLAS Y FORMATO ---
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{mdframed}
+\usepackage{caption}
+\usepackage{float}
+\setlength{\emergencystretch}{3em}
+
+% --- CONFIGURACIÓN DE COLORES CORPORATIVOS ---
+\definecolor{primary}{RGB}{31, 78, 121}      % Azul Corporativo Principal
+\definecolor{secondary}{RGB}{89, 89, 89}     % Gris Oscuro
+\definecolor{accent}{RGB}{192, 0, 0}         % Rojo Énfasis
+\definecolor{lightbg}{RGB}{245, 247, 250}    % Fondo Claro para Cajas de Instrucción
+\definecolor{boxborder}{RGB}{180, 200, 220}  % Borde Caja Instrucción
+\definecolor{tablebg}{RGB}{235, 242, 250}    % Fondo Encabezados Tablas
+
+% --- VARIABLES DEL PROYECTO ---
+\newcommand{\integranteG}{Germán Uriel Marcial Carrasco}
+\newcommand{\integranteE}{Emilio Brito Zeferino}
+\newcommand{\integranteA}{Ahmed Yamil García Ibáñez}
+
+\newcommand{\interesadoCoord}{Coordinación de la UAT}
+\newcommand{\interesadoAdm}{Administración de la UAT}
+\newcommand{\interesadoEst}{Estudiante en situación de discapacidad}
+\newcommand{\interesadoServ}{Prestador de servicio social}
+\newcommand{\interesadoCEN}{CENDHIU y Coordinación del PUEI}
+\newcommand{\interesadoDoc}{Docente}
+\newcommand{\interesadoDep}{Dependencias universitarias vinculadas}
+\newcommand{\interesadoUSBI}{USBI / DGB}
+\newcommand{\interesadoExt}{Solicitante externo}
+
+% --- ENLACES Y METADATOS ---
+\usepackage[
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    citecolor=primary,
+    pdftitle={DRN Versión Bob - Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares},
+    pdfauthor={Ahmed Yamil García Ibáñez},
+]{hyperref}
+
+% --- MACROS DE TRAZABILIDAD SEMÁNTICA ---
+% Nota: El catálogo maestro de reglas de negocio atómicas (RN-01a a RN-10d) reside
+% en el DRU (Sección 4.2) y en el DRS (Apéndice B) para evitar duplicación (Wiegers, Práctica #16).
+\newcommand{\RN}[1]{\textbf{RN-#1}}
+\makeatletter
+\newcommand{\ID}[2]{%
+    \@ifundefined{ID@#1}
+        {\textbf{#1-#2}}
+        {\csname ID@#1\endcsname{#2}}%
+}
+\newcommand{\ID@OB}[1]{\hyperref[id:OB-#1]{\textbf{OB-#1}}}
+\newcommand{\ID@ME}[1]{\hyperref[id:ME-#1]{\textbf{ME-#1}}}
+\newcommand{\ID@NC}[1]{\hyperref[id:NC-#1]{\textbf{NC-#1}}}
+\newcommand{\ID@RI}[1]{\hyperref[id:RI-#1]{\textbf{RI-#1}}}
+\newcommand{\ID@SU}[1]{\hyperref[id:SU-#1]{\textbf{SU-#1}}}
+\newcommand{\ID@DE}[1]{\hyperref[id:DE-#1]{\textbf{DE-#1}}}
+\newcommand{\ID@IN}[1]{\hyperref[id:IN-#1]{\textbf{IN-#1}}}
+\newcommand{\ID@OUT}[1]{\hyperref[id:OUT-#1]{\textbf{OUT-#1}}}
+\newcommand{\ID@ROL}[1]{\hyperref[id:ROL-#1]{\textbf{ROL-#1}}}
+\newcommand{\ID@AA}[1]{\hyperref[id:AA-#1]{\textbf{AA-#1}}}
+\newcommand{\ID@DOC}[1]{\hyperref[id:DOC-#1]{\textbf{DOC-#1}}}
+\makeatother
+
+% --- CONFIGURACIÓN DE ENCABEZADOS Y PIES DE PÁGINA ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Negocio --- Versión Bob (Línea Base)}}}
+\fancyhead[R]{\parbox[b]{0.48\textwidth}{\raggedleft\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% --- ESTILO DE TÍTULOS ---
+\titleformat{\section}
+  {\color{primary}\normalfont\Large\bfseries}
+  {\thesection}{1em}{}
+  [\color{primary}\titlerule]
+
+\titleformat{\subsection}
+  {\color{primary}\normalfont\large\bfseries}
+  {\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+  {\color{secondary}\normalfont\bfseries}
+  {\thesubsubsection}{1em}{}
+
+\setlist[itemize]{label=-, noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
+\setlist[enumerate]{noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
+
+% --- CAJA DE INSTRUCCIONES / NOTAS METODOLÓGICAS ---
+\newmdenv[
+    backgroundcolor=lightbg,
+    linecolor=boxborder,
+    linewidth=0.8pt,
+    roundcorner=4pt,
+    innerleftmargin=12pt,
+    innerrightmargin=12pt,
+    innertopmargin=8pt,
+    innerbottommargin=8pt
+]{instruccion}
+
+\begin{document}
+\hypersetup{pageanchor=false}
+
+% =========================================================================
+% PORTADA DEL DOCUMENTO
+% =========================================================================
+\begin{titlepage}
+    \centering
+    \vspace*{0.5cm}
+    {\huge \bfseries \color{primary} Documento de Requisitos de Negocio}\\[0.4cm]
+    \rule{\linewidth}{1.8pt}\\[0.8cm]
+    
+    {\LARGE \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}}\\[0.25cm]
+    {\large \textit{Versión Bob}}\\[1.5cm]
+
+    \vfill
+    
+    \begin{tabular}{ll}
+        \textbf{Integrantes del Equipo:} & Emilio Brito Zeferino \\
+                                         & Ahmed Yamil García Ibáñez \\
+                                         & Germán Uriel Marcial Carrasco \\
+        \textbf{Equipo:} & 7 \\
+        \textbf{Catedrático:} & Dr. Jorge Octavio Ocharán Hernández \\
+        \textbf{Fecha de Emisión:} & 24 de Noviembre de 2026 \\
+        \textbf{Estado del Documento:} & Línea Base (Versión Bob) \\
+        \textbf{Responsable:} & Ahmed Yamil García Ibáñez \\
+        \textbf{Revisor:} & Emilio Brito Zeferino \\
+    \end{tabular}
+    
+    \vspace*{0.5cm}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+
+% =========================================================================
+% HISTORIAL DE REVISIONES Y CONTROL DE CAMBIOS
+% =========================================================================
+\section*{Historial de Revisiones y Control de Cambios}
+\addcontentsline{toc}{section}{Control de Revisiones y Cambios}
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    >{\centering\arraybackslash}p{1.2cm}
+    >{\centering\arraybackslash}p{1.6cm}
+    >{\centering\arraybackslash}p{1.9cm}
+    >{\raggedright\arraybackslash}p{2.7cm}
+    >{\raggedright\arraybackslash}p{2.7cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-1.2cm-1.6cm-1.9cm-2.7cm-2.7cm-12\tabcolsep\relax}
+}
+\caption{Control de revisiones y cambios} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Versión} & \textbf{Tarea} & \textbf{Fecha} & \textbf{Responsable} & \textbf{Revisor} & \textbf{Descripción de lo Realizado o Modificado} \\
+\midrule
+\endfirsthead
+
+\caption[]{Historial de revisiones y control de versiones del DRN (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Versión} & \textbf{Tarea} & \textbf{Fecha} & \textbf{Responsable} & \textbf{Revisor} & \textbf{Descripción de lo Realizado o Modificado} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{6}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+0.1 & T0.2 & 2026-10-25 & \integranteG & \integranteE & Especificación inicial de Docentes y Facultades de la Universidad Veracruzana como interesados del dominio. \\
+\addlinespace
+0.2 & T0.3 & 2026-11-05 & \integranteG & \integranteA & Revisión de antecedentes con evidencia empírica (\ID{RC}{P05-02}, \ID{RC}{R03-01}, \ID{E}{10}), incorporación de \interesadoAdm\ al catálogo de interesados y corrección de flujos de datos en el diagrama de contexto y mapa de ecosistema. \\
+\addlinespace
+0.3 & T1.1 & 2026-11-08 & \integranteA & \integranteE & Redacción de antecedentes institucionales (sección 1.1), análisis de causa raíz con el método de los 5 Por qué, declaración estructurada del problema y necesidades candidatas (\ID{NC}{01} a \ID{NC}{04}) (sección 1.2). \\
+\addlinespace
+0.3 & T1.2 & 2026-11-08 & \integranteE & \integranteA & Definición inicial de objetivos de negocio (\ID{OB}{01} a \ID{OB}{03}), declaración de la visión del producto, matriz de riesgos (\ID{RI}{01} a \ID{RI}{05}) y supuestos/dependencias (secciones 1.3 a 1.7). \\
+\addlinespace
+0.3 & T1.3 & 2026-11-08 & \integranteA & \integranteG & Definición de características principales (\ID{IN}{01} a \ID{IN}{05}), alcance de entregas inicial y subsecuentes, y limitaciones/exclusiones (secciones 2.1 a 2.5). \\
+\addlinespace
+0.3 & T1.4 & 2026-11-08 & \integranteE & \integranteG & Elaboración de perfiles de interesados (\ID{ROL}{01} a \textbf{ROL-08}, posteriormente depurados a \ID{ROL}{01}--\ID{ROL}{07}), matriz de prioridades de Wiegers, tabla de decisiones del proyecto, consideraciones de despliegue, reglas de negocio y glosario. \\
+\addlinespace
+0.4 & T2.0.1 & 2026-11-10 & \integranteE & \integranteA & Adición de la característica \ID{IN}{06} (registro de bitácora de uso en sitio y reporte de fallas de equipamiento especializado) en la sección 2.1 y vinculación con el objetivo \ID{OB}{04} en la sección 1.3 para alinear el DRN con el DRU (\textbf{CU-01} a \textbf{CU-10}). Se explicita en \ID{IN}{04} la solicitud de talleres y asesorías docentes (\textbf{CU-02}, \textbf{FA-01}). \\
+\addlinespace
+0.4 & T2.0.2 & 2026-11-10 & \integranteA & \integranteE & Traslado desde el DRU de las medidas de resultado del servicio de la UAT (\textbf{PC-02} días de entrega de material, \textbf{PC-03} seguimiento entre semestres, difusión de \textbf{PC-04} y \textbf{PC-05} equipos reparados/canalizados) a la sección 1.4 (\textit{Métricas de Éxito}, \ID{ME}{01} a \ID{ME}{04}), vinculando cada métrica con su objetivo \ID{OB}{01} a \ID{OB}{04}. \\
+\addlinespace
+0.4 & T2.0.3 & 2026-11-10 & \integranteE & \integranteG & Reestructuración completa de la tabla de asuntos abiertos (\ID{AA}{01} a \ID{AA}{12}) separando los ID de evidencia en una columna propia e indicando qué decisión espera cada asunto y qué elemento del DRN y del DRU modifica. \\
+\addlinespace
+0.4 & T2.0.4 & 2026-11-11 & \integranteA & \integranteE & Homologación de la descripción de \textit{Prestador de servicio social} entre \ID{ROL}{05} y el glosario; adopción de la definición institucional de \textit{Ajustes razonables} de \ID{DOC}{46}; distinción de las dependencias universitarias como interesadas no actoras; homologación bibliográfica (\ID{DOC}{45} a \ID{DOC}{51}) y de reglas con el DRU. \\
+\addlinespace
+0.5 & T3.3 & 2026-11-15 & \integranteE & \integranteG & Homologación del glosario con el glosario unificado del DRU (solo los términos usados en el DRN). \\
+\addlinespace
+0.5 & T3.7 & 2026-11-15 & \integranteA & \integranteE & Adición de \ID{AA}{13} a la tabla de asuntos abiertos y unificación de referencias cruzadas. \\
+\addlinespace
+0.5 & Coherencia & 2026-11-15 & \integranteG & \integranteA & Corrección de la Figura 2 (\ID{ROL}{07} $\rightarrow$ \ID{ROL}{06} para DGTI), del cuadro de fecha y del formato de montos. \\
+\addlinespace
+0.6 & S2-Aud.1 & 2026-11-22 & \integranteE & \integranteG & Auditoría frente a la segunda sesión de licitación del 18/11/2026 (\textbf{S2-P01} a \textbf{S2-R7}) en la Sección 1: precisión en 1.1 y 1.2 sobre la delimitación tecnológica de la UAT, el uso de WhatsApp/teléfono personal como canal informal, la no aplicación actual de la tesina \ID{DOC}{51} ni de las consultas del Protocolo 2024 en facultad y la independencia operativa frente a la USBI (solo recomendación sin seguimiento articulado); incorporación de la línea base preliminar de $\approx 150$ solicitudes/periodo (\ID{ME}{03}) y picos de demanda en inicio de semestre y exámenes finales (\ID{RI}{03}); actualización de 1.5, \ID{RI}{01} a \ID{RI}{05}, \ID{SU}{01}, \ID{SU}{04} y \ID{DE}{01} a \ID{DE}{04}. \\
+\addlinespace
+0.6 & S2-Aud.2 & 2026-11-22 & \integranteE & \integranteG & Actualización de Alcance, Contexto y Glosario con evidencia de la segunda sesión: corrección de la relación con USBI en \ID{IN}{06}, 2.3 (punto 7), 2.4 (punto 3) y \ID{ROL}{06}; distinción entre talleres UAT y cursos ProFA en \ID{IN}{04}, 2.3 (punto 2) y \ID{ROL}{06}; incorporación de la exclusión \ID{OUT}{07} y ratificación definitiva de \ID{OUT}{01}; ajustes en \ID{IN}{01} a \ID{IN}{05}, \ID{ROL}{01} a \ID{ROL}{04}, \ID{ROL}{07}, Tablas~\ref{tab:prioridades_wiegers}--\ref{tab:decisiones_proyecto} y 3.3; actualización de cinco términos y alta de \textit{ProFA} y \textit{WCAG} en el Glosario. \\
+\addlinespace
+0.6 & S2-Aud.3 & 2026-11-22 & \integranteE & \integranteG & Reestructuración del Apéndice B (Tabla~\ref{tab:asuntos_abiertos}) al formato compacto de cinco columnas con columna \textit{Estado} (\textit{No elicitado} / \textit{Parcialmente elicitado}); actualización de \ID{AA}{03}, \ID{AA}{04}, \ID{AA}{07}, \ID{AA}{08} y \ID{AA}{12}; alta de \ID{AA}{14}, \ID{AA}{15} y \ID{AA}{16}. \\
+\addlinespace
+0.7 & T4.4 & 2026-11-22 & \integranteG & \integranteE & Verificación de alineación de objetivos (\ID{OB}{01} a \ID{OB}{04}), alcance (\ID{IN}{01} a \ID{IN}{06}, \ID{OUT}{01} a \ID{OUT}{07}) y asuntos abiertos (\ID{AA}{01} a \ID{AA}{16}) frente al registro formal de validación con interesados del DRS (\textbf{VAL-01} a \textbf{VAL-14}). \\
+\addlinespace
+Bob & LB-Aud & 2026-11-24 & \integranteE & \integranteG & Cierre a \textbf{Línea Base (Versión Bob)} tras auditoría integral de trazabilidad: simetría estricta \ID{OB}{01}--\ID{OB}{04} $\leftrightarrow$ \ID{IN}{01}--\ID{IN}{06} $\leftrightarrow$ \textbf{NU}/\textbf{CU}; homologación de todas las referencias a reglas atómicas (\RN{01a} a \RN{10d}) y a la transcripción oficial \textbf{S2}; delimitación precisa de \ID{IN}{04} y 3.3 frente a manuales estáticos; marcaje explícito de metas propuestas en \ID{ME}{01}--\ID{ME}{04} y corrección de desbordamiento tipográfico en \ID{ME}{02}; actualización de pies de figura de 2.2, ajuste de anchos de columnas en Tablas 3, 8 y 10; depuración de \ID{AA}{03} y \ID{AA}{04}; alta de \textit{USBI / DGB} y aclaraciones sobre \ID{DOC}{51} en el Glosario; incorporación del Apéndice C (Referencias) con anclajes activos para \ID{DOC}{45}--\ID{DOC}{51}. \\
+\end{longtable}
+
+\newpage
+\tableofcontents
+\newpage
+
+% =========================================================================
+% 1. REQUISITOS DE NEGOCIO (1. BUSINESS REQUIREMENTS)
+% =========================================================================
+\Needspace{8\baselineskip}
+\section{Requisitos de Negocio}
+
+\subsection{Antecedentes}
+
+La Universidad Veracruzana (UV), en cumplimiento de su marco normativo de derechos humanos, equidad e inclusión, creó en 2009 la Coordinación del Programa para la Inclusión e Integración de Personas con Discapacidad, transformada por acuerdo rectoral en 2017 en el Programa Universitario de Educación Inclusiva (PUEI), adscrito al Centro para el Desarrollo Humano e Integral de los Universitarios (CENDHIU) (\ID{DOC}{46}, Art. 2 frac. IV y V; \ID{DOC}{47}, Sección 2). Posteriormente, mediante el \textit{Reglamento para la Inclusión de Personas con Discapacidad de la Universidad Veracruzana} y el \textit{Protocolo para Garantizar y Promover el Ingreso, Permanencia y Egreso del Alumnado con Discapacidad en la Universidad Veracruzana} (\ID{DOC}{46}), junto con el Programa 6 del \textit{Plan de Apoyos a Población Estudiantil en Condiciones de Vulnerabilidad (PAPECV)}, la institución estableció la instalación de las Unidades de Accesibilidad Tecnológica (UAT) en las regiones universitarias (\ID{DOC}{47}).
+
+En la Facultad de Estadística e Informática (FEI), región Xalapa, la UAT opera como un espacio equipado con recursos tecnológicos de \textit{hardware} y \textit{software} especializados ---tales como impresoras Braille, impresoras 3D, líneas Braille, regletas, kits de grabación, lectores de pantalla JAWS PRO y NVDA, magnificadores ZoomText y software de reconocimiento de voz Dragon Naturally Speaking--- orientado a eliminar barreras académicas (\ID{DOC}{47}; \ID{RC}{R02-01}; \ID{RC}{R04-01}). Sus servicios se circunscriben estrictamente al ámbito tecnológico de la accesibilidad ---dejando los ajustes pedagógicos no tecnológicos en manos del personal docente (\ID{S2}{P19})--- y abarcan:
+\begin{itemize}
+    \item La adaptación de materiales didácticos, señalética física y evaluaciones (conversión a Braille, texto plano para lectores de pantalla, modelos tridimensionales táctiles y subtitulado o ajuste de contraste/color en videos para reducir la carga cognitiva), así como la evaluación de accesibilidad de herramientas y plataformas digitales siguiendo metodologías WCAG de la W3C (\ID{DOC}{47}; \ID{RC}{P01-01}; \ID{RC}{P03-02}; \ID{RC}{P08-01}; \ID{E}{01}; \ID{E}{08}; \ID{S2}{P01}; \ID{S2}{P03}; \ID{S2}{P19}).
+    \item El préstamo presencial y acompañamiento en sitio del equipamiento especializado en horario de 8:00 a 16:00 horas, así como la habilitación programada de equipos con lectores para exámenes (\ID{DOC}{47}; \ID{RC}{R07-01}; \ID{RC}{R07-02}; \ID{S2}{P06}; \ID{S2}{P16}).
+    \item La impartición de asesorías y talleres específicos de sensibilización a docentes (de 4 a 5 horas bajo demanda) sobre generación de contenidos educativos accesibles y evaluación de accesibilidad, diferenciados de los cursos institucionales con constancia del Programa de Formación de Académicos (ProFA) (\ID{DOC}{47}; \ID{RC}{P07-02}; \ID{RC}{R08-01}; \ID{E}{07}; \ID{S2}{P19}; \ID{S2}{R1}).
+\end{itemize}
+
+Sin embargo, la evidencia empírica recabada en las dos sesiones de entrevista con la Coordinación, la Administración y el personal de Servicio Social de la UAT demuestra que la operación cotidiana ---con un volumen aproximado de 150 solicitudes por periodo escolar, excluyendo atenciones grupales con subregistro, y picos al inicio de semestre y en exámenes finales (\ID{S2}{P05})--- descansa en procesos manuales y desarticulados:
+\begin{enumerate}
+    \item El contacto inicial ocurre de manera dispersa por múltiples canales ---correo electrónico institucional, redes sociales oficiales, atención presencial e incluso llamadas o mensajería de WhatsApp al teléfono personal de la Administración--- (\ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{E}{03}, \ID{S2}{R7}), y el registro del concentrado general de solicitudes y estadísticas se realiza manualmente en documentos aislados de Microsoft Word y mediante encuestas de satisfacción solicitadas al concluir el servicio (\ID{RC}{R01-02}, \ID{S2}{P05}, \ID{S2}{P10} $\rightarrow$ \ID{AA}{06}, \ID{AA}{07}).
+    \item Aunque la UAT colabora prestando equipos durante el examen de admisión (\ID{S2}{P16}), una vez que el estudiante ingresa no existe en la práctica un protocolo institucional articulado para dar seguimiento continuo a los ajustes razonables desde el ingreso (\ID{DOC}{46}, \ID{S2}{P16} $\rightarrow$ \ID{AA}{01}), pasando por su permanencia al cambiar de semestre, Experiencia Educativa o profesor, hasta su egreso ---e incluso en atenciones posteriores al egreso (\ID{S2}{P09} $\rightarrow$ \ID{AA}{14})--- (\ID{DOC}{46}; \ID{RC}{R03-01}; \ID{E}{10}; \ID{I}{02} $\rightarrow$ \ID{AA}{02}, \ID{AA}{05}). En la práctica, las consultas colegiadas previstas en el Protocolo 2024 no ocurren en la facultad (\ID{S2}{P18}) y ninguna parte de la tesina de 2023 (\ID{DOC}{51}) se aplica hoy (\ID{S2}{P15}). Esto afecta especialmente a estudiantes con discapacidades invisibles o no declaradas (dislexia, discalculia, daltonismo, dislalia), provoca que muchos docentes se enteren el primer día de clases ---a veces manifestando temor o resistencia por desconocimiento (\ID{S2}{P16})--- y obliga a la UAT a improvisar o a que el alumno deba gestionar sus apoyos desde cero cada semestre (\ID{RC}{R03-01}, \ID{RC}{CIE-01}, \ID{S2}{P12}, \ID{S2}{P16}, \ID{S2}{P18}).
+    \item Cuando un equipo especializado (como una impresora Braille o 3D) sufre un desperfecto a mitad de la elaboración de un material o enfrenta límites de desgaste/capacidad, la UAT se apoya internamente en los \textit{Prestadores de servicio social} para revisarlo con ayuda de manuales (\ID{RC}{R02-02}, \ID{E}{11}, \ID{I}{01}), puede recuperar equipos prestados en otras facultades (\ID{RC}{P10-02} $\rightarrow$ \ID{AA}{03}) o recomendar al solicitante verificar disponibilidad en la USBI (DGB), sin que exista canalización formal ni seguimiento articulado por operar de forma independiente (\ID{S2}{P07}, \ID{S2}{P08}). Además, dado que el mantenimiento correctivo mayor supera los \$20,000~MXN y la UAT no cuenta con un fondo monetario propio, depende presupuestalmente de gestiones ante el CENDHIU y otras dependencias (\ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{E}{06}, \ID{S2}{P08} $\rightarrow$ \ID{AA}{11}).
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\subsection{Problema u Oportunidad de Negocio}
+
+\subsubsection*{Análisis de Causa Raíz}
+
+A continuación se presenta un análisis de causa raíz del problema central identificado en la operación de la UAT, utilizando el método de los 5 Por qué:
+
+\begin{itemize}
+    \item \textbf{Problema Central Identificado:} La falta de un proceso institucional y sistematizado de recepción, validación y seguimiento continuo hacia los apoyos de ajustes razonables para los estudiantes en situación de discapacidad (especialmente aquellos con discapacidades invisibles [\textit{Supuesto} $\rightarrow$ \ID{AA}{02}]) al cambiar de semestre obliga a la UAT a improvisar (\ID{RC}{R03-01}, \ID{S2}{P16}, \ID{S2}{P18}), dificulta la consolidación estadística por el vaciado manual en archivos de Word y el subregistro en encuestas (\ID{RC}{R01-02}, \ID{S2}{P05}) y deja a los estudiantes con la carga de volver a gestionar o mediar sus apoyos con cada nuevo docente (\ID{RC}{P03-01}, \ID{RC}{P08-02}, \ID{E}{10}, \ID{I}{02}, \ID{T}{01}).
+\end{itemize}
+
+\begin{enumerate}
+    \item \textbf{¿Por qué ocurre el problema central?} \\
+    Porque la UAT realiza el seguimiento de forma independiente en registros ofimáticos aislados y no cuenta con un flujo formalizado para el traspaso de información de nuevo ingreso o de cambio de semestre entre Experiencias Educativas (\ID{DOC}{46}; \ID{RC}{R01-02}; \ID{RC}{R03-01}; \ID{E}{10}; \ID{S2}{P15}; \ID{S2}{P16} $\rightarrow$ \ID{AA}{01}, \ID{AA}{05}).
+    \item \textbf{¿Por qué no existe dicho flujo formalizado de continuidad y registro?} \\
+    Porque a nivel operativo no se ha instrumentado una herramienta institucional que articule el expediente longitudinal del estudiante con la solicitud de adaptaciones, la bitácora en sitio y los avisos preventivos a docentes (\ID{RC}{P05-02}, \ID{RC}{R03-01}, \ID{RC}{CIE-01}, \ID{E}{10}, \ID{S2}{P15}).
+    \item \textbf{¿Por qué el seguimiento de ajustes razonables ha operado de manera fragmentada?} [\textit{Supuesto}: \ID{SU}{01}] \\
+    Porque la recepción y validación de solicitudes se han manejado por canales dispersos (correo, redes sociales, trato presencial o teléfono personal/WhatsApp) y dependen de que el docente (quien gestiona de forma aislada los tiempos y la verificación posterior, \ID{S2}{P06}, \ID{S2}{P09}) o el propio estudiante inicie el contacto para cada material específico (\ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{RC}{P08-02}, \ID{RC}{R01-01}, \ID{E}{03}, \ID{T}{01}, \ID{S2}{R7}).
+    \item \textbf{¿Por qué se depende de la gestión manual y de reiniciar el trámite en cada solicitud?} [\textit{Supuesto}: \ID{SU}{01}] \\
+    Porque todas las herramientas actuales de control interno son documentos manuales en Microsoft Word y encuestas sueltas (\ID{RC}{R01-02}, \ID{S2}{P05} $\rightarrow$ \ID{AA}{06}, \ID{AA}{07}) y los acuerdos de ajuste validados en un semestre no quedan vinculados en un expediente digital reutilizable para los semestres siguientes (\ID{RC}{R03-01}, \ID{RC}{R03-02}, \ID{S2}{P12}).
+    \item \textbf{¿Cuál es la causa raíz profunda?} \\
+    La ausencia de un sistema institucional accesible y centrado en la persona que integre bajo aviso de privacidad el ciclo de vida de las solicitudes de apoyo, la validación directa con el estudiante, el \textbf{Expediente de Continuidad} intersemestral, la bitácora de uso y contingencias de equipamiento en sitio y la emisión automatizada del \textbf{Concentrado Estadístico de Servicios} (\ID{RC}{P03-01}, \ID{RC}{P09-01}, \ID{RC}{R01-02}, \ID{RC}{R03-01}, \ID{E}{09}, \ID{E}{10}, \ID{S2}{P15}).
+\end{enumerate}
+
+\subsubsection*{Declaración Estructurada del Problema y Oportunidad de Negocio}
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\color{primary}\raggedright\arraybackslash}p{3.6cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-3.6cm-2\tabcolsep\relax}
+    @{}
+}
+\caption{Declaración estructurada del problema de negocio} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{\textbf{Elemento}} & \textbf{Descripción Fundamentada en la Evidencia del Dominio} \\
+\midrule
+\endfirsthead
+\bottomrule
+\endlastfoot
+
+El problema de & La gestión manual y fragmentada de las solicitudes de adaptación de material didáctico y talleres docentes ($\approx 150$ solicitudes por periodo con subregistro en atenciones grupales, \ID{S2}{P05}), la inexistencia de un mecanismo formal para dar continuidad a los ajustes razonables cuando el estudiante cambia de semestre, la baja visibilidad de los servicios de la UAT en la comunidad universitaria y la falta de un registro unificado del uso de equipos en sitio, del cumplimiento de tiempos y de sus fallas operativas (\ID{RC}{P03-01}; \ID{RC}{P08-02}; \ID{RC}{R01-02}; \ID{E}{06}; \ID{E}{07}; \ID{E}{10}; \ID{S2}{P05}; \ID{S2}{P06}; \ID{S2}{P16}). \\
+\addlinespace
+Afecta a & El \textit{\interesadoEst} (\ID{ROL}{01}), el \textit{\interesadoDoc} (\ID{ROL}{02}), la \textit{\interesadoCoord} (\ID{ROL}{03}), la \textit{\interesadoAdm} (\ID{ROL}{04}) y el \textit{\interesadoServ} (\ID{ROL}{05}) (\ID{DOC}{47}, Sección 6; \ID{RC}{P08-01}; \ID{RC}{P08-02}). \\
+\addlinespace
+Cuyo impacto es & 1) Los estudiantes deben gestionar y explicar nuevamente sus necesidades de apoyo cada semestre ante nuevos profesores (\ID{E}{10}; \ID{NC}{01}; \ID{S2}{P12}; \ID{S2}{P16}); \newline
+2) Existe una brecha de comunicación e intermediación entre el estudiante, el profesor y la UAT que retrasa las adaptaciones, impide saber si el apoyo llegó a tiempo o funcionó tras la intervención (\ID{S2}{P06}; \ID{S2}{P09}) o genera retrabajo cuando no se valida directamente el formato con el alumno (\ID{RC}{P03-02}; \ID{RC}{P08-02}; \ID{T}{01}; \ID{S2}{P02}; \ID{S2}{P18}); \newline
+3) Algunos estudiantes (especialmente con discapacidades invisibles) desconfían o evitan solicitar apoyo por desconocimiento de la unidad o por temor al manejo de su información personal sensible (\ID{RC}{P07-01}; \ID{RC}{P09-01}; \ID{E}{07}; \ID{E}{09}; \ID{S2}{P18}); y \newline
+4) El vaciado manual en archivos de Word y encuestas dispersas complica consolidar estadísticas de uso y documentar paros o contingencias por mantenimiento de equipos costosos (superiores a \$20,000~MXN) ante el CENDHIU, sin contar además con articulación formal con la USBI (\ID{RC}{P06-01}; \ID{RC}{P10-02}; \ID{RC}{R01-02}; \ID{E}{06}; \ID{S2}{P05}; \ID{S2}{P07}; \ID{S2}{P08}). \\
+\addlinespace
+Una solución exitosa sería & Contar con un sistema web institucional y accesible que centralice el registro directo de solicitudes de apoyo (de estudiantes en \textbf{CU-01} y de docentes en \textbf{CU-02}, incluyendo talleres y asesorías), asegure el consentimiento informado por escrito sobre datos sensibles y la validación directa del estudiante antes de elaborar el ajuste (\textbf{CU-03}), organice la priorización y delegación a servicio social con vista restringida (\textbf{CU-04}, \textbf{CU-05}), permita la revisión y evaluación de satisfacción (\textbf{CU-06}), conserve un \textbf{Expediente de Continuidad} intersemestral con avisos preventivos a docentes (\textbf{CU-07}), y digitalice la bitácora de uso en sitio (\textbf{CU-08}), el reporte de contingencias de equipamiento (\textbf{CU-09}) y la emisión del \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10}). \\
+\end{longtable}
+
+\subsubsection*{Necesidades Candidatas Identificadas}
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\centering\arraybackslash}p{1.4cm}
+    >{\arraybackslash}p{7.6cm}
+    >{\raggedright\arraybackslash}p{4.3cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.4cm-7.6cm-4.3cm-6\tabcolsep\relax}
+    @{}
+}
+\caption{Necesidades candidatas identificadas en la evidencia del dominio} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Necesidad (en palabras de los interesados)} & \textbf{Interesados Afectados} & \textbf{Evidencia y Trazabilidad al DRU} \\
+\midrule
+\endfirsthead
+\bottomrule
+\endlastfoot
+
+\ID{NC}{01}\label{id:NC-01} & \enquote{Necesitamos un proceso formal e institucionalizado para darle continuidad a nuestros apoyos cuando cambiamos de semestre, sin depender de que nosotros tengamos que buscar nuevamente todo.} & \interesadoEst\ (\ID{ROL}{01}), \interesadoCoord\ (\ID{ROL}{03}) & \ID{E}{10}, \ID{E}{03}, \ID{RC}{R01-01}, \ID{RC}{R03-01} $\rightarrow$ \textbf{NU-05}, \textbf{CU-07} \\
+\addlinespace
+\ID{NC}{02}\label{id:NC-02} & \enquote{Necesitamos que todos en la facultad, docentes y alumnos, conozcan mejor qué servicios existen para que sea más fácil pedirlos de forma directa sin tener que adivinar.} & \interesadoEst\ (\ID{ROL}{01}), \interesadoDoc\ (\ID{ROL}{02}) & \ID{E}{07}, \ID{RC}{P07-01}, \ID{RC}{P07-02}, \ID{RC}{P08-02} $\rightarrow$ \textbf{NU-01}, \textbf{NU-06}, \textbf{CU-01}, \textbf{CU-02} \\
+\addlinespace
+\ID{NC}{03}\label{id:NC-03} & \enquote{Necesitamos sustituir el vaciado manual en documentos de Word por un registro estructurado de solicitudes, bitácora de uso en sitio, fallas de equipo y estadísticas para sustentar gestiones ante el CENDHIU.} & \interesadoCoord\ (\ID{ROL}{03}), \interesadoAdm\ (\ID{ROL}{04}), \interesadoServ\ (\ID{ROL}{05}) & \ID{RC}{R01-02}, \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{DOC}{47} $\rightarrow$ \textbf{NU-07}, \textbf{NU-08}, \textbf{CU-08}, \textbf{CU-09}, \textbf{CU-10} \\
+\addlinespace
+\ID{NC}{04}\label{id:NC-04} & \enquote{Necesitamos que el proceso priorice las necesidades funcionales validadas con el estudiante y proteja su privacidad mediante consentimiento escrito, sin exigir diagnósticos médicos estigmatizantes.} & \interesadoEst\ (\ID{ROL}{01}), \interesadoAdm\ (\ID{ROL}{04}), \interesadoCoord\ (\ID{ROL}{03}) & \ID{RC}{P03-02}, \ID{RC}{P09-01}, \ID{RC}{P09-02}, \ID{E}{09}, \ID{DOC}{46} $\rightarrow$ \textbf{NU-02}, \textbf{NU-03}, \textbf{CU-01} a \textbf{CU-06} \\
+\end{longtable}
+
+\Needspace{8\baselineskip}
+\subsection{Objetivos de Negocio}
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\centering\arraybackslash}p{1.4cm}
+    >{\arraybackslash}p{8.4cm}
+    >{\raggedright\arraybackslash}p{3.8cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.4cm-8.4cm-3.8cm-6\tabcolsep\relax}
+    @{}
+}
+\caption{Objetivos de Negocio del Proyecto (\ID{OB}{01} a \ID{OB}{04})}\label{tab:objetivos_negocio} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Enunciado del Objetivo de Negocio} & \textbf{Alcance, Métrica y DRU Vinculados} & \textbf{Evidencia} \\
+\midrule
+\endfirsthead
+\bottomrule
+\endlastfoot
+
+\ID{OB}{01}\label{id:OB-01} & \textbf{Eficiencia y validación centrada en la persona en la adaptación de materiales:} Estandarizar y agilizar el ciclo de recepción, evaluación de viabilidad, priorización, elaboración y validación directa de las solicitudes de adaptación de material didáctico y ajustes razonables tecnológicos, garantizando la protección de los datos personales sensibles del estudiante bajo consentimiento escrito. & \textbf{Alcance:} \ID{IN}{01}, \ID{IN}{02}, \ID{IN}{05}, \ID{IN}{06} \newline \textbf{Métrica:} \ID{ME}{01} \newline \textbf{DRU:} \textbf{NU-01} a \textbf{NU-04}, \textbf{NU-07}; \textbf{CU-01} a \textbf{CU-06}, \textbf{CU-09} & \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{RC}{P05-01}, \ID{RC}{P08-02}, \ID{RC}{P09-01}, \ID{RC}{P09-02}, \ID{RC}{R01-01}, \ID{DOC}{46}, \ID{S2}{P02}, \ID{S2}{P18} \\
+\addlinespace
+\ID{OB}{02}\label{id:OB-02} & \textbf{Continuidad intersemestral de los apoyos académicos:} Garantizar el seguimiento longitudinal de los ajustes razonables y apoyos tecnológicos de los estudiantes en situación de discapacidad cuando cambian de semestre, de Experiencia Educativa o de profesor, evitando que deban reiniciar sus gestiones desde cero en cada periodo escolar. & \textbf{Alcance:} \ID{IN}{03}, \ID{IN}{04} \newline \textbf{Métrica:} \ID{ME}{02} \newline \textbf{DRU:} \textbf{NU-05}, \textbf{NU-06}; \textbf{CU-01} (\textbf{FA-03}), \textbf{CU-07} & \ID{RC}{P05-02}, \ID{RC}{R01-01}, \ID{RC}{R03-01}, \ID{RC}{R03-02}, \ID{RC}{CIE-01}, \ID{E}{10}, \ID{NC}{01}, \ID{DOC}{46}, \ID{S2}{P12}, \ID{S2}{P16} \\
+\addlinespace
+\ID{OB}{03}\label{id:OB-03} & \textbf{Acceso directo, autoidentificación voluntaria, difusión y fortalecimiento docente:} Reducir la brecha de comunicación entre estudiantes, profesores y la UAT mediante un canal institucional directo que fomente las solicitudes voluntarias (incluyendo discapacidades invisibles), la notificación preventiva a profesores y la solicitud de talleres y asesorías docentes sobre contenidos accesibles. & \textbf{Alcance:} \ID{IN}{01}, \ID{IN}{03}, \ID{IN}{04} \newline \textbf{Métrica:} \ID{ME}{03} \newline \textbf{DRU:} \textbf{NU-01}, \textbf{NU-02}, \textbf{NU-05}, \textbf{NU-06}; \textbf{CU-01}, \textbf{CU-02}, \textbf{CU-07} & \ID{RC}{P07-01}, \ID{RC}{P07-02}, \ID{RC}{P08-02}, \ID{RC}{R03-01}, \ID{RC}{R08-01}, \ID{E}{07}, \ID{NC}{02}, \ID{DOC}{46}, \ID{DOC}{47}, \ID{S2}{P18}, \ID{S2}{R1} \\
+\addlinespace
+\ID{OB}{04}\label{id:OB-04} & \textbf{Control operativo del equipamiento en sitio y sustento estadístico institucional:} Asegurar el registro sistemático del uso de instalaciones en sitio, de las encuestas de satisfacción y de las fallas o contingencias del equipamiento especializado, generando concentrados estadísticos confiables que sustituyan el vaciado manual en Word y respalden la solicitud de recursos ante el CENDHIU y dependencias universitarias. & \textbf{Alcance:} \ID{IN}{05}, \ID{IN}{06} \newline \textbf{Métrica:} \ID{ME}{04} \newline \textbf{DRU:} \textbf{NU-07}, \textbf{NU-08}; \textbf{CU-05} (\textbf{EX-01}), \textbf{CU-06}, \textbf{CU-08}, \textbf{CU-09}, \textbf{CU-10} & \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-01}, \ID{RC}{R01-02}, \ID{RC}{R07-01}, \ID{RC}{R07-02}, \ID{E}{06}, \ID{DOC}{47}, \ID{DOC}{50}, \ID{S2}{P04}, \ID{S2}{P05} \\
+\end{longtable}
+
+\Needspace{8\baselineskip}
+\subsection{Métricas de Éxito}
+
+\footnotesize
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\centering\arraybackslash}p{1.1cm}
+    >{\centering\arraybackslash}p{1.5cm}
+    >{\centering\arraybackslash}p{1.1cm}
+    >{\raggedright\arraybackslash}p{3.3cm}
+    >{\raggedright\arraybackslash}p{3.4cm}
+    >{\raggedright\arraybackslash}p{3.4cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.1cm-1.5cm-1.1cm-3.3cm-3.4cm-3.4cm-12\tabcolsep\relax}
+    @{}
+}
+\caption{Métricas de Éxito del Servicio (\ID{ME}{01} a \ID{ME}{04}) vinculadas con los Objetivos de Negocio}\label{tab:metricas_exito} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Origen en DRU} & \textbf{Obj. Medido} & \textbf{Indicador de Éxito (Definición de la Medida)} & \textbf{Línea Base, Escala y Herramienta de Medición} & \textbf{Meta / Umbral de Éxito Propuesto ([TBD])} & \textbf{Evidencia} \\
+\midrule
+\endfirsthead
+
+\caption[]{Métricas de Éxito del Servicio (\ID{ME}{01} a \ID{ME}{04}) (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Origen en DRU} & \textbf{Obj. Medido} & \textbf{Indicador de Éxito (Definición de la Medida)} & \textbf{Línea Base, Escala y Herramienta de Medición} & \textbf{Meta / Umbral de Éxito Propuesto ([TBD])} & \textbf{Evidencia} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{7}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\ID{ME}{01}\label{id:ME-01} & Trasladada desde \texttt{PC-02} del DRU & \ID{OB}{01} & \textbf{Tiempo de entrega y satisfacción con el material adaptado:} \newline 1) Días hábiles transcurridos desde que la \textbf{Solicitud de Apoyo} pasa a \enquote{En elaboración} (\textbf{CU-04}) hasta que el \textbf{Material Adaptado} queda en \enquote{Lista para revisión del estudiante} (\textbf{CU-05}). \newline 2) Nivel de conformidad registrado en la \textbf{Encuesta de Satisfacción} (\textbf{CU-06}). & \textbf{Línea base:} [TBD: Promedio histórico en Word; hoy la UAT no registra cumplimiento frente a fechas de clase/examen (\ID{S2}{P06}) $\rightarrow$ \ID{AA}{06}, \ID{AA}{08}, \ID{AA}{15}]. \newline \textbf{Escala:} Promedio de días hábiles por tipo de material y porcentaje de solicitudes cerradas en estado \enquote{Entregada y validada}. \newline \textbf{Herramienta:} \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10}). & \textit{Meta propuesta:} $\le 5$ días hábiles para adaptaciones digitales (texto plano, ajustes visuales o subtitulado) y $\le 10$ días hábiles para impresiones en Braille o modelos 3D, con $\ge 90\%$ de conformidad en la validación [TBD: confirmar umbrales y criterio de cierre $\rightarrow$ Coordinación UAT, \ID{AA}{06}, \ID{AA}{15}]. & \ID{RC}{P03-01}, \ID{RC}{P05-01}, \ID{RC}{P08-01}, \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{E}{05}, \ID{S2}{P06}, \ID{S2}{P09}, \ID{S2}{P10} \\
+\addlinespace
+\ID{ME}{02}\label{id:ME-02} & Trasladada desde \texttt{PC-03} del DRU & \ID{OB}{02} & \textbf{Cobertura de seguimiento y continuidad entre semestres:} Cantidad y porcentaje de estudiantes inscritos en el padrón activo de la UAT cuyos ajustes razonables activos se actualizan y renuevan en su \textbf{Expediente de Continuidad} (\textbf{CU-07}) al iniciar el semestre sin gestionarse desde cero. & \textbf{Línea base:} [TBD: Estudiantes activos en seguimiento actual $\rightarrow$ \ID{AA}{02}, \ID{AA}{08}]. \newline \textbf{Fórmula:} (Estudiantes con expediente en \enquote{Continuidad activa} en el nuevo semestre $\div$ Total de estudiantes activos del semestre anterior que continúan inscritos) $\times 100$. \newline \textbf{Herramienta:} \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10} \textbf{FA-01}). & \textit{Meta propuesta:} Alcanzar al menos el $90\%$ de estudiantes activos con su \textbf{Expediente de Continuidad} confirmado durante las primeras dos semanas de cada semestre escolar [TBD: confirmar meta y plazo $\rightarrow$ Coordinación UAT, \ID{AA}{02}, \ID{AA}{05}, \ID{AA}{14}]. & \ID{RC}{P05-02}, \ID{RC}{R01-01}, \ID{RC}{R03-01}, \ID{RC}{R03-02}, \ID{E}{10}, \ID{NC}{01}, \ID{S2}{P12}, \ID{S2}{P16} \\
+\addlinespace
+\ID{ME}{03}\label{id:ME-03} & Trasladada desde \texttt{PC-04} (difusión) del DRU & \ID{OB}{03} & \textbf{Alcance de difusión, solicitudes voluntarias y talleres docentes:} Proporción de solicitudes directas registradas por estudiantes (\textbf{CU-01}, incluyendo autoidentificación en \textbf{FA-03}) y número de talleres/asesorías docentes solicitados (\textbf{CU-02}, \textbf{FA-01}) y notificaciones preventivas emitidas (\textbf{CU-07}). & \textbf{Línea base:} Referencia empírica preliminar de $\approx 150$ solicitudes totales por periodo escolar (con subregistro en atenciones grupales por omisión de encuesta, \ID{S2}{P05}); [TBD: Desglose histórico de solicitudes directas y talleres impartidos $\rightarrow$ \ID{AA}{08}]. \newline \textbf{Escala:} Conteo semestral de solicitudes directas y talleres registrados frente al registro histórico en Word. \newline \textbf{Herramienta:} \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10}). & \textit{Meta propuesta:} Incrementar en al menos un $40\%$ semestral el número de solicitudes voluntarias directas recibidas y registrar al menos $4$ talleres o asesorías docentes por periodo escolar [TBD: validar metas frente al desglose histórico $\rightarrow$ Coordinación UAT, \ID{AA}{08}]. & \ID{RC}{P07-01}, \ID{RC}{P07-02}, \ID{RC}{P08-02}, \ID{RC}{R08-01}, \ID{RC}{CIE-03}, \ID{E}{07}, \ID{NC}{02}, \ID{S2}{P05}, \ID{S2}{R1} \\
+\addlinespace
+\ID{ME}{04}\label{id:ME-04} & Trasladada desde \texttt{PC-05} del DRU & \ID{OB}{04} & \textbf{Atención de fallas de equipamiento y trazabilidad digital en bitácora:} Cantidad de equipos especializados con falla que son diagnosticados, reparados con apoyo de servicio social o canalizados a mantenimiento (\textbf{CU-09}), así como el porcentaje de sesiones en sitio registradas digitalmente (\textbf{CU-08}). & \textbf{Línea base:} Registro manual disperso en documentos de Word (\ID{RC}{R01-02}). \newline \textbf{Escala:} Porcentaje de sesiones en sitio (\textbf{CU-08}) e incidencias de equipo (\textbf{CU-09}) consolidadas en \textbf{CU-10}, y tiempo transcurrido entre el registro de la falla y su diagnóstico o gestión externa. \newline \textbf{Herramienta:} \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10}). & \textit{Meta propuesta:} $100\%$ de las sesiones en sitio y reportes de contingencia documentados digitalmente (sustituyendo archivos sueltos de Word) y $100\%$ de las fallas diagnosticadas o gestionadas en un máximo de $48$ horas hábiles [TBD: confirmar umbral de 48 horas hábiles $\rightarrow$ Coordinación UAT, \ID{AA}{11}, \ID{AA}{13}]. & \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-02}, \ID{RC}{R01-02}, \ID{RC}{R02-02}, \ID{E}{06}, \ID{DOC}{47} \\
+\end{longtable}
+\small
+
+\Needspace{8\baselineskip}
+\subsection{Declaración de la Visión}
+
+\textbf{Para} los \textit{Estudiantes en situación de discapacidad} (\ID{ROL}{01}), los \textit{Docentes} (\ID{ROL}{02}), la \textit{Coordinación de la UAT} (\ID{ROL}{03}), la \textit{Administración de la UAT} (\ID{ROL}{04}) y los \textit{Prestadores de servicio social} (\ID{ROL}{05}) de la Universidad Veracruzana, \textbf{quienes} enfrentan la falta de un procedimiento institucional sistematizado para solicitar, validar directamente, dar seguimiento y mantener la continuidad intersemestral de los ajustes razonables curriculares, la adaptación de materiales didácticos, las asesorías docentes y el control del equipamiento accesible sin perder información ni vulnerar la privacidad estudiantil (\ID{RC}{P05-02}, \ID{RC}{P09-01}, \ID{RC}{R03-01}, \ID{I}{02}, \ID{S2}{P15}, \ID{S2}{P16}), \textbf{el} \textit{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares} \textbf{es una} plataforma web institucional y accesible \textbf{que} articula el registro directo de solicitudes de apoyo (\textbf{CU-01}, \textbf{CU-02}), el resguardo de la \textbf{Autorización de Consentimiento} por escrito sobre datos personales sensibles, la evaluación de viabilidad y validación directa del formato con el estudiante (\textbf{CU-03}), la priorización y delegación con vista técnica restringida (\textbf{CU-04}, \textbf{CU-05}), la evaluación de satisfacción (\textbf{CU-06}), la actualización intersemestral del \textbf{Expediente de Continuidad} con emisión de la \textbf{Notificación Preventiva a Docente} (\textbf{CU-07}), el \textbf{Registro de Bitácora en Sitio} (\textbf{CU-08}), el \textbf{Reporte de Contingencia de Equipo} (\textbf{CU-09}) y la generación automatizada del \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10}). \textbf{A diferencia de} la práctica actual, en la que las peticiones se reciben de forma dispersa por correo electrónico, redes sociales, de manera presencial o mediante teléfono personal y WhatsApp (\ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{S2}{R7}), se concentran manualmente en archivos de Microsoft Word y encuestas sueltas (\ID{RC}{R01-02}, \ID{S2}{P05}) y dependen de que el estudiante vuelva a gestionar o mediar sus apoyos con cada nuevo profesor al cambiar de semestre (\ID{RC}{R03-01}, \ID{T}{01}, \ID{S2}{P16}), \textbf{nuestro producto} ofrece un canal institucional estandarizado, trazable y alineado con el \textit{Reglamento y Protocolo de Inclusión} de la UV (\ID{DOC}{46}), la \textit{Guía de Uso de las UAT} (\ID{DOC}{47}), la \textit{Ley General de Protección de Datos Personales} (\ID{DOC}{48}) y las pautas de accesibilidad digital WCAG de la W3C (\ID{S2}{P03}).
+
+\Needspace{8\baselineskip}
+\subsection{Riesgos de Negocio}
+
+\footnotesize
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\setlength{\tabcolsep}{3pt}
+\sloppy
+\begin{longtable}{
+    @{}
+    >{\bfseries\centering\arraybackslash}p{1.2cm}
+    >{\raggedright\arraybackslash}p{4.8cm}
+    >{\centering\arraybackslash}p{1.2cm}
+    >{\centering\arraybackslash}p{1.2cm}
+    >{\raggedright\arraybackslash}p{5.0cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.2cm-4.8cm-1.2cm-1.2cm-5.0cm-10\tabcolsep\relax}
+    @{}
+}
+\caption{Matriz de Riesgos de Negocio y Estrategias de Mitigación (\ID{RI}{01} a \ID{RI}{05})} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Descripción del Riesgo de Negocio} & \textbf{Prob.} & \textbf{Imp.} & \textbf{Estrategia de Mitigación} & \textbf{Evidencia y AA} \\
+\midrule
+\endfirsthead
+
+\caption[]{Matriz de Riesgos de Negocio y Estrategias de Mitigación (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Descripción del Riesgo de Negocio} & \textbf{Prob.} & \textbf{Imp.} & \textbf{Estrategia de Mitigación} & \textbf{Evidencia y AA} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{6}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\ID{RI}{01}\label{id:RI-01} & \textbf{Desconfianza para declarar necesidades o registrar solicitudes por temor al manejo de datos sensibles:} Que los estudiantes con discapacidad (especialmente invisible o psicosocial: dislexia, discalculia, daltonismo, dislalia) eviten solicitar apoyos por temor a la exposición de sus datos personales sensibles, a medidas estigmatizantes o a falta de sensibilización docente (\ID{S2}{P16}). & Media & Alto & Enfocarse exclusivamente en la necesidad funcional académica (\ID{RC}{P09-01}, \ID{S2}{P03}), prohibir la exigencia de certificados médicos (\RN{03a}, \ID{DOC}{46}, ratificado operativamente en \ID{S2}{P15}), recabar la \textbf{Autorización de Consentimiento} por escrito (\RN{02a}, \ID{DOC}{46}), permitir reservar la notificación ante docentes (\textbf{CU-07} \textbf{FA-02}, \RN{02b}) y ocultar datos sensibles a los prestadores de servicio social (\textbf{CU-04}, \textbf{CU-05}, \RN{03c}, \textbf{PC-01}). & \ID{DOC}{46}, \ID{RC}{P09-01}, \ID{RC}{P09-02}, \ID{RC}{R03-01}, \ID{E}{09}, \ID{E}{10}, \ID{S2}{P03}, \ID{S2}{P15}, \ID{S2}{P16}, \ID{S2}{P18}, \ID{AA}{02}, \ID{AA}{04} \\
+\addlinespace
+\ID{RI}{02}\label{id:RI-02} & \textbf{Interrupción o retraso en la entrega de materiales por fallas de maquinaria especializada y falta de fondo propio:} Paro imprevisto o desgaste excesivo de impresoras Braille o 3D a mitad del proceso, aunado a que el mantenimiento mayor supera los \$20,000~MXN y la UAT depende de servicio social con manuales o del apoyo financiero del CENDHIU, sin articulación formal de respaldo con la USBI. & Alta & Alto & Registrar formalmente cada \textbf{Reporte de Contingencia de Equipo} (\ID{IN}{06}, \textbf{CU-09}), pasar las solicitudes afectadas al estado \enquote{En contingencia por falla de equipo} notificando de inmediato al estudiante (\RN{08a}), recomendar al solicitante verificar disponibilidad en la USBI (operación independiente, \ID{S2}{P07}, \ID{S2}{P08}) o recuperar impresoras prestadas en otras facultades (\RN{08b}), y respaldar con el \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10}) las gestiones ante el CENDHIU. & \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-02}, \ID{RC}{R02-02}, \ID{E}{06}, \ID{E}{11}, \ID{I}{01}, \ID{S2}{P07}, \ID{S2}{P08}, \ID{AA}{03}, \ID{AA}{11} \\
+\addlinespace
+\ID{RI}{03}\label{id:RI-03} & \textbf{Pérdida de conocimiento operativo o retrasos por rotación de servicio social y picos de demanda:} Retrasos en la adaptación de materiales debido a la renovación semestral de los \textit{Prestadores de servicio social} (\ID{ROL}{05}) o la coincidencia de múltiples solicitudes en los picos de demanda (inicio de semestre y periodo de exámenes finales, \ID{S2}{P05}). & Alta & Medio & Aplicar la regla de priorización académica (\RN{05} en \textbf{CU-04}, priorizando materiales para clases y exámenes próximos sobre revisiones extensas), estandarizar en el \textbf{Acuerdo de Ajuste Validado} las especificaciones técnicas guiadas y facilitar acceso a los manuales y tutoriales en video existentes en la unidad (\ID{RC}{R07-03}). & \ID{RC}{P05-01}, \ID{RC}{P08-01}, \ID{RC}{R02-03}, \ID{RC}{R07-03}, \ID{E}{02}, \ID{E}{05}, \ID{DOC}{46} (Art. 7), \ID{S2}{P05}, \ID{S2}{P06}, \ID{AA}{06} \\
+\addlinespace
+\ID{RI}{04}\label{id:RI-04} & \textbf{Retrabajo o subutilización por adaptaciones basadas en suposiciones sin validación directa:} Que se elaboren materiales basándose únicamente en normas generales o en lo que supone el docente sin validar el formato exacto que requiere el estudiante (p.~ej., producir Braille o PDF accesible cuando al alumno le sirve mejor texto plano \texttt{.txt} sin formato para su lector de pantalla, \ID{S2}{P18}). & Media & Alto & Imponer como reglas de negocio (\RN{01a}, \RN{01b}) la validación obligatoria y directa con el \textit{\interesadoEst} tanto al evaluar la solicitud (incluyendo cuando la inicia un docente en \textbf{CU-02} y se valida en \textbf{CU-03}, \ID{S2}{P02}) como al revisar el \textbf{Material Adaptado} en \textbf{CU-06} (permitiendo reajustes en \textbf{FA-01}, \ID{S2}{P09}). & \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{RC}{P05-01}, \ID{RC}{P08-02}, \ID{RC}{R01-01}, \ID{E}{03}, \ID{E}{08}, \ID{S2}{P02}, \ID{S2}{P09}, \ID{S2}{P18}, \ID{AA}{15} \\
+\addlinespace
+\ID{RI}{05}\label{id:RI-05} & \textbf{Retraso en la definición del enlace interinstitucional con DGAE y CENDHIU para nuevo ingreso y cambio de semestre:} Demora en habilitar notificaciones automáticas de aspirantes admitidos con discapacidad (\textbf{EV-09}, tras el examen de admisión donde sí colabora la UAT, \ID{S2}{P16}) o carga automática de Experiencias Educativas. & Alta & Medio & Desacoplar la Entrega Inicial permitiendo la autoidentificación voluntaria (\textbf{CU-01} \textbf{FA-03}) y la confirmación directa del \textbf{Expediente de Continuidad} entre la Coordinación de la UAT y el estudiante al inicio de cada semestre (\textbf{CU-07}), dejando la integración automática con DGAE/CENDHIU para entregas subsecuentes (\ID{AA}{01}, \ID{AA}{05}). & \ID{RC}{P05-02}, \ID{RC}{R03-01}, \ID{RC}{CIE-01}, \ID{DOC}{46}, \ID{S2}{P16}, \ID{AA}{01}, \ID{AA}{05} \\
+\end{longtable}
+
+\Needspace{8\baselineskip}
+\subsection{Supuestos y Dependencias de Negocio}
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\setlength{\tabcolsep}{6pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\centering\arraybackslash}p{1.3cm}
+    >{\centering\arraybackslash}p{2.2cm}
+    >{\arraybackslash}p{\dimexpr\textwidth-1.3cm-2.2cm-4\tabcolsep\relax}
+    @{}
+}
+\caption{Supuestos (\ID{SU}{01} a \ID{SU}{04}) y Dependencias de Negocio (\ID{DE}{01} a \ID{DE}{04})} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Categoría} & \textbf{Descripción Fundamentada y Trazabilidad} \\
+\midrule
+\endfirsthead
+\bottomrule
+\endlastfoot
+
+\ID{SU}{01}\label{id:SU-01} & Supuesto & \textbf{Autenticación institucional y superación de registros manuales:} Se asume que los cinco actores directos del sistema (\ID{ROL}{01} a \ID{ROL}{05}) cuentan con cuenta institucional vigente de la Universidad Veracruzana para autenticarse (sujeto a revisión para personas egresadas que continúan acudiendo a la UAT según \ID{S2}{P09} $\rightarrow$ \ID{AA}{14}), y que la fragmentación actual del seguimiento se debe al uso de archivos manuales de Word y canales dispersos (\ID{RC}{P03-01}, \ID{RC}{R01-02}, \ID{S2}{R7} $\rightarrow$ \ID{AA}{01}, \ID{AA}{07}, \ID{AA}{14}). \\
+\addlinespace
+\ID{SU}{02}\label{id:SU-02} & Supuesto & \textbf{Infraestructura en sitio y horario operativo:} La UAT cuenta con conexión a la red institucional y equipos de cómputo con software de asistencia instalado (JAWS PRO, NVDA, ZoomText, Dragon Naturally Speaking) operando dentro de su horario de atención presencial de 8:00 a 16:00 horas (\ID{DOC}{47}, Sección 4; \ID{RC}{R02-01}; \ID{RC}{R07-01}; \RN{10a}). \\
+\addlinespace
+\ID{SU}{03}\label{id:SU-03} & Supuesto & \textbf{Actualización de carga académica por el estudiante en la Entrega Inicial:} Mientras se resuelven los asuntos abiertos \ID{AA}{01} y \ID{AA}{05} sobre el enlace con DGAE, la confirmación de las nuevas Experiencias Educativas y docentes al inicio de cada semestre en el \textbf{Expediente de Continuidad} (\textbf{CU-07}) es proporcionada por el estudiante y supervisada por la \textit{\interesadoCoord}, incrementando la continuidad y las solicitudes voluntarias de alumnos con discapacidades invisibles (\ID{RC}{R03-01}, \ID{RC}{R03-02}, \ID{E}{10}, \ID{NC}{01}, \ID{S2}{P12}). \\
+\addlinespace
+\ID{SU}{04}\label{id:SU-04} & Supuesto & \textbf{Prelación curricular sobre solicitudes externas:} Se asume que las solicitudes puntuales realizadas por usuarios o entidades externas sin fines curriculares (como impresión de cuentos del Colegio \enquote{Las Hayas}, menús de restaurantes o lotes extensos de libros en Braille sujetos a otros procesos de cobro universitario, \ID{S2}{P08}) están condicionadas por la decisión de alcance de \ID{AA}{10} y nunca tienen prioridad sobre las adaptaciones curriculares de los estudiantes de la UV (\ID{RC}{P01-01}, \ID{RC}{P01-02}, \ID{RC}{R02-03}, \ID{E}{01}, \RN{05}, \ID{S2}{P08}, \ID{S2}{P17}). \\
+\midrule
+\ID{DE}{01}\label{id:DE-01} & Dependencia & \textbf{Dependencia del CENDHIU, Coordinación Regional del PUEI y Dirección FEI (\ID{ROL}{06}):} La UAT depende del CENDHIU para la validación institucional de los formatos y periodicidad de reporte estadístico (incluyendo el insumo para el informe anual de la Dirección de la Facultad, \ID{S2}{P04} $\rightarrow$ \ID{AA}{07}, \ID{AA}{08}), la articulación de políticas de inclusión y la autorización de recursos financieros para el mantenimiento correctivo mayor de su equipamiento especializado (\ID{DOC}{46}; \ID{RC}{P04-03}; \ID{RC}{P06-01}; \ID{RC}{P06-02}; \ID{E}{04}; \ID{E}{06}; \ID{S2}{P04} $\rightarrow$ \ID{AA}{01}, \ID{AA}{11}). \\
+\addlinespace
+\ID{DE}{02}\label{id:DE-02} & Dependencia & \textbf{Dependencia de la Dirección General de Administración Escolar (DGAE) (\ID{ROL}{06}):} Aunque la UAT colabora con préstamo de equipos en el examen de admisión (\ID{S2}{P16}), la automatización futura del aviso preventivo de aspirantes admitidos con discapacidad tras el ingreso (\textbf{EV-09}) y la importación de cargas semestrales dependen de que la DGAE habilite un mecanismo de transferencia de datos con la UAT (\ID{DOC}{46}; \ID{RC}{P05-02}; \ID{S2}{P16} $\rightarrow$ \ID{AA}{01}, \ID{AA}{05}). \\
+\addlinespace
+\ID{DE}{03}\label{id:DE-03} & Dependencia & \textbf{Dependencia de equipos prestados en otras facultades y limitación operativa con la USBI (\ID{ROL}{06}):} Ante fallas imprevistas de maquinaria a mitad de la elaboración de un material (\textbf{CU-05} \textbf{EX-01}, \textbf{CU-09}) o limitaciones de capacidad, la UAT depende de la recuperación de impresoras prestadas en otras facultades (\ID{AA}{03}), mientras que con la USBI (Dirección General de Bibliotecas --- DGB) únicamente puede recomendar al solicitante verificar disponibilidad por operar de forma independiente sin seguimiento articulado (\ID{RC}{P10-02}, \RN{08b}, \ID{S2}{P07}, \ID{S2}{P08} $\rightarrow$ \ID{AA}{03}). \\
+\addlinespace
+\ID{DE}{04}\label{id:DE-04} & Dependencia & \textbf{Dependencia de la DGTI y de la participación activa de Servicio Social, Docentes y Estudiantes:} El despliegue institucional y los lineamientos de accesibilidad web (conformidad con pautas W3C/WCAG, \ID{S2}{P03}, \ID{S2}{R4}) dependen de la Dirección General de Tecnologías de la Información (\ID{DOC}{46}, Art. 7 frac. X $\rightarrow$ \ID{AA}{12}); asimismo, la operación diaria depende de los \textit{Prestadores de servicio social} (\ID{ROL}{05}) y de que los estudiantes otorguen su consentimiento escrito y validen los formatos (\ID{RC}{P03-01}, \ID{RC}{P08-01}, \ID{RC}{P09-02}, \ID{E}{02}, \ID{E}{09}, \ID{S2}{P02}, \ID{S2}{P11}). \\
+\end{longtable}
+
+\newpage
+
+% =========================================================================
+% 2. ALCANCE Y LIMITACIONES (2. SCOPE AND LIMITATIONS)
+% =========================================================================
+\Needspace{8\baselineskip}
+\section{Alcance y Limitaciones}
+
+\Needspace{8\baselineskip}
+\subsection{Características Principales}
+
+\small
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\centering\arraybackslash}p{1.2cm}
+    >{\raggedright\arraybackslash}p{3.5cm}
+    >{\arraybackslash}p{6.2cm}
+    >{\raggedright\arraybackslash}p{3.2cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.2cm-3.5cm-6.2cm-3.2cm-8\tabcolsep\relax}
+    @{}
+}
+\caption{Características Principales Dentro del Alcance (\ID{IN}{01} a \ID{IN}{06}) y su Conexión con el DRU}\label{tab:caracteristicas_in} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Característica Principal} & \textbf{Descripción Funcional de Alto Nivel} & \textbf{Trazabilidad a OB, NU y CU del DRU} & \textbf{Evidencia} \\
+\midrule
+\endfirsthead
+
+\caption[]{Características Principales Dentro del Alcance (\ID{IN}{01} a \ID{IN}{06}) (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Característica Principal} & \textbf{Descripción Funcional de Alto Nivel} & \textbf{Trazabilidad a OB, NU y CU del DRU} & \textbf{Evidencia} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{5}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\ID{IN}{01}\label{id:IN-01} & \textbf{Registro de solicitudes de apoyo, adaptación de material y gestión de consentimiento informado} & Permite al \textit{\interesadoEst} (\textbf{CU-01}) y al \textit{\interesadoDoc} (\textbf{CU-02}) registrar solicitudes de adaptación tecnológica de material didáctico, examen o ajuste razonable entregando el \textbf{Material de Origen}, recabando la \textbf{Autorización de Consentimiento} por escrito sobre datos personales sensibles (\RN{02a}, \RN{02b}, \RN{03a}, \RN{03b}) y dejando en estado \enquote{Pendiente de consentimiento del estudiante} toda petición iniciada por un docente hasta que el alumno la autorice (gestión de solicitudes sin respuesta sujeta a \ID{AA}{15}). & \textbf{Obj.:} \ID{OB}{01}, \ID{OB}{03} \newline \textbf{Nec.:} \textbf{NU-01}, \textbf{NU-02}, \textbf{NU-06} \newline \textbf{Casos:} \textbf{CU-01}, \textbf{CU-02} & \ID{RC}{P01-01}, \ID{RC}{P01-02}, \ID{RC}{P03-01}, \ID{RC}{P08-02}, \ID{RC}{P09-01}, \ID{RC}{P09-02}, \ID{E}{01}, \ID{E}{03}, \ID{E}{08}, \ID{E}{09}, \ID{DOC}{46}, \ID{DOC}{47}, \ID{S2}{P11}, \ID{S2}{R2} \\
+\addlinespace
+\ID{IN}{02}\label{id:IN-02} & \textbf{Evaluación de viabilidad, validación directa con el estudiante, priorización, elaboración y entrega de material adaptado} & Permite a la \textit{\interesadoCoord} evaluar la viabilidad técnica (\RN{06}), registrar el contacto con dependencias externas o aliados consultivos y conducir la validación directa del formato con el estudiante (\textbf{CU-03}, \RN{01a}); a la \textit{\interesadoAdm} asignar prioridad (\RN{05}), estimar tiempo y delegar el \textbf{Acuerdo de Ajuste Validado} a un \textit{\interesadoServ} bajo vista técnica restringida sin datos sensibles (\textbf{CU-04}, \RN{03c}); al prestador registrar el \textbf{Material Adaptado} (\textbf{CU-05}); y al estudiante revisar el producto solicitando reajustes o confirmando su conformidad (\textbf{CU-06}, \RN{01b}; criterios de cierre y reajuste posterior sujetos a \ID{AA}{15}). & \textbf{Obj.:} \ID{OB}{01} \newline \textbf{Nec.:} \textbf{NU-02}, \textbf{NU-03}, \textbf{NU-04} \newline \textbf{Casos:} \textbf{CU-03}, \textbf{CU-04}, \textbf{CU-05}, \textbf{CU-06} & \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{RC}{P04-01}, \ID{RC}{P04-03}, \ID{RC}{P05-01}, \ID{RC}{P08-01}, \ID{RC}{P09-01}, \ID{RC}{P10-02}, \ID{RC}{R01-01}, \ID{RC}{R02-03}, \ID{E}{02}, \ID{E}{03}, \ID{E}{04}, \ID{E}{05}, \ID{E}{08}, \ID{E}{09}, \ID{DOC}{46}, \ID{S2}{P02}, \ID{S2}{P09}, \ID{S2}{P14}, \ID{S2}{P18} \\
+\addlinespace
+\ID{IN}{03}\label{id:IN-03} & \textbf{Seguimiento intersemestral mediante el Expediente de Continuidad y autoidentificación voluntaria} & Permite crear el \textbf{Expediente de Continuidad} (incluyendo la incorporación por autoidentificación voluntaria durante el Censo Anual en \textbf{CU-01} \textbf{FA-03}) y actualizarlo semestre a semestre (\textbf{CU-07}) conservando el historial de \textbf{Acuerdos de Ajuste Validados} que ya funcionaron para que el estudiante confirme su vigencia o registre nuevas necesidades sin reiniciar el trámite desde cero (\RN{09a}, \RN{09b}; alcance para egresados y reingresos sujeto a \ID{AA}{14}). & \textbf{Obj.:} \ID{OB}{02}, \ID{OB}{03} \newline \textbf{Nec.:} \textbf{NU-01}, \textbf{NU-05} \newline \textbf{Casos:} \textbf{CU-01} (\textbf{FA-03}), \textbf{CU-07} & \ID{RC}{P05-02}, \ID{RC}{R01-01}, \ID{RC}{R03-01}, \ID{RC}{R03-02}, \ID{RC}{CIE-01}, \ID{E}{10}, \ID{I}{02}, \ID{NC}{01}, \ID{DOC}{46} (Art. 8 frac. IX), \ID{DOC}{49}, \ID{S2}{P09}, \ID{S2}{P12}, \ID{S2}{P16} \\
+\addlinespace
+\ID{IN}{04}\label{id:IN-04} & \textbf{Notificación preventiva a profesores, solicitud de talleres/asesorías docentes y referencia a servicios UAT} & Habilita al \textit{\interesadoDoc} para registrar solicitudes de talleres específicos de sensibilización o asesorías de la UAT sobre generación de contenidos accesibles (\textbf{CU-02} \textbf{FA-01}, distintos a los cursos formales del ProFA $\rightarrow$ \ID{AA}{16}), permite a la \textit{\interesadoCoord} emitir la \textbf{Notificación Preventiva a Docente} al inicio del semestre con invitación a talleres y previo consentimiento del estudiante (\textbf{CU-07}, \RN{02b}, \RN{09b}), y presenta dentro de los flujos de atención la información de horarios (8:00 a 16:00 h) y referencia a los servicios y manuales existentes de la UAT (\textbf{CU-01} \textbf{FA-01}, \textbf{CU-08} \textbf{FA-01}). & \textbf{Obj.:} \ID{OB}{02}, \ID{OB}{03} \newline \textbf{Nec.:} \textbf{NU-06} \newline \textbf{Casos:} \textbf{CU-02} (\textbf{FA-01}), \textbf{CU-07} & \ID{RC}{P05-02}, \ID{RC}{P07-01}, \ID{RC}{P07-02}, \ID{RC}{R03-02}, \ID{RC}{R07-03}, \ID{RC}{R08-01}, \ID{RC}{CIE-01}, \ID{E}{07}, \ID{NC}{02}, \ID{DOC}{46}, \ID{DOC}{47} (Sección 5), \ID{S2}{P16}, \ID{S2}{P19}, \ID{S2}{R1} \\
+\addlinespace
+\ID{IN}{05}\label{id:IN-05} & \textbf{Evaluación de satisfacción y generación del Concentrado Estadístico de Servicios} & Permite recabar la \textbf{Encuesta de Satisfacción} bajo aviso de privacidad al finalizar la entrega de un apoyo (\textbf{CU-06}, \RN{07}, \ID{S2}{P10}) y permite a la \textit{\interesadoAdm} (\textbf{EV-12a}) y a la \textit{\interesadoCoord} (\textbf{EV-12b}) generar y exportar el \textbf{Concentrado Estadístico de Servicios} anonimizado (\textbf{CU-10}, \RN{03c}) según los cortes periódicos acordados (periodicidad operativa frente a los dos cortes internos por semestre e insumo anual de Dirección sujeta a \ID{AA}{08}, \ID{S2}{P04}), reemplazando el vaciado manual en archivos de Word. & \textbf{Obj.:} \ID{OB}{01}, \ID{OB}{04} \newline \textbf{Nec.:} \textbf{NU-03}, \textbf{NU-08} \newline \textbf{Casos:} \textbf{CU-06}, \textbf{CU-10} & \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{RC}{R01-02}, \ID{RC}{CIE-02}, \ID{RC}{CIE-03}, \ID{DOC}{47} (Sección 8.2), \ID{S2}{P04}, \ID{S2}{P05}, \ID{S2}{P10} \\
+\addlinespace
+\ID{IN}{06}\label{id:IN-06} & \textbf{Registro de bitácora de uso en sitio y gestión de contingencias por fallas de equipamiento especializado} & Permite a la \textit{\interesadoAdm} y al \textit{\interesadoServ} registrar las sesiones presenciales de uso de equipo en horario de 8:00 a 16:00 h en el \textbf{Registro de Bitácora en Sitio} (\textbf{CU-08}, Anexo 1 de \ID{DOC}{47}, \RN{10a}--\RN{10d}), así como registrar el \textbf{Reporte de Contingencia de Equipo} (\textbf{CU-09}, incluido también desde \textbf{CU-05} \textbf{EX-01} y \textbf{CU-08} \textbf{FA-02}), actualizando las solicitudes afectadas a \enquote{En contingencia por falla de equipo} y documentando la reparación interna, la recomendación de respaldo en la USBI (sin seguimiento articulado, \ID{S2}{P07}, \ID{S2}{P08}) o la gestión de mantenimiento ante el CENDHIU (\RN{08a}, \RN{08b}). & \textbf{Obj.:} \ID{OB}{01}, \ID{OB}{04} \newline \textbf{Nec.:} \textbf{NU-04}, \textbf{NU-07}, \textbf{NU-08} \newline \textbf{Casos:} \textbf{CU-05} (\textbf{EX-01}), \textbf{CU-08}, \textbf{CU-09}, \textbf{CU-10} & \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-02}, \ID{RC}{R02-01}, \ID{RC}{R02-02}, \ID{RC}{R07-01}, \ID{RC}{R07-02}, \ID{E}{06}, \ID{E}{11}, \ID{I}{01}, \ID{DOC}{47}, \ID{DOC}{50} (Art. 106), \ID{S2}{P07}, \ID{S2}{P08} \\
+\end{longtable}
+
+\Needspace{10\baselineskip}
+\subsection{Modelos Visuales de Representación del Alcance}
+
+Los modelos de las Figuras~\ref{fig:diagrama_contexto} y~\ref{fig:diagrama_ecosistema} delimitan la frontera del sistema conforme al alcance de la Entrega Inicial (Versión Bob): únicamente las cinco clases de usuario directo (\ID{ROL}{01} a \ID{ROL}{05}) intercambian datos directamente con el sistema, mientras que las dependencias universitarias vinculadas (\ID{ROL}{06}: CENDHIU/PUEI, DGAE, DGTI, Dirección FEI, ProFA y USBI/DGB como instancia independiente) y los aliados consultivos externos operan fuera de la frontera automatizada, y los solicitantes externos (\ID{ROL}{07}) permanecen condicionados por \ID{AA}{10} y \ID{OUT}{06}.
+
+\begin{figure}[H]
+    \centering
+    \framebox{\parbox{0.85\textwidth}{\centering
+        \vspace{2.5cm}
+        \textbf{Espacio Reservado: Diagrama de Contexto del Sistema (Diagrama 1)} \\
+        \small\textit{Reemplazar este marco por la imagen actualizada exportada desde Enterprise Architect (actores directos ROL-01 a ROL-05 y flujos principales).}
+        \vspace{2.5cm}
+    }}
+    \caption{Diagrama de Contexto del Sistema (frontera del alcance inicial con los cinco actores directos \ID{ROL}{01} a \ID{ROL}{05} y sus flujos principales de datos).}
+    \label{fig:diagrama_contexto}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \framebox{\parbox{0.85\textwidth}{\centering
+        \vspace{2.5cm}
+        \textbf{Espacio Reservado: Mapa de Ecosistema Institucional (Diagrama 2)} \\
+        \small\textit{Reemplazar este marco por la imagen actualizada exportada desde Enterprise Architect (actores directos, gestiones mediadas con ROL-06, USBI independiente y enlaces diferidos).}
+        \vspace{2.5cm}
+    }}
+    \caption{Mapa de Ecosistema Institucional del Sistema de Apoyo a la UAT (distinguiendo actores directos \ID{ROL}{01}--\ID{ROL}{05}, gestiones mediadas con \ID{ROL}{06}/aliados, operación independiente de USBI y enlaces diferidos).}
+    \label{fig:diagrama_ecosistema}
+\end{figure}
+
+\Needspace{8\baselineskip}
+\subsection{Alcance de la Entrega Inicial}
+
+La \textbf{Entrega Inicial (Línea Base Bob)} comprende la implementación completa de las seis características principales (\ID{IN}{01} a \ID{IN}{06}) operando de forma autónoma dentro de la UAT a través de los diez casos de uso esenciales del DRU (\textbf{CU-01} a \textbf{CU-10}):
+\begin{enumerate}
+    \item \textbf{Solicitud directa por el estudiante y autoidentificación voluntaria (\ID{IN}{01}, \ID{IN}{03} $\rightarrow$ \textbf{CU-01}):} Registro directo de la \textbf{Solicitud de Apoyo} y de la \textbf{Autorización de Consentimiento} por escrito por parte del \textit{\interesadoEst}, incluyendo el flujo alterno \textbf{FA-03} para crear su \textbf{Expediente de Continuidad} inicial durante el Censo Anual sin exigir certificado médico (\RN{02a}, \RN{02b}, \RN{03a}, \RN{03b}, \RN{04}).
+    \item \textbf{Solicitud de adaptación de material o taller de accesibilidad por el docente (\ID{IN}{01}, \ID{IN}{04} $\rightarrow$ \textbf{CU-02}):} Registro de solicitudes de adaptación tecnológica de material o examen iniciadas por el \textit{\interesadoDoc} (en estado \enquote{Pendiente de consentimiento del estudiante}), así como solicitudes de talleres específicos de sensibilización o asesorías impartidas por la UAT (\textbf{FA-01}, distinguiéndolos de cursos externos del ProFA conforme a \ID{S2}{R1} $\rightarrow$ \ID{AA}{16}).
+    \item \textbf{Evaluación de viabilidad técnica y validación directa con el estudiante (\ID{IN}{02} $\rightarrow$ \textbf{CU-03}):} Dictamen de factibilidad técnica por la \textit{\interesadoCoord} (\RN{06}), registro de contacto con dependencias externas o aliados consultivos (\textbf{FA-02}, \ID{S2}{P14}), captura del consentimiento pendiente (\textbf{FA-03}, \RN{02a}) y acuerdo directo del formato con el estudiante (\RN{01a}) para pasar a \enquote{Validada por el estudiante}.
+    \item \textbf{Priorización, delegación y elaboración con vista técnica restringida (\ID{IN}{02} $\rightarrow$ \textbf{CU-04}, \textbf{CU-05}):} Asignación de prioridad (\RN{05}), estimación de tiempo y delegación del \textbf{Acuerdo de Ajuste Validado} por la \textit{\interesadoAdm} en \textbf{CU-04}, habilitando para el \textit{\interesadoServ} en \textbf{CU-05} únicamente la vista técnica sin datos personales sensibles (\RN{03c}, \textbf{PC-01}) para registrar el \textbf{Material Adaptado}.
+    \item \textbf{Revisión de conformidad y encuesta de satisfacción (\ID{IN}{02}, \ID{IN}{05} $\rightarrow$ \textbf{CU-06}):} Validación del \textbf{Material Adaptado} por el estudiante (permitiendo devolverlo a \enquote{En reajuste por retroalimentación} en \textbf{FA-01}, \RN{01b}; reglas de cierre y reajuste posterior sujetas a \ID{AA}{15}) y aplicación recomendada de la \textbf{Encuesta de Satisfacción} bajo aviso de privacidad al finalizar el servicio (\RN{07}, \ID{S2}{P10}).
+    \item \textbf{Continuidad intersemestral y notificación preventiva a docentes (\ID{IN}{03}, \ID{IN}{04} $\rightarrow$ \textbf{CU-07}):} Revisión semestral del \textbf{Expediente de Continuidad} iniciada por la \textit{\interesadoCoord}, confirmación de ajustes y carga académica por el estudiante, reserva opcional ante profesores (\textbf{FA-02}, \RN{02b}) y emisión de la \textbf{Notificación Preventiva a Docente} con invitación a talleres de la UAT (\RN{09a}, \RN{09b}).
+    \item \textbf{Bitácora de uso presencial en sitio y gestión de contingencias de equipo (\ID{IN}{06} $\rightarrow$ \textbf{CU-08}, \textbf{CU-09}):} Captura digital del \textbf{Registro de Bitácora en Sitio} en horario de 8:00 a 16:00 h (\textbf{CU-08}, \RN{10a}--\RN{10d}) y del \textbf{Reporte de Contingencia de Equipo} (\textbf{CU-09}, activado también ante falla en \textbf{CU-05} \textbf{EX-01} y \textbf{CU-08} \textbf{FA-02}) con notificación al alumno, constancia de recomendación hacia la USBI cuando proceda (operación independiente, \ID{S2}{P07}, \ID{S2}{P08}) y gestión ante el CENDHIU (\RN{08a}, \RN{08b}).
+    \item \textbf{Emisión del Concentrado Estadístico de Servicios (\ID{IN}{05}, \ID{IN}{06} $\rightarrow$ \textbf{CU-10}):} Generación y exportación anonimizada del concentrado en los cortes periódicos establecidos (\textbf{EV-12a} y \textbf{EV-12b}, cuya periodicidad definitiva se ratificará en \ID{AA}{08}, \ID{S2}{P04}, \RN{03c}).
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\subsection{Alcance de Entregas Subsecuentes}
+
+La \textbf{Entrega Subsecuente} incorporará las funciones que dependen de definiciones y autorizaciones interinstitucionales externas registradas como asuntos abiertos:
+\begin{enumerate}
+    \item \textbf{Recepción automatizada del aviso preventivo de nuevo ingreso (\textbf{EV-09}):} Integración técnica con el sistema de ingreso escolar de la DGAE y el padrón del CENDHIU/PUEI para pre-registrar automáticamente a los aspirantes admitidos con discapacidad tras el examen de ingreso (bloqueada actualmente por \ID{AA}{01}; \ID{RC}{P05-02}; \ID{DOC}{46}).
+    \item \textbf{Sincronización automática de cargas académicas por semestre:} Consulta automatizada de las Experiencias Educativas y docentes asignados al estudiante en cada nuevo periodo escolar desde control escolar para prellenar el paso 4 de \textbf{CU-07} (sujeta a la resolución de \ID{AA}{01} y \ID{AA}{05}).
+    \item \textbf{Gestión interinstitucional en línea de préstamo o respaldo emergente de equipo:} Eventual canal electrónico directo con la USBI (DGB) y otras facultades cuando una impresora Braille o 3D entra en mantenimiento prolongado en \textbf{CU-09}, condicionado a que previamente exista un convenio institucional formal dado que hoy operan de manera independiente (\ID{S2}{P07}, \ID{S2}{P08}; sujeto a la resolución de \ID{AA}{03}).
+    \item \textbf{Módulo eventual de reservación previa en línea, atención a egresados o registro de solicitudes externas no curriculares:} Condicionado por las decisiones de negocio de \ID{AA}{09} (reserva anticipada vs. llegada presencial en \textbf{CU-08}), \ID{AA}{10} (inclusión o exclusión definitiva de \ID{ROL}{07} y \textbf{EV-07}) y \ID{AA}{14} (gestión de egresados en la plataforma).
+\end{enumerate}
+
+\Needspace{8\baselineskip}
+\subsection{Limitaciones y Exclusiones}
+
+Quedan explícitamente fuera de la frontera del sistema (\ID{OUT}{01} a \ID{OUT}{07}) los siguientes elementos:
+\begin{itemize}
+    \item \textbf{\ID{OUT}{01}\label{id:OUT-01} --- Atención clínica, emisión de diagnósticos médicos o exigencia de certificados de discapacidad:} La UAT no atiende el aspecto médico o clínico de la discapacidad, circunscribiéndose a las necesidades académicas y funcionales expresadas por el estudiante (\ID{DOC}{46}; \ID{RC}{P03-01}; \ID{RC}{P09-01}; \RN{09a}). Asimismo, en apego al \textit{Protocolo} vigente (\ID{DOC}{46}), a \RN{03a} y a la confirmación operativa de que ninguna parte de la tesina \ID{DOC}{51} se aplica actualmente (\ID{S2}{P15}), queda definitivamente prohibido exigir certificados médicos acreditativos como proponía el Anexo 5 de \ID{DOC}{51}.
+    \item \textbf{\ID{OUT}{02}\label{id:OUT-02} --- Sistema contable, cobro de servicios al público general y trámites financieros de mantenimiento mayor:} Aunque la Coordinación mencionó la limitante presupuestal para mantenimientos superiores a \$20,000~MXN y el cobro excepcional planteado a entes externos por trabajos masivos (como la solicitud externa de 11 libros en Braille, \ID{S2}{P08}) para apoyar el mantenimiento (\ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{E}{06}), dichos cobros y las autorizaciones o comprobaciones contables obedecen a procedimientos administrativos externos del CENDHIU y la Secretaría de Administración y Finanzas (\ID{S2}{P08}, \ID{AA}{10}, \ID{AA}{11}).
+    \item \textbf{\ID{OUT}{03}\label{id:OUT-03} --- Procesamiento nativo de impresión Braille, laminado 3D, edición multimedia y ejecución de lectores de pantalla:} La conversión técnica de archivos, configuración de márgenes Braille (al no existir correspondencia uno a uno digital--Braille, \ID{S2}{P03}), supervisión hoja por hoja de la impresora, modelado 3D, diseño de \textit{flyers} para redes sociales y ejecución de JAWS, NVDA, ZoomText o Dragon se realizan directamente en el hardware y software especializado de la UAT (\ID{RC}{P05-01}, \ID{RC}{P08-01}, \ID{RC}{R01-02}, \ID{RC}{R02-01}, \ID{E}{02}, \ID{S2}{P03}).
+    \item \textbf{\ID{OUT}{04}\label{id:OUT-04} --- Préstamo ordinario de equipo de cómputo a domicilio:} El numeral 7.4 de la \textit{Guía de Uso de las UAT} (\ID{DOC}{47}) prohíbe el préstamo a domicilio del equipo de cómputo; cualquier salida extraordinaria requiere autorización directa bajo responsabilidad del titular de la entidad académica.
+    \item \textbf{\ID{OUT}{05}\label{id:OUT-05} --- Detección automática de fallas por hardware (telemetría o sensores en impresoras):} El sistema no se conecta físicamente a los circuitos internos de las impresoras Braille o 3D; toda falla es observada y registrada por una persona (\textit{\interesadoServ} o \textit{\interesadoAdm}) como un evento de negocio (\textbf{EV-08} en \textbf{CU-09}).
+    \item \textbf{\ID{OUT}{06}\label{id:OUT-06} --- Reservación anticipada de cubículos en sitio y atención de solicitudes externas no curriculares en la Entrega Inicial:} Mientras se resuelven los asuntos abiertos \ID{AA}{09} y \ID{AA}{10}, el uso en sitio opera por llegada presencial de 8:00 a 16:00 h (\textbf{CU-08}, salvo habilitación programada con docentes para exámenes, \ID{S2}{P06}) y las peticiones externas no curriculares (\textbf{EV-07}, como menús de restaurantes, cuentos de colegios externos o libros de entes externos, \ID{S2}{P08}) se mantienen fuera del flujo curricular (\ID{RC}{P01-01}, \ID{RC}{P01-02}, \ID{RC}{R07-01}).
+    \item \textbf{\ID{OUT}{07}\label{id:OUT-07} --- Ajustes pedagógicos no tecnológicos, gestión de cronogramas docentes, plataforma LMS/repositorio multimedia propio y administración de cursos formales del ProFA:} Conforme a la delimitación de responsabilidades de la UAT (\ID{S2}{P19}), la unidad atiende exclusivamente aspectos tecnológicos de accesibilidad, evaluación técnica y asesoría/capacitación; quedan fuera del sistema la definición o aplicación de ajustes pedagógicos no tecnológicos (como formas de respuesta orales u organización del tiempo en aula/examen), el control de los cronogramas internos de cada materia (\ID{S2}{P06}), la gestión de contenidos multimedia de un repositorio LMS independiente (los manuales y tutoriales existentes se enlazan como referencia estática institucional) y la inscripción, cupos, calendarios o constancias de cursos institucionales del ProFA (\ID{S2}{R1} $\rightarrow$ \ID{AA}{16}).
+\end{itemize}
+
+\newpage
+
+% =========================================================================
+% 3. CONTEXTO DEL NEGOCIO (3. BUSINESS CONTEXT)
+% =========================================================================
+\Needspace{8\baselineskip}
+\section{Contexto del Negocio}
+
+\Needspace{8\baselineskip}
+\subsection{Perfiles de los Interesados y Clases de Usuario}
+
+\subsubsection*{A. Clases de Usuarios que Interactúan Directamente con el Sistema (Actores en el DRU)}
+
+\footnotesize
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\setlength{\tabcolsep}{3pt}
+\sloppy
+\begin{longtable}{
+    @{}
+    >{\bfseries\centering\arraybackslash}p{1.3cm}
+    >{\bfseries\raggedright\arraybackslash}p{2.6cm}
+    >{\raggedright\arraybackslash}p{4.0cm}
+    >{\raggedright\arraybackslash}p{3.3cm}
+    >{\raggedright\arraybackslash}p{2.9cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.3cm-2.6cm-4.0cm-3.3cm-2.9cm-10\tabcolsep\relax}
+    @{}
+}
+\caption{Perfiles de Clases de Usuarios Directos (Actores \ID{ROL}{01} a \ID{ROL}{05} en el DRU)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Clase de Usuario (Actor)} & \textbf{Descripción Homologada con el DRU y el Glosario} & \textbf{Valor Obtenido / Participación en Casos de Uso} & \textbf{Actitud, Influencia y Preocupaciones} & \textbf{Restricciones y Evidencia} \\
+\midrule
+\endfirsthead
+
+\caption[]{Perfiles de Clases de Usuarios Directos (Actores \ID{ROL}{01} a \ID{ROL}{05}) (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Clase de Usuario (Actor)} & \textbf{Descripción Homologada con el DRU y el Glosario} & \textbf{Valor Obtenido / Participación en Casos de Uso} & \textbf{Actitud, Influencia y Preocupaciones} & \textbf{Restricciones y Evidencia} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{6}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\ID{ROL}{01}\label{id:ROL-01} & Estudiante en situación de discapacidad & Estudiante con inscripción vigente o aspirante admitido en la UV que presenta alguna discapacidad física/motriz, sensorial, intelectual, psicosocial o invisible. Es quien decide qué apoyo necesita y tiene la última palabra en la validación (\ID{S2}{P02}). (\textit{La inclusión de egresados atendidos presencialmente, \ID{S2}{P09}, está sujeta a \ID{AA}{14}.}) & Otorga su \textbf{Autorización de Consentimiento}, solicita apoyos (\textbf{CU-01}), valida directamente el formato propuesto (\textbf{CU-03}), revisa el \textbf{Material Adaptado} y responde la \textbf{Encuesta de Satisfacción} (\textbf{CU-06}), confirma la continuidad de sus ajustes al cambiar de semestre (\textbf{CU-07}) y utiliza equipos en sitio (\textbf{CU-08}). & \textbf{Influencia:} Alta (voz central de validación). \newline \textbf{Preocupaciones:} Reserva de datos sensibles, no reiniciar trámites cada semestre y operabilidad con teclado y lector de pantalla (\textbf{PC-04}). & No se le puede exigir certificado médico ni fotos/videos (\RN{02a}, \RN{03a}, \RN{03b}). \newline \textbf{Evidencia:} \ID{DOC}{45}, \ID{DOC}{46}, \ID{RC}{P01-01}, \ID{RC}{P03-01}, \ID{RC}{P08-02}, \ID{RC}{P09-01}, \ID{E}{01}, \ID{E}{03}, \ID{E}{08}, \ID{E}{09}, \ID{E}{10}, \ID{S2}{P02}, \ID{S2}{P09}, \ID{S2}{P18} \\
+\addlinespace
+\ID{ROL}{02}\label{id:ROL-02} & Docente & Personal académico que imparte Experiencias Educativas o realiza funciones de tutoría académica/inclusiva en la UV, gestiona los tiempos y ajustes pedagógicos no tecnológicos de su materia (\ID{S2}{P06}, \ID{S2}{P19}) y requiere adaptar materiales de clase o exámenes, o recibir capacitación en accesibilidad. & Registra solicitudes de adaptación entregando el \textbf{Material de Origen} o solicita talleres/asesorías docentes específicas de la UAT (\textbf{CU-02}, \textbf{FA-01}), y recibe la \textbf{Notificación Preventiva a Docente} al inicio del semestre con autorización del alumno (\textbf{CU-07}). & \textbf{Influencia:} Media (puede facilitar o retrasar la mediación inicial). \newline \textbf{Preocupaciones:} Conocer con anticipación cómo apoyar al estudiante, superar el desconocimiento o temor inicial (\ID{S2}{P16}) y cumplir a tiempo con sus materiales accesibles (\ID{S2}{P06}). & Toda adaptación solicitada para un alumno requiere el consentimiento y validación directa del estudiante (\RN{01a}, \RN{02a}, \ID{S2}{P02}, \ID{S2}{P11}). \newline \textbf{Evidencia:} \ID{RC}{P01-01}, \ID{RC}{P03-01}, \ID{RC}{P05-02}, \ID{RC}{P07-02}, \ID{RC}{P08-02}, \ID{RC}{R08-01}, \ID{E}{07}, \ID{DOC}{46}, \ID{DOC}{47}, \ID{S2}{P02}, \ID{S2}{P06}, \ID{S2}{P16}, \ID{S2}{P19}, \ID{S2}{R1} \\
+\addlinespace
+\ID{ROL}{03}\label{id:ROL-03} & Coordinación de la UAT & Personal académico coordinador de la UAT encargado de la dirección técnica, evaluación de viabilidad y propuesta de soluciones (\ID{S2}{P14}), articulación interinstitucional y seguimiento longitudinal. & Evalúa viabilidad técnica, registra contacto con dependencias externas o aliados y conduce la validación con el estudiante (\textbf{CU-03}), encabeza la continuidad intersemestral (\textbf{CU-07}), documenta contingencias mayores (\textbf{CU-09}) y genera el concentrado estadístico semestral (\textbf{CU-10} \textbf{FA-01}, periodicidad sujeta a \ID{AA}{08}). & \textbf{Influencia:} Alta (tomador de decisiones del proyecto). \newline \textbf{Preocupaciones:} Preservar el acercamiento humano mientras se eliminan los archivos sueltos de Word, fomentar la autonomía docente (\ID{S2}{P19}) y sustentar recursos de mantenimiento. & Carga académica adicional y dependencia presupuestal externa para mantenimientos mayores. \newline \textbf{Evidencia:} \ID{RC}{P03-02}, \ID{RC}{P04-01}, \ID{RC}{P06-01}, \ID{RC}{P10-02}, \ID{RC}{R01-01}, \ID{RC}{R01-02}, \ID{RC}{R03-01}, \ID{E}{03}, \ID{E}{04}, \ID{E}{06}, \ID{E}{10}, \ID{S2}{P14}, \ID{S2}{P15}, \ID{S2}{P17}, \ID{S2}{P19} \\
+\addlinespace
+\ID{ROL}{04}\label{id:ROL-04} & Administración de la UAT & Persona encargada de administrar, supervisar, resguardar y vigilar la operación diaria de la UAT, recibir solicitudes por múltiples canales (\ID{S2}{R7}), resguardar el consentimiento escrito, aplicar encuestas de satisfacción (\ID{S2}{P10}) y supervisar el uso de equipos en sitio. & Asigna prioridades (\RN{05}), estima tiempos y delega tareas a servicio social (\textbf{CU-04}), captura el \textbf{Registro de Bitácora en Sitio} (\textbf{CU-08}), reporta fallas de equipamiento (\textbf{CU-09}) y genera el concentrado estadístico periódico (\textbf{CU-10}, periodicidad sujeta a \ID{AA}{08}). & \textbf{Influencia:} Media-Alta (gobierna el flujo operativo diario). \newline \textbf{Preocupaciones:} Simplificar el vaciado estadístico evitando subregistros (\ID{S2}{P05}), mantener canales accesibles (\ID{S2}{R7}) y asegurar que el aviso de privacidad se cumpla sin excepción. & Horario de atención presencial acotado de 8:00 a 16:00 horas (\RN{10a}). \newline \textbf{Evidencia:} \ID{RC}{P03-01}, \ID{RC}{P05-01}, \ID{RC}{P09-01}, \ID{RC}{P09-02}, \ID{RC}{R02-01}, \ID{RC}{R02-03}, \ID{RC}{R07-01}, \ID{E}{05}, \ID{E}{09}, \ID{DOC}{47}, \ID{S2}{P04}, \ID{S2}{P05}, \ID{S2}{P10}, \ID{S2}{R2}, \ID{S2}{R7} \\
+\addlinespace
+\ID{ROL}{05}\label{id:ROL-05} & Prestador de servicio social & Estudiante universitario que realiza su servicio social en la UAT apoyando las tareas técnicas y operativas bajo la supervisión de la Coordinación y la Administración, incluyendo la adaptación de materiales didácticos, la operación de impresoras Braille y 3D, el acompañamiento en sitio y la verificación o reparación básica de equipos con apoyo de manuales, consultando únicamente las especificaciones técnicas del trabajo sin acceder a datos personales sensibles. & Consulta la vista técnica restringida de las tareas asignadas y registra el \textbf{Material Adaptado} (\textbf{CU-05}), apoya en el registro y acompañamiento en sitio (\textbf{CU-08}) y registra o atiende fallas básicas de equipos con manuales (\textbf{CU-09}). & \textbf{Influencia:} Media (su trabajo sostiene la producción técnica y el mantenimiento básico). \newline \textbf{Preocupaciones:} Contar con especificaciones claras del formato acordado sin tener que adivinar qué necesita el estudiante. & \textbf{Restricción de acceso (\RN{03c}, \textbf{PC-01}):} Solo visualiza el folio, el \textbf{Material de Origen} y el formato del \textbf{Acuerdo de Ajuste Validado}, sin datos personales sensibles (\ID{AA}{04}). \newline \textbf{Evidencia:} \ID{DOC}{46} (Art. 7 frac. III-d), \ID{RC}{P05-01}, \ID{RC}{P08-01}, \ID{RC}{R02-02}, \ID{RC}{R07-02}, \ID{E}{02}, \ID{E}{05}, \ID{E}{06}, \ID{E}{09}, \ID{E}{11} \\
+\end{longtable}
+
+\subsubsection*{B. Interesados Institucionales Indirectos y Usuarios Condicionados por Alcance}
+
+\footnotesize
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\setlength{\tabcolsep}{3pt}
+\sloppy
+\begin{longtable}{
+    @{}
+    >{\bfseries\centering\arraybackslash}p{1.3cm}
+    >{\bfseries\raggedright\arraybackslash}p{2.6cm}
+    >{\raggedright\arraybackslash}p{4.8cm}
+    >{\raggedright\arraybackslash}p{5.4cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.3cm-2.6cm-4.8cm-5.4cm-8\tabcolsep\relax}
+    @{}
+}
+\caption{Interesados Institucionales Indirectos (No Actores en el DRU) y Usuarios Condicionados} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Perfil de Interesado} & \textbf{Rol Institucional en el Dominio} & \textbf{Relación con el Sistema y Razón por la que NO es Actor Directo en los Casos de Uso} & \textbf{Evidencia} \\
+\midrule
+\endfirsthead
+\bottomrule
+\endlastfoot
+
+\ID{ROL}{06}\label{id:ROL-06} & Dependencias universitarias vinculadas & \textbf{1) CENDHIU y Coordinación PUEI:} Diseñan y vigilan el PUEI, realizan valoraciones psicopedagógicas y gestionan recursos para mantenimiento mayor. \newline \textbf{2) DGAE:} Registra aspirantes admitidos con discapacidad en el ingreso. \newline \textbf{3) USBI / DGB:} Cuenta con impresora Braille propia y opera de manera independiente; la UAT solo recomienda acudir a ella en contingencias sin seguimiento articulado (\ID{S2}{P07}, \ID{S2}{P08}). \newline \textbf{4) DGTI, Dirección FEI y ProFA:} DGTI emite lineamientos de accesibilidad W3C/WCAG (\ID{S2}{R4}); Dirección FEI ejerce autoridad normativa e integra estadísticas en su informe anual (\ID{S2}{P04}); ProFA gestiona cursos formales con constancia para docentes (\ID{S2}{R1}). (\textit{También existe enlace consultivo externo con la Sala Braille de la Escuela Normal, \ID{S2}{P14}.}) & Son destinatarios de los informes generados a partir del \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10}) y de las gestiones de mantenimiento o apoyo (\textbf{CU-09}), pero en el alcance actual no inician sesión ni intercambian información directamente con el sistema; cuando se requiere su intervención, es la \textit{\interesadoCoord} (\ID{ROL}{03}) quien los contacta por correo electrónico, oficio o teléfono y registra el acuerdo en el sistema (\textbf{CU-03} \textbf{FA-02}, \textbf{CU-09} paso 4). & \ID{DOC}{46}, \ID{DOC}{47}, \ID{DOC}{49}, \ID{DOC}{50}, \ID{RC}{P04-02}, \ID{RC}{P04-03}, \ID{RC}{P05-02}, \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-02}, \ID{E}{04}, \ID{E}{06}, \ID{S2}{P04}, \ID{S2}{P07}, \ID{S2}{P08}, \ID{S2}{P14}, \ID{S2}{R1}, \ID{S2}{R4}, \ID{AA}{01}, \ID{AA}{03}, \ID{AA}{11} \\
+\addlinespace
+\ID{ROL}{07}\label{id:ROL-07} & Solicitante externo & Estudiantes sin discapacidad de diversas licenciaturas que acuden a la UAT para imprimir \textit{flyers} accesibles o usar equipo en sitio, así como usuarios externos a la UV (colegios, dependencias externas o empresas que solicitan cuentos, libros o menús en Braille). & \textbf{Condicionado por el alcance del proyecto:} El uso presencial académico se anota en la bitácora (\textbf{CU-08}), mientras que el registro de solicitudes externas no curriculares (\textbf{EV-07}, sujetas a otros procesos de cobro en casos masivos, \ID{S2}{P08}) se mantiene bloqueado y sujeto a la decisión de alcance de \ID{AA}{10}. & \ID{RC}{P01-01}, \ID{RC}{P01-02}, \ID{RC}{P01-03}, \ID{RC}{P01-04}, \ID{RC}{P06-01}, \ID{RC}{R07-01}, \ID{E}{01}, \ID{DOC}{47}, \ID{S2}{P08}, \ID{S2}{P17}, \ID{AA}{10} \\
+\end{longtable}
+
+\Needspace{8\baselineskip}
+\subsection{Prioridades del Proyecto y Toma de Decisiones}
+
+Para guiar la resolución de conflictos y los ajustes de alcance durante el proyecto, se establecen la Matriz de Prioridades (Tabla~\ref{tab:prioridades_wiegers}) y la Matriz de Tomadores de Decisiones (Tabla~\ref{tab:decisiones_proyecto}):
+
+\begin{table}[H]
+\centering
+\caption{Matriz de Prioridades del Proyecto}\label{tab:prioridades_wiegers}
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries\color{primary}}p{4.2cm} >{\bfseries\centering\arraybackslash}p{3.6cm} X}
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{\textbf{Dimensión}} & \textbf{Clasificación} & \textbf{Justificación en el Contexto del Proyecto} \\
+\midrule
+Calidad (Accesibilidad Web W3C/WCAG y Privacidad de Datos Sensibles) & Restricción (\textit{Constraint}) & No es negociable: una plataforma para la UAT que no sea operable mediante navegación por teclado y lectores de pantalla (\textbf{PC-04}, \ID{DOC}{46}, \ID{S2}{P03}) o que exponga datos personales sensibles sin consentimiento escrito (\textbf{PC-01}, \RN{02a}, \RN{02b}, \RN{03a}--\RN{03c}, \ID{DOC}{48}) incumple directamente la legislación universitaria y fracasa en su propósito. \\
+\addlinespace
+Calendario / Tiempo de Entrega & Restricción (\textit{Constraint}) & Los entregables de ingeniería de requisitos (DRN, DRU y DRS en Línea Base Versión Bob, prototipo y validación) están sujetos a las fechas de corte inamovibles del calendario escolar de la Experiencia Educativa Requisitos de Software (NRC 30998). \\
+\addlinespace
+Características / Alcance (\textit{Scope}) & Grado de libertad (\textit{Degree of Freedom}) & El alcance se divide estratégicamente entre la Entrega Inicial (\ID{IN}{01} a \ID{IN}{06} operando autónomamente en los diez casos de uso \textbf{CU-01} a \textbf{CU-10}) y las Entregas Subsecuentes para funciones dependientes de definiciones interinstitucionales externas (\ID{AA}{01}, \ID{AA}{03}, \ID{AA}{10}, \ID{AA}{14}). \\
+\addlinespace
+Costo / Recursos de Desarrollo & Impulsor (\textit{Driver}) & El proyecto es desarrollado por el Equipo 7 dentro del curso académico utilizando herramientas e infraestructura institucional existente, sin presupuesto adicional de licenciamiento comercial. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Matriz de Tomadores de Decisiones del Proyecto}\label{tab:decisiones_proyecto}
+\small
+\begin{tabularx}{\textwidth}{>{\bfseries\color{primary}}p{2.6cm} X >{\raggedright\arraybackslash}p{4.5cm}}
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{\textbf{Tipo de Decisión}} & \textbf{Alcance de la Decisión de Requisitos} & \textbf{Responsable Facultado} \\
+\midrule
+Alcance y Frontera & Definir qué funcionalidades, flujos para usuarios externos (\ID{AA}{10}), egresados (\ID{AA}{14}), vinculación con ProFA (\ID{AA}{16}) e integraciones con otras dependencias (\ID{AA}{01}, \ID{AA}{03}) entran o salen de la frontera de la solución. & \interesadoCoord\ (\ID{ROL}{03}) en coordinación con CENDHIU (\ID{ROL}{06}) \\
+\addlinespace
+Prioridades Operativas & Determinar qué reglas de priorización de solicitudes (\RN{05}, \ID{AA}{06}), criterios de cierre/reajuste (\ID{AA}{15}), periodicidad de cortes (\ID{AA}{08}), casos de uso y atributos de datos tienen prelación ante limitaciones de tiempo o capacidad. & \interesadoCoord\ (\ID{ROL}{03}) y \interesadoAdm\ (\ID{ROL}{04}) \\
+\addlinespace
+Privacidad y Acceso por Rol & Aprobar la lista definitiva de campos visibles y ocultos para el \textit{\interesadoServ} (\ID{AA}{04}), la conciliación de campos mínimos frente a \ID{DOC}{47} (\ID{AA}{07}) y el mecanismo de resguardo de la \textbf{Autorización de Consentimiento}. & \interesadoAdm\ (\ID{ROL}{04}) y \interesadoCoord\ (\ID{ROL}{03}) \\
+\addlinespace
+Cambios y Aceptación & Evaluar modificaciones sobre la Línea Base (Versión Bob) del DRN, DRU y DRS, y validar que los prototipos cumplan con las necesidades operativas y con el umbral de accesibilidad con lector de pantalla (\textbf{PC-04}, \ID{AA}{12}). & \interesadoCoord\ (\ID{ROL}{03}) con participación de \interesadoEst\ (\ID{ROL}{01}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\Needspace{8\baselineskip}
+\subsection{Consideraciones de Despliegue y Operación}
+
+\begin{enumerate}
+    \item \textbf{Compatibilidad estricta con tecnologías de asistencia (\textbf{PC-04}):} Toda interfaz utilizada por el alumnado con discapacidad debe ser operable sin ratón mediante teclado (\texttt{Tab}, \texttt{Shift+Tab}, \texttt{Enter}, \texttt{Espacio}) y compatible con los lectores de pantalla y magnificadores instalados en la UAT (JAWS PRO, NVDA y ZoomText), cumpliendo las pautas de accesibilidad WCAG de la W3C indicadas en \ID{DOC}{46}, \ID{DOC}{47} (Sección 4) y \ID{S2}{P03}.
+    \item \textbf{Operación presencial en horario de ventanilla y acceso web asíncrono:} Mientras que el uso de equipamiento en sitio (\textbf{CU-08}) opera dentro del horario presencial de la UAT de 8:00 a 16:00 horas (\ID{RC}{R07-01}, \RN{10a}), la plataforma web permitirá que estudiantes y docentes registren solicitudes (\textbf{CU-01}, \textbf{CU-02}), validen acuerdos (\textbf{CU-03}) y revisen materiales adaptados (\textbf{CU-06}) de manera asíncrona, centralizando la atención sin reducir la accesibilidad frente a los canales informales actuales (\ID{S2}{R7}).
+    \item \textbf{Transición sin fricción desde los documentos de Microsoft Word actuales:} Para sustituir el vaciado manual en archivos de Word (\ID{RC}{R01-02}) y evitar el subregistro en atenciones grupales (\ID{S2}{P05}), el sistema permitirá exportar el \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10}), el \textbf{Registro de Bitácora en Sitio} (\textbf{CU-08}) y el \textbf{Reporte de Contingencia de Equipo} (\textbf{CU-09}) conservando íntegramente las columnas oficiales de los Anexos 1 y 2 de \ID{DOC}{47} (sujeto a conciliación en \ID{AA}{07}).
+    \item \textbf{Inducción operativa para prestadores de servicio social:} Dada la rotación semestral de los \textit{Prestadores de servicio social} (\ID{ROL}{05}), la operación del sistema se acompañará de enlaces estáticos hacia los manuales técnicos y tutoriales en video institucionales con los que ya cuenta la unidad (\ID{RC}{R02-02}, \ID{RC}{R07-03}, \textbf{CU-08} \textbf{FA-01}), sin incorporar un gestor LMS propio (\ID{OUT}{07}).
+\end{enumerate}
+
+\newpage
+
+% =========================================================================
+% APÉNDICES: GLOSARIO, ASUNTOS ABIERTOS Y REFERENCIAS
+% =========================================================================
+\appendix
+
+\Needspace{8\baselineskip}
+\section{Glosario}
+
+\begin{itemize}
+    \item \textbf{Ajustes razonables:}
+    \begin{itemize}
+        \item \textbf{Definición:} Modificaciones y adaptaciones necesarias y adecuadas que no impongan una carga desproporcionada o indebida, cuando se requieran en un caso particular, para garantizar el goce o ejercicio de los derechos humanos y universitarios en condiciones de igualdad (\ID{DOC}{46}, Art. 2 frac. II; \ID{DOC}{49}). En la operación de la UAT, comprenden específicamente las adaptaciones tecnológicas en materiales didácticos, señalética física, videos o evaluaciones a formatos como Braille, impresión 3D, texto plano para lectores de pantalla o videos con subtítulos y ajuste de contraste validadas directamente con el estudiante para reducir su carga cognitiva y facilitar su participación académica (\ID{RC}{P03-02}, \ID{RC}{P08-01}, \ID{RC}{P08-02}, \ID{E}{08}, \ID{S2}{P01}, \ID{S2}{P19}).
+        \item \textbf{Fuente:} \ID{DOC}{46} (Reglamento para la Inclusión de Personas con Discapacidad, Art. 2 frac. II); \ID{DOC}{49}; \ID{RC}{P03-02}, \ID{RC}{P08-01}, \ID{E}{08}, \ID{S2}{P01}, \ID{S2}{P19}.
+    \end{itemize}
+
+    \item \textbf{Canales de contacto inicial:}
+    \begin{itemize}
+        \item \textbf{Definición:} Medios institucionales (correo electrónico, redes sociales oficiales, atención presencial o plataforma web) ---así como llamadas y mensajería de WhatsApp a teléfono personal en la práctica informal vigente (\ID{S2}{R7})--- mediante los cuales un estudiante o docente establece el primer contacto con la UAT para registrar una solicitud y dar paso a la validación directa con la persona en situación de discapacidad.
+        \item \textbf{Fuente:} \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{E}{03}, \ID{S2}{R7}.
+    \end{itemize}
+
+    \item \textbf{CENDHIU:}
+    \begin{itemize}
+        \item \textbf{Definición:} Centro para el Desarrollo Humano e Integral de los Universitarios. Dependencia de la Universidad Veracruzana que tiene a su cargo el diseño, actualización, aplicación y vigilancia del Programa Universitario de Educación Inclusiva (PUEI), además de gestionar apoyos institucionales para la atención de estudiantes con discapacidad y el mantenimiento mayor del equipamiento de la UAT.
+        \item \textbf{Fuente:} \ID{DOC}{46} (Art. 2 frac. V); \ID{RC}{P06-01}; \ID{E}{04}, \ID{E}{06}.
+    \end{itemize}
+
+    \item \textbf{Concentrado Estadístico de Servicios:}
+    \begin{itemize}
+        \item \textbf{Definición:} Reporte consolidado y anonimizado de la operación de la UAT generado periódicamente (\textbf{EV-12a} y \textbf{EV-12b}; periodicidad operativa frente a dos cortes internos por semestre e insumo anual de Dirección sujeta a \ID{AA}{08}, \ID{S2}{P04}) a partir de las solicitudes atendidas, el registro de bitácora en sitio, los reportes de contingencia de equipo y las encuestas de satisfacción, utilizado para informes institucionales y mejora continua sin exponer datos personales sensibles.
+        \item \textbf{Fuente:} \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{RC}{R01-02}, \ID{RC}{CIE-02}, \ID{RC}{CIE-03}, \ID{DOC}{47} (Sección 8.2), \ID{S2}{P04}.
+    \end{itemize}
+
+    \item \textbf{Datos personales sensibles:}
+    \begin{itemize}
+        \item \textbf{Definición:} Información personal del alumnado con discapacidad relativa a su salud, rehabilitación o condición específica, la cual goza de especial protección de privacidad y requiere recabar la \textbf{Autorización de Consentimiento} expresa y por escrito del estudiante para su tratamiento con fines específicos dentro de la Universidad Veracruzana.
+        \item \textbf{Fuente:} \ID{DOC}{46} (Protocolo, Derecho 8); \ID{DOC}{48} (Art. 19 y 20); \ID{RC}{P09-01}, \ID{RC}{P09-02}.
+    \end{itemize}
+
+    \item \textbf{DIAC (Documento Individual de Adaptación Curricular):}
+    \begin{itemize}
+        \item \textbf{Definición:} Instrumento de referencia teórica empleado para recabar datos del contexto y necesidades educativas específicas de un estudiante con el fin de planear adaptaciones curriculares (\textit{sin aplicación operativa vigente en la UAT según \ID{S2}{P15}}).
+        \item \textbf{Fuente:} \ID{DOC}{51}; \ID{S2}{P15}.
+    \end{itemize}
+
+    \item \textbf{Discapacidades invisibles:}
+    \begin{itemize}
+        \item \textbf{Definición:} Condiciones de discapacidad o trastornos del neurodesarrollo (tales como dislexia, discalculia, daltonismo, dislalia o condiciones psicosociales) que no son evidentes a simple vista y que requieren canales de autoidentificación voluntaria bajo estricta reserva de privacidad y seguimiento intersemestral.
+        \item \textbf{Fuente:} \ID{DOC}{46}; \ID{RC}{R03-01}, \ID{RC}{CIE-01}; \ID{E}{10}; \ID{S2}{P18}.
+    \end{itemize}
+
+    \item \textbf{DUA (Diseño Universal para el Aprendizaje):}
+    \begin{itemize}
+        \item \textbf{Definición:} Metodología de diseño educativo e interactivo de referencia teórica sustentada en los principios de percepción, operabilidad, comprensión y robustez para que los contenidos y entornos sean accesibles a todas las personas.
+        \item \textbf{Fuente:} \ID{DOC}{51}.
+    \end{itemize}
+
+    \item \textbf{Educación inclusiva:}
+    \begin{itemize}
+        \item \textbf{Definición:} Proceso que garantiza el acceso, permanencia, participación y aprendizaje de los universitarios, con especial énfasis en aquellos que están excluidos, marginados o en riesgo de estarlo, mediante la eliminación o minimización de las barreras institucionales, culturales y prácticas que limitan el aprendizaje y la participación de las personas en situación de discapacidad.
+        \item \textbf{Fuente:} \ID{DOC}{46} (Reglamento para la Inclusión de Personas con Discapacidad, Art. 2 frac. I).
+    \end{itemize}
+
+    \item \textbf{Equipo Especializado:}
+    \begin{itemize}
+        \item \textbf{Definición:} Recursos tecnológicos de hardware y software instalados en la UAT para apoyar las actividades académicas, tales como computadoras con opciones de accesibilidad, impresoras Braille, impresoras 3D, líneas Braille, regletas y programas como JAWS PRO, NVDA, ZoomText o Dragon Naturally Speaking.
+        \item \textbf{Fuente:} \ID{DOC}{47}, Sección 4; \ID{RC}{R02-01}, \ID{RC}{R04-01}.
+    \end{itemize}
+
+    \item \textbf{Expediente de Continuidad:}
+    \begin{itemize}
+        \item \textbf{Definición:} Registro académico longitudinal de un \textit{\interesadoEst} que conserva el historial de \textbf{Acuerdos de Ajuste Validados} que le han funcionado en semestres previos, utilizado para dar seguimiento y continuidad a sus adaptaciones cuando cambia de semestre, de Experiencia Educativa o de profesor.
+        \item \textbf{Fuente:} \ID{RC}{P05-02}, \ID{RC}{R01-01}, \ID{RC}{R03-01}, \ID{RC}{R03-02}, \ID{E}{10}, \ID{NC}{01}, \ID{DOC}{46}, \ID{DOC}{49}.
+    \end{itemize}
+
+    \item \textbf{Impresión 3D:}
+    \begin{itemize}
+        \item \textbf{Definición:} Servicio de fabricación aditiva ofrecido por la UAT para la creación de modelos tridimensionales táctiles y apoyos físicos didácticos, cuyos tiempos de entrega dependen de la complejidad y dimensiones de la pieza solicitada.
+        \item \textbf{Fuente:} \ID{DOC}{47}, Sección 5; \ID{RC}{P10-02}; \ID{E}{01}, \ID{E}{05}.
+    \end{itemize}
+
+    \item \textbf{Impresión en Braille:}
+    \begin{itemize}
+        \item \textbf{Definición:} Sistema de lectura y escritura táctil para personas con discapacidad visual. Constituye el servicio más solicitado en la UAT y comprende la conversión a texto plano, el ajuste manual de formato (al no existir correspondencia uno a uno digital--Braille, \ID{S2}{P03}) y la producción impresa de materiales educativos, exámenes, señalética y documentos accesibles.
+        \item \textbf{Fuente:} \ID{DOC}{47}, Sección 5; \ID{RC}{R01-02}; \ID{E}{01}; \ID{S2}{P01}; \ID{S2}{P03}.
+    \end{itemize}
+
+    \item \textbf{Material Adaptado / Material accesible:}
+    \begin{itemize}
+        \item \textbf{Definición:} Recurso didáctico, evaluativo o informativo adaptado por la UAT a las necesidades específicas validadas directamente con un estudiante en situación de discapacidad (en formato Braille, modelo 3D, texto plano para lector de pantalla o video subtitulado y con ajuste de contraste) conforme al \textbf{Acuerdo de Ajuste Validado}.
+        \item \textbf{Fuente:} \ID{DOC}{47}; \ID{RC}{P01-02}, \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{RC}{P07-01}, \ID{RC}{P08-01}, \ID{RC}{R03-02}, \ID{S2}{P18}.
+    \end{itemize}
+
+    \item \textbf{Personas con discapacidad:}
+    \begin{itemize}
+        \item \textbf{Definición:} Aquellas que tienen una deficiencia o limitación que, en interacción con las barreras que le impone el entorno social o universitario, puede impedir su inclusión plena y efectiva en igualdad de condiciones que los demás.
+        \item \textbf{Fuente:} \ID{DOC}{46} (Reglamento para la Inclusión de Personas con Discapacidad, Art. 2 frac. III).
+    \end{itemize}
+
+    \item \textbf{PIAR (Plan Individual de Ajustes Razonables):}
+    \begin{itemize}
+        \item \textbf{Definición:} Instrumento de planeación individual de referencia teórica orientado a definir los ajustes razonables requeridos por un estudiante de acuerdo con sus necesidades particulares (\textit{sin aplicación operativa vigente en la UAT según \ID{S2}{P15}}).
+        \item \textbf{Fuente:} \ID{DOC}{51}; \ID{S2}{P15}.
+    \end{itemize}
+
+    \item \textbf{Prestador de servicio social:}
+    \begin{itemize}
+        \item \textbf{Definición:} Estudiante universitario que realiza su servicio social en la UAT apoyando las tareas técnicas y operativas bajo la supervisión de la Coordinación y la Administración, incluyendo la adaptación de materiales didácticos, la operación de impresoras Braille y 3D, el acompañamiento en sitio y la verificación o reparación básica de equipos con apoyo de manuales, consultando únicamente las especificaciones técnicas del trabajo sin acceder a datos personales sensibles.
+        \item \textbf{Fuente:} \ID{DOC}{46} (Art. 7 frac. III inc. d); \ID{RC}{P08-01}, \ID{RC}{R02-02}, \ID{RC}{R07-02}; \ID{E}{02}, \ID{E}{06}, \ID{E}{09}, \ID{E}{11}.
+    \end{itemize}
+
+    \item \textbf{ProFA (Programa de Formación de Académicos):}
+    \begin{itemize}
+        \item \textbf{Definición:} Programa institucional de la Universidad Veracruzana que oferta cursos formales de capacitación docente con temporalidad, cupo y constancia oficial, al cual la UAT recomienda inscribirse cuando el académico requiere formación general o evidencia acreditable, distinto a los talleres específicos bajo demanda impartidos directamente por la UAT.
+        \item \textbf{Fuente:} \ID{S2}{R1}.
+    \end{itemize}
+
+    \item \textbf{PUEI:}
+    \begin{itemize}
+        \item \textbf{Definición:} Programa Universitario de Educación Inclusiva, diseñado para garantizar el cumplimiento de la transversalización de la inclusión de alumnos con discapacidad y coordinar acciones entre las distintas entidades académicas y dependencias de la Universidad Veracruzana.
+        \item \textbf{Fuente:} \ID{DOC}{46} (Art. 2 frac. IV; Glosario, p. 76); \ID{DOC}{47} (Sección 2 y Siglario, p. 25).
+    \end{itemize}
+
+    \item \textbf{Solicitud de Apoyo:}
+    \begin{itemize}
+        \item \textbf{Definición:} Petición formal registrada ante la UAT por un \textit{\interesadoEst} (\textbf{CU-01}) o un \textit{\interesadoDoc} (\textbf{CU-02}) para recibir un ajuste razonable tecnológico, adaptación de material didáctico, acompañamiento tecnológico, asesoría o la impartición de un taller de accesibilidad.
+        \item \textbf{Fuente:} \ID{RC}{P01-01}, \ID{RC}{P03-01}, \ID{RC}{P04-01}, \ID{RC}{R08-01}, \ID{DOC}{47}, \ID{S2}{P19}.
+    \end{itemize}
+
+    \item \textbf{UAT (Unidad de Accesibilidad Tecnológica):}
+    \begin{itemize}
+        \item \textbf{Definición:} Espacio universitario equipado con recursos tecnológicos de hardware y software especializados para apoyar las actividades académicas de los estudiantes en situación de discapacidad y asesorar a los docentes en la conversión y evaluación de materiales didácticos accesibles.
+        \item \textbf{Fuente:} \ID{DOC}{47}, Secciones 1, 4 y 5.
+    \end{itemize}
+
+    \item \textbf{USBI / DGB:}
+    \begin{itemize}
+        \item \textbf{Definición:} Unidad de Servicios Bibliotecarios y de Información / Dirección General de Bibliotecas de la Universidad Veracruzana. Cuenta con impresora Braille propia y opera de forma independiente respecto de la UAT; ante fallas o límites de capacidad, la UAT únicamente recomienda al solicitante verificar disponibilidad en ella, sin canalización formal ni seguimiento articulado.
+        \item \textbf{Fuente:} \ID{DOC}{47}; \ID{RC}{P10-02}; \ID{S2}{P07}, \ID{S2}{P08}.
+    \end{itemize}
+
+    \item \textbf{WCAG (Web Content Accessibility Guidelines):}
+    \begin{itemize}
+        \item \textbf{Definición:} Pautas de Accesibilidad para el Contenido Web emitidas por el World Wide Web Consortium (W3C), utilizadas como referencia metodológica por la UAT para evaluar la accesibilidad de sitios y plataformas digitales universitarias.
+        \item \textbf{Fuente:} \ID{DOC}{46}; \ID{S2}{P03}, \ID{S2}{R4}.
+    \end{itemize}
+\end{itemize}
+
+\Needspace{8\baselineskip}
+\section{Asuntos Abiertos}
+
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\centering\arraybackslash}p{1.2cm}
+    >{\raggedright\arraybackslash}p{6.2cm}
+    >{\raggedright\arraybackslash}p{2.7cm}
+    >{\raggedright\arraybackslash}p{4.4cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-1.2cm-6.2cm-2.7cm-4.4cm-8\tabcolsep\relax}
+    @{}
+}
+\caption{Tabla de Asuntos Abiertos Homologada entre el DRN, DRU y DRS --- Versión Bob (Línea Base) (\ID{AA}{01} a \ID{AA}{16})}\label{tab:asuntos_abiertos} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Qué no sabemos} & \textbf{Quién puede responder} & \textbf{¿Qué decisión bloquea?} & \textbf{Estado} \\
+\midrule
+\endfirsthead
+
+\caption[]{Tabla de Asuntos Abiertos Homologada --- Versión Bob (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID} & \textbf{Qué no sabemos} & \textbf{Quién puede responder} & \textbf{¿Qué decisión bloquea?} & \textbf{Estado} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{5}{r}{Continúa en la siguiente página}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\ID{AA}{01}\label{id:AA-01} & ¿Cuál es el mecanismo técnico y administrativo para que DGAE y CENDHIU/PUEI notifiquen a la UAT sobre admitidos con discapacidad y qué áreas de la Facultad intervienen en gestiones externas? [\ID{RC}{P05-02}, \ID{DOC}{46}, \ID{S2}{P16}] & CENDHIU / PUEI, DGAE y Coordinación de la UAT & Aviso preventivo de nuevo ingreso (\ID{DE}{02}, \textbf{EV-09}) y catálogo de áreas externas (\textbf{CU-03} \textbf{FA-02}). & No elicitado \\
+\addlinespace
+\ID{AA}{02}\label{id:AA-02} & ¿Qué proporción de estudiantes con discapacidades invisibles o psicosociales no recibe apoyo hoy y cómo se vinculará el cuestionario del Censo universitario con la UAT? [\ID{RC}{R03-01}, \ID{E}{10}, \ID{DOC}{46}, \ID{S2}{P18}] & CENDHIU / PUEI y Coordinación de la UAT & Línea base de \ID{ME}{02}, mitigación de \ID{RI}{01} y autoidentificación voluntaria (\textbf{CU-01} \textbf{FA-03}, \textbf{EV-11}). & No elicitado \\
+\addlinespace
+\ID{AA}{03}\label{id:AA-03} & Aclarado en \ID{S2}{P07} y \ID{S2}{P08} que la USBI opera de forma independiente (sin canalización articulada), ¿cómo se rastrean y recuperan las impresoras prestadas en otras facultades y existe interés en formalizar un convenio futuro con la USBI? [\ID{RC}{P10-02}, \ID{E}{06}, \ID{S2}{P07}, \ID{S2}{P08}] & Coordinación de la UAT y USBI (DGB) & Datos de préstamo interfacultades en \textbf{CU-09}, \ID{DE}{03}, \RN{08b} y eventual enlace en Entrega Subsecuente. & Parcialmente elicitado \\
+\addlinespace
+\ID{AA}{04}\label{id:AA-04} & Descartado el Certificado Médico de \ID{DOC}{51} (\ID{S2}{P15}), ¿qué campos exactos visualiza cada rol y cómo firma y resguarda el estudiante su consentimiento escrito cuando solicita un docente? [\ID{RC}{P09-01}, \ID{DOC}{46}, \ID{DOC}{51}, \ID{S2}{P11}, \ID{S2}{P15}] & Administración UAT, Coordinación UAT y CENDHIU & Vista restringida (\textbf{CU-04}/\textbf{CU-05}, \RN{03c}, \textbf{PC-01}) y mecanismo de firma en \textbf{CU-01}/\textbf{CU-03} \textbf{FA-03}. & Parcialmente elicitado \\
+\addlinespace
+\ID{AA}{05}\label{id:AA-05} & Al cambiar de semestre, ¿cómo obtiene la UAT las nuevas EE y docentes del estudiante en seguimiento y con cuántos días de anticipación se notifica al docente? [\ID{RC}{R03-01}, \ID{E}{10}, \ID{S2}{P12}, \ID{S2}{P16}] & Coordinación de la UAT y Estudiantes & Validación de \ID{SU}{03}, regla \RN{09b} y carga académica/plazo de aviso en \textbf{CU-07} (\textbf{EV-10}). & No elicitado \\
+\addlinespace
+\ID{AA}{06}\label{id:AA-06} & ¿Cuál es el plazo máximo aceptable para materiales extensos (libros, tesis, 3D, evaluación web) antes de considerar retraso y qué software usan para ajustar textos a Braille? [\ID{RC}{P05-01}, \ID{E}{05}, \ID{S2}{P03}, \ID{S2}{P06}] & Coordinación UAT, Administración UAT y Servicio Social & Umbral cuantitativo de \ID{ME}{01}, regla \RN{05} y catálogo de tiempos estimados en \textbf{CU-04}. & No elicitado \\
+\addlinespace
+\ID{AA}{07}\label{id:AA-07} & ¿Cuáles son las columnas exactas del concentrado en Word, los reactivos de la Encuesta de Satisfacción y los campos mínimos de identificación frente a \ID{DOC}{47}? [\ID{RC}{R01-02}, \ID{DOC}{47}, \ID{S2}{P03}, \ID{S2}{P10}] & Coordinación de la UAT y Administración de la UAT & Estructura de la encuesta (\textbf{CU-06}) y del concentrado (\textbf{CU-10}), \ID{IN}{05}, \RN{04} y \RN{07}. & Parcialmente elicitado \\
+\addlinespace
+\ID{AA}{08}\label{id:AA-08} & ¿Cuáles son las cifras históricas desglosadas de usuarios, servicios y talleres, y las fechas definitivas de corte frente a los dos reportes internos por semestre de \ID{S2}{P04}? [\ID{RC}{R01-02}, \ID{DOC}{47}, \ID{S2}{P04}, \ID{S2}{P05}] & Coordinación UAT, Administración UAT y CENDHIU & Línea base de \ID{ME}{01}--\ID{ME}{04} y periodicidad de \textbf{EV-12a}/\textbf{EV-12b} (base $\approx 150$ solicitudes en \ID{S2}{P05}). & Parcialmente elicitado \\
+\addlinespace
+\ID{AA}{09}\label{id:AA-09} & Para usar equipos de 8:00 a 16:00 h (incluyendo exámenes programados), ¿se requiere reservación previa en línea y cómo se determina la autonomía del usuario? [\ID{RC}{R07-01}, \ID{DOC}{47}, \ID{S2}{P06}] & Administración de la UAT & Permanencia de \ID{OUT}{06} o pase a Entrega Subsecuente, reglas \RN{10a}--\RN{10d} y flujo de \textbf{CU-08} (\textbf{EV-06}). & No elicitado \\
+\addlinespace
+\ID{AA}{10}\label{id:AA-10} & Las solicitudes externas no curriculares (colegios, restaurantes, libros externos), ¿se registrarán en el sistema o quedan definitivamente fuera de la plataforma curricular? [\ID{RC}{P01-01}, \ID{E}{01}, \ID{S2}{P08}, \ID{S2}{P17}] & Coordinación de la UAT & Confirmación de \ID{SU}{04}, \ID{OUT}{02}/\ID{OUT}{06} y activación o exclusión de \ID{ROL}{07} y \textbf{EV-07}. & No elicitado \\
+\addlinespace
+\ID{AA}{11}\label{id:AA-11} & Cuando un equipo requiere mantenimiento correctivo mayor, ¿qué dependencias además del CENDHIU intervienen y qué datos técnicos debe exportar la UAT para sustentar el apoyo? [\ID{RC}{P06-01}, \ID{E}{06}, \ID{S2}{P08}] & Coordinación de la UAT y CENDHIU & Precisión de \ID{DE}{01}, umbral de \ID{ME}{04}, \ID{RI}{02} y campos del reporte en \textbf{CU-09}. & No elicitado \\
+\addlinespace
+\ID{AA}{12}\label{id:AA-12} & ¿Cómo participarán los estudiantes en la validación de prototipos y qué nivel exacto de WCAG (A/AA/AAA) y umbral de éxito con lector de pantalla se evaluará? [\ID{RC}{CIE-05}, \ID{DOC}{46}, \ID{S2}{P03}, \ID{S2}{R4}] & Coordinación UAT, DGTI y Estudiantes & Restricción de calidad (Tabla~\ref{tab:prioridades_wiegers}), \ID{DE}{04} y umbral de aceptación de \textbf{PC-04}. & Parcialmente elicitado \\
+\addlinespace
+\ID{AA}{13}\label{id:AA-13} & ¿El equipo utilizado y las notas técnicas son obligatorios al registrar el Material Adaptado, o son registro complementario? [\textbf{DEF-12}, \textbf{CU-05}] & Administración de la UAT & Obligatoriedad de campos en el paso 3 de \textbf{CU-05}, \ID{ME}{04} e \ID{IN}{06}. & No elicitado \\
+\addlinespace
+\ID{AA}{14}\label{id:AA-14} & ¿El sistema debe admitir solicitudes de egresados (sin cuenta UV vigente) y contemplar estados de suspensión/reactivación del expediente ante bajas o reingresos? [\ID{S2}{P09}, \ID{S2}{P12}, \ID{DOC}{46}] & Coordinación UAT, Administración UAT y DGTI & Alcance de \ID{ROL}{01}, autenticación (\ID{SU}{01}) y estados del expediente en \textbf{CU-01} y \textbf{CU-07}. & No elicitado \\
+\addlinespace
+\ID{AA}{15}\label{id:AA-15} & ¿Solo el estudiante confirma el cierre definitivo en \textbf{CU-06} o también el docente, cómo se tratan solicitudes sin respuesta y cómo se registra un reajuste posterior? [\ID{S2}{P09}, \ID{S2}{R2}] & Coordinación de la UAT y Administración de la UAT & Reglas de cierre, inactividad y reajuste en \textbf{CU-06} y cómputo de \ID{ME}{01}. & No elicitado \\
+\addlinespace
+\ID{AA}{16}\label{id:AA-16} & ¿Debe \textbf{CU-02} (\textbf{FA-01}) distinguir talleres UAT de recomendaciones al ProFA e incluir orientación hacia instancias normativas (\ID{DOC}{46}) ante barreras no tecnológicas? [\ID{S2}{P16}, \ID{S2}{P18}, \ID{S2}{R1}, \ID{DOC}{46}] & Coordinación de la UAT y CENDHIU / PUEI & Catálogo de solicitudes docentes (\ID{IN}{04}, \textbf{CU-02} \textbf{FA-01}) y frontera con \ID{OUT}{07}. & No elicitado \\
+\end{longtable}
+\small
+
+\Needspace{8\baselineskip}
+\section{Referencias}
+
+\begingroup
+\makeatletter
+\renewcommand{\section}[2]{}
+\renewcommand{\@biblabel}[1]{\textbf{\textcolor{primary}{[#1]}}\hfill}
+\makeatother
+\small
+\setlength{\itemsep}{4pt}
+
+\begin{thebibliography}{DOC-51}
+
+\bibitem[DRU Bob]{DRU}
+Equipo 7 [Brito Zeferino, E., García Ibáñez, A. Y. y Marcial Carrasco, G. U.] (2026).
+\textit{Documento de Requisitos de Usuario (DRU): Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares, Versión Bob (Línea Base)} (24/11/2026).
+Experiencia Educativa Requisitos de Software (NRC 30998), Facultad de Estadística e Informática, Universidad Veracruzana.
+
+\bibitem[DRS Bob]{DRS}
+Equipo 7 [Brito Zeferino, E., García Ibáñez, A. Y. y Marcial Carrasco, G. U.] (2026).
+\textit{Documento de Requisitos de Software (DRS): Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares, Versión Bob (Línea Base)} (24/11/2026).
+Experiencia Educativa Requisitos de Software (NRC 30998), Facultad de Estadística e Informática, Universidad Veracruzana.
+
+\bibitem[RC]{RC}
+Grupo NRC 30998 (2026).
+\textit{Registro común de la sesión con la UAT, Versión 1} (Sesión del 21 de octubre de 2026, Auditorio de la FEI).
+Fragmentos \textbf{RC-P01-01} a \textbf{RC-CIE-06}.
+
+\bibitem[S2]{S2}
+Grupo NRC 30998 (2026).
+\textit{Transcripción de la segunda sesión de entrevista con la Coordinación y Administración de la UAT} (Miércoles 18 de noviembre de 2026, 11:00--12:00 h).
+Fragmentos \textbf{S2-P01} a \textbf{S2-P19} y preguntas de reserva \textbf{S2-R1}, \textbf{S2-R2}, \textbf{S2-R4} y \textbf{S2-R7}.
+
+\bibitem[PY-01]{PY-01}
+Equipo 7 (2026).
+\textit{Análisis de evidencia, interpretaciones, tensiones y necesidades candidatas de la entrevista con la UAT}
+(\textbf{E-01} a \textbf{E-11}, \textbf{I-01} a \textbf{I-02}, \textbf{T-01}, \textbf{NC-01} a \textbf{NC-04}).
+
+\bibitem[DOC-45]{DOC-45}\label{id:DOC-45}
+Universidad Veracruzana (2008).
+\textit{Estatuto de los Alumnos 2008} (reformado hasta 2017).
+Artículos 1, 9, 10, 12, 29, 30, 36, 37 y 191 fracción II bis.
+
+\bibitem[DOC-46]{DOC-46}\label{id:DOC-46}
+Universidad Veracruzana (2021/2023).
+\textit{Reglamento para la Inclusión de Personas con Discapacidad de la Universidad Veracruzana y Protocolo para Garantizar y Promover el Ingreso, Permanencia y Egreso del Alumnado con Discapacidad en la Universidad Veracruzana}
+(incluyendo Anexos 2, 4, 5, 6 y 7).
+
+\bibitem[DOC-47]{DOC-47}\label{id:DOC-47}
+Universidad Veracruzana (2024).
+\textit{Guía de Uso de las Unidades de Accesibilidad Tecnológica (UAT) para el acceso a una educación inclusiva en la UV}
+(incluyendo Anexo 1: Propuesta de formato de registro de usuarios de las UAT y Anexo 2: Bitácora electrónica de uso para la generación de estadísticas).
+
+\bibitem[DOC-48]{DOC-48}\label{id:DOC-48}
+H. Congreso de la Unión (2025).
+\textit{Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados}.
+Artículos 3, 14, 19, 20, 25, 26, 27, 29 y 30.
+
+\bibitem[DOC-49]{DOC-49}\label{id:DOC-49}
+Comisión Técnico-Académica de Ingreso y Escolaridad [CTAIE] (2024).
+\textit{Acuerdos relacionados con casos de escolaridad y tiempo de permanencia de las y los alumnos con algún tipo de discapacidad y Lineamientos para la Escolaridad y Permanencia de Estudiantes con Discapacidad en la UV}.
+
+\bibitem[DOC-50]{DOC-50}\label{id:DOC-50}
+Universidad Veracruzana (2022).
+\textit{Reglamento Interno de la Facultad de Estadística e Informática, Región Xalapa}.
+Capítulo III (De los laboratorios), Artículos 64, 65, 97 a 108 y 121 a 123.
+
+\bibitem[DOC-51]{DOC-51}\label{id:DOC-51}
+Cruz Gómez, S. y Diez Domínguez, E. N. (2023).
+\textit{Procedimiento de ajustes razonables curriculares en la Facultad de Estadística e Informática}
+[Tesina de licenciatura, Universidad Veracruzana].
+Páginas 8, 13--14, 30--31, 201--202 y 203.
+
+\end{thebibliography}
+\endgroup
+
+\end{document}
