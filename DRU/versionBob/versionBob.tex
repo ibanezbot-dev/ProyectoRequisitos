@@ -31,6 +31,7 @@
 \usepackage{mdframed}
 \usepackage{caption}
 \usepackage{float}
+\usepackage{graphicx}
 \usepackage{tikz}
 \usetikzlibrary{shapes.geometric, shapes.multipart, arrows.meta, positioning, fit, calc, backgrounds}
 \setlength{\emergencystretch}{3em}
@@ -541,48 +542,28 @@ El modelo de casos de uso del \textbf{Sistema de Apoyo al Procedimiento de Ajust
 
 \begin{figure}[H]
     \centering
-    \framebox{\parbox{0.85\textwidth}{\centering
-        \vspace{2.1cm}
-        \textbf{Espacio Reservado: Paquete 1 --- Recepción y Continuidad} \\
-        \small\textit{Reemplazar por imagen exportada de Enterprise Architect: CU-01 (Solicitar ajuste razonable), CU-02 (Solicitar apoyo docente) y CU-07 (Dar continuidad intersemestral), con relación «extend» de CU-01 hacia CU-07 (FA-01).}
-        \vspace{2.1cm}
-    }}
+    \includegraphics[width=0.94\textwidth,height=0.64\textheight,keepaspectratio]{\detokenize{Paquete 1.png}}
     \caption{Paquete 1: Recepción y continuidad (\ID{CU}{01}, \ID{CU}{02}, \ID{CU}{07}).}
     \label{fig:paquete1}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \framebox{\parbox{0.85\textwidth}{\centering
-        \vspace{2.1cm}
-        \textbf{Espacio Reservado: Paquete 2 --- Producción y Validación de Materiales} \\
-        \small\textit{Reemplazar por imagen exportada de Enterprise Architect: CU-03 (Validar solicitud), CU-04 (Delegar solicitud), CU-05 (Elaborar material adaptado) y CU-06 (Revisar material adaptado), con relación «extend» de CU-09 hacia CU-05 (EX-01).}
-        \vspace{2.1cm}
-    }}
+    \includegraphics[width=0.94\textwidth,height=0.64\textheight,keepaspectratio]{\detokenize{Paquete 2 Produccion y validacion.png}}
     \caption{Paquete 2: Producción y validación de materiales (\ID{CU}{03} a \ID{CU}{06}).}
     \label{fig:paquete2}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \framebox{\parbox{0.85\textwidth}{\centering
-        \vspace{2.1cm}
-        \textbf{Espacio Reservado: Paquete 3 --- Operación en Sitio y Reportes} \\
-        \small\textit{Reemplazar por imagen exportada de Enterprise Architect: CU-08 (Registrar uso presencial), CU-09 (Gestionar contingencia técnica) y CU-10 (Generar concentrado estadístico), con relación «extend» de CU-09 hacia CU-08 (FA-02).}
-        \vspace{2.1cm}
-    }}
+    \includegraphics[width=0.94\textwidth,height=0.64\textheight,keepaspectratio]{\detokenize{Paquete 3 Operación en Sitio y Reportes.png}}
     \caption{Paquete 3: Operación en sitio y reportes (\ID{CU}{08} a \ID{CU}{10}).}
     \label{fig:paquete3}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \framebox{\parbox{0.85\textwidth}{\centering
-        \vspace{2.1cm}
-        \textbf{Espacio Reservado: Diagrama de Paquetes de Casos de Uso} \\
-        \small\textit{Reemplazar por imagen exportada de Enterprise Architect: Paquetes 1, 2 y 3 limpios (sin elementos huérfanos), nombres homologados con la Tabla~\ref{tab:casos_consolidados} y dependencia entre Paquete 3 y Paquete 2 (CU-09 extiende a CU-05).}
-        \vspace{2.1cm}
-    }}
+    \includegraphics[width=0.94\textwidth,height=0.64\textheight,keepaspectratio]{\detokenize{Paquete Casosde uso.png}}
     \caption{Arquitectura de paquetes del modelo de casos de uso (\ID{CU}{01} a \ID{CU}{10}).}
     \label{fig:paquetes_cu}
 \end{figure}
@@ -1709,78 +1690,7 @@ Consistencia con el Diccionario de Datos & Se verificó que las doce clases repr
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[
-    scale=0.68, transform shape,
-    font=\sffamily\scriptsize,
-    uml/.style={rectangle split, rectangle split parts=2, draw=primary, thick,
-                rectangle split part fill={tablebg, lightbg}, text width=4.6cm, align=left, inner sep=3pt},
-    rel/.style={thick, draw=secondary, -{Latex[length=2.4mm,width=1.6mm]}},
-    dep/.style={thick, dashed, draw=secondary, -{Latex[length=2.4mm,width=1.6mm]}},
-    mult/.style={font=\sffamily\tiny, inner sep=1pt, fill=white},
-    rlab/.style={font=\sffamily\tiny\itshape, fill=white, inner sep=1pt, text=black!80, align=center, text width=1.65cm}
-]
-\newcommand{\umlclass}[4]{\node[uml] (#1) at (#2) {{\centering\textbf{#3}\par} \nodepart{second} #4};}
-
-% --- Columna izquierda (x = -7.0)
-\umlclass{aut}{-7.0,-4.4}{AutorizacionDeConsentimiento}{IdConsentimiento\\ IdentificacionEstudiante\\ FechaHoraAutorizacion\\ AceptacionAvisoPrivacidad\\ AutorizaNotificarDocentes}
-\umlclass{exp}{-7.0,-9.8}{ExpedienteDeContinuidad}{IdExpediente\\ MatriculaEstudiante\\ NecesidadesDeclaradas\\ PeriodoEscolarVigente\\ ExperienciasEducativasActuales\\ EstadoContinuidadSemestral}
-\umlclass{not}{-7.0,-15.3}{NotificacionPreventivaADocente}{IdNotificacion\\ ExperienciaEducativa\\ PeriodoEscolar\\ EspecificacionesAjuste\\ InvitacionTallerUAT}
-
-% --- Columna central (x = 0)
-\umlclass{mor}{0,0.8}{MaterialDeOrigen}{IdMaterialOrigen\\ TipoInsumoOriginal\\ ArchivoOEnlace\\ EspecificacionesDimensiones}
-\umlclass{sol}{0,-4.4}{SolicitudDeApoyo}{IdSolicitud\\ FechaSolicitud\\ RolSolicitante\\ DatosContacto\\ ExperienciaEducativa\\ CategoriaServicio\\ DescripcionNecesidad\\ EstadoSolicitud}
-\umlclass{acu}{0,-9.8}{AcuerdoDeAjusteValidado}{IdAcuerdo\\ DictamenViabilidadTecnica\\ SugerenciaTecnicaUAT\\ FormatoFinalValidado\\ PrioridadAsignada\\ TiempoEstimadoEntrega\\ PrestadorAsignado}
-\umlclass{mad}{0,-15.3}{MaterialAdaptado}{IdMaterialAdaptado\\ ProductoFinalOReferencia\\ FechaConclusion\\ NotasTecnicas\\ EstadoRevisionEstudiante\\ ObservacionesRetroalimentacion}
-
-% --- Columna derecha (x = 7.0)
-\umlclass{reg}{7.0,5.2}{RegistroDeBitacoraEnSitio}{NumeroConsecutivo\\ FechaUso\\ IdentificacionUsuario\\ EntidadODependencia\\ HoraEntradaSalida\\ ModalidadAcompanamiento\\ VerificacionDevolucion}
-\umlclass{con}{7.0,0.8}{ConcentradoEstadisticoDeServicios}{IdConcentrado\\ TipoCortePeriodico\\ PeriodoReportado\\ TotalUsuariosPorEntidad\\ FrecuenciaServicios\\ ResumenEncuestasEIncidencias}
-\umlclass{enc}{7.0,-4.4}{EncuestaDeSatisfaccion}{IdEncuesta\\ ServicioUtilizado\\ ValoracionSatisfaccion\\ ComentariosMejora}
-\umlclass{rep}{7.0,-9.8}{ReporteDeContingenciaDeEquipo}{IdReporteContingencia\\ FechaHoraDeteccion\\ FechaHoraDiagnosticoResolucion\\ ObservacionesFalla\\ ViaAtencionTecnica\\ AccionContingencia}
-\umlclass{eqp}{7.0,-15.3}{EquipoEspecializado}{IdEquipoEspecializado\\ NombreOTipoEquipo\\ CategoriaRecurso\\ RegionAdscripcion\\ EstadoEquipo}
-
-% --- Asociaciones principales
-\draw[rel] (aut.east) -- (sol.west) node[rlab, pos=0.5, above=2pt] {respalda}
-    node[mult, pos=0.14, below=1pt] {0..1} node[mult, pos=0.86, below=1pt] {1..*};
-\draw[rel] (sol.north) -- (mor.south) node[rlab, pos=0.5, right=2pt] {incluye}
-    node[mult, pos=0.16, left=2pt] {1} node[mult, pos=0.84, left=2pt] {0..1};
-\draw[rel] (sol.south) -- (acu.north) node[rlab, pos=0.5, right=2pt] {formaliza en CU-03/04}
-    node[mult, pos=0.16, left=2pt] {1} node[mult, pos=0.84, left=2pt] {0..1};
-\draw[rel] (acu.south) -- (mad.north) node[rlab, pos=0.5, right=2pt] {guía en CU-05}
-    node[mult, pos=0.16, left=2pt] {1} node[mult, pos=0.84, left=2pt] {0..*};
-\draw[rel] (sol.east) -- (enc.west) node[rlab, pos=0.5, above=2pt] {evalúa en CU-06}
-    node[mult, pos=0.14, below=1pt] {1} node[mult, pos=0.86, below=1pt] {0..1};
-\draw[rel] (rep.north west) -- (sol.south east) node[rlab, pos=0.5] {afecta en CU-09}
-    node[mult, pos=0.12, left=2pt] {0..*} node[mult, pos=0.88, right=2pt] {0..*};
-
-% --- Continuidad intersemestral
-\draw[rel] (exp.east) -- (acu.west) node[rlab, pos=0.5, above=2pt] {conserva historial}
-    node[mult, pos=0.14, below=1pt] {1} node[mult, pos=0.86, below=1pt] {0..*};
-\draw[rel] (exp.south) -- (not.north) node[rlab, pos=0.5, right=2pt] {genera en CU-07}
-    node[mult, pos=0.16, left=2pt] {1} node[mult, pos=0.84, left=2pt] {0..*};
-
-% --- Equipo especializado
-\draw[rel] (mad.east) -- (eqp.west) node[rlab, pos=0.5, above=2pt] {emplea en CU-05}
-    node[mult, pos=0.14, below=1pt] {0..*} node[mult, pos=0.86, below=1pt] {0..1};
-\draw[rel] (rep.south) -- (eqp.north) node[rlab, pos=0.5, right=2pt] {reporta en CU-09}
-    node[mult, pos=0.16, left=2pt] {0..*} node[mult, pos=0.84, left=2pt] {1};
-\draw[rel] (reg.east) -- ++(1.9,0) |- (eqp.east);
-\node[rlab] at (11.55,-5.0) {registra uso en CU-08};
-\node[mult] at (9.85,5.5) {0..*};
-\node[mult] at (9.85,-15.0) {1};
-
-% --- Concentrado estadístico
-\draw[dep] (con.south west) -- (sol.north east) node[rlab, pos=0.5] {consolida CU-10}
-    node[mult, pos=0.12, left=2pt] {1} node[mult, pos=0.88, right=2pt] {0..*};
-\draw[dep] (con.south) -- (enc.north) node[rlab, pos=0.5, right=2pt] {resume anónim.}
-    node[mult, pos=0.16, left=2pt] {1} node[mult, pos=0.84, left=2pt] {0..*};
-\draw[dep] (con.north) -- (reg.south) node[rlab, pos=0.5, right=2pt] {agrega CU-08}
-    node[mult, pos=0.16, left=2pt] {1} node[mult, pos=0.84, left=2pt] {0..*};
-\draw[dep] (con.east) -- ++(1.0,0) |- (rep.east);
-\node[rlab] at (10.3,-6.8) {contabiliza};
-\node[mult] at (9.75,1.1) {1};
-\node[mult] at (9.75,-9.5) {0..*};
-\end{tikzpicture}
+\includegraphics[width=0.98\textwidth,height=0.62\textheight,keepaspectratio]{\detokenize{ModeloConceptual.jpg}}
 \caption{Modelo Conceptual del Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (12 entidades de dominio).}
 \label{fig:modelo_conceptual}
 \end{figure}

@@ -142,6 +142,15 @@ INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\caption\ltcaption.s
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\caption\ltcaption.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\float\float.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\float\float.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphicx.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphicx.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphics.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphics.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\trig.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\trig.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\hyperref.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\hyperref.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\generic\pdfescape\pdfescape.sty
@@ -188,6 +197,11 @@ OUTPUT versionBob.aux
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\epstopdf-pkg\epstopdf-base.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\epstopdf-pkg\epstopdf-base.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
 INPUT .\versionBob.out
 INPUT .\versionBob.out
 INPUT versionBob.out
@@ -294,6 +308,20 @@ INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvr8
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvr8r.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvro8t.vf
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8r.tfm
+INPUT .\Diagrama de contexto.jpg.jpeg
+INPUT .\Diagrama de contexto.jpg.jpeg
+INPUT .\Diagrama de contexto.jpg.jpeg
+INPUT .\Diagrama de contexto.jpg.jpeg
+INPUT .\Diagrama de contexto.jpg.jpeg
+INPUT .\Diagrama de contexto.jpg.jpeg
+INPUT .\Diagrama de contexto.jpg.jpeg
+INPUT .\Diagrama de ecosistema.jpg.jpeg
+INPUT .\Diagrama de ecosistema.jpg.jpeg
+INPUT .\Diagrama de ecosistema.jpg.jpeg
+INPUT .\Diagrama de ecosistema.jpg.jpeg
+INPUT .\Diagrama de ecosistema.jpg.jpeg
+INPUT .\Diagrama de ecosistema.jpg.jpeg
+INPUT .\Diagrama de ecosistema.jpg.jpeg
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvbo8t.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvbo8t.vf
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvbo8r.tfm

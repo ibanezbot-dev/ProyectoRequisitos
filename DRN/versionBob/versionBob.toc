@@ -11,9 +11,9 @@
 \contentsline {section}{\numberline {2}Alcance y Limitaciones}{14}{section.2}%
 \contentsline {subsection}{\numberline {2.1}Características Principales}{14}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Modelos Visuales de Representación del Alcance}{15}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Alcance de la Entrega Inicial}{16}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.3}Alcance de la Entrega Inicial}{17}{subsection.2.3}%
 \contentsline {subsection}{\numberline {2.4}Alcance de Entregas Subsecuentes}{17}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Limitaciones y Exclusiones}{17}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.5}Limitaciones y Exclusiones}{18}{subsection.2.5}%
 \contentsline {section}{\numberline {3}Contexto del Negocio}{19}{section.3}%
 \contentsline {subsection}{\numberline {3.1}Perfiles de los Interesados y Clases de Usuario}{19}{subsection.3.1}%
 \contentsline {subsection}{\numberline {3.2}Prioridades del Proyecto y Toma de Decisiones}{21}{subsection.3.2}%

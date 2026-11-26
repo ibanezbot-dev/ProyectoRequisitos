@@ -36,11 +36,11 @@
 \contentsline {subsection}{\numberline {7.1}Registro de Inspección Formal}{24}{subsection.7.1}%
 \contentsline {subsection}{\numberline {7.2}Validación}{25}{subsection.7.2}%
 \contentsline {subsubsection}{\numberline {7.2.1}Prototipo de Baja Fidelidad y Guion de Evaluación}{25}{subsubsection.7.2.1}%
-\contentsline {subsubsection}{\numberline {7.2.2}Recorrido Paso a Paso de CU-01 frente a los Requisitos de Software}{26}{subsubsection.7.2.2}%
-\contentsline {subsubsection}{\numberline {7.2.3}Registro de Observaciones de Validación con Interesados}{27}{subsubsection.7.2.3}%
-\contentsline {section}{\numberline {8}Asuntos Abiertos y Gestión de Cambios}{29}{section.8}%
-\contentsline {subsection}{\numberline {8.1}Asuntos Abiertos}{29}{subsection.8.1}%
-\contentsline {subsection}{\numberline {8.2}Gobierno de Línea Base y Control de Cambios}{30}{subsection.8.2}%
-\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{31}{appendix.Alph1}%
-\contentsline {section}{\numberline {B}Catálogo Maestro de Reglas de Negocio y Tablas de Decisión}{33}{appendix.Alph2}%
-\contentsline {section}{\numberline {C}Matriz de Trazabilidad Bidireccional Completa}{36}{appendix.Alph3}%
+\contentsline {subsubsection}{\numberline {7.2.2}Recorrido Paso a Paso de CU-01 frente a los Requisitos de Software}{28}{subsubsection.7.2.2}%
+\contentsline {subsubsection}{\numberline {7.2.3}Registro de Observaciones de Validación con Interesados}{28}{subsubsection.7.2.3}%
+\contentsline {section}{\numberline {8}Asuntos Abiertos y Gestión de Cambios}{30}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Asuntos Abiertos}{30}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Gobierno de Línea Base y Control de Cambios}{31}{subsection.8.2}%
+\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{32}{appendix.Alph1}%
+\contentsline {section}{\numberline {B}Catálogo Maestro de Reglas de Negocio y Tablas de Decisión}{34}{appendix.Alph2}%
+\contentsline {section}{\numberline {C}Matriz de Trazabilidad Bidireccional Completa}{37}{appendix.Alph3}%

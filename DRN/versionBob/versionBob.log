@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  24 NOV 2026 21:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  25 NOV 2026 12:03
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -485,6 +485,19 @@ Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \float@box=\box70
 \@float@everytoks=\toks39
 \@floatcapt=\box71
+) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen260
+\Gin@req@width=\dimen261
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
@@ -502,7 +515,7 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
 )
-\@linkdim=\dimen260
+\@linkdim=\dimen262
 \Hy@linkcounter=\count336
 \Hy@pagecounter=\count337
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
@@ -532,15 +545,15 @@ Package hyperref Info: Bookmarks ON on input line 4462.
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4801.
-\XeTeXLinkMargin=\dimen261
+\XeTeXLinkMargin=\dimen263
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 ))
 \Fld@menulength=\count340
-\Field@Width=\dimen262
-\Fld@charsize=\dimen263
+\Field@Width=\dimen264
+\Fld@charsize=\dimen265
 Package hyperref Info: Hyper figures OFF on input line 6078.
 Package hyperref Info: Link nesting OFF on input line 6083.
 Package hyperref Info: Hyper index ON on input line 6086.
@@ -571,7 +584,7 @@ Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'spanish'.
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 128.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 129.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 ) (versionBob.aux
@@ -582,24 +595,24 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 )
 \openout1 = `versionBob.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 128.
-LaTeX Font Info:    ... okay on input line 128.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 128.
-LaTeX Font Info:    ... okay on input line 128.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 128.
-LaTeX Font Info:    ... okay on input line 128.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 128.
-LaTeX Font Info:    ... okay on input line 128.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 128.
-LaTeX Font Info:    ... okay on input line 128.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 128.
-LaTeX Font Info:    ... okay on input line 128.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 128.
-LaTeX Font Info:    ... okay on input line 128.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 128.
-LaTeX Font Info:    ... okay on input line 128.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 128.
-LaTeX Font Info:    ... okay on input line 128.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 129.
+LaTeX Font Info:    ... okay on input line 129.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 129.
+LaTeX Font Info:    ... okay on input line 129.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 129.
+LaTeX Font Info:    ... okay on input line 129.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 129.
+LaTeX Font Info:    ... okay on input line 129.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 129.
+LaTeX Font Info:    ... okay on input line 129.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 129.
+LaTeX Font Info:    ... okay on input line 129.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 129.
+LaTeX Font Info:    ... okay on input line 129.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 129.
+LaTeX Font Info:    ... okay on input line 129.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 129.
+LaTeX Font Info:    ... okay on input line 129.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -635,15 +648,15 @@ LaTeX Font Info:    ... okay on input line 128.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \. on input line 128.
-LaTeX Info: Redefining \% on input line 128.
-LaTeX Info: Redefining \microtypecontext on input line 128.
-Package microtype Info: Applying patch `item' on input line 128.
-Package microtype Info: Applying patch `toc' on input line 128.
-Package microtype Info: Applying patch `eqnum' on input line 128.
-Package microtype Info: Applying patch `footnote' on input line 128.
-Package microtype Info: Applying patch `verbatim' on input line 128.
-LaTeX Info: Redefining \microtypesetup on input line 128.
+LaTeX Info: Redefining \. on input line 129.
+LaTeX Info: Redefining \% on input line 129.
+LaTeX Info: Redefining \microtypecontext on input line 129.
+Package microtype Info: Applying patch `item' on input line 129.
+Package microtype Info: Applying patch `toc' on input line 129.
+Package microtype Info: Applying patch `eqnum' on input line 129.
+Package microtype Info: Applying patch `footnote' on input line 129.
+Package microtype Info: Applying patch `verbatim' on input line 129.
+LaTeX Info: Redefining \microtypesetup on input line 129.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -661,39 +674,44 @@ Package microtype Info: Loading generic protrusion settings for font family
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count347
-\scratchdimen=\dimen264
+\scratchdimen=\dimen266
 \scratchbox=\box72
 \nofMPsegments=\count348
 \nofMParguments=\count349
 \everyMPshowfont=\toks40
 \MPscratchCnt=\count350
-\MPscratchDim=\dimen265
+\MPscratchDim=\dimen267
 \MPnumerator=\count351
 \makeMPintoPDFobject=\count352
 \everyMPtoPDFconversion=\toks41
-)
+) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring ON on input line 128.
+Package hyperref Info: Link coloring ON on input line 129.
  (versionBob.out) (versionBob.out)
 \@outlinefile=\write3
 \openout3 = `versionBob.out'.
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 129.
+Package hyperref Info: Option `pageanchor' set `false' on input line 130.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <12> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 141.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 142.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 145.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 146.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 145.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 146.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
@@ -701,76 +719,76 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 ) [1
 
 {C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-Package hyperref Info: Option `pageanchor' set `true' on input line 159.
+Package hyperref Info: Option `pageanchor' set `true' on input line 160.
 
-Overfull \hbox (512.14963pt too wide) detected at line 178
+Overfull \hbox (512.14963pt too wide) detected at line 179
 []
  []
 
 
-Overfull \hbox (1.15282pt too wide) in paragraph at lines 181--181
+Overfull \hbox (1.15282pt too wide) in paragraph at lines 182--182
  []|\T1/phv/b/n/10 (-20) Versión| 
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 185
+Overfull \hbox (512.14963pt too wide) detected at line 186
 []
  []
 
 
-Overfull \hbox (1.15282pt too wide) in paragraph at lines 188--188
+Overfull \hbox (1.15282pt too wide) in paragraph at lines 189--189
  []|\T1/phv/b/n/10 (-20) Versión| 
  []
 
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 213.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 214.
 
-Overfull \hbox (4.58229pt too wide) in paragraph at lines 223--223
+Overfull \hbox (4.58229pt too wide) in paragraph at lines 224--224
  []|\T1/phv/m/n/10 (-20) Coherencia| 
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:234: ignored error: Infinite glue shrinkage found in box being split [1]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:234: ignored error: Infinite glue shrinkage found in box being split [2] [3] (versionBob.toc
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:235: ignored error: Infinite glue shrinkage found in box being split [1]
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:235: ignored error: Infinite glue shrinkage found in box being split [2] [3] (versionBob.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 )
 \tf@toc=\write4
 \openout4 = `versionBob.toc'.
 
-LaTeX Info: Redefining \. on input line 238.
-LaTeX Info: Redefining \% on input line 238.
+LaTeX Info: Redefining \. on input line 239.
+LaTeX Info: Redefining \% on input line 239.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 238.
+(babel)             Reported on input line 239.
  [4]
-LaTeX Info: Redefining \. on input line 264.
-LaTeX Info: Redefining \% on input line 264.
+LaTeX Info: Redefining \. on input line 265.
+LaTeX Info: Redefining \% on input line 265.
  [5]
-Overfull \hbox (512.14963pt too wide) detected at line 299
+Overfull \hbox (512.14963pt too wide) detected at line 300
 []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:318: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 318.
-LaTeX Info: Redefining \% on input line 318.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:319: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 319.
+LaTeX Info: Redefining \% on input line 319.
  [6]
-Overfull \hbox (512.14963pt too wide) detected at line 333
+Overfull \hbox (512.14963pt too wide) detected at line 334
 []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 365
+Overfull \hbox (512.14963pt too wide) detected at line 366
 []
  []
 
-LaTeX Info: Redefining \. on input line 381.
-LaTeX Info: Redefining \% on input line 381.
+LaTeX Info: Redefining \. on input line 382.
+LaTeX Info: Redefining \% on input line 382.
 [7]
-Overfull \hbox (512.14963pt too wide) detected at line 400
+Overfull \hbox (512.14963pt too wide) detected at line 401
 []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 407
+Overfull \hbox (512.14963pt too wide) detected at line 408
 []
  []
 
@@ -779,149 +797,159 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <9> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 421.
-LaTeX Info: Redefining \. on input line 428.
-LaTeX Info: Redefining \% on input line 428.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 422.
+LaTeX Info: Redefining \. on input line 429.
+LaTeX Info: Redefining \% on input line 429.
 [8]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:428: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 428.
-LaTeX Info: Redefining \% on input line 428.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:429: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 429.
+LaTeX Info: Redefining \% on input line 429.
  [9]
-Overfull \hbox (512.14963pt too wide) detected at line 454
+Overfull \hbox (512.14963pt too wide) detected at line 455
 []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 461
+Overfull \hbox (512.14963pt too wide) detected at line 462
 []
  []
 
-LaTeX Info: Redefining \. on input line 484.
-LaTeX Info: Redefining \% on input line 484.
+LaTeX Info: Redefining \. on input line 485.
+LaTeX Info: Redefining \% on input line 485.
 [10]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:484: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 484.
-LaTeX Info: Redefining \% on input line 484.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:485: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 485.
+LaTeX Info: Redefining \% on input line 485.
  [11]
-Overfull \hbox (512.14963pt too wide) detected at line 500
+Overfull \hbox (512.14963pt too wide) detected at line 501
 []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:524: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 524.
-LaTeX Info: Redefining \% on input line 524.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:525: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 525.
+LaTeX Info: Redefining \% on input line 525.
  [12]
-LaTeX Info: Redefining \. on input line 526.
-LaTeX Info: Redefining \% on input line 526.
+LaTeX Info: Redefining \. on input line 527.
+LaTeX Info: Redefining \% on input line 527.
  [13]
-Overfull \hbox (512.14963pt too wide) detected at line 549
+Overfull \hbox (512.14963pt too wide) detected at line 550
 []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 556
+Overfull \hbox (512.14963pt too wide) detected at line 557
 []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:581: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 581.
-LaTeX Info: Redefining \% on input line 581.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:582: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 582.
+LaTeX Info: Redefining \% on input line 582.
  [14]
-LaTeX Info: Redefining \. on input line 599.
-LaTeX Info: Redefining \% on input line 599.
+<Diagrama de contexto.jpg.jpeg, id=532, 780.516pt x 360.74776pt>
+File: Diagrama de contexto.jpg.jpeg Graphic file (type jpg)
+<use Diagrama de contexto.jpg.jpeg>
+Package pdftex.def Info: Diagrama de contexto.jpg.jpeg  used on input line 591.
+(pdftex.def)             Requested size: 491.66814pt x 227.24475pt.
+LaTeX Info: Redefining \. on input line 595.
+LaTeX Info: Redefining \% on input line 595.
  [15]
-LaTeX Info: Redefining \. on input line 621.
-LaTeX Info: Redefining \% on input line 621.
- [16]
-LaTeX Info: Redefining \. on input line 647.
-LaTeX Info: Redefining \% on input line 647.
+<Diagrama de ecosistema.jpg.jpeg, id=543, 658.25925pt x 525.162pt>
+File: Diagrama de ecosistema.jpg.jpeg Graphic file (type jpg)
+<use Diagrama de ecosistema.jpg.jpeg>
+Package pdftex.def Info: Diagrama de ecosistema.jpg.jpeg  used on input line 598.
+(pdftex.def)             Requested size: 491.66429pt x 392.25185pt.
+LaTeX Info: Redefining \. on input line 603.
+LaTeX Info: Redefining \% on input line 603.
+ [16 <./Diagrama de contexto.jpg.jpeg> <./Diagrama de ecosistema.jpg.jpeg>]
+LaTeX Info: Redefining \. on input line 629.
+LaTeX Info: Redefining \% on input line 629.
  [17]
-LaTeX Info: Redefining \. on input line 652.
-LaTeX Info: Redefining \% on input line 652.
+LaTeX Info: Redefining \. on input line 643.
+LaTeX Info: Redefining \% on input line 643.
  [18]
-Overfull \hbox (512.14963pt too wide) detected at line 680
+Overfull \hbox (512.14963pt too wide) detected at line 671
 []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 687
+Overfull \hbox (512.14963pt too wide) detected at line 678
 []
  []
 
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <9> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 701.
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:710: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 710.
-LaTeX Info: Redefining \% on input line 710.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 692.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:701: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 701.
+LaTeX Info: Redefining \% on input line 701.
  [19]
-Overfull \hbox (512.14963pt too wide) detected at line 728
+Overfull \hbox (512.14963pt too wide) detected at line 719
 []
  []
 
-LaTeX Info: Redefining \. on input line 740.
-LaTeX Info: Redefining \% on input line 740.
+LaTeX Info: Redefining \. on input line 731.
+LaTeX Info: Redefining \% on input line 731.
 [20]
-Underfull \hbox (badness 10000) in paragraph at lines 764--764
+Underfull \hbox (badness 10000) in paragraph at lines 755--755
 []|\T1/phv/b/n/10 (+20) Calidad (Ac-ce-si-bi-li-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 764--764
+Underfull \hbox (badness 10000) in paragraph at lines 755--755
 \T1/phv/b/n/10 (+20) dad Web W3C/WCAG
  []
 
 
-Underfull \hbox (badness 2150) in paragraph at lines 764--764
+Underfull \hbox (badness 2150) in paragraph at lines 755--755
 \T1/phv/b/n/10 (+20) y Pri-va-ci-dad de Da-tos
  []
 
-LaTeX Info: Redefining \. on input line 766.
-LaTeX Info: Redefining \% on input line 766.
+LaTeX Info: Redefining \. on input line 757.
+LaTeX Info: Redefining \% on input line 757.
 [21]
-Underfull \hbox (badness 4378) in paragraph at lines 784--784
+Underfull \hbox (badness 4378) in paragraph at lines 775--775
 []|[]\T1/phv/b/n/10 (+20) Tipo de De-ci-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 784--784
+Underfull \hbox (badness 10000) in paragraph at lines 775--775
 []|\T1/phv/b/n/10 (+20) Prioridades
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 784--784
+Underfull \hbox (badness 10000) in paragraph at lines 775--775
 []|\T1/phv/b/n/10 (+20) Cambios y
  []
 
-LaTeX Info: Redefining \. on input line 794.
-LaTeX Info: Redefining \% on input line 794.
+LaTeX Info: Redefining \. on input line 785.
+LaTeX Info: Redefining \% on input line 785.
 [22]
-LaTeX Info: Redefining \. on input line 797.
-LaTeX Info: Redefining \% on input line 797.
+LaTeX Info: Redefining \. on input line 788.
+LaTeX Info: Redefining \% on input line 788.
  [23]
-LaTeX Info: Redefining \. on input line 865.
-LaTeX Info: Redefining \% on input line 865.
+LaTeX Info: Redefining \. on input line 856.
+LaTeX Info: Redefining \% on input line 856.
  [24]
-LaTeX Info: Redefining \. on input line 931.
-LaTeX Info: Redefining \% on input line 931.
+LaTeX Info: Redefining \. on input line 922.
+LaTeX Info: Redefining \% on input line 922.
  [25]
-Overfull \hbox (512.14963pt too wide) detected at line 963
+Overfull \hbox (512.14963pt too wide) detected at line 954
 []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 970
+Overfull \hbox (512.14963pt too wide) detected at line 961
 []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:1015: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1015.
-LaTeX Info: Redefining \% on input line 1015.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRN/versionBob/versionBob.tex:1006: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1006.
+LaTeX Info: Redefining \% on input line 1006.
  [26]
-LaTeX Info: Redefining \. on input line 1018.
-LaTeX Info: Redefining \% on input line 1018.
+LaTeX Info: Redefining \. on input line 1009.
+LaTeX Info: Redefining \% on input line 1009.
  [27]
-LaTeX Info: Redefining \. on input line 1094.
-LaTeX Info: Redefining \% on input line 1094.
+LaTeX Info: Redefining \. on input line 1085.
+LaTeX Info: Redefining \% on input line 1085.
  [28] (versionBob.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
@@ -934,17 +962,17 @@ Package rerunfilecheck Info: File `versionBob.out' has not changed.
 (rerunfilecheck)             Checksum: 7073577242FEA2B110F01B5F672EA93B;4290.
  ) 
 Here is how much of TeX's memory you used:
- 19264 strings out of 467871
- 310098 string characters out of 5418376
- 835237 words of memory out of 5000000
- 47127 multiletter control sequences out of 15000+600000
+ 19640 strings out of 467871
+ 316909 string characters out of 5418376
+ 839192 words of memory out of 5000000
+ 47484 multiletter control sequences out of 15000+600000
  716709 words of font info for 521 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  76i,13n,79p,2784b,947s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\ibane\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt0900.pk><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on versionBob.pdf (29 pages, 332561 bytes).
+Output written on versionBob.pdf (29 pages, 635430 bytes).
 PDF statistics:
- 982 PDF objects out of 1000 (max. 8388607)
+ 984 PDF objects out of 1000 (max. 8388607)
  101 named destinations out of 1000 (max. 500000)
- 88753 words of extra memory for PDF output out of 89155 (max. 10000000)
+ 88763 words of extra memory for PDF output out of 89155 (max. 10000000)
 

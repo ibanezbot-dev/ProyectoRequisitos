@@ -29,6 +29,7 @@
 \usepackage{mdframed}
 \usepackage{caption}
 \usepackage{float}
+\usepackage{graphicx}
 \setlength{\emergencystretch}{3em}
 
 % --- CONFIGURACIÓN DE COLORES CORPORATIVOS ---
@@ -587,24 +588,14 @@ Los modelos de las Figuras~\ref{fig:diagrama_contexto} y~\ref{fig:diagrama_ecosi
 
 \begin{figure}[H]
     \centering
-    \framebox{\parbox{0.85\textwidth}{\centering
-        \vspace{2.5cm}
-        \textbf{Espacio Reservado: Diagrama de Contexto del Sistema (Diagrama 1)} \\
-        \small\textit{Reemplazar este marco por la imagen actualizada exportada desde Enterprise Architect (actores directos ROL-01 a ROL-05 y flujos principales).}
-        \vspace{2.5cm}
-    }}
+    \includegraphics[width=0.96\textwidth,height=0.62\textheight,keepaspectratio]{\detokenize{Diagrama de contexto.jpg.jpeg}}
     \caption{Diagrama de Contexto del Sistema (frontera del alcance inicial con los cinco actores directos \ID{ROL}{01} a \ID{ROL}{05} y sus flujos principales de datos).}
     \label{fig:diagrama_contexto}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \framebox{\parbox{0.85\textwidth}{\centering
-        \vspace{2.5cm}
-        \textbf{Espacio Reservado: Mapa de Ecosistema Institucional (Diagrama 2)} \\
-        \small\textit{Reemplazar este marco por la imagen actualizada exportada desde Enterprise Architect (actores directos, gestiones mediadas con ROL-06, USBI independiente y enlaces diferidos).}
-        \vspace{2.5cm}
-    }}
+    \includegraphics[width=0.96\textwidth,height=0.62\textheight,keepaspectratio]{\detokenize{Diagrama de ecosistema.jpg.jpeg}}
     \caption{Mapa de Ecosistema Institucional del Sistema de Apoyo a la UAT (distinguiendo actores directos \ID{ROL}{01}--\ID{ROL}{05}, gestiones mediadas con \ID{ROL}{06}/aliados, operación independiente de USBI y enlaces diferidos).}
     \label{fig:diagrama_ecosistema}
 \end{figure}

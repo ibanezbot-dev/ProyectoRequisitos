@@ -144,6 +144,15 @@ INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\caption\ltcaption.s
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\caption\ltcaption.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\float\float.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\float\float.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphicx.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphicx.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphics.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphics.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\trig.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\trig.sty
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\pgf\frontendlayer\tikz.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\pgf\frontendlayer\tikz.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\pgf\basiclayer\pgf.sty
@@ -159,15 +168,6 @@ INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\generic\pgf\pgf.revision.
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\generic\pgf\pgf.revision.tex
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\pgf\basiclayer\pgfcore.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\pgf\basiclayer\pgfcore.sty
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphicx.sty
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphicx.sty
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphics.sty
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphics.sty
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\trig.sty
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics\trig.sty
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\pgf\systemlayer\pgfsys.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\latex\pgf\systemlayer\pgfsys.sty
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsys.code.tex
@@ -413,15 +413,41 @@ INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvb8
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8r.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvbo8t.vf
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvbo8r.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8t.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvr8t.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8t.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvb8t.vf
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8r.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvro8t.vf
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8r.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvr8t.vf
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvr8r.tfm
+INPUT .\Paquete 1.png
+INPUT .\Paquete 1.png
+INPUT .\Paquete 1.png
+INPUT .\Paquete 1.png
+INPUT .\Paquete 1.png
+INPUT .\Paquete 1.png
+INPUT .\Paquete 1.png
+INPUT .\Paquete 2 Produccion y validacion.png
+INPUT .\Paquete 2 Produccion y validacion.png
+INPUT .\Paquete 2 Produccion y validacion.png
+INPUT .\Paquete 2 Produccion y validacion.png
+INPUT .\Paquete 2 Produccion y validacion.png
+INPUT .\Paquete 2 Produccion y validacion.png
+INPUT .\Paquete 2 Produccion y validacion.png
+INPUT .\Paquete 3 Operación en Sitio y Reportes.png
+INPUT .\Paquete 3 Operación en Sitio y Reportes.png
+INPUT .\Paquete 3 Operación en Sitio y Reportes.png
+INPUT .\Paquete 3 Operación en Sitio y Reportes.png
+INPUT .\Paquete 3 Operación en Sitio y Reportes.png
+INPUT .\Paquete 3 Operación en Sitio y Reportes.png
+INPUT .\Paquete 3 Operación en Sitio y Reportes.png
+INPUT .\Paquete Casosde uso.png
+INPUT .\Paquete Casosde uso.png
+INPUT .\Paquete Casosde uso.png
+INPUT .\Paquete Casosde uso.png
+INPUT .\Paquete Casosde uso.png
+INPUT .\Paquete Casosde uso.png
+INPUT .\Paquete Casosde uso.png
+INPUT .\ModeloConceptual.jpg
+INPUT .\ModeloConceptual.jpg
+INPUT .\ModeloConceptual.jpg
+INPUT .\ModeloConceptual.jpg
+INPUT .\ModeloConceptual.jpg
+INPUT .\ModeloConceptual.jpg
+INPUT .\ModeloConceptual.jpg
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvr8t.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8t.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvb8t.vf
@@ -441,7 +467,10 @@ INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvro
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8r.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvbo8t.vf
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvbo8r.tfm
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8t.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8t.tfm
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvb8t.vf
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8r.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvro8t.vf
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8r.tfm
 INPUT versionBob.aux

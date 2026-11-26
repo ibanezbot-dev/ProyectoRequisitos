@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  24 NOV 2026 23:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  25 NOV 2026 12:09
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -476,6 +476,19 @@ Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \float@box=\box69
 \@float@everytoks=\toks37
 \@floatcapt=\box70
+) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen259
+\Gin@req@width=\dimen260
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
@@ -493,7 +506,7 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
 )
-\@linkdim=\dimen259
+\@linkdim=\dimen261
 \Hy@linkcounter=\count334
 \Hy@pagecounter=\count335
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
@@ -523,15 +536,15 @@ Package hyperref Info: Bookmarks ON on input line 4462.
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4801.
-\XeTeXLinkMargin=\dimen260
+\XeTeXLinkMargin=\dimen262
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 ))
 \Fld@menulength=\count338
-\Field@Width=\dimen261
-\Fld@charsize=\dimen262
+\Field@Width=\dimen263
+\Fld@charsize=\dimen264
 Package hyperref Info: Hyper figures OFF on input line 6078.
 Package hyperref Info: Link nesting OFF on input line 6083.
 Package hyperref Info: Hyper index ON on input line 6086.
@@ -562,7 +575,7 @@ Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'spanish'.
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 88.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 89.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 ) (versionBob.aux
@@ -573,24 +586,24 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 )
 \openout1 = `versionBob.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -626,91 +639,96 @@ LaTeX Font Info:    ... okay on input line 88.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \. on input line 88.
-LaTeX Info: Redefining \% on input line 88.
+LaTeX Info: Redefining \. on input line 89.
+LaTeX Info: Redefining \% on input line 89.
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count345
-\scratchdimen=\dimen263
+\scratchdimen=\dimen265
 \scratchbox=\box71
 \nofMPsegments=\count346
 \nofMParguments=\count347
 \everyMPshowfont=\toks38
 \MPscratchCnt=\count348
-\MPscratchDim=\dimen264
+\MPscratchDim=\dimen266
 \MPnumerator=\count349
 \makeMPintoPDFobject=\count350
 \everyMPtoPDFconversion=\toks39
-)
+) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring ON on input line 88.
+Package hyperref Info: Link coloring ON on input line 89.
  (versionBob.out) (versionBob.out)
 \@outlinefile=\write3
 \openout3 = `versionBob.out'.
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 89.
+Package hyperref Info: Option `pageanchor' set `false' on input line 90.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <12> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 101.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 105.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 102.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 106.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 105.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 106.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) [1
 
 {C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-Package hyperref Info: Option `pageanchor' set `true' on input line 119.
+Package hyperref Info: Option `pageanchor' set `true' on input line 120.
 
-Overfull \hbox (512.14963pt too wide) detected at line 141
+Overfull \hbox (512.14963pt too wide) detected at line 142
 []
  []
 
 
-Overfull \hbox (7.57689pt too wide) in paragraph at lines 144--144
+Overfull \hbox (7.57689pt too wide) in paragraph at lines 145--145
  []|\T1/phv/b/n/10 Versión| 
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 140--146
+Underfull \hbox (badness 10000) in alignment at lines 141--147
 [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 148
+Overfull \hbox (512.14963pt too wide) detected at line 149
 []
  []
 
 
-Overfull \hbox (7.57689pt too wide) in paragraph at lines 151--151
+Overfull \hbox (7.57689pt too wide) in paragraph at lines 152--152
  []|\T1/phv/b/n/10 Versión| 
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 146--153
+Underfull \hbox (badness 10000) in alignment at lines 147--154
 [] [] [] [] [] []
  []
 
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <9> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 156.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 157.
 
-Underfull \hbox (badness 10000) in alignment at lines 153--157
+Underfull \hbox (badness 10000) in alignment at lines 154--158
 [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 157--160
+Underfull \hbox (badness 10000) in alignment at lines 158--161
 [] [] [] [] [] []
  []
 
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 166.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 167.
 
-Underfull \hbox (badness 10000) in alignment at lines 160--169
+Underfull \hbox (badness 10000) in alignment at lines 161--170
 [] [] [] [] [] []
  []
 
@@ -721,769 +739,797 @@ LaTeX Info: Redefining \% on input line 1.
 \tf@toc=\write4
 \openout4 = `versionBob.toc'.
 
-LaTeX Info: Redefining \. on input line 173.
-LaTeX Info: Redefining \% on input line 173.
+LaTeX Info: Redefining \. on input line 174.
+LaTeX Info: Redefining \% on input line 174.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 173.
+(babel)             Reported on input line 174.
  [2]
-Overfull \hbox (512.14963pt too wide) detected at line 200
+Overfull \hbox (512.14963pt too wide) detected at line 201
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 199--205
+Underfull \hbox (badness 10000) in alignment at lines 200--206
 [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 207
+Overfull \hbox (512.14963pt too wide) detected at line 208
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 205--212
+Underfull \hbox (badness 10000) in alignment at lines 206--213
 [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 212--216
+Underfull \hbox (badness 10000) in alignment at lines 213--217
 [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 216--219
+Underfull \hbox (badness 10000) in alignment at lines 217--220
 [] [] []
  []
 
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 257.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 258.
 
-Underfull \hbox (badness 10000) in alignment at lines 219--258
+Underfull \hbox (badness 10000) in alignment at lines 220--259
 [] [] []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:258: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 258.
-LaTeX Info: Redefining \% on input line 258.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:259: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 259.
+LaTeX Info: Redefining \% on input line 259.
  [3]
-LaTeX Info: Redefining \. on input line 324.
-LaTeX Info: Redefining \% on input line 324.
+LaTeX Info: Redefining \. on input line 325.
+LaTeX Info: Redefining \% on input line 325.
  [4]
-LaTeX Info: Redefining \. on input line 332.
-LaTeX Info: Redefining \% on input line 332.
+LaTeX Info: Redefining \. on input line 333.
+LaTeX Info: Redefining \% on input line 333.
  [5]
-LaTeX Info: Redefining \. on input line 366.
-LaTeX Info: Redefining \% on input line 366.
- [6]
 LaTeX Info: Redefining \. on input line 367.
 LaTeX Info: Redefining \% on input line 367.
+ [6]
+LaTeX Info: Redefining \. on input line 368.
+LaTeX Info: Redefining \% on input line 368.
  [7]
-Overfull \hbox (512.14963pt too wide) detected at line 396
+Overfull \hbox (512.14963pt too wide) detected at line 397
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 395--401
+Underfull \hbox (badness 10000) in alignment at lines 396--402
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 402
+Overfull \hbox (512.14963pt too wide) detected at line 403
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 401--407
+Underfull \hbox (badness 10000) in alignment at lines 402--408
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 407--410
+Underfull \hbox (badness 10000) in alignment at lines 408--411
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 410--412
+Underfull \hbox (badness 10000) in alignment at lines 411--413
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 412--431
+Underfull \hbox (badness 10000) in alignment at lines 413--432
 [] [] [] [] [] [] []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:431: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 431.
-LaTeX Info: Redefining \% on input line 431.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:432: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 432.
+LaTeX Info: Redefining \% on input line 432.
  [8]
-Overfull \hbox (512.14963pt too wide) detected at line 453
+Overfull \hbox (512.14963pt too wide) detected at line 454
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 452--458
+Underfull \hbox (badness 10000) in alignment at lines 453--459
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 459
+Overfull \hbox (512.14963pt too wide) detected at line 460
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 458--464
+Underfull \hbox (badness 10000) in alignment at lines 459--465
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 464--467
+Underfull \hbox (badness 10000) in alignment at lines 465--468
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 467--469
+Underfull \hbox (badness 10000) in alignment at lines 468--470
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 469--478
+Underfull \hbox (badness 10000) in alignment at lines 470--479
 [] [] [] [] [] [] []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:478: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 478.
-LaTeX Info: Redefining \% on input line 478.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:479: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 479.
+LaTeX Info: Redefining \% on input line 479.
  [9]
-Overfull \hbox (512.14963pt too wide) detected at line 500
+Overfull \hbox (512.14963pt too wide) detected at line 501
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 499--505
+Underfull \hbox (badness 10000) in alignment at lines 500--506
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 506
+Overfull \hbox (512.14963pt too wide) detected at line 507
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 505--511
+Underfull \hbox (badness 10000) in alignment at lines 506--512
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 511--514
+Underfull \hbox (badness 10000) in alignment at lines 512--515
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 514--516
+Underfull \hbox (badness 10000) in alignment at lines 515--517
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 516--525
+Underfull \hbox (badness 10000) in alignment at lines 517--526
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 547
+Overfull \hbox (512.14963pt too wide) detected at line 548
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 546--552
+Underfull \hbox (badness 10000) in alignment at lines 547--553
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 553
+Overfull \hbox (512.14963pt too wide) detected at line 554
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 552--558
+Underfull \hbox (badness 10000) in alignment at lines 553--559
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 558--561
+Underfull \hbox (badness 10000) in alignment at lines 559--562
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 561--563
+Underfull \hbox (badness 10000) in alignment at lines 562--564
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 563--570
+Underfull \hbox (badness 10000) in alignment at lines 564--571
 [] [] [] [] [] [] []
  []
 
-LaTeX Info: Redefining \. on input line 570.
-LaTeX Info: Redefining \% on input line 570.
+LaTeX Info: Redefining \. on input line 571.
+LaTeX Info: Redefining \% on input line 571.
 [10]
-Overfull \hbox (512.14963pt too wide) detected at line 592
+Overfull \hbox (512.14963pt too wide) detected at line 593
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 591--597
+Underfull \hbox (badness 10000) in alignment at lines 592--598
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 598
+Overfull \hbox (512.14963pt too wide) detected at line 599
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 597--603
+Underfull \hbox (badness 10000) in alignment at lines 598--604
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 603--606
+Underfull \hbox (badness 10000) in alignment at lines 604--607
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 606--608
+Underfull \hbox (badness 10000) in alignment at lines 607--609
 [] [] [] [] [] [] []
  []
 
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <8> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 612.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 613.
 
-Underfull \hbox (badness 10000) in alignment at lines 608--615
+Underfull \hbox (badness 10000) in alignment at lines 609--616
 [] [] [] [] [] [] []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:615: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 615.
-LaTeX Info: Redefining \% on input line 615.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:616: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 616.
+LaTeX Info: Redefining \% on input line 616.
  [11]
-Overfull \hbox (512.14963pt too wide) detected at line 637
+Overfull \hbox (512.14963pt too wide) detected at line 638
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 636--642
+Underfull \hbox (badness 10000) in alignment at lines 637--643
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 643
+Overfull \hbox (512.14963pt too wide) detected at line 644
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 642--648
+Underfull \hbox (badness 10000) in alignment at lines 643--649
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 648--651
+Underfull \hbox (badness 10000) in alignment at lines 649--652
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 651--653
+Underfull \hbox (badness 10000) in alignment at lines 652--654
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 653--658
+Underfull \hbox (badness 10000) in alignment at lines 654--659
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 680
+Overfull \hbox (512.14963pt too wide) detected at line 681
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 679--685
+Underfull \hbox (badness 10000) in alignment at lines 680--686
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 686
+Overfull \hbox (512.14963pt too wide) detected at line 687
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 685--691
+Underfull \hbox (badness 10000) in alignment at lines 686--692
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 691--694
+Underfull \hbox (badness 10000) in alignment at lines 692--695
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 694--696
+Underfull \hbox (badness 10000) in alignment at lines 695--697
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 696--705
+Underfull \hbox (badness 10000) in alignment at lines 697--706
 [] [] [] [] [] [] []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:705: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 705.
-LaTeX Info: Redefining \% on input line 705.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:706: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 706.
+LaTeX Info: Redefining \% on input line 706.
  [12]
-Overfull \hbox (512.14963pt too wide) detected at line 727
+Overfull \hbox (512.14963pt too wide) detected at line 728
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 726--732
+Underfull \hbox (badness 10000) in alignment at lines 727--733
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 733
+Overfull \hbox (512.14963pt too wide) detected at line 734
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 732--738
+Underfull \hbox (badness 10000) in alignment at lines 733--739
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 738--741
+Underfull \hbox (badness 10000) in alignment at lines 739--742
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 741--743
+Underfull \hbox (badness 10000) in alignment at lines 742--744
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 743--752
+Underfull \hbox (badness 10000) in alignment at lines 744--753
 [] [] [] [] [] [] []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:752: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 752.
-LaTeX Info: Redefining \% on input line 752.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:753: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 753.
+LaTeX Info: Redefining \% on input line 753.
  [13]
-Overfull \hbox (512.14963pt too wide) detected at line 774
+Overfull \hbox (512.14963pt too wide) detected at line 775
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 773--779
+Underfull \hbox (badness 10000) in alignment at lines 774--780
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 780
+Overfull \hbox (512.14963pt too wide) detected at line 781
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 779--785
+Underfull \hbox (badness 10000) in alignment at lines 780--786
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 785--788
+Underfull \hbox (badness 10000) in alignment at lines 786--789
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 788--790
+Underfull \hbox (badness 10000) in alignment at lines 789--791
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 790--797
+Underfull \hbox (badness 10000) in alignment at lines 791--798
 [] [] [] [] [] [] []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:797: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 797.
-LaTeX Info: Redefining \% on input line 797.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:798: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 798.
+LaTeX Info: Redefining \% on input line 798.
  [14]
-Overfull \hbox (512.14963pt too wide) detected at line 819
+Overfull \hbox (512.14963pt too wide) detected at line 820
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 818--824
+Underfull \hbox (badness 10000) in alignment at lines 819--825
 [] [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 825
+Overfull \hbox (512.14963pt too wide) detected at line 826
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 824--830
+Underfull \hbox (badness 10000) in alignment at lines 825--831
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 830--833
+Underfull \hbox (badness 10000) in alignment at lines 831--834
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 833--835
+Underfull \hbox (badness 10000) in alignment at lines 834--836
 [] [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 835--842
+Underfull \hbox (badness 10000) in alignment at lines 836--843
 [] [] [] [] [] [] []
  []
 
-LaTeX Info: Redefining \. on input line 845.
-LaTeX Info: Redefining \% on input line 845.
+LaTeX Info: Redefining \. on input line 846.
+LaTeX Info: Redefining \% on input line 846.
 [15]
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <7> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 865.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 866.
 
-Overfull \hbox (512.14963pt too wide) detected at line 912
+Overfull \hbox (512.14963pt too wide) detected at line 913
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 911--917
+Underfull \hbox (badness 10000) in alignment at lines 912--918
 [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 919
+Overfull \hbox (512.14963pt too wide) detected at line 920
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 917--924
+Underfull \hbox (badness 10000) in alignment at lines 918--925
 [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 924--928
+Underfull \hbox (badness 10000) in alignment at lines 925--929
 [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 928--931
+Underfull \hbox (badness 10000) in alignment at lines 929--932
 [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 931--1028
+Underfull \hbox (badness 10000) in alignment at lines 932--1029
 [] [] [] [] [] []
  []
 
-LaTeX Info: Redefining \. on input line 1028.
-LaTeX Info: Redefining \% on input line 1028.
+LaTeX Info: Redefining \. on input line 1029.
+LaTeX Info: Redefining \% on input line 1029.
 [16]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1028: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1028.
-LaTeX Info: Redefining \% on input line 1028.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1029: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1029.
+LaTeX Info: Redefining \% on input line 1029.
  [17]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1028: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1028.
-LaTeX Info: Redefining \% on input line 1028.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1029: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1029.
+LaTeX Info: Redefining \% on input line 1029.
  [18]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1028: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1028.
-LaTeX Info: Redefining \% on input line 1028.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1029: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1029.
+LaTeX Info: Redefining \% on input line 1029.
  [19]
-LaTeX Info: Redefining \. on input line 1046.
-LaTeX Info: Redefining \% on input line 1046.
+LaTeX Info: Redefining \. on input line 1047.
+LaTeX Info: Redefining \% on input line 1047.
  [20]
-LaTeX Info: Redefining \. on input line 1067.
-LaTeX Info: Redefining \% on input line 1067.
+LaTeX Info: Redefining \. on input line 1068.
+LaTeX Info: Redefining \% on input line 1068.
  [21]
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10.95> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 1075.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 1076.
 
-Overfull \hbox (512.14963pt too wide) detected at line 1091
+Overfull \hbox (512.14963pt too wide) detected at line 1092
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1090--1096
+Underfull \hbox (badness 10000) in alignment at lines 1091--1097
 [] [] [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 1098
+Overfull \hbox (512.14963pt too wide) detected at line 1099
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1096--1103
+Underfull \hbox (badness 10000) in alignment at lines 1097--1104
 [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1103--1107
+Underfull \hbox (badness 10000) in alignment at lines 1104--1108
 [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1107--1110
+Underfull \hbox (badness 10000) in alignment at lines 1108--1111
 [] [] [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1110--1125
+Underfull \hbox (badness 10000) in alignment at lines 1111--1126
 [] [] [] [] [] []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1125: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1125.
-LaTeX Info: Redefining \% on input line 1125.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1126: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1126.
+LaTeX Info: Redefining \% on input line 1126.
  [22]
-LaTeX Info: Redefining \. on input line 1128.
-LaTeX Info: Redefining \% on input line 1128.
+LaTeX Info: Redefining \. on input line 1129.
+LaTeX Info: Redefining \% on input line 1129.
  [23]
-Overfull \hbox (512.14963pt too wide) detected at line 1155
+Overfull \hbox (512.14963pt too wide) detected at line 1156
 []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 1162
+Overfull \hbox (512.14963pt too wide) detected at line 1163
 []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1217: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1217.
-LaTeX Info: Redefining \% on input line 1217.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1218: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1218.
+LaTeX Info: Redefining \% on input line 1218.
  [24]
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10.95> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 1227.
-LaTeX Info: Redefining \. on input line 1265.
-LaTeX Info: Redefining \% on input line 1265.
- [25]
-Overfull \hbox (512.14963pt too wide) detected at line 1312
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 1228.
+<PantallaCU-01.png, id=378, 804.00375pt x 557.08125pt>
+File: PantallaCU-01.png Graphic file (type png)
+<use PantallaCU-01.png>
+Package pdftex.def Info: PantallaCU-01.png  used on input line 1233.
+(pdftex.def)             Requested size: 486.54033pt x 337.11595pt.
+<PantallaCU-03.png, id=380, 803.0pt x 551.05875pt>
+File: PantallaCU-03.png Graphic file (type png)
+<use PantallaCU-03.png>
+Package pdftex.def Info: PantallaCU-03.png  used on input line 1240.
+(pdftex.def)             Requested size: 486.5578pt x 333.90027pt.
+LaTeX Info: Redefining \. on input line 1244.
+LaTeX Info: Redefining \% on input line 1244.
+ [25 <./PantallaCU-01.png>]
+<PantallaCU-04.png, id=387, 807.015pt x 552.56438pt>
+File: PantallaCU-04.png Graphic file (type png)
+<use PantallaCU-04.png>
+Package pdftex.def Info: PantallaCU-04.png  used on input line 1247.
+(pdftex.def)             Requested size: 486.54008pt x 333.13472pt.
+<PantallaCU-05.png, id=388, 804.00375pt x 553.06625pt>
+File: PantallaCU-05.png Graphic file (type png)
+<use PantallaCU-05.png>
+Package pdftex.def Info: PantallaCU-05.png  used on input line 1254.
+(pdftex.def)             Requested size: 486.54033pt x 334.68628pt.
+LaTeX Info: Redefining \. on input line 1258.
+LaTeX Info: Redefining \% on input line 1258.
+ [26 <./PantallaCU-03.png> <./PantallaCU-04.png>]
+<PantallaCU-07CU-03.png, id=397, 807.51688pt x 556.0775pt>
+File: PantallaCU-07CU-03.png Graphic file (type png)
+<use PantallaCU-07CU-03.png>
+Package pdftex.def Info: PantallaCU-07CU-03.png  used on input line 1261.
+(pdftex.def)             Requested size: 486.54695pt x 335.0491pt.
+LaTeX Info: Redefining \. on input line 1268.
+LaTeX Info: Redefining \% on input line 1268.
+ [27 <./PantallaCU-05.png> <./PantallaCU-07CU-03.png>]
+Overfull \hbox (512.14963pt too wide) detected at line 1288
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1311--1317
+Underfull \hbox (badness 10000) in alignment at lines 1287--1293
 [] [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 1318
+Overfull \hbox (512.14963pt too wide) detected at line 1294
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1317--1323
+Underfull \hbox (badness 10000) in alignment at lines 1293--1299
 [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1323--1326
+Underfull \hbox (badness 10000) in alignment at lines 1299--1302
 [] [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1326--1328
+Underfull \hbox (badness 10000) in alignment at lines 1302--1304
 [] [] [] []
  []
 
 
-Overfull \hbox (0.54195pt too wide) in paragraph at lines 1348--1348
+Overfull \hbox (0.54195pt too wide) in paragraph at lines 1324--1324
 []|\T1/phv/b/n/8 Excepciones|  
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1328--1349
+Underfull \hbox (badness 10000) in alignment at lines 1304--1325
 [] [] [] []
  []
 
-LaTeX Info: Redefining \. on input line 1349.
-LaTeX Info: Redefining \% on input line 1349.
-[26]
-Overfull \hbox (512.14963pt too wide) detected at line 1369
+
+Overfull \hbox (512.14963pt too wide) detected at line 1345
 []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 1375
+Overfull \hbox (512.14963pt too wide) detected at line 1351
 []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1414: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1414.
-LaTeX Info: Redefining \% on input line 1414.
- [27]
-LaTeX Info: Redefining \. on input line 1417.
-LaTeX Info: Redefining \% on input line 1417.
- [28]
-Overfull \hbox (512.14963pt too wide) detected at line 1441
-[]
- []
-
-
-Underfull \hbox (badness 10000) in alignment at lines 1440--1446
-[] [] [] [] []
- []
-
-
-Overfull \hbox (512.14963pt too wide) detected at line 1447
-[]
- []
-
-
-Underfull \hbox (badness 10000) in alignment at lines 1446--1452
-[] [] [] [] []
- []
-
-
-Underfull \hbox (badness 10000) in alignment at lines 1452--1455
-[] [] [] [] []
- []
-
-
-Underfull \hbox (badness 10000) in alignment at lines 1455--1457
-[] [] [] [] []
- []
-
-
-Underfull \hbox (badness 10000) in alignment at lines 1457--1490
-[] [] [] [] []
- []
-
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1490: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1490.
-LaTeX Info: Redefining \% on input line 1490.
+LaTeX Info: Redefining \. on input line 1390.
+LaTeX Info: Redefining \% on input line 1390.
+[28]
+LaTeX Info: Redefining \. on input line 1393.
+LaTeX Info: Redefining \% on input line 1393.
  [29]
-LaTeX Info: Redefining \. on input line 1511.
-LaTeX Info: Redefining \% on input line 1511.
+Overfull \hbox (512.14963pt too wide) detected at line 1417
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1416--1422
+[] [] [] [] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1423
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1422--1428
+[] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1428--1431
+[] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1431--1433
+[] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1433--1466
+[] [] [] [] []
+ []
+
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1466: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1466.
+LaTeX Info: Redefining \% on input line 1466.
  [30]
-Overfull \hbox (512.14963pt too wide) detected at line 1527
+LaTeX Info: Redefining \. on input line 1487.
+LaTeX Info: Redefining \% on input line 1487.
+ [31]
+Overfull \hbox (512.14963pt too wide) detected at line 1503
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1526--1532
+Underfull \hbox (badness 10000) in alignment at lines 1502--1508
 [] [] []
  []
 
 
-Overfull \hbox (512.14963pt too wide) detected at line 1533
+Overfull \hbox (512.14963pt too wide) detected at line 1509
 []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1532--1538
+Underfull \hbox (badness 10000) in alignment at lines 1508--1514
 [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1538--1541
+Underfull \hbox (badness 10000) in alignment at lines 1514--1517
 [] [] []
  []
 
 
-Underfull \hbox (badness 10000) in alignment at lines 1541--1543
+Underfull \hbox (badness 10000) in alignment at lines 1517--1519
 [] [] []
  []
 
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <9> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 1571.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 1547.
 
-Underfull \hbox (badness 10000) in alignment at lines 1543--1612
+Underfull \hbox (badness 10000) in alignment at lines 1519--1588
 [] [] []
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1612: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1612.
-LaTeX Info: Redefining \% on input line 1612.
- [31]
-LaTeX Info: Redefining \. on input line 1618.
-LaTeX Info: Redefining \% on input line 1618.
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1588: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1588.
+LaTeX Info: Redefining \% on input line 1588.
  [32]
-Overfull \hbox (512.14963pt too wide) detected at line 1638
-[]
- []
-
-
-Overfull \hbox (4.86873pt too wide) in paragraph at lines 1641--1641
-[]|\T1/phv/b/n/9 Volatilidad|  
- []
-
-
-Underfull \hbox (badness 10000) in alignment at lines 1637--1643
-[] [] [] [] [] []
- []
-
-
-Overfull \hbox (512.14963pt too wide) detected at line 1644
-[]
- []
-
-
-Overfull \hbox (4.86873pt too wide) in paragraph at lines 1647--1647
-[]|\T1/phv/b/n/9 Volatilidad|  
- []
-
-
-Underfull \hbox (badness 10000) in alignment at lines 1643--1649
-[] [] [] [] [] []
- []
-
-
-Underfull \hbox (badness 10000) in alignment at lines 1649--1652
-[] [] [] [] [] []
- []
-
-
-Underfull \hbox (badness 10000) in alignment at lines 1652--1654
-[] [] [] [] [] []
- []
-
-
-Underfull \hbox (badness 10000) in alignment at lines 1654--1693
-[] [] [] [] [] []
- []
-
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1693: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1693.
-LaTeX Info: Redefining \% on input line 1693.
+LaTeX Info: Redefining \. on input line 1594.
+LaTeX Info: Redefining \% on input line 1594.
  [33]
-LaTeX Info: Redefining \. on input line 1734.
-LaTeX Info: Redefining \% on input line 1734.
+Overfull \hbox (512.14963pt too wide) detected at line 1614
+[]
+ []
+
+
+Overfull \hbox (4.86873pt too wide) in paragraph at lines 1617--1617
+[]|\T1/phv/b/n/9 Volatilidad|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1613--1619
+[] [] [] [] [] []
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1620
+[]
+ []
+
+
+Overfull \hbox (4.86873pt too wide) in paragraph at lines 1623--1623
+[]|\T1/phv/b/n/9 Volatilidad|  
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1619--1625
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1625--1628
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1628--1630
+[] [] [] [] [] []
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 1630--1669
+[] [] [] [] [] []
+ []
+
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1669: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1669.
+LaTeX Info: Redefining \% on input line 1669.
  [34]
-LaTeX Info: Redefining \. on input line 1756.
-LaTeX Info: Redefining \% on input line 1756.
+LaTeX Info: Redefining \. on input line 1710.
+LaTeX Info: Redefining \% on input line 1710.
  [35]
-Overfull \hbox (512.14963pt too wide) detected at line 1779
-[]
- []
-
-
-Overfull \hbox (512.14963pt too wide) detected at line 1786
-[]
- []
-
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1862: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1862.
-LaTeX Info: Redefining \% on input line 1862.
+LaTeX Info: Redefining \. on input line 1732.
+LaTeX Info: Redefining \% on input line 1732.
  [36]
-LaTeX Info: Redefining \. on input line 1864.
-LaTeX Info: Redefining \% on input line 1864.
- [37] (versionBob.aux
+Overfull \hbox (512.14963pt too wide) detected at line 1755
+[]
+ []
+
+
+Overfull \hbox (512.14963pt too wide) detected at line 1762
+[]
+ []
+
+c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/DRS/versionBob/versionBob.tex:1838: ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1838.
+LaTeX Info: Redefining \% on input line 1838.
+ [37]
+LaTeX Info: Redefining \. on input line 1840.
+LaTeX Info: Redefining \% on input line 1840.
+ [38] (versionBob.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -1495,17 +1541,17 @@ Package rerunfilecheck Info: File `versionBob.out' has not changed.
 (rerunfilecheck)             Checksum: 37F038162D489B7AA04BDE80C564DB72;9327.
  ) 
 Here is how much of TeX's memory you used:
- 16792 strings out of 467871
- 271945 string characters out of 5418376
- 822466 words of memory out of 5000000
- 45285 multiletter control sequences out of 15000+600000
+ 17190 strings out of 467871
+ 279117 string characters out of 5418376
+ 828330 words of memory out of 5000000
+ 45663 multiletter control sequences out of 15000+600000
  705990 words of font info for 119 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  76i,13n,83p,1544b,793s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\ibane\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt0900.pk> <C:\Users\ibane\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk> <C:\Users\ibane\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt0800.pk> <C:\Users\ibane\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecit1000.pk><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on versionBob.pdf (38 pages, 298256 bytes).
+Output written on versionBob.pdf (39 pages, 676223 bytes).
 PDF statistics:
- 632 PDF objects out of 1000 (max. 8388607)
- 133 named destinations out of 1000 (max. 500000)
- 361 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 647 PDF objects out of 1000 (max. 8388607)
+ 134 named destinations out of 1000 (max. 500000)
+ 386 words of extra memory for PDF output out of 10000 (max. 10000000)
 
