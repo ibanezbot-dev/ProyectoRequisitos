@@ -1,282 +1,283 @@
-# Diagram Change Guide — Baseline Version Bob (ASD-STE100)
+# Guía de Cambios en Diagramas — Línea Base Versión Bob (Estilo Técnico ASD-STE100 en Español)
 
-**Project:** Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (UAT — FEI, Universidad Veracruzana)  
-**Baseline:** Version Bob (DRN, DRU, and DRS)  
-**Audience:** Diagram and Wireframe Designer  
-**Writing Standard:** ASD-STE100 (Simplified Technical English)
+**Proyecto:** Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (UAT — FEI, Universidad Veracruzana)  
+**Línea base:** Versión Bob (DRN, DRU y DRS)  
+**Destinatario:** Diseñador de diagramas y prototipos  
+**Estilo de redacción:** Español técnico controlado basado en las reglas estructurales de ASD-STE100 (oraciones cortas, voz activa, modo imperativo, una instrucción por paso y terminología única)
 
-> **NOTE:** This document uses ASD-STE100 for all instructions and descriptions. Keep all text inside the diagrams and wireframes in Spanish. Do not change any letter or accent in the quoted Spanish labels.
-
----
-
-## 1. Scope and General Rules
-
-### 1.1 Technical Names
-
-This project uses the Technical Names below:
-
-- **Documents:** `DRN`, `DRU`, `DRS`, `Version Bob`, `Baseline Bob`, `DOC-46`, `DOC-47`, `DOC-48`, `DOC-50`, `S2`.
-- **Actor and Use Case IDs:** `ROL-01` to `ROL-07`, `CU-01` to `CU-10`, `FA-01` to `FA-05`, `EX-01`.
-- **Requirement and Validation IDs:** `RS-XX-XX`, `RN-XX`, `ME-01` to `ME-04`, `PC-01`, `PC-04`, `AA-01` to `AA-16`, `OUT-01` to `OUT-07`, `VAL-01` to `VAL-14`.
-- **Standards and Tools:** `ASD-STE100`, `UML 2.5.1`, `ISO/IEC/IEEE 29148`, `IREB CPRE`, `W3C WCAG`, `Enterprise Architect`, `wireframe`, `PNG`, `PDF`, `SVG`.
-- **Diagram Labels:** All Spanish strings inside backticks (for example, `“Disponible”` or `“CU-02: Solicitar apoyo docente”`).
-
-### 1.2 Global Rules for All Files
-
-1. Remove all `Enterprise Architect` trial frames and watermarks from every diagram.
-2. Save each final diagram with a clean ASCII filename.
-3. Do not put spaces, accents, or double extensions (such as `.jpg.jpeg`) in filenames.
-4. Use high resolution (at least 300 DPI for `PNG`, or vector `PDF`/`SVG`) for all diagrams.
-5. Use only Spanish text inside all boxes, arrows, buttons, and headers.
-6. Do not put English words (such as `Search`, `Cancel`, `OK`, `Card content`, or `Cell Content`) in any screen.
-7. Match every role code, state name, and use case name to `Baseline Bob`.
+> **NOTA:** Esta guía aplica las reglas de claridad de ASD-STE100 en idioma español. Mantén todo el texto interno de los diagramas y prototipos en español. Copia cada etiqueta entre comillas invertidas sin cambiar letras ni acentos.
 
 ---
 
-## 2. Reference Standards and Best Practices
+## 1. Alcance y Reglas Generales
 
-Every change in this guide comes from an industry standard or a course textbook from `Baseline Bob`:
+### 1.1 Términos Técnicos del Proyecto
 
-| Diagram Group | Standard or Reference Book | Applied Rule |
+Este proyecto usa los términos técnicos fijos siguientes:
+
+- **Documentos:** `DRN`, `DRU`, `DRS`, `Versión Bob`, `Línea Base Bob`, `DOC-46`, `DOC-47`, `DOC-48`, `DOC-50`, `S2`.
+- **Identificadores de actores y casos de uso:** `ROL-01` a `ROL-07`, `CU-01` a `CU-10`, `FA-01` a `FA-05`, `EX-01`.
+- **Identificadores de requisitos y validación:** `RS-XX-XX`, `RN-XX`, `ME-01` a `ME-04`, `PC-01`, `PC-04`, `AA-01` a `AA-16`, `OUT-01` a `OUT-07`, `VAL-01` a `VAL-14`.
+- **Estándares y formatos:** `ASD-STE100`, `UML 2.5.1`, `ISO/IEC/IEEE 29148`, `IREB CPRE`, `W3C WCAG`, `Enterprise Architect`, `wireframe`, `PNG`, `PDF`, `SVG`.
+- **Etiquetas literales:** Todas las cadenas en español entre comillas invertidas (por ejemplo, `“Disponible”` o `“CU-02: Solicitar apoyo docente”`).
+
+### 1.2 Reglas Globales para Todos los Archivos
+
+1. Elimina todos los marcos y marcas de agua de prueba de `Enterprise Architect` en cada diagrama.
+2. Guarda cada archivo final con un nombre ASCII limpio.
+3. No pongas espacios, acentos ni dobles extensiones (como `.jpg.jpeg`) en los nombres de archivo.
+4. Usa alta resolución (al menos 300 DPI para `PNG`, o formato vectorial `PDF`/`SVG`) en todos los diagramas.
+5. Usa solo texto en español dentro de todos los cuadros, flechas, botones y encabezados.
+6. No pongas palabras en inglés (como `Search`, `Cancel`, `OK`, `Card content` o `Cell Content`) en ninguna pantalla.
+7. Alinea cada código de rol, nombre de estado y nombre de caso de uso con la `Línea Base Bob`.
+
+---
+
+## 2. Estándares de Referencia y Mejores Prácticas
+
+Cada cambio de esta guía proviene de un estándar internacional o de la bibliografía base de la `Línea Base Bob`:
+
+| Grupo de diagramas | Estándar o libro de referencia | Regla aplicada |
 | :--- | :--- | :--- |
-| Context and Ecosystem Diagrams (`DRN`) | Wiegers & Beatty (2013), Cap. 5; Beatty & Chen (2012), Caps. 7–8; `ISO/IEC/IEEE 29148` Sec. 5.2.6 | Draw solid directional arrows for data flows. Point each arrow from sender to receiver. Match all role codes to the text. |
-| Use Case and Package Diagrams (`DRU`) | `OMG UML 2.5.1` Secs. 7.4, 18.1.3.2, 18.1.3.3; Cockburn (2001); Fowler (2004), Cap. 9 | Use `«include»` only for necessary behavior. Use `«extend»` for conditional flows, from extension to base. Point package dependencies from client to supplier. |
-| Conceptual Domain Model (`DRU` and `DRS`) | Larman (2004), Cap. 9; Wiegers & Beatty (2013), Cap. 12; Wiegers & Hokanson (2023), Prácticas #8 y #11; `IREB CPRE` Secs. 4 y 6.3 | Show only conceptual domain classes, attributes, and multiplicities. Do not put code types (`int`, `string`, `DateTime`) in the model. Do not leave empty boxes in a baseline. |
-| Low-Fidelity Wireframes (`DRS`) | Wiegers & Hokanson (2023), Práctica #12; Wiegers & Beatty (2013), Cap. 15; Nielsen (1994), Heurísticas #2, #4 y #5; `W3C WCAG 2.1/2.2` Secs. 1.3.1 y 3.3.2 | Match buttons, fields, permissions, and states to `RS-XX-XX` and `RN-XX`. Prevent incorrect actions before consent. Give clear, unique labels for screen readers. |
-| Domain Rules and Evidence | `DOC-46`, `DOC-47` (Anexos 1 y 2), `DOC-48`, `DOC-50`, and `S2` (`VAL-01` to `VAL-14`) | Follow institutional privacy, direct student validation, periodic reports, and USBI independence rules. |
+| Diagramas de Contexto y Ecosistema (`DRN`) | Wiegers y Beatty (2013), Cap. 5; Beatty y Chen (2012), Caps. 7–8; `ISO/IEC/IEEE 29148` Sec. 5.2.6 | Dibuja flechas sólidas direccionales para flujos de datos. Apunta cada flecha del emisor al receptor. Alinea todos los códigos de rol con el texto. |
+| Diagramas de Casos de Uso y Paquetes (`DRU`) | `OMG UML 2.5.1` Secs. 7.4, 18.1.3.2 y 18.1.3.3; Cockburn (2001); Fowler (2004), Cap. 9 | Usa `«include»` solo para comportamiento obligatorio. Usa `«extend»` para flujos condicionales, del caso extensor al caso base. Apunta dependencias de paquetes del cliente al proveedor. |
+| Modelo Conceptual del Dominio (`DRU` y `DRS`) | Larman (2004), Cap. 9; Wiegers y Beatty (2013), Cap. 12; Wiegers y Hokanson (2023), Prácticas #8 y #11; `IREB CPRE` Secs. 4 y 6.3 | Muestra solo clases conceptuales, atributos de dominio y multiplicidades. No pongas tipos de código (`int`, `string`, `DateTime`) en el modelo. No dejes cuadros vacíos en una línea base. |
+| Prototipos de Baja Fidelidad (`DRS`) | Wiegers y Hokanson (2023), Práctica #12; Wiegers y Beatty (2013), Cap. 15; Nielsen (1994), Heurísticas #2, #4 y #5; `W3C WCAG 2.1/2.2` Secs. 1.3.1 y 3.3.2 | Alinea botones, campos, permisos y estados con `RS-XX-XX` y `RN-XX`. Impide acciones inválidas antes del consentimiento. Usa etiquetas claras y únicas para lectores de pantalla. |
+| Reglas y evidencia del dominio | `DOC-46`, `DOC-47` (Anexos 1 y 2), `DOC-48`, `DOC-50` y `S2` (`VAL-01` a `VAL-14`) | Cumple privacidad institucional, validación directa del estudiante, reportes periódicos e independencia de la USBI. |
 
 ---
 
-## 3. DRN Diagrams (2 Files)
+## 3. Diagramas del DRN (2 Archivos)
 
-### 3.1 Context Diagram (`DRN` Figure 1)
+### 3.1 Diagrama de Contexto (`DRN` Figura 1)
 
-- **Current file:** `DRN/versionBob/Diagrama de contexto.jpg.jpeg`
-- **Target filename:** `DRN/versionBob/diagrama_contexto_drn.png` (or `.pdf`)
+- **Archivo actual:** `DRN/versionBob/Diagrama de contexto.jpg.jpeg`
+- **Nombre destino:** `DRN/versionBob/diagrama_contexto_drn.png` (o `.pdf`)
 
-#### Problems in the Current Diagram
+#### Problemas del diagrama actual
 
-- The arrows for `Docente (ROL-02)` point in the incorrect direction.
-- The arrows for `Administración de la UAT (ROL-04)` point in the incorrect direction.
-- The label `Concentrado Estadístico Mensual` does not match `VAL-10` and `S2-P04`.
-- The labels for `ROL-01`, `ROL-04`, and `ROL-05` have joined or broken text.
-- The diagram uses dashed hollow-triangle `UML` realization arrows and not solid data-flow arrows.
-- The top border shows a partial `Enterprise Architect` frame.
+- Las flechas de `Docente (ROL-02)` apuntan en la dirección incorrecta.
+- Las flechas de `Administración de la UAT (ROL-04)` apuntan en la dirección incorrecta.
+- La etiqueta `Concentrado Estadístico Mensual` no coincide con `VAL-10` ni con `S2-P04`.
+- Las etiquetas de `ROL-01`, `ROL-04` y `ROL-05` tienen texto pegado o roto.
+- El diagrama usa flechas punteadas de realización `UML` (triángulo hueco) y no flechas sólidas de flujo de datos.
+- El borde superior muestra un marco recortado de `Enterprise Architect`.
 
-#### Change Instructions
+#### Instrucciones de cambio
 
-1. Remove the `Enterprise Architect` top frame from the canvas.
-2. Replace all dashed hollow-triangle arrows with solid arrows that have a solid arrowhead.
-3. Keep the system circle in the center with the name `Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (UAT)`.
-4. Keep the five direct actor boxes (`ROL-01` to `ROL-05`) around the system circle.
-5. Set the exact arrows and Spanish labels from the table below:
+1. Elimina el marco superior de `Enterprise Architect` del lienzo.
+2. Reemplaza todas las flechas punteadas de triángulo hueco por flechas sólidas con punta sólida.
+3. Mantén el círculo del sistema al centro con el nombre `Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (UAT)`.
+4. Mantén los cinco cuadros de actores directos (`ROL-01` a `ROL-05`) alrededor del círculo central.
+5. Coloca las flechas y etiquetas exactas en español de la tabla siguiente:
 
-| External Actor | Direction | Exact Spanish Flow Label |
+| Actor externo | Dirección | Etiqueta exacta del flujo en español |
 | :--- | :--- | :--- |
-| `Estudiante en situación de discapacidad (ROL-01)` | Actor $\rightarrow$ System | `Autorización de Consentimiento, Solicitud de Apoyo, Material de Origen, Validación de Formato y Producto, Encuesta de Satisfacción` |
-| `Estudiante en situación de discapacidad (ROL-01)` | System $\rightarrow$ Actor | `Folio y Estado de Solicitud, Material Adaptado, Expediente de Continuidad, Avisos de Contingencia` |
-| `Docente (ROL-02)` | Actor $\rightarrow$ System | `Solicitud de Apoyo / Taller UAT, Material de Origen` |
-| `Docente (ROL-02)` | System $\rightarrow$ Actor | `Notificación Preventiva a Docente, Aviso de Material Adaptado / Taller` |
-| `Coordinación de la UAT (ROL-03)` | Actor $\rightarrow$ System | `Dictamen de Viabilidad, Acuerdo de Ajuste Validado, Enlace Externo, Gestión de Continuidad y Mantenimiento` |
-| `Coordinación de la UAT (ROL-03)` | System $\rightarrow$ Actor | `Alertas de Solicitudes y Consentimiento, Expedientes Activos, Concentrado Estadístico Semestral (anonimizado)` |
-| `Administración de la UAT (ROL-04)` | Actor $\rightarrow$ System | `Prioridad y Delegación, Registro de Bitácora en Sitio (8:00–16:00 h), Reporte de Contingencia de Equipo` |
-| `Administración de la UAT (ROL-04)` | System $\rightarrow$ Actor | `Solicitudes Validadas, Alertas de Consentimiento, Concentrado Estadístico Periódico (anonimizado)` |
-| `Prestador de servicio social (ROL-05)` | Actor $\rightarrow$ System | `Material Adaptado, Registro de Sesión Activa en Sitio, Reporte de Falla / Reparación Interna` |
-| `Prestador de servicio social (ROL-05)` | System $\rightarrow$ Actor | `Vista Técnica Restringida (Folio, Material de Origen y Acuerdo sin PII)` |
+| `Estudiante en situación de discapacidad (ROL-01)` | Actor $\rightarrow$ Sistema | `Autorización de Consentimiento, Solicitud de Apoyo, Material de Origen, Validación de Formato y Producto, Encuesta de Satisfacción` |
+| `Estudiante en situación de discapacidad (ROL-01)` | Sistema $\rightarrow$ Actor | `Folio y Estado de Solicitud, Material Adaptado, Expediente de Continuidad, Avisos de Contingencia` |
+| `Docente (ROL-02)` | Actor $\rightarrow$ Sistema | `Solicitud de Apoyo / Taller UAT, Material de Origen` |
+| `Docente (ROL-02)` | Sistema $\rightarrow$ Actor | `Notificación Preventiva a Docente, Aviso de Material Adaptado / Taller` |
+| `Coordinación de la UAT (ROL-03)` | Actor $\rightarrow$ Sistema | `Dictamen de Viabilidad, Acuerdo de Ajuste Validado, Enlace Externo, Gestión de Continuidad y Mantenimiento` |
+| `Coordinación de la UAT (ROL-03)` | Sistema $\rightarrow$ Actor | `Alertas de Solicitudes y Consentimiento, Expedientes Activos, Concentrado Estadístico Semestral (anonimizado)` |
+| `Administración de la UAT (ROL-04)` | Actor $\rightarrow$ Sistema | `Prioridad y Delegación, Registro de Bitácora en Sitio (8:00–16:00 h), Reporte de Contingencia de Equipo` |
+| `Administración de la UAT (ROL-04)` | Sistema $\rightarrow$ Actor | `Solicitudes Validadas, Alertas de Consentimiento, Concentrado Estadístico Periódico (anonimizado)` |
+| `Prestador de servicio social (ROL-05)` | Actor $\rightarrow$ Sistema | `Material Adaptado, Registro de Sesión Activa en Sitio, Reporte de Falla / Reparación Interna` |
+| `Prestador de servicio social (ROL-05)` | Sistema $\rightarrow$ Actor | `Vista Técnica Restringida (Folio, Material de Origen y Acuerdo sin PII)` |
 
-6. Check that `ROL-04` says `Concentrado Estadístico Periódico` and not `Mensual`.
-7. Save the diagram as `DRN/versionBob/diagrama_contexto_drn.png`.
+6. Comprueba que `ROL-04` diga `Concentrado Estadístico Periódico` y no `Mensual`.
+7. Guarda el diagrama como `DRN/versionBob/diagrama_contexto_drn.png`.
 
 ---
 
-### 3.2 Ecosystem Diagram (`DRN` Figure 2)
+### 3.2 Diagrama de Ecosistema (`DRN` Figura 2)
 
-- **Current file:** `DRN/versionBob/Diagrama de ecosistema.jpg.jpeg`
-- **Target filename:** `DRN/versionBob/diagrama_ecosistema_drn.png` (or `.pdf`)
+- **Archivo actual:** `DRN/versionBob/Diagrama de ecosistema.jpg.jpeg`
+- **Nombre destino:** `DRN/versionBob/diagrama_ecosistema_drn.png` (o `.pdf`)
 
-#### Problems in the Current Diagram
+#### Problemas del diagrama actual
 
-- The box `Infraestructura DGTI / Cuentas UV` shows `ROL-07` and not `ROL-06`.
-- The diagram does not show external consultative allies (`Sala Braille de la Escuela Normal`, `S2-P14`).
-- The diagram does not show conditioned external requesters (`ROL-07`, `AA-10`, `OUT-06`).
-- The `USBI / DGB` box does not state its independent operation (`RN-08b`, `VAL-09`).
-- The diagram uses `UML` realization arrows and has a partial `Enterprise Architect` border.
+- El cuadro `Infraestructura DGTI / Cuentas UV` muestra `ROL-07` y no `ROL-06`.
+- El diagrama no muestra a los aliados consultivos externos (`Sala Braille de la Escuela Normal`, `S2-P14`).
+- El diagrama no muestra a los solicitantes externos condicionados (`ROL-07`, `AA-10`, `OUT-06`).
+- El cuadro `USBI / DGB` no indica su operación independiente (`RN-08b`, `VAL-09`).
+- El diagrama usa flechas de realización `UML` y conserva un borde recortado de `Enterprise Architect`.
 
-#### Change Instructions
+#### Instrucciones de cambio
 
-1. Remove the `Enterprise Architect` top border from the canvas.
-2. Replace all dashed hollow-triangle arrows with simple solid or dashed connector lines with open arrowheads.
-3. Change the role label on `Infraestructura DGTI / Cuentas UV` from `ROL-07` to `ROL-06`.
-4. Put all institutional UV dependencies inside the `ROL-06` group:
+1. Elimina el borde superior de `Enterprise Architect` del lienzo.
+2. Reemplaza todas las flechas punteadas de triángulo hueco por líneas conectoras sólidas o punteadas con punta abierta.
+3. Cambia el código de rol en `Infraestructura DGTI / Cuentas UV` de `ROL-07` a `ROL-06`.
+4. Coloca todas las dependencias institucionales UV dentro del grupo `ROL-06`:
    - `CENDHIU / PUEI (ROL-06)`
    - `DGAE (ROL-06 — diferido a Entrega Subsecuente, AA-01 / AA-05)`
    - `DGTI / Cuentas UV y Lineamientos WCAG (ROL-06 — DE-04)`
    - `Dirección FEI (ROL-06)`
    - `ProFA (ROL-06 — fuera de alcance, OUT-07)`
    - `USBI / DGB (ROL-06 — instancia independiente; solo recomendación, RN-08b)`
-5. Add a box outside the system boundary with the label `Aliados consultivos externos (p. ej., Sala Braille de la Escuela Normal — S2-P14)`.
-6. Connect that box with a dashed line to `Coordinación de la UAT (ROL-03)` with the label `Consulta externa registrada en CU-03 (FA-02)`.
-7. Add a dashed box outside the system boundary with the label `Solicitante externo (ROL-07 — condicionado a AA-10 / OUT-06)`.
-8. Save the diagram as `DRN/versionBob/diagrama_ecosistema_drn.png`.
+5. Agrega un cuadro fuera de la frontera del sistema con la etiqueta `Aliados consultivos externos (p. ej., Sala Braille de la Escuela Normal — S2-P14)`.
+6. Conecta ese cuadro con una línea punteada hacia `Coordinación de la UAT (ROL-03)`.
+7. Coloca la etiqueta `Consulta externa registrada en CU-03 (FA-02)` sobre esa línea.
+8. Agrega un cuadro con borde punteado fuera de la frontera del sistema con la etiqueta `Solicitante externo (ROL-07 — condicionado a AA-10 / OUT-06)`.
+9. Guarda el diagrama como `DRN/versionBob/diagrama_ecosistema_drn.png`.
 
 ---
 
-## 4. DRU Use Case and Package Diagrams (4 Files)
+## 4. Diagramas de Casos de Uso y Paquetes del DRU (4 Archivos)
 
-> **NOTE:** In `UML 2.5.1`, an `«extend»` arrow starts at the extension use case and points to the base use case. Draw it as a dashed line with an open arrowhead (`- - - >`).
+> **NOTA:** En `UML 2.5.1`, toda flecha `«extend»` parte del caso extensor y apunta al caso base. Dibújala como línea punteada con punta abierta (`- - - >`).
 
-### 4.1 Package 1 Diagram (`DRU` Figure 1)
+### 4.1 Diagrama del Paquete 1 (`DRU` Figura 1)
 
-- **Current file:** `DRU/versionBob/Paquete 1.png`
-- **Target filename:** `DRU/versionBob/paquete1_recepcion_continuidad.png`
+- **Archivo actual:** `DRU/versionBob/Paquete 1.png`
+- **Nombre destino:** `DRU/versionBob/paquete1_recepcion_continuidad.png`
 
-#### Problems in the Current Diagram
+#### Problemas del diagrama actual
 
-- The arrow between `CU-07` and `CU-01` uses `«include»` and points from `CU-07` to `CU-01`.
-- The oval for `CU-02` says `CU-02: Dar apoyo docente` and not `CU-02: Solicitar apoyo docente`.
+- La flecha entre `CU-07` y `CU-01` usa `«include»` y apunta de `CU-07` a `CU-01`.
+- El óvalo de `CU-02` dice `CU-02: Dar apoyo docente` y no `CU-02: Solicitar apoyo docente`.
 
-#### Change Instructions
+#### Instrucciones de cambio
 
-1. Change the label of `CU-02` to `CU-02: Solicitar apoyo docente`.
-2. Remove the `«include»` arrow from `CU-07` to `CU-01`.
-3. Draw a dashed arrow with an open arrowhead from `CU-01` to `CU-07`.
-4. Put the label `«extend»` on that arrow.
-5. Add an extension point note `Punto de extensión: FA-01 (nuevo apoyo)` inside or near `CU-07`.
-6. Check that `CU-01`, `CU-02`, and `CU-07` have these exact names:
+1. Cambia la etiqueta de `CU-02` a `CU-02: Solicitar apoyo docente`.
+2. Elimina la flecha `«include»` que va de `CU-07` a `CU-01`.
+3. Dibuja una flecha punteada con punta abierta desde `CU-01` hasta `CU-07`.
+4. Coloca la etiqueta `«extend»` sobre esa flecha.
+5. Agrega la nota `Punto de extensión: FA-01 (nuevo apoyo)` dentro o junto a `CU-07`.
+6. Comprueba que `CU-01`, `CU-02` y `CU-07` tengan estos nombres exactos:
    - `CU-01: Solicitar ajuste razonable`
    - `CU-02: Solicitar apoyo docente`
    - `CU-07: Dar continuidad intersemestral`
-7. Save the diagram as `DRU/versionBob/paquete1_recepcion_continuidad.png`.
+7. Guarda el diagrama como `DRU/versionBob/paquete1_recepcion_continuidad.png`.
 
 ---
 
-### 4.2 Package 2 Diagram (`DRU` Figure 2)
+### 4.2 Diagrama del Paquete 2 (`DRU` Figura 2)
 
-- **Current file:** `DRU/versionBob/Paquete 2 Produccion y validacion.png`
-- **Target filename:** `DRU/versionBob/paquete2_produccion_validacion.png`
+- **Archivo actual:** `DRU/versionBob/Paquete 2 Produccion y validacion.png`
+- **Nombre destino:** `DRU/versionBob/paquete2_produccion_validacion.png`
 
-#### Problems in the Current Diagram
+#### Problemas del diagrama actual
 
-- The arrow between `CU-05` and `CU-09` uses `«include»` and points from `CU-05` to `CU-09`.
-- The oval for `CU-09` says `CU-09: Registrar contingencia técnica` and not `CU-09: Gestionar contingencia técnica`.
-- `Docente (ROL-02)` has no association line to `CU-03` for the teacher workshop flow (`FA-04`).
-- Some association lines cross over use case ovals.
+- La flecha entre `CU-05` y `CU-09` usa `«include»` y apunta de `CU-05` a `CU-09`.
+- El óvalo de `CU-09` dice `CU-09: Registrar contingencia técnica` y no `CU-09: Gestionar contingencia técnica`.
+- `Docente (ROL-02)` no tiene línea de asociación con `CU-03` para el flujo de talleres docentes (`FA-04`).
+- Algunas líneas de asociación cruzan por encima de los óvalos.
 
-#### Change Instructions
+#### Instrucciones de cambio
 
-1. Change the label of `CU-09` to `CU-09: Gestionar contingencia técnica`.
-2. Remove the `«include»` arrow from `CU-05` to `CU-09`.
-3. Draw a dashed arrow with an open arrowhead from `CU-09` to `CU-05`.
-4. Put the label `«extend»` on that arrow.
-5. Add an extension point note `Punto de extensión: EX-01 (falla de equipo)` inside or near `CU-05`.
-6. Add actor `Docente (ROL-02)` on the right side as a secondary actor.
-7. Connect `Docente (ROL-02)` to `CU-03: Validar solicitud` with a solid line.
-8. Put the label `(FA-04 talleres)` on that line.
-9. Move the actor icons so no association line crosses over an oval.
-10. Check all use case names in Package 2:
+1. Cambia la etiqueta de `CU-09` a `CU-09: Gestionar contingencia técnica`.
+2. Elimina la flecha `«include»` que va de `CU-05` a `CU-09`.
+3. Dibuja una flecha punteada con punta abierta desde `CU-09` hasta `CU-05`.
+4. Coloca la etiqueta `«extend»` sobre esa flecha.
+5. Agrega la nota `Punto de extensión: EX-01 (falla de equipo)` dentro o junto a `CU-05`.
+6. Agrega el actor `Docente (ROL-02)` en el lado derecho como actor secundario.
+7. Conecta `Docente (ROL-02)` con `CU-03: Validar solicitud` con una línea sólida.
+8. Coloca la etiqueta `(FA-04 talleres)` sobre esa línea.
+9. Mueve los iconos de actores para que ninguna línea cruce por encima de un óvalo.
+10. Comprueba todos los nombres de casos de uso del Paquete 2:
    - `CU-03: Validar solicitud`
    - `CU-04: Delegar solicitud`
    - `CU-05: Elaborar material adaptado`
    - `CU-06: Revisar material adaptado`
-   - `CU-09: Gestionar contingencia técnica` (external reference from Package 3)
-11. Save the diagram as `DRU/versionBob/paquete2_produccion_validacion.png`.
+   - `CU-09: Gestionar contingencia técnica` (referencia externa del Paquete 3)
+11. Guarda el diagrama como `DRU/versionBob/paquete2_produccion_validacion.png`.
 
 ---
 
-### 4.3 Package 3 Diagram (`DRU` Figure 3)
+### 4.3 Diagrama del Paquete 3 (`DRU` Figura 3)
 
-- **Current file:** `DRU/versionBob/Paquete 3 Operación en Sitio y Reportes.png`
-- **Target filename:** `DRU/versionBob/paquete3_sitio_reportes.png`
+- **Archivo actual:** `DRU/versionBob/Paquete 3 Operación en Sitio y Reportes.png`
+- **Nombre destino:** `DRU/versionBob/paquete3_sitio_reportes.png`
 
-#### Problems in the Current Diagram
+#### Problemas del diagrama actual
 
-- The arrow between `CU-08` and `CU-09` uses `«include»` and points from `CU-08` to `CU-09`.
-- The oval for `CU-09` says `CU-09: Registrar contingencia técnica` and not `CU-09: Gestionar contingencia técnica`.
-- Association lines cross each other near the actors.
+- La flecha entre `CU-08` y `CU-09` usa `«include»` y apunta de `CU-08` a `CU-09`.
+- El óvalo de `CU-09` dice `CU-09: Registrar contingencia técnica` y no `CU-09: Gestionar contingencia técnica`.
+- Las líneas de asociación se cruzan cerca de los actores.
 
-#### Change Instructions
+#### Instrucciones de cambio
 
-1. Change the label of `CU-09` to `CU-09: Gestionar contingencia técnica`.
-2. Remove the `«include»` arrow from `CU-08` to `CU-09`.
-3. Draw a dashed arrow with an open arrowhead from `CU-09` to `CU-08`.
-4. Put the label `«extend»` on that arrow.
-5. Add an extension point note `Punto de extensión: FA-02 (anomalía en devolución)` inside or near `CU-08`.
-6. Check all use case names in Package 3:
+1. Cambia la etiqueta de `CU-09` a `CU-09: Gestionar contingencia técnica`.
+2. Elimina la flecha `«include»` que va de `CU-08` a `CU-09`.
+3. Dibuja una flecha punteada con punta abierta desde `CU-09` hasta `CU-08`.
+4. Coloca la etiqueta `«extend»` sobre esa flecha.
+5. Agrega la nota `Punto de extensión: FA-02 (anomalía en devolución)` dentro o junto a `CU-08`.
+6. Comprueba todos los nombres de casos de uso del Paquete 3:
    - `CU-08: Registrar uso presencial`
    - `CU-09: Gestionar contingencia técnica`
    - `CU-10: Generar concentrado estadístico`
-7. Move the actor lines so lines do not overlap text labels.
-8. Save the diagram as `DRU/versionBob/paquete3_sitio_reportes.png`.
+7. Mueve las líneas de los actores para que no tapen ninguna etiqueta de texto.
+8. Guarda el diagrama como `DRU/versionBob/paquete3_sitio_reportes.png`.
 
 ---
 
-### 4.4 Use Case Packages Overview Diagram (`DRU` Figure 4)
+### 4.4 Diagrama General de Paquetes de Casos de Uso (`DRU` Figura 4)
 
-- **Current file:** `DRU/versionBob/Paquete Casosde uso.png`
-- **Target filename:** `DRU/versionBob/diagrama_paquetes_cu.png`
+- **Archivo actual:** `DRU/versionBob/Paquete Casosde uso.png`
+- **Nombre destino:** `DRU/versionBob/diagrama_paquetes_cu.png`
 
-#### Problems in the Current Diagram
+#### Problemas del diagrama actual
 
-- `Paquete 2` has extra items: `+ Paquete 3: Operación en Sitio y Reportes`, an empty `+` oval, and `+ Use Case1`.
-- `Paquete 3` has two empty `+` boundary icons.
-- `CU-02` and `CU-09` have old names.
-- The dependency arrow points from `Paquete 2` to `Paquete 3` with the incorrect text `CU-05 incluye CU-09`.
+- `Paquete 2` tiene elementos sobrantes: `+ Paquete 3: Operación en Sitio y Reportes`, un óvalo vacío `+` y `+ Use Case1`.
+- `Paquete 3` tiene dos iconos vacíos de frontera `+`.
+- `CU-02` y `CU-09` conservan nombres antiguos.
+- La flecha de dependencia apunta de `Paquete 2` a `Paquete 3` con el texto incorrecto `CU-05 incluye CU-09`.
 
-#### Change Instructions
+#### Instrucciones de cambio
 
-1. Remove `+ Paquete 3: Operación en Sitio y Reportes`, the empty `+` oval, and `+ Use Case1` from `Paquete 2`.
-2. Remove the two empty `+` icons from `Paquete 3`.
-3. Change `CU-02: Dar apoyo docente` to `CU-02: Solicitar apoyo docente` inside `Paquete 1`.
-4. Change `CU-09: Registrar contingencia técnica` to `CU-09: Gestionar contingencia técnica` inside `Paquete 3`.
-5. Remove the `«use»` arrow from `Paquete 2` to `Paquete 3`.
-6. Draw a dashed dependency arrow with an open arrowhead from `Paquete 3` to `Paquete 2`.
-7. Put the label `«extend» (CU-09 extiende a CU-05 en EX-01)` on that arrow.
-8. Keep exactly these items inside each package:
+1. Elimina `+ Paquete 3: Operación en Sitio y Reportes`, el óvalo vacío `+` y `+ Use Case1` de `Paquete 2`.
+2. Elimina los dos iconos vacíos `+` de `Paquete 3`.
+3. Cambia `CU-02: Dar apoyo docente` a `CU-02: Solicitar apoyo docente` dentro de `Paquete 1`.
+4. Cambia `CU-09: Registrar contingencia técnica` a `CU-09: Gestionar contingencia técnica` dentro de `Paquete 3`.
+5. Elimina la flecha `«use»` que va de `Paquete 2` a `Paquete 3`.
+6. Dibuja una flecha punteada de dependencia con punta abierta desde `Paquete 3` hasta `Paquete 2`.
+7. Coloca la etiqueta `«extend» (CU-09 extiende a CU-05 en EX-01)` sobre esa flecha.
+8. Mantén exactamente estos elementos en cada paquete:
    - `Paquete 1: Recepción y Continuidad`: `CU-01`, `CU-02`, `CU-07`.
    - `Paquete 2: Producción y Validación`: `CU-03`, `CU-04`, `CU-05`, `CU-06`.
    - `Paquete 3: Operación en Sitio y Reportes`: `CU-08`, `CU-09`, `CU-10`.
-9. Save the diagram as `DRU/versionBob/diagrama_paquetes_cu.png`.
+9. Guarda el diagrama como `DRU/versionBob/diagrama_paquetes_cu.png`.
 
 ---
 
-## 5. Conceptual Domain Model (`DRU` Figure 5 and `DRS` Figure 1)
+## 5. Modelo Conceptual del Dominio (`DRU` Figura 5 y `DRS` Figura 1)
 
-- **Current DRU file:** `DRU/versionBob/ModeloConceptual.jpg`
-- **Current DRS state:** Empty `\framebox` box (`Espacio Reservado`) in `DRS/versionBob/DRSversionBob.tex`
-- **Target files:** Use one identical high-resolution diagram in both locations:
-  - `DRU/versionBob/modelo_conceptual_dominio.png` (or `.pdf`)
-  - `DRS/versionBob/modelo_conceptual_dominio.png` (or `.pdf`)
+- **Archivo actual en DRU:** `DRU/versionBob/ModeloConceptual.jpg`
+- **Estado actual en DRS:** Cuadro vacío `\framebox` (`Espacio Reservado`) en `DRS/versionBob/DRSversionBob.tex`
+- **Archivos destino:** Usa un mismo diagrama de alta resolución en ambos documentos:
+  - `DRU/versionBob/modelo_conceptual_dominio.png` (o `.pdf`)
+  - `DRS/versionBob/modelo_conceptual_dominio.png` (o `.pdf`)
 
-> **NOTE:** Do not put code data types (`int`, `string`, `bool`, `DateTime`, `TimeSpan`, `List<...>`) or `«property»` operations in a conceptual model. Show only class names, conceptual attribute names, association names, and multiplicities.
+> **NOTA:** No pongas tipos de datos de código (`int`, `string`, `bool`, `DateTime`, `TimeSpan`, `List<...>`) ni operaciones `«property»` en un modelo conceptual. Muestra solo nombres de clases, atributos conceptuales, asociaciones y multiplicidades.
 
-#### Problems in the Current Diagram
+#### Problemas del diagrama actual
 
-- The diagram has only 11 entities and does not include the 12th entity `EquipoEspecializado`.
-- Every class has C# data types and `«property»` methods.
-- `ReporteDeContingenciaDeEquipo` does not have `FechaHoraDeteccion` and `FechaHoraDiagnosticoResolucion` (`ME-04`).
-- `RegistroDeBitacoraEnSitio` does not have `VerificacionDevolucion` (`RN-10d`, `RS-08-02`).
-- `ConcentradoEstadisticoDeServicios` still has the old attribute `TipoCorteMensualOSemestral` (`VAL-10`).
-- Four multiplicities do not match `DRU` Section 4.1 (`AutorizacionDeConsentimiento`, `MaterialDeOrigen`, `AcuerdoDeAjusteValidado`, `EncuestaDeSatisfaccion`).
-- `DRS` Figure 1 has no diagram image at all.
+- El diagrama tiene solo 11 entidades y no incluye la entidad 12 (`EquipoEspecializado`).
+- Cada clase contiene tipos de datos de C# y métodos `«property»`.
+- `ReporteDeContingenciaDeEquipo` no tiene `FechaHoraDeteccion` ni `FechaHoraDiagnosticoResolucion` (`ME-04`).
+- `RegistroDeBitacoraEnSitio` no tiene `VerificacionDevolucion` (`RN-10d`, `RS-08-02`).
+- `ConcentradoEstadisticoDeServicios` conserva el atributo antiguo `TipoCorteMensualOSemestral` (`VAL-10`).
+- Cuatro multiplicidades no coinciden con `DRU` Sección 4.1 (`AutorizacionDeConsentimiento`, `MaterialDeOrigen`, `AcuerdoDeAjusteValidado` y `EncuestaDeSatisfaccion`).
+- `DRS` Figura 1 no tiene imagen del diagrama.
 
-#### Change Instructions
+#### Instrucciones de cambio
 
-1. Remove all C# types (`int`, `string`, `bool`, `DateTime`, `TimeSpan`, `List<...>`) from every class.
-2. Remove the full operations section (`«property» ...()`) from every class.
-3. Add the 12th entity box with the exact name `EquipoEspecializado` and these 5 attributes:
+1. Elimina todos los tipos de C# (`int`, `string`, `bool`, `DateTime`, `TimeSpan`, `List<...>`) de cada clase.
+2. Elimina la sección completa de operaciones (`«property» ...()`) de cada clase.
+3. Agrega el cuadro de la entidad 12 con el nombre exacto `EquipoEspecializado` y estos 5 atributos:
    - `IdEquipoEspecializado`
    - `NombreOTipoEquipo`
    - `CategoriaRecurso`
    - `RegionAdscripcion`
-   - `EstadoEquipo` *(3 values: `“Disponible”`, `“En uso en sitio”`, `“En revisión / mantenimiento”`)*
-4. Update the attributes of `ReporteDeContingenciaDeEquipo`:
-   - Remove `FechaReporte`.
-   - Add `FechaHoraDeteccion`.
-   - Add `FechaHoraDiagnosticoResolucion`.
-   - Keep `IdReporteContingencia`, `ObservacionesFalla`, `ViaAtencionTecnica`, and `AccionContingencia`.
-5. Add `VerificacionDevolucion` to `RegistroDeBitacoraEnSitio`.
-6. Change `TipoCorteMensualOSemestral` to `TipoCortePeriodico` in `ConcentradoEstadisticoDeServicios`.
-7. Make sure all 12 classes are in the diagram with these exact names:
+   - `EstadoEquipo` *(3 valores: `“Disponible”`, `“En uso en sitio”`, `“En revisión / mantenimiento”`)*
+4. Actualiza los atributos de `ReporteDeContingenciaDeEquipo`:
+   - Elimina `FechaReporte`.
+   - Agrega `FechaHoraDeteccion`.
+   - Agrega `FechaHoraDiagnosticoResolucion`.
+   - Mantén `IdReporteContingencia`, `ObservacionesFalla`, `ViaAtencionTecnica` y `AccionContingencia`.
+5. Agrega `VerificacionDevolucion` a `RegistroDeBitacoraEnSitio`.
+6. Cambia `TipoCorteMensualOSemestral` a `TipoCortePeriodico` en `ConcentradoEstadisticoDeServicios`.
+7. Comprueba que las 12 clases aparezcan con estos nombres exactos:
    1. `SolicitudDeApoyo`
    2. `AutorizacionDeConsentimiento`
    3. `MaterialDeOrigen`
@@ -289,33 +290,33 @@ Every change in this guide comes from an industry standard or a course textbook 
    10. `ReporteDeContingenciaDeEquipo`
    11. `RegistroDeBitacoraEnSitio`
    12. `ConcentradoEstadisticoDeServicios`
-8. Draw all 15 associations with the exact labels and multiplicities from the table below:
+8. Dibuja las 15 asociaciones con las etiquetas y multiplicidades exactas de la tabla siguiente:
 
-| Class A | Mult. A | Association Label | Mult. B | Class B | Line Style |
+| Clase A | Mult. A | Etiqueta de asociación | Mult. B | Clase B | Estilo de línea |
 | :--- | :---: | :--- | :---: | :--- | :--- |
-| `AutorizacionDeConsentimiento` | `0..1` | `respalda` | `1..*` | `SolicitudDeApoyo` | Solid |
-| `SolicitudDeApoyo` | `1` | `incluye` | `0..1` | `MaterialDeOrigen` | Solid |
-| `SolicitudDeApoyo` | `1` | `formaliza en CU-03/04` | `0..1` | `AcuerdoDeAjusteValidado` | Solid |
-| `AcuerdoDeAjusteValidado` | `1` | `guía en CU-05` | `0..*` | `MaterialAdaptado` | Solid |
-| `SolicitudDeApoyo` | `1` | `evalúa en CU-06` | `0..1` | `EncuestaDeSatisfaccion` | Solid |
-| `ReporteDeContingenciaDeEquipo` | `0..*` | `afecta en CU-09` | `0..*` | `SolicitudDeApoyo` | Solid |
-| `ExpedienteDeContinuidad` | `1` | `conserva historial` | `0..*` | `AcuerdoDeAjusteValidado` | Solid |
-| `ExpedienteDeContinuidad` | `1` | `genera en CU-07` | `0..*` | `NotificacionPreventivaADocente` | Solid |
-| `MaterialAdaptado` | `0..*` | `emplea en CU-05` | `0..1` | `EquipoEspecializado` | Solid |
-| `ReporteDeContingenciaDeEquipo` | `0..*` | `reporta en CU-09` | `1` | `EquipoEspecializado` | Solid |
-| `RegistroDeBitacoraEnSitio` | `0..*` | `registra uso en CU-08` | `1` | `EquipoEspecializado` | Solid |
-| `ConcentradoEstadisticoDeServicios` | `1` | `consolida CU-10` | `0..*` | `SolicitudDeApoyo` | Dashed (`«use»`) |
-| `ConcentradoEstadisticoDeServicios` | `1` | `resume anónim.` | `0..*` | `EncuestaDeSatisfaccion` | Dashed (`«use»`) |
-| `ConcentradoEstadisticoDeServicios` | `1` | `agrega CU-08` | `0..*` | `RegistroDeBitacoraEnSitio` | Dashed (`«use»`) |
-| `ConcentradoEstadisticoDeServicios` | `1` | `contabiliza` | `0..*` | `ReporteDeContingenciaDeEquipo` | Dashed (`«use»`) |
+| `AutorizacionDeConsentimiento` | `0..1` | `respalda` | `1..*` | `SolicitudDeApoyo` | Sólida |
+| `SolicitudDeApoyo` | `1` | `incluye` | `0..1` | `MaterialDeOrigen` | Sólida |
+| `SolicitudDeApoyo` | `1` | `formaliza en CU-03/04` | `0..1` | `AcuerdoDeAjusteValidado` | Sólida |
+| `AcuerdoDeAjusteValidado` | `1` | `guía en CU-05` | `0..*` | `MaterialAdaptado` | Sólida |
+| `SolicitudDeApoyo` | `1` | `evalúa en CU-06` | `0..1` | `EncuestaDeSatisfaccion` | Sólida |
+| `ReporteDeContingenciaDeEquipo` | `0..*` | `afecta en CU-09` | `0..*` | `SolicitudDeApoyo` | Sólida |
+| `ExpedienteDeContinuidad` | `1` | `conserva historial` | `0..*` | `AcuerdoDeAjusteValidado` | Sólida |
+| `ExpedienteDeContinuidad` | `1` | `genera en CU-07` | `0..*` | `NotificacionPreventivaADocente` | Sólida |
+| `MaterialAdaptado` | `0..*` | `emplea en CU-05` | `0..1` | `EquipoEspecializado` | Sólida |
+| `ReporteDeContingenciaDeEquipo` | `0..*` | `reporta en CU-09` | `1` | `EquipoEspecializado` | Sólida |
+| `RegistroDeBitacoraEnSitio` | `0..*` | `registra uso en CU-08` | `1` | `EquipoEspecializado` | Sólida |
+| `ConcentradoEstadisticoDeServicios` | `1` | `consolida CU-10` | `0..*` | `SolicitudDeApoyo` | Punteada (`«use»`) |
+| `ConcentradoEstadisticoDeServicios` | `1` | `resume anónim.` | `0..*` | `EncuestaDeSatisfaccion` | Punteada (`«use»`) |
+| `ConcentradoEstadisticoDeServicios` | `1` | `agrega CU-08` | `0..*` | `RegistroDeBitacoraEnSitio` | Punteada (`«use»`) |
+| `ConcentradoEstadisticoDeServicios` | `1` | `contabiliza` | `0..*` | `ReporteDeContingenciaDeEquipo` | Punteada (`«use»`) |
 
-9. Save the identical diagram for both `DRU` Figure 5 and `DRS` Figure 1.
+9. Guarda el mismo diagrama final para `DRU` Figura 5 y para `DRS` Figura 1.
 
 ---
 
-## 6. DRS Low-Fidelity Wireframes (5 Files)
+## 6. Prototipos de Baja Fidelidad del DRS (5 Archivos)
 
-> **NOTE:** Use only the official Spanish state names from `DRU` Table 17 on all screens:
+> **NOTA:** Usa solo los nombres oficiales de estado de `DRU` Tabla 17 en todas las pantallas:
 > 1. `“Pendiente de consentimiento del estudiante”`
 > 2. `“En espera de evaluación y validación”`
 > 3. `“No viable técnicamente / Orientada”`
@@ -326,142 +327,142 @@ Every change in this guide comes from an industry standard or a course textbook 
 > 8. `“En reajuste por retroalimentación”`
 > 9. `“Entregada y validada”`
 
-### 6.1 Screen 1 — Consent and Request Capture (`CU-01`, `DRS` Figure 2)
+### 6.1 Pantalla 1 — Consentimiento y Captura de Solicitud (`CU-01`, `DRS` Figura 2)
 
-- **File:** `DRS/versionBob/PantallaCU-01.png`
+- **Archivo:** `DRS/versionBob/PantallaCU-01.png`
 
-#### Problems in the Current Wireframe
+#### Problemas del prototipo actual
 
-- The header says `Solicitar apoyo para ajustes razonables` and not `Solicitar ajuste razonable`.
-- The screen does not have a `Material de Origen` file upload control or a no-file option (`FA-04`, `RS-01-04`).
-- The screen does not have a `Preferencias iniciales de formato` field (`RS-01-04`).
-- The screen does not have a summary step, a confirm button, or a cancel button (`RS-01-07`, `RS-01-09`).
-- The `Autorizar notificación a docente` switch is active before the student gives consent (`RN-02b`).
-- Two buttons show the English word `Search`.
+- El encabezado dice `Solicitar apoyo para ajustes razonables` y no `Solicitar ajuste razonable`.
+- La pantalla no tiene control para adjuntar `Material de Origen` ni opción sin archivo (`FA-04`, `RS-01-04`).
+- La pantalla no tiene campo `Preferencias iniciales de formato` (`RS-01-04`).
+- La pantalla no tiene vista de resumen, botón de confirmación ni botón de cancelación (`RS-01-07`, `RS-01-09`).
+- El interruptor `Autorizar notificación a docente` aparece activo antes de que el estudiante dé su consentimiento (`RN-02b`).
+- Dos botones muestran la palabra en inglés `Search`.
 
-#### Change Instructions
+#### Instrucciones de cambio
 
-1. Change the screen title to `CU-01: Solicitar ajuste razonable`.
-2. Replace every `Search` button with a Spanish label (`Buscar` or a standard selector).
-3. Show the `Autorizar notificación a docente` switch as not active until the student accepts the privacy notice (`RS-01-01`, `RS-01-06`).
-4. Add a `Material de Origen (opcional)` file upload box with a checkbox `Solicitar orientación sin adjuntar archivo (FA-04)`.
-5. Add a text field with the label `Preferencias iniciales de formato`.
-6. Keep zero fields for medical diagnoses, certificates, photos, or videos (`RS-01-03`).
-7. Add a short confirmation panel `Resumen de solicitud y consentimiento` with two buttons: `Confirmar registro` and `Cancelar (descartar datos)`.
-8. Save the wireframe as `DRS/versionBob/PantallaCU-01.png`.
-
----
-
-### 6.2 Screen 2 — Viability Assessment and Validation (`CU-03`, `DRS` Figure 3)
-
-- **File:** `DRS/versionBob/PantallaCU-03.png`
-
-#### Problems in the Current Wireframe
-
-- The button `Marcar validada por el estudiante` is on the `ROL-03` screen, which does not match `RN-01a` and `RS-03-02`.
-- The screen does not have fields for `Sugerencia técnica de formato`, `Motivo de inviabilidad y orientación` (`FA-01`), or `Enlace con dependencias o aliados consultivos` (`FA-02`).
-- The screen does not show the teacher workshop closure option (`FA-04`, `RS-03-05`).
-- The screen has English template text (`Card content`, `More`).
-
-#### Change Instructions
-
-1. Remove the English template text `Card content` and `More`.
-2. Remove the button `Marcar validada por el estudiante` from this `ROL-03` screen.
-3. Replace that button with `Enviar propuesta de formato a ROL-01 para validación directa`.
-4. Add a field with the label `Sugerencia técnica de formato`.
-5. Add a section `Dictamen no viable (FA-01)` with a necessary field `Motivo técnico y alternativas de orientación` (`RS-03-01`).
-6. Add a section `Enlace externo / aliado consultivo (FA-02)` with fields `Instancia (p. ej., CENDHIU, Sala Braille)`, `Medio`, and `Acuerdo` (`RS-03-04`).
-7. Add an option for teacher workshop requests: `Acordar y cerrar taller/asesoría docente con ROL-02 (FA-04)` (`RS-03-05`).
-8. Save the wireframe as `DRS/versionBob/PantallaCU-03.png`.
+1. Cambia el título de la pantalla a `CU-01: Solicitar ajuste razonable`.
+2. Reemplaza cada botón `Search` por una etiqueta en español (`Buscar` o un selector estándar).
+3. Muestra el interruptor `Autorizar notificación a docente` inactivo hasta que el estudiante acepte el aviso de privacidad (`RS-01-01`, `RS-01-06`).
+4. Agrega un control de carga `Material de Origen (opcional)` con una casilla `Solicitar orientación sin adjuntar archivo (FA-04)`.
+5. Agrega un campo de texto con la etiqueta `Preferencias iniciales de formato`.
+6. Mantén cero campos para diagnósticos médicos, certificados, fotografías o videos (`RS-01-03`).
+7. Agrega un panel breve `Resumen de solicitud y consentimiento` con dos botones: `Confirmar registro` y `Cancelar (descartar datos)`.
+8. Guarda el prototipo como `DRS/versionBob/PantallaCU-01.png`.
 
 ---
 
-### 6.3 Screen 3 — Prioritization and Delegation (`CU-04`, `DRS` Figure 4)
+### 6.2 Pantalla 2 — Dictamen de Viabilidad y Validación (`CU-03`, `DRS` Figura 3)
 
-- **File:** `DRS/versionBob/PantallaCU-04.png`
+- **Archivo:** `DRS/versionBob/PantallaCU-03.png`
 
-#### Problems in the Current Wireframe
+#### Problemas del prototipo actual
 
-- The queue table has template text (`Cell Content 1`, `Cell Content 2`, `Cell Content 3`) and the informal name `Lucy`.
-- The form shows `Fecha límite` and not `Tiempo estimado de entrega (días hábiles)` (`RS-04-03`).
-- The screen does not show the current workload of each `ROL-05` member (`CU-04` step 1).
+- El botón `Marcar validada por el estudiante` está en la pantalla de `ROL-03`, y eso no coincide con `RN-01a` ni con `RS-03-02`.
+- La pantalla no tiene campos para `Sugerencia técnica de formato`, `Motivo de inviabilidad y orientación` (`FA-01`) ni `Enlace con dependencias o aliados consultivos` (`FA-02`).
+- La pantalla no muestra la opción de cierre de talleres docentes (`FA-04`, `RS-03-05`).
+- La pantalla contiene texto de plantilla en inglés (`Card content`, `More`).
 
-#### Change Instructions
+#### Instrucciones de cambio
 
-1. Replace `Cell Content 1/2/3` with real Spanish example rows (for example, `UAT-2026-0014 | Examen de Álgebra | Validada por el estudiante | Alta`).
-2. Replace the name `Lucy` with a general role label (for example, `Prestador de servicio social #1`).
-3. Add a workload indicator next to each `ROL-05` option (for example, `Carga activa: 2 solicitudes`).
-4. Change the field label `Fecha límite` to `Tiempo estimado de entrega (días hábiles)`.
-5. Keep a clear note `Vista técnica restringida: sin datos personales sensibles para ROL-05 (RN-03c)`.
-6. Save the wireframe as `DRS/versionBob/PantallaCU-04.png`.
-
----
-
-### 6.4 Screen 4 — Restricted Technical View and Delivery (`CU-05`, `DRS` Figure 5)
-
-- **File:** `DRS/versionBob/PantallaCU-05.png`
-
-#### Problems in the Current Wireframe
-
-- The screen does not have the `Reportar falla de equipo` button (`EX-01`, `RS-05-02`), but the `DRS` evaluation script tests it here.
-- The screen does not have a download link for `Material de Origen` (`RS-04-02`).
-- The screen does not have a feedback box for `En reajuste por retroalimentación` (`FA-01`, `RS-05-03`).
-- The screen shows non-modeled fields (`Unidades`, `Fecha limite` with no accent).
-
-#### Change Instructions
-
-1. Add a clear button with the label `Reportar falla de equipo (activar CU-09)` (`RS-05-02`).
-2. Add a download button or link with the label `Descargar Material de Origen` (`RS-04-02`).
-3. Add a read-only panel with the label `Observaciones de reajuste del estudiante (FA-01 — sin PII)` (`RS-05-03`).
-4. Remove the `Unidades` field.
-5. Change `Fecha limite` to `Tiempo estimado de entrega (días hábiles)`.
-6. Keep zero student PII fields (`Nombre`, `Matrícula`, `Contacto`, `Condición`) on this screen (`PC-01`, `RN-03c`).
-7. Keep the fields `Material Adaptado (archivo o referencia física)`, `Equipo Especializado utilizado`, and `Notas técnicas`.
-8. Save the wireframe as `DRS/versionBob/PantallaCU-05.png`.
+1. Elimina el texto de plantilla en inglés `Card content` y `More`.
+2. Elimina el botón `Marcar validada por el estudiante` de esta pantalla de `ROL-03`.
+3. Reemplaza ese botón por `Enviar propuesta de formato a ROL-01 para validación directa`.
+4. Agrega un campo con la etiqueta `Sugerencia técnica de formato`.
+5. Agrega una sección `Dictamen no viable (FA-01)` con un campo obligatorio `Motivo técnico y alternativas de orientación` (`RS-03-01`).
+6. Agrega una sección `Enlace externo / aliado consultivo (FA-02)` con los campos `Instancia (p. ej., CENDHIU, Sala Braille)`, `Medio` y `Acuerdo` (`RS-03-04`).
+7. Agrega una opción para solicitudes de taller docente: `Acordar y cerrar taller/asesoría docente con ROL-02 (FA-04)` (`RS-03-05`).
+8. Guarda el prototipo como `DRS/versionBob/PantallaCU-03.png`.
 
 ---
 
-### 6.5 Screen 5 — Student Tracking, Format Confirmation, and Privacy Preference (`ROL-01`, `DRS` Figure 6)
+### 6.3 Pantalla 3 — Priorización y Delegación (`CU-04`, `DRS` Figura 4)
 
-- **File:** `DRS/versionBob/PantallaCU-07CU-03.png`
+- **Archivo:** `DRS/versionBob/PantallaCU-04.png`
 
-#### Problems in the Current Wireframe
+#### Problemas del prototipo actual
 
-- The header says `CU-02 consultar seguimiento`, which is incorrect (`CU-02` is `Solicitar apoyo docente`).
-- The table shows the column header `Estado` two times (`Estado | Solicitud | Estado`). Column 1 has folios `UAT-01` and `UAT-02`.
-- The progress bar uses non-official states (`Recibida`, `En evaluación`, `Validada`, `Lista para entrega`).
-- The screen does not have a button for `ROL-01` to confirm the format (`CU-03` step 4, `RS-03-02`).
-- The bottom dialog box has only a `?` icon and English buttons (`Cancel`, `OK`) with no message text.
+- La tabla de cola tiene texto de plantilla (`Cell Content 1`, `Cell Content 2`, `Cell Content 3`) y el nombre informal `Lucy`.
+- El formulario muestra `Fecha límite` y no `Tiempo estimado de entrega (días hábiles)` (`RS-04-03`).
+- La pantalla no muestra la carga actual de trabajo de cada miembro de `ROL-05` (`CU-04` paso 1).
 
-#### Change Instructions
+#### Instrucciones de cambio
 
-1. Change the header from `CU-02 consultar seguimiento` to `Seguimiento de solicitudes, validación de formato (CU-03) y continuidad (CU-07)`.
-2. Change the first table column header from `Estado` to `Folio` so headers read `Folio | Solicitud | Estado`.
-3. Replace the progress bar states with the exact official states from `DRU` Table 17:
+1. Reemplaza `Cell Content 1/2/3` por filas de ejemplo reales en español (por ejemplo, `UAT-2026-0014 | Examen de Álgebra | Validada por el estudiante | Alta`).
+2. Reemplaza el nombre `Lucy` por una etiqueta general de rol (por ejemplo, `Prestador de servicio social #1`).
+3. Agrega un indicador de carga junto a cada opción de `ROL-05` (por ejemplo, `Carga activa: 2 solicitudes`).
+4. Cambia la etiqueta `Fecha límite` a `Tiempo estimado de entrega (días hábiles)`.
+5. Mantén una nota visible `Vista técnica restringida: sin datos personales sensibles para ROL-05 (RN-03c)`.
+6. Guarda el prototipo como `DRS/versionBob/PantallaCU-04.png`.
+
+---
+
+### 6.4 Pantalla 4 — Vista Técnica Restringida y Entrega (`CU-05`, `DRS` Figura 5)
+
+- **Archivo:** `DRS/versionBob/PantallaCU-05.png`
+
+#### Problemas del prototipo actual
+
+- La pantalla no tiene el botón `Reportar falla de equipo` (`EX-01`, `RS-05-02`), pero el guion de evaluación del `DRS` lo prueba aquí.
+- La pantalla no tiene enlace de descarga para `Material de Origen` (`RS-04-02`).
+- La pantalla no tiene cuadro de observaciones para `En reajuste por retroalimentación` (`FA-01`, `RS-05-03`).
+- La pantalla muestra campos no modelados (`Unidades`, `Fecha limite` sin acento).
+
+#### Instrucciones de cambio
+
+1. Agrega un botón claro con la etiqueta `Reportar falla de equipo (activar CU-09)` (`RS-05-02`).
+2. Agrega un botón o enlace con la etiqueta `Descargar Material de Origen` (`RS-04-02`).
+3. Agrega un panel de solo lectura con la etiqueta `Observaciones de reajuste del estudiante (FA-01 — sin PII)` (`RS-05-03`).
+4. Elimina el campo `Unidades`.
+5. Cambia `Fecha limite` a `Tiempo estimado de entrega (días hábiles)`.
+6. Mantén cero campos de datos personales del estudiante (`Nombre`, `Matrícula`, `Contacto`, `Condición`) en esta pantalla (`PC-01`, `RN-03c`).
+7. Mantén los campos `Material Adaptado (archivo o referencia física)`, `Equipo Especializado utilizado` y `Notas técnicas`.
+8. Guarda el prototipo como `DRS/versionBob/PantallaCU-05.png`.
+
+---
+
+### 6.5 Pantalla 5 — Seguimiento, Confirmación de Formato y Reserva Docente (`ROL-01`, `DRS` Figura 6)
+
+- **Archivo:** `DRS/versionBob/PantallaCU-07CU-03.png`
+
+#### Problemas del prototipo actual
+
+- El encabezado dice `CU-02 consultar seguimiento`, lo cual es incorrecto (`CU-02` es `Solicitar apoyo docente`).
+- La tabla repite el encabezado `Estado` dos veces (`Estado | Solicitud | Estado`). La columna 1 contiene folios `UAT-01` y `UAT-02`.
+- La barra de progreso usa estados fuera del catálogo oficial (`Recibida`, `En evaluación`, `Validada`, `Lista para entrega`).
+- La pantalla no tiene un botón para que `ROL-01` confirme el formato (`CU-03` paso 4, `RS-03-02`).
+- El cuadro de diálogo inferior tiene solo un icono `?` y botones en inglés (`Cancel`, `OK`) sin mensaje.
+
+#### Instrucciones de cambio
+
+1. Cambia el encabezado de `CU-02 consultar seguimiento` a `Seguimiento de solicitudes, validación de formato (CU-03) y continuidad (CU-07)`.
+2. Cambia el encabezado de la primera columna de `Estado` a `Folio` para que diga `Folio | Solicitud | Estado`.
+3. Reemplaza los estados de la barra de progreso por los estados oficiales exactos de `DRU` Tabla 17:
    - `En espera de evaluación y validación`
    - `Validada por el estudiante`
    - `En elaboración`
    - `Lista para revisión del estudiante`
    - `Entregada y validada`
-4. Add a clear action button `Confirmar formato acordado (CU-03)` for requests in state `“En espera de evaluación y validación”` (`RS-03-02`).
-5. Keep the privacy switch `Autorizar / Reservar notificación preventiva a docentes (CU-07, RN-02b)`.
-6. Replace the bottom dialog text with a clear Spanish question: `¿Confirmas el cambio de preferencia de notificación a docentes?`.
-7. Change the dialog button labels to `Cancelar` and `Confirmar`.
-8. Save the wireframe as `DRS/versionBob/PantallaCU-07CU-03.png`.
+4. Agrega un botón claro `Confirmar formato acordado (CU-03)` para solicitudes en estado `“En espera de evaluación y validación”` (`RS-03-02`).
+5. Mantén el interruptor de privacidad `Autorizar / Reservar notificación preventiva a docentes (CU-07, RN-02b)`.
+6. Reemplaza el texto del diálogo inferior por una pregunta clara en español: `¿Confirmas el cambio de preferencia de notificación a docentes?`.
+7. Cambia las etiquetas de los botones del diálogo a `Cancelar` y `Confirmar`.
+8. Guarda el prototipo como `DRS/versionBob/PantallaCU-07CU-03.png`.
 
 ---
 
-## 7. Final Check Before Delivery
+## 7. Lista de Comprobación Final Antes de Entregar
 
-Run this check on all 12 files before you send them to the LaTeX team:
+Aplica esta lista a los 12 archivos antes de enviarlos al equipo de LaTeX:
 
-- [ ] No `Enterprise Architect` borders or watermarks are in any image.
-- [ ] No English words or template text are in any diagram or wireframe.
-- [ ] All `DRN` context arrows point in the correct sender $\rightarrow$ receiver direction with solid arrowheads.
-- [ ] `DGTI` shows `ROL-06` (not `ROL-07`) in the `DRN` Ecosystem Diagram.
-- [ ] All three `DRU` conditional arrows use `«extend»` and point from extension to base (`CU-01` $\rightarrow$ `CU-07`, `CU-09` $\rightarrow$ `CU-05`, `CU-09` $\rightarrow$ `CU-08`).
-- [ ] `CU-02` says `Solicitar apoyo docente` and `CU-09` says `Gestionar contingencia técnica` in every diagram.
-- [ ] The Conceptual Domain Model has all 12 entities, with `EquipoEspecializado`, no C# types, and exact multiplicities.
-- [ ] One identical Conceptual Domain Model image is ready for both `DRU` Figure 5 and `DRS` Figure 1.
-- [ ] All five `DRS` wireframes use official `DRU` Table 17 states and follow `RN-01a`, `RN-02b`, `RN-03c`, and `RS-05-02`.
-- [ ] All filenames use clean ASCII characters with no spaces or double extensions.
+- [ ] Ninguna imagen tiene bordes ni marcas de agua de `Enterprise Architect`.
+- [ ] Ningún diagrama ni prototipo tiene palabras en inglés ni texto de plantilla.
+- [ ] Todas las flechas del Diagrama de Contexto (`DRN`) apuntan en la dirección emisor $\rightarrow$ receptor con punta sólida.
+- [ ] `DGTI` muestra `ROL-06` (no `ROL-07`) en el Diagrama de Ecosistema (`DRN`).
+- [ ] Las tres flechas condicionales del `DRU` usan `«extend»` y apuntan del extensor al base (`CU-01` $\rightarrow$ `CU-07`, `CU-09` $\rightarrow$ `CU-05`, `CU-09` $\rightarrow$ `CU-08`).
+- [ ] `CU-02` dice `Solicitar apoyo docente` y `CU-09` dice `Gestionar contingencia técnica` en todos los diagramas.
+- [ ] El Modelo Conceptual del Dominio tiene las 12 entidades, con `EquipoEspecializado`, cero tipos de C# y multiplicidades exactas.
+- [ ] Existe una misma imagen final del Modelo Conceptual para `DRU` Figura 5 y para `DRS` Figura 1.
+- [ ] Las cinco pantallas del `DRS` usan los estados oficiales de `DRU` Tabla 17 y cumplen `RN-01a`, `RN-02b`, `RN-03c` y `RS-05-02`.
+- [ ] Todos los nombres de archivo usan caracteres ASCII limpios sin espacios ni dobles extensiones.
