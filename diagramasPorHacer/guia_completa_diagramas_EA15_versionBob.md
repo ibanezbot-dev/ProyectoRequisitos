@@ -11,7 +11,7 @@
 
 | # | Documento y ubicación | Diagrama | Tipo en EA 15.0.1514 | Archivo destino | Condición |
 | :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `DRN` Sec. 1.2 (Causa Raíz) | **Diagrama de Ishikawa (Causa-Efecto)** | `Extended > Custom` (`Custom Draw Style`) | `DRN/versionBob/diagrama_ishikawa_drn.png` | **Nuevo** |
+| 1 | `DRN` Sec. 1.2 (Causa Raíz) | **Diagrama de Ishikawa a 3 niveles (Causa-Efecto)** | `Extended > Custom` (`Custom Draw Style`) | `DRN/versionBob/diagrama_ishikawa_drn.png` | **Nuevo** |
 | 2 | `DRN` Sec. 1.3–1.4 (Objetivos) | **Diagrama de Objetivos de Negocio** | `Business Motivation Model` (o `Extended > Requirements`) | `DRN/versionBob/diagrama_objetivos_drn.png` | **Nuevo** |
 | 3 | `DRN` Sec. 2.2, Fig. 1 | **Diagrama de Contexto del Sistema** | `Data Flow Diagrams > Data Flow Diagram` | `DRN/versionBob/diagrama_contexto_drn.png` | **Corregir** |
 | 4 | `DRN` Sec. 2.2, Fig. 2 | **Diagrama de Ecosistema Institucional** | `Extended > Custom` (o `Data Flow Diagram`) | `DRN/versionBob/diagrama_ecosistema_drn.png` | **Corregir** |
@@ -107,72 +107,106 @@ Model
 
 ---
 
-## 1. Diagrama de Ishikawa (Causa-Efecto / Espina de Pescado) — `DRN` Sec. 1.2
+## 1. Diagrama de Ishikawa a 3 Niveles (Causa-Efecto / Espina de Pescado) — `DRN` Sec. 1.2
 
-### 1.1 Cómo debe quedar (contenido exacto de la Línea Base Bob)
+### 1.1 Cómo debe quedar (estructura completa a 3 niveles trazada a la Línea Base Bob)
 
-El Diagrama de Ishikawa complementa visualmente los **5 Por qué** de la Sección 1.2 del `DRN Versión Bob`.
+El Diagrama de Ishikawa complementa visualmente los **5 Por qué** de la Sección 1.2 del `DRN Versión Bob` con una descomposición profunda en **3 niveles**:
 
 - **Cabeza del pez (Efecto / Problema Central, extremo derecho):**  
   `Gestión manual, fragmentada y sin continuidad intersemestral de ajustes razonables en la UAT (~150 solicitudes/periodo con subregistro)`
-- **Seis espinas principales (3 superiores y 3 inferiores) con sus causas y subcausas trazadas a evidencia:**
+- **Nivel 1 (6 espinas mayores diagonales):** 3 categorías arriba y 3 abajo.
+- **Nivel 2 (18 causas secundarias — espinitas horizontales):** 3 por cada categoría, conectadas hacia su espina mayor.
+- **Nivel 3 (36 subcausas raíz específicas — espinitas diagonales menores):** 2 por cada causa secundaria, conectadas hacia su espina horizontal de Nivel 2, cada una respaldada con códigos de evidencia de la Línea Base Bob.
 
-| Posición | Espina principal (Categoría) | Causas secundarias (espinitas horizontales que entran a la espina) | Evidencia Bob |
-| :---: | :--- | :--- | :--- |
-| Arriba 1 | **1. Procesos y Continuidad** | • Sin protocolo operativo entre semestres ni aviso tras admisión<br>• Consultas del Protocolo 2024 inactivas y `DOC-51` sin aplicación<br>• Falta de flujo único de recepción, dictamen y cierre | `RC-R03-01`, `S2-P15`, `S2-P16`, `S2-P18`, `AA-01`, `AA-05` |
-| Arriba 2 | **2. Herramientas y Canales** | • Concentrado y bitácoras manuales en archivos aislados de Word<br>• Sin Expediente de Continuidad digital reutilizable<br>• Canales dispersos (correo, redes, presencial, WhatsApp personal) | `RC-R01-02`, `RC-P03-01`, `E-10`, `S2-P12`, `S2-R7`, `AA-07` |
-| Arriba 3 | **3. Equipamiento e Infraestructura** | • Fallas imprevistas en impresoras Braille y 3D durante producción<br>• Mantenimiento mayor > \$20,000 MXN sin fondo propio (CENDHIU)<br>• USBI (DGB) independiente sin canalización ni seguimiento articulado | `RC-P06-01`, `RC-P10-02`, `E-06`, `E-11`, `S2-P07`, `S2-P08`, `AA-03`, `AA-11` |
-| Abajo 1 | **4. Personas y Cultura** | • Docentes se enteran el primer día y muestran desconocimiento/temor<br>• Estudiantes (discapacidades invisibles) desconocen UAT o temen por su PII<br>• Retrabajo al inferir formatos sin validación directa con `ROL-01` | `RC-P03-02`, `RC-P07-01`, `RC-P09-01`, `E-07`, `S2-P02`, `S2-P16`, `S2-P18`, `RI-04` |
-| Abajo 2 | **5. Medición y Evidencia** | • Subregistro en atenciones grupales por omisión de encuestas<br>• Sin registro de cumplimiento de entrega frente a clases/exámenes<br>• Sin medición de tiempos de atención de fallas (`ME-04`) ni cortes fijos | `S2-P04`, `S2-P05`, `S2-P06`, `S2-P10`, `AA-06`, `AA-08`, `AA-11` |
-| Abajo 3 | **6. Entorno Institucional y Normativa** | • Sin enlace automatizado con DGAE tras examen de admisión<br>• Picos de demanda al inicio de semestre y en exámenes finales<br>• Exigencia estricta de consentimiento escrito y minimización de PII | `DOC-46`, `DOC-48`, `DE-02`, `RI-03`, `RN-02a`, `RN-03c`, `S2-P05`, `S2-P16` |
+#### Tabla completa de los 3 niveles (6 categorías $\times$ 3 causas $\times$ 2 subcausas = 36 subcausas raíz)
 
-#### Referencia visual de estructura (disposición geométrica)
+| Posición | Nivel 1 — Categoría (Espina mayor) | Nivel 2 — Causa secundaria (Espina horizontal) | Nivel 3 — Subcausas raíz específicas (Espinitas diagonales) | Evidencia Bob |
+| :---: | :--- | :--- | :--- | :--- |
+| Arriba 1 | **1. Procesos y Continuidad** | **1.1** Sin protocolo operativo de continuidad intersemestral | • **1.1.1** Sin flujo formal de traspaso al cambiar de semestre, EE o docente<br>• **1.1.2** El alumno reinicia trámites y explica sus necesidades desde cero cada semestre | `RC-R03-01`, `E-10`, `NC-01`, `S2-P12`, `S2-P16`, `AA-05` |
+| Arriba 1 | **1. Procesos y Continuidad** | **1.2** Instrumentos normativos sin aplicación operativa en la FEI | • **1.2.1** Consultas colegiadas del Protocolo UV 2024 no se ejecutan en la facultad<br>• **1.2.2** Tesina 2023 (`DOC-51`, DIAC/PIAR y certificado médico) descartada operativamente | `DOC-46`, `DOC-51`, `S2-P15`, `S2-P18`, `OUT-01` |
+| Arriba 1 | **1. Procesos y Continuidad** | **1.3** Ciclo de solicitud, dictamen y cierre sin flujo único trazable | • **1.3.1** Intermediación alumno–docente–UAT sin estados ni avisos formales<br>• **1.3.2** Reglas indefinidas de cierre, inactividad sin cancelación y atención a egresados | `RC-P03-01`, `RC-P08-02`, `T-01`, `S2-P06`, `S2-P09`, `S2-R2`, `AA-14`, `AA-15` |
+| Arriba 2 | **2. Herramientas y Canales** | **2.1** Control interno manual en documentos aislados de Word | • **2.1.1** Concentrado de servicios y bitácora en sitio vaciados a mano en archivos Word<br>• **2.1.2** Encuestas de satisfacción y registros históricos dispersos sin consolidación | `RC-R01-02`, `DOC-47`, `S2-P05`, `S2-P10`, `AA-07` |
+| Arriba 2 | **2. Herramientas y Canales** | **2.2** Sin plataforma web accesible con expediente longitudinal | • **2.2.1** Acuerdos de ajuste validados no quedan ligados a la matrícula entre semestres<br>• **2.2.2** Sin vista técnica restringida para ocultar PII a `ROL-05` durante la elaboración | `E-09`, `E-10`, `RC-R03-01`, `S2-P03`, `S2-P12`, `RN-03c`, `AA-04` |
+| Arriba 2 | **2. Herramientas y Canales** | **2.3** Canales de contacto inicial dispersos e informales | • **2.3.1** Peticiones recibidas por correo, redes sociales y presencial sin folio único<br>• **2.3.2** Contacto informal por llamadas y WhatsApp al teléfono personal de Administración | `RC-P03-01`, `RC-P03-02`, `E-03`, `S2-R7` |
+| Arriba 3 | **3. Equipamiento e Infraestructura** | **3.1** Desperfectos imprevistos en maquinaria especializada | • **3.1.1** Fallas o desgaste en impresoras Braille y 3D a mitad de una adaptación<br>• **3.1.2** Reparaciones básicas por `ROL-05` con manuales sin bitácora estructurada | `RC-P10-02`, `RC-R02-02`, `E-11`, `I-01` |
+| Arriba 3 | **3. Equipamiento e Infraestructura** | **3.2** Dependencia presupuestal externa para mantenimiento mayor | • **3.2.1** UAT sin fondo monetario propio ante reparaciones mayores a \$20,000 MXN<br>• **3.2.2** Gestiones ante CENDHIU sin historial digital de paros ni evidencia de tiempos | `RC-P06-01`, `RC-P06-02`, `E-06`, `S2-P08`, `AA-11` |
+| Arriba 3 | **3. Equipamiento e Infraestructura** | **3.3** Respaldo externo no articulado ante indisponibilidad | • **3.3.1** USBI (DGB) opera de forma independiente sin canalización ni seguimiento<br>• **3.3.2** Sin rastreo sistematizado de impresoras prestadas en otras facultades | `RC-P10-02`, `S2-P07`, `S2-P08`, `RN-08b`, `AA-03` |
+| Abajo 1 | **4. Personas y Cultura** | **4.1** Desconocimiento y reacción tardía del cuerpo docente | • **4.1.1** Docentes se enteran el primer día de clases y muestran temor o resistencia<br>• **4.1.2** Confusión entre talleres UAT (4–5 h), cursos del ProFA y ajustes pedagógicos | `E-07`, `S2-P16`, `S2-P19`, `S2-R1`, `OUT-07`, `AA-16` |
+| Abajo 1 | **4. Personas y Cultura** | **4.2** Barreras de visibilidad y confianza en el alumnado | • **4.2.1** Alumnos con discapacidades invisibles desconocen los servicios de la UAT<br>• **4.2.2** Temor a exponer PII sensible ante profesores o terceros sin derecho de reserva | `RC-P07-01`, `RC-P09-01`, `E-07`, `E-09`, `S2-P18`, `RI-01`, `AA-02` |
+| Abajo 1 | **4. Personas y Cultura** | **4.3** Retrabajo por falta de validación directa con `ROL-01` | • **4.3.1** Se asumen formatos estándar (p. ej., PDF accesible) cuando requieren `.txt` plano<br>• **4.3.2** Solicitudes docentes iniciadas sin consultar antes la preferencia de `ROL-01` | `RC-P03-02`, `T-01`, `S2-P02`, `S2-P18`, `RN-01a`, `RI-04` |
+| Abajo 2 | **5. Medición y Evidencia** | **5.1** Subregistro operativo en servicios y encuestas | • **5.1.1** Atenciones grupales quedan subregistradas por omisión de encuestas al cierre<br>• **5.1.2** Faltan cifras históricas desglosadas de solicitudes directas, usuarios y talleres | `S2-P05`, `S2-P10`, `AA-08` |
+| Abajo 2 | **5. Medición y Evidencia** | **5.2** Falta de control de plazos y eficacia de entrega | • **5.2.1** No se registra si el material se entregó antes de la fecha de clase o examen<br>• **5.2.2** Sin visibilidad posterior sobre si el apoyo funcionó o requirió reajuste | `S2-P06`, `S2-P09`, `OUT-07`, `AA-06`, `AA-15` |
+| Abajo 2 | **5. Medición y Evidencia** | **5.3** Ausencia de indicadores de fallas y cortes estandarizados | • **5.3.1** Sin marcas temporales de detección ni diagnóstico/resolución de fallas (`ME-04`)<br>• **5.3.2** Consolidación manual de dos cortes internos semestrales e informe anual a FEI | `S2-P04`, `ME-04`, `AA-08`, `AA-11` |
+| Abajo 3 | **6. Entorno Institucional y Normativa** | **6.1** Desconexión con sistemas escolares de ingreso y carga | • **6.1.1** Tras préstamo de equipo en admisión, DGAE no notifica admitidos a la UAT<br>• **6.1.2** Sin importación automática de Experiencias Educativas ni docentes por semestre | `S2-P16`, `DE-02`, `SU-03`, `EV-09`, `AA-01`, `AA-05` |
+| Abajo 3 | **6. Entorno Institucional y Normativa** | **6.2** Estacionalidad y picos críticos de demanda escolar | • **6.2.1** ~150 solicitudes/periodo concentradas al inicio de semestre y exámenes finales<br>• **6.2.2** Operación presencial acotada a 8:00–16:00 h y capacidad limitada de `ROL-05` | `DOC-47`, `S2-P05`, `S2-P06`, `RI-03`, `RN-10a`, `AA-09` |
+| Abajo 3 | **6. Entorno Institucional y Normativa** | **6.3** Marco legal estricto de privacidad y accesibilidad digital | • **6.3.1** Obligación de consentimiento escrito, minimización de PII y cero certificados médicos<br>• **6.3.2** Conformidad W3C/WCAG y lectores (`JAWS`/`NVDA`) dependiente de DGTI | `DOC-46`, `DOC-48`, `S2-P03`, `DE-04`, `RN-02a`, `RN-03a`, `AA-12` |
+
+#### Referencia visual de geometría a 3 niveles (ejemplo detallado en Espina 1 + simetría para las 6 espinas)
 
 ```text
-[1. Procesos y Continuidad]     [2. Herramientas y Canales]     [3. Equipamiento e Infraestructura]
-      \                               \                                \
-       +─ Sin protocolo semestral      +─ Word manual aislado           +─ Fallas Braille/3D
-        \                               \                                \
-         +─ Protocolo 2024/DOC-51        +─ Sin expediente digital        +─ Mantto >$20k (CENDHIU)
-          \                               \                                \
-           +─ Sin flujo único              +─ Canales/WhatsApp              +─ USBI independiente
-            \                               \                                \
-=====================================================================================================> [PROBLEMA CENTRAL: Gestión manual,
-            /                               /                                /                          fragmentada y sin continuidad de
-           +─ Docentes sin aviso previo    +─ Subregistro grupal            +─ Sin enlace DGAE          ajustes razonables en la UAT]
-          /                               /                                /
-         +─ Temor/desconocimiento PII    +─ Sin control de entregas       +─ Picos inicio/exámenes
-        /                               /                                /
-       +─ Retrabajo sin ROL-01         +─ Sin métricas ME-04/cortes     +─ Privacidad estricta DOC-48
-      /                               /                                /
-[4. Personas y Cultura]         [5. Medición y Evidencia]       [6. Entorno Institucional y Normativa]
+   [NIVEL 1: 1. Procesos y Continuidad]             [NIVEL 1: 2. Herramientas...]    [NIVEL 1: 3. Equipamiento...]
+                   \                                                \                                \
+   1.1.1 Sin traspaso\    1.1.2 Reinicio cada semestre               \                                \
+        \             \  /                                            \                                \
+         +─────────────+───> [1.1 Sin protocolo intersemestral]        +──> [2.1 Word aislado]         +──> [3.1 Fallas equipo]
+                                      \                                 \  (2.1.1 / 2.1.2)               \  (3.1.1 / 3.1.2)
+   1.2.1 Prot. 2024   \  1.2.2 DOC-51 descartada                         \                                \
+        \              \/                                                 \                                \
+         +─────────────+───> [1.2 Normativa sin uso FEI]                   +──> [2.2 Sin plataforma]        +──> [3.2 Sin fondo >$20k]
+                                         \                                  \  (2.2.1 / 2.2.2)               \  (3.2.1 / 3.2.2)
+   1.3.1 Sin estados   \ 1.3.2 Cierre/egresados                              \                                \
+        \               \/                                                    \                                \
+         +──────────────+──> [1.3 Ciclo sin flujo único]                       +──> [2.3 Canales disp.]         +──> [3.3 Respaldo externo]
+                                            \                                   \  (2.3.1 / 2.3.2)               \  (3.3.1 / 3.3.2)
+=========================================================================================================================================> [PROBLEMA CENTRAL:
+                                            /                                   /                                /                         Gestión manual,
+         +──────────────+──> [4.1 Docentes tardío]                             +──> [5.1 Subregistro]           +──> [6.1 Desconexión DGAE]  fragmentada y sin
+        /              /\    (4.1.1 / 4.1.2)                                  /  (5.1.1 / 5.1.2)               /  (6.1.1 / 6.1.2)          continuidad en UAT]
+       /              /  \                                                   /                                /
+         +─────────────+───> [4.2 Visibilidad/PII]                          +──> [5.2 Sin control plazos]    +──> [6.2 Picos de demanda]
+        /             /\     (4.2.1 / 4.2.2)                               /  (5.2.1 / 5.2.2)               /  (6.2.1 / 6.2.2)
+       /             /  \                                                 /                                /
+         +───────────+─────> [4.3 Retrabajo ROL-01]                      +──> [5.3 Sin métricas ME-04]      +──> [6.3 Privacidad y WCAG]
+        /                    (4.3.1 / 4.3.2)                            /  (5.3.1 / 5.3.2)                 /  (6.3.1 / 6.3.2)
+   [NIVEL 1: 4. Personas y Cultura]                 [NIVEL 1: 5. Medición y Evidencia]     [NIVEL 1: 6. Entorno Institucional]
 ```
 
-### 1.2 Cómo hacerlo paso a paso en Enterprise Architect 15.0.1514
+> **Convención visual de ángulos para 3 niveles:**
+> - **Columna vertebral:** horizontal (`0°`), grosor `3 px`, `#1F4E79`.
+> - **Nivel 1 (6 categorías):** diagonal inclinada (`~60°`), grosor `2 px`, `#1F4E79`.
+> - **Nivel 2 (18 causas secundarias):** horizontal (`0°`) entrando desde la izquierda hacia su espina diagonal de Nivel 1, grosor `1.2 px`, `#1F4E79`.
+> - **Nivel 3 (36 subcausas raíz):** diagonal corta (`~45°`) entrando desde arriba o abajo hacia su espina horizontal de Nivel 2, grosor `0.8 px`, `#595959`.
 
-> **Nota sobre EA 15.0.1514:** Enterprise Architect 15.0 **no incluye** un tipo nativo llamado "Ishikawa" o "Fishbone". La forma oficial y más limpia en la versión 15.0 es usar un diagrama **`Extended > Custom`** con **`Custom Draw Style`** (función introducida en EA 15.0) y líneas en estilo **`Direct`** para trazar las espinas diagonales exactas.
+### 1.2 Cómo hacerlo paso a paso en Enterprise Architect 15.0.1514 (para 3 niveles sin saturación)
 
-1. En el **Browser**, haz clic derecho sobre `01_DRN_Negocio` $\rightarrow$ **`Add Diagram...`**.
-2. En el diálogo `New Diagram`:
-   - **Name:** `Diagrama_Ishikawa_UAT`
-   - **Select From:** `Extended`
-   - **Diagram Types:** `Custom` $\rightarrow$ clic en **`OK`**.
-3. Activa el estilo limpio de EA 15.0: haz clic derecho en el fondo blanco del diagrama $\rightarrow$ **`Enable Custom Draw Style`**.
-4. Abre el **Toolbox** (`Ctrl + Shift + 3`) y ve a la sección **`Common`** (o **`Extended > Custom`**):
-   - **Cabeza del pez (derecha):** arrastra un elemento **`Issue`** (desde `Maintenance`) o **`Boundary`** / **`Text`** con borde sólido. Asígnale relleno `#C00000` (o `#EBF2FA` con borde `#C00000` de `2px`), texto en negrita con el **Problema Central**.
-   - **Origen de la columna (izquierda):** arrastra un elemento pequeño **`Boundary`** o **`Text`** vacío en el extremo izquierdo alineado horizontalmente con la cabeza del pez.
-   - **Columna vertebral (espina central):** conecta el origen izquierdo con la cabeza del pez usando un conector **`Dependency`** o **`Association`** (desde el Quick Linker) $\rightarrow$ clic derecho en la línea $\rightarrow$ **`Line Style > Direct`** $\rightarrow$ clic derecho $\rightarrow$ **`Appearance`** $\rightarrow$ `Line Width = 3`, color `#1F4E79`, punta de flecha sólida apuntando hacia la cabeza del pez.
-5. **Crea las 6 categorías (espinas mayores):**
-   - Arrastra 6 cajas **`Boundary`** (o `Requirement` con `Custom Draw Style` en forma `Rectangle` redondeado), 3 arriba y 3 abajo, escalonadas horizontalmente.
-   - Color de relleno: `#EBF2FA`, borde `#1F4E79` (`1.5px`), texto en negrita con los 6 nombres de categoría.
-   - Coloca 3 puntos de anclaje discretos sobre la espina central (puedes usar 3 elementos `Junction` de `UML Behavioral > StateMachine`, reducidos a 4×4 px en color `#1F4E79`, o pequeños `Text` vacíos).
-   - Conecta cada caja de categoría hacia su punto de anclaje sobre la columna vertebral (inclinada ~60° hacia la derecha) con conector **`Association`** $\rightarrow$ **`Line Style > Direct`**, grosor `2px`, color `#1F4E79`.
-6. **Agrega las 18 causas secundarias (3 por categoría):**
-   - A la izquierda de cada línea diagonal, coloca 3 elementos **`Text`** (o **`Note`** sin borde con fondo blanco, clic derecho $\rightarrow$ `Appearance` $\rightarrow$ borde blanco/sin borde) con cada causa secundaria y su código de evidencia.
-   - Conecta cada causa hacia la espina diagonal correspondiente (o dibuja líneas horizontales con **`Common > Boundary`** / conectores **`Direct`** apuntando hacia la espina principal).
-   - *Consejo práctico de EA 15.0:* si el conector no se ancla a mitad de una línea, ancla las 3 causas directamente al borde de un pequeño nodo invisible sobre la espina diagonal (o en cascada al nodo de la categoría con estilo `Line Style > Orthogonal - Square` si prefieres líneas en ángulo recto sin depender de puntos intermedios).
-7. Alinea las 3 cajas superiores con **`Layout > Alignment > Align Tops`** y las 3 inferiores con **`Align Bottoms`**.
-8. Exporta con **`Ctrl + T`** como `DRN/versionBob/diagrama_ishikawa_drn.png`.
+> **Nota sobre EA 15.0.1514:** Enterprise Architect 15.0 **no incluye** un perfil nativo "Ishikawa/Fishbone". Para lograr un diagrama a **3 niveles** completamente legible en EA 15.0.1514, usa **`Extended > Custom`** con **`Custom Draw Style`**, lienzo horizontal amplio (`A3 Landscape`) y jerarquía tipográfica estricta.
+
+1. **Crea el diagrama y configura lienzo horizontal amplio:**
+   - Clic derecho sobre `01_DRN_Negocio` $\rightarrow$ **`Add Diagram...`** $\rightarrow$ **`Extended > Custom`** $\rightarrow$ nombre `Diagrama_Ishikawa_UAT_3Niveles`.
+   - Haz clic derecho en el fondo blanco $\rightarrow$ **`Enable Custom Draw Style`**.
+   - Presiona **`F5` (`Diagram Properties`)** $\rightarrow$ pestaña **`Diagram`** $\rightarrow$ botón **`Page Setup`** $\rightarrow$ selecciona **`A3`** y orientación **`Landscape`** (necesario para que los 3 niveles no se amontonen; luego al exportar EA recortará automáticamente al rectángulo exacto).
+2. **Dibuja la cabeza del pez y la columna vertebral (Nivel 0):**
+   - Abre el **Toolbox** (`Ctrl + Shift + 3`), página **`Common`**.
+   - A la derecha, coloca un elemento **`Boundary`** o **`Issue`** (`Maintenance`) con relleno `#EBF2FA`, borde `#C00000` (`2.5 px`), fuente **`11 pt Bold`**, con el texto del **Problema Central**.
+   - A la izquierda (misma coordenada Y), coloca un nodo pequeño `Junction` (desde `UML Behavioral > StateMachine`, tamaño 4×4 px, color `#1F4E79`).
+   - Conecta el `Junction` izquierdo con la cabeza del pez mediante **`Association`** $\rightarrow$ clic derecho $\rightarrow$ **`Line Style > Direct`**, grosor **`3 px`**, color `#1F4E79`, con punta sólida apuntando a la cabeza del pez (`Target End` en propiedades del conector).
+3. **Dibuja las 6 categorías (Nivel 1 — 3 arriba y 3 abajo):**
+   - Coloca 6 cajas **`Boundary`** (relleno `#EBF2FA`, borde `#1F4E79` `1.5 px`, fuente **`10 pt Bold`**), separadas horizontalmente unos `600 px` entre sí para dejar espacio a los Niveles 2 y 3.
+   - Coloca 3 nodos `Junction` pequeños (`4×4 px`, `#1F4E79`) sobre la columna vertebral como puntos de llegada.
+   - Conecta cada caja de Nivel 1 hacia su `Junction` sobre la columna vertebral con **`Association`** $\rightarrow$ **`Line Style > Direct`**, grosor **`2 px`**, color `#1F4E79` (formando diagonales de ~60°).
+4. **Dibuja las 18 causas secundarias (Nivel 2 — 3 horizontales por cada espina de Nivel 1):**
+   - Sobre cada línea diagonal de Nivel 1, coloca 3 `Junction` espaciados verticalmente (uno por cada causa de Nivel 2).
+   - A la izquierda de cada `Junction`, coloca una caja sin relleno (o relleno `#F5F7FA`, borde suave `#B4C8DC` `0.8 px`, fuente **`8.5 pt Bold`**, color `#1F4E79`) con la etiqueta del Nivel 2 (p. ej., `1.1 Sin protocolo intersemestral`).
+   - Conecta cada caja de Nivel 2 horizontalmente hacia su `Junction` en la espina diagonal con **`Association`** $\rightarrow$ **`Line Style > Direct`**, grosor **`1.2 px`**, color `#1F4E79`.
+5. **Dibuja las 36 subcausas raíz (Nivel 3 — 2 diagonales cortas por cada causa de Nivel 2):**
+   - Encima o debajo de cada línea horizontal de Nivel 2, coloca 2 elementos **`Text`** (desde **`Common > Text`** — texto limpio sin marco, fuente **`7.5 pt Regular`**, color `#333333`) con cada subcausa raíz y su evidencia (`1.1.1 ... [E-10, AA-05]`).
+   - Conecta cada `Text` de Nivel 3 hacia la caja o un `Junction` sobre la línea horizontal de su causa de Nivel 2 usando **`Association`** $\rightarrow$ **`Line Style > Direct`**, grosor **`0.8 px`**, color `#595959` (en ángulo corto de ~45°).
+   - *Alternativa de alta legibilidad en EA 15.0:* si las 36 subcausas resultan densas al incrustar en hoja vertical A4 de LaTeX, agrupa cada par de subcausas de Nivel 3 en una etiqueta compacta alineada a la izquierda de su espina de Nivel 2 (máximo 2 líneas por subcausa) y gira la figura a página completa en horizontal (`\usepackage{pdflscape}`) o usa `width=\textwidth` a 300 DPI (`Scale Saved Bitmaps to: 300%`).
+6. **Alineación y exportación limpia:**
+   - Usa **`Layout > Alignment > Align Tops`** en las 3 categorías superiores y **`Align Bottoms`** en las 3 inferiores.
+   - Verifica que ninguna línea cruce texto ni otra espina.
+   - Exporta con **`Ctrl + T`** como `DRN/versionBob/diagrama_ishikawa_drn.png` (a `300%` en `Preferences > Diagram` por tener 3 niveles con texto compacto).
 
 ---
 
@@ -657,7 +691,7 @@ stateDiagram-v2
 
 - [ ] `Diagram Frames > Saved Images` desactivado en `Start > Appearance > Preferences > Diagram` (cero cabeceras `analysis ...` de EA).
 - [ ] Exportación a `200%`–`300%` en `PNG` (o vectorial) mediante `Publish > Diagram Image > Save > Save to File` (`Ctrl + T`).
-- [ ] Diagrama de Ishikawa (`DRN` Sec. 1.2) con cabeza del pez y las 6 categorías con 18 causas trazadas a evidencia Bob.
+- [ ] Diagrama de Ishikawa a 3 niveles (`DRN` Sec. 1.2) con cabeza del pez, 6 categorías (Nivel 1), 18 causas secundarias (Nivel 2) y 36 subcausas raíz específicas (Nivel 3) trazadas a evidencia Bob.
 - [ ] Diagrama de Objetivos (`DRN` Sec. 1.3–1.4) con las 4 capas completas (`Problema` $\rightarrow$ `OB-01..04` $\leftarrow$ `ME-01..04` $\leftarrow$ `IN-01..06`).
 - [ ] Diagrama de Contexto (`DRN` Fig. 1) con flechas sólidas en dirección correcta (`ROL-02` y `ROL-04` corregidos) y `Concentrado Estadístico Periódico`.
 - [ ] Diagrama de Ecosistema (`DRN` Fig. 2) con `DGTI` corregido a `ROL-06`, `USBI` independiente, `Sala Braille` y `ROL-07` condicionado.
