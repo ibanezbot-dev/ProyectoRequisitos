@@ -4,20 +4,61 @@
     "type": "split",
     "children": [
       {
-        "id": "126b4cbb964d48b9",
+        "id": "2340ddcc0ed7ae70",
         "type": "tabs",
         "children": [
           {
-            "id": "e793d46255d79893",
+            "id": "420cb25cac5ef57d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "diagramasPorHacer/guia_completa_diagramas_EA15_versionBob.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "guia_completa_diagramas_EA15_versionBob"
+            }
+          },
+          {
+            "id": "738d3c5cadfac248",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "DRN/versionBob/DRNversionBob.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "DRNversionBob"
+            }
+          },
+          {
+            "id": "81bca5b02ab55552",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "versionStuart/SC-01_Peticion_de_Cambios_LineaBase_Stuart.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "SC-01_Peticion_de_Cambios_LineaBase_Stuart"
+            }
+          },
+          {
+            "id": "cb65f57519f3d874",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "DRS/versionBob/DRSversionBob.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "DRSversionBob"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -184,18 +225,25 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "e793d46255d79893",
+  "active": "81bca5b02ab55552",
   "lastOpenFiles": [
-    "DRN/MD/Pre-DRN.md",
-    "documentos/DOC-48_UV_lineamientos-inclusion-estudiantes-discapacidad_2019.pdf.part",
-    "documentos/DOC-48_UV_lineamientos-inclusion-estudiantes-discapacidad_2019.pdf",
-    "documentos/DOC-47_UV_guia-uso-unidades-accesibilidad-tecnologica_2024-03.pdf",
-    "documentos/DOC-46_UV_protocolo-alumnado-con-discapacidad_2024-07.pdf",
-    "documentos/DOC-46_UV_protocolo-alumnado-con-discapacidad_2024-07.docx",
-    "documentos/DOC-45_UV-CTAIE_acuerdos-escolaridad-permanencia-discapacidad_2023-12-04.pdf",
-    "documentos/DOC-36_UV_reglamento-sistema-institucional-de-tutorias_compendio-2025-11-20.pdf",
-    "documentos/DOC-35_UV_reglamento-academias_2000-01-20.pdf",
-    "documentos/DOC-34_UV_estatuto-de-los-alumnos-2008_compendio-2025-09-19.pdf",
-    "documentos/DOC-33_UV_estatuto-general_reforma-2025-12-15_compendio-2026.pdf"
+    "versionStuart/dru/DRUversionStuart.synctex(busy)",
+    "versionStuart/drn/DRNversionStuart.synctex(busy)",
+    "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.toc",
+    "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.tex",
+    "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.synctex.gz",
+    "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.pdf",
+    "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.out",
+    "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.log",
+    "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.aux",
+    "versionStuart/solicitudCambios",
+    "versionStuart/drs/DRSversionStuart.toc",
+    "versionStuart/imagenes/diagrama_ishikawa_drn.png",
+    "diagramasPorHacer/guia_completa_diagramas_EA15_versionBob.md",
+    "diagramasPorHacer/guia_cambios_diagramas_versionBob_ASD-STE100.md",
+    "diagramasPorHacer/diagramas_de_contexto_y_ecosistema_drn_v0_6.md",
+    "diagramasPorHacer/diagramas_de_casos_de_uso_por_paquetes_mermaid_y_dru.md",
+    "an_lisis_de_prototipos_y_notas_de_coherencia_t4_1_t4_4.md",
+    "DRN/MD/Pre-DRN.md"
   ]
 }

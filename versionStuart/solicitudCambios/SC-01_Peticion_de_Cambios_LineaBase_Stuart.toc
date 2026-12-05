@@ -1,0 +1,8 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{\numberline {1}Ficha de Control de la Solicitud de Cambio}{2}{section.1}%
+\contentsline {section}{\numberline {2}Justificación de Negocio y Fundamentación}{3}{section.2}%
+\contentsline {section}{\numberline {3}Descripción Detallada de los Cambios (SC-01.1 a SC-01.4)}{3}{section.3}%
+\contentsline {section}{\numberline {4}Análisis de Impacto Bidireccional (Wiegers Cap.~28--29)}{4}{section.4}%
+\contentsline {section}{\numberline {5}Catálogo de Figuras Preparadas para Carga Automática}{5}{section.5}%
+\contentsline {section}{\numberline {6}Dictamen del Comité de Control de Cambios (CCB)}{6}{section.6}%
+\contentsline {section}{\numberline {7}Registro de Verificación y Plan de Cierre}{6}{section.7}%

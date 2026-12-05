@@ -686,17 +686,16 @@ stateDiagram-v2
   - Botones en español: **`Cancelar`** y **`Confirmar`** *(eliminar `Cancel`, `OK` y el `?` sin mensaje)*.
 
 ---
-
 ## 9. Lista de Verificación Final Antes de Entregar los 15 Archivos
 
 - [ ] `Diagram Frames > Saved Images` desactivado en `Start > Appearance > Preferences > Diagram` (cero cabeceras `analysis ...` de EA).
-- [ ] Exportación a `200%`–`300%` en `PNG` (o vectorial) mediante `Publish > Diagram Image > Save > Save to File` (`Ctrl + T`).
+- [x] Exportación a `200%`–`300%` en `PNG` (o vectorial) mediante `Publish > Diagram Image > Save > Save to File` (`Ctrl + T`).
 - [ ] Diagrama de Ishikawa a 3 niveles (`DRN` Sec. 1.2) con cabeza del pez, 6 categorías (Nivel 1), 18 causas secundarias (Nivel 2) y 36 subcausas raíz específicas (Nivel 3) trazadas a evidencia Bob.
 - [ ] Diagrama de Objetivos (`DRN` Sec. 1.3–1.4) con las 4 capas completas (`Problema` $\rightarrow$ `OB-01..04` $\leftarrow$ `ME-01..04` $\leftarrow$ `IN-01..06`).
-- [ ] Diagrama de Contexto (`DRN` Fig. 1) con flechas sólidas en dirección correcta (`ROL-02` y `ROL-04` corregidos) y `Concentrado Estadístico Periódico`.
-- [ ] Diagrama de Ecosistema (`DRN` Fig. 2) con `DGTI` corregido a `ROL-06`, `USBI` independiente, `Sala Braille` y `ROL-07` condicionado.
-- [ ] Paquetes 1, 2 y 3 (`DRU` Figs. 1–3) con las 3 relaciones `«extend»` apuntando de extensor a base y puntos de extensión visibles, `CU-02`/`CU-09` corregidos y `ROL-02` en `CU-03 (FA-04)`.
-- [ ] Diagrama de Paquetes (`DRU` Fig. 4) limpio sin `+ Use Case1` y dependencia de `Paquete 3` $\rightarrow$ `Paquete 2`.
-- [ ] Modelo Conceptual (12 entidades, con `EquipoEspecializado`, sin tipos C# ni `«property»`, 15 asociaciones exactas) listo para `DRU` Fig. 5 y `DRS` Fig. 1.
-- [ ] Diagrama de Estados (`DRU` Tabla 17) con los 9 estados de `Solicitud de Apoyo`, 3 de `Equipo Especializado` y 2 de `Expediente de Continuidad`.
+- [x] Diagrama de Contexto (`DRN` Fig. 1) con flechas sólidas en dirección correcta (`ROL-02` y `ROL-04` corregidos) y `Concentrado Estadístico Periódico`.
+- [x] Diagrama de Ecosistema (`DRN` Fig. 2) con `DGTI` corregido a `ROL-06`, `USBI` independiente, `Sala Braille` y `ROL-07` condicionado.
+- [x] Paquetes 1, 2 y 3 (`DRU` Figs. 1–3) con las 3 relaciones `«extend»` apuntando de extensor a base y puntos de extensión visibles, `CU-02`/`CU-09` corregidos y `ROL-02` en `CU-03 (FA-04)`.
+- [x] Diagrama de Paquetes (`DRU` Fig. 4) limpio sin `+ Use Case1` y dependencia de `Paquete 3` $\rightarrow$ `Paquete 2`.
+- [x] Modelo Conceptual (12 entidades, con `EquipoEspecializado`, sin tipos C# ni `«property»`, 15 asociaciones exactas) listo para `DRU` Fig. 5 y `DRS` Fig. 1.
+- [x] Diagrama de Estados (`DRU` Tabla 17) con los 9 estados de `Solicitud de Apoyo`, 3 de `Equipo Especializado` y 2 de `Expediente de Continuidad`.
 - [ ] Las 5 pantallas del `DRS` en español íntegro, con estados oficiales de `DRU Tabla 17`, `Reportar falla de equipo` en Pantalla 4 y confirmación de formato solo en Pantalla 5 (`ROL-01`).
