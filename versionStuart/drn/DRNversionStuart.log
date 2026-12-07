@@ -1,10 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  4 DEC 2026 22:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  7 DEC 2026 14:41
 entering extended mode
  restricted \write18 enabled.
- file:line:error style messages enabled.
  %&-line parsing enabled.
-**./versionStuart/drn/DRNversionStuart.tex
-(versionStuart/drn/DRNversionStuart.tex
+**./DRNversionStuart.tex
+(DRNversionStuart.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -706,8 +705,7 @@ LaTeX Font Info:    Trying to load font information for T1+phv on input line 19
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 )
-(C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\versionStuart\
-drn\DRNversionStuart.aux
+(DRNversionStuart.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
@@ -822,11 +820,7 @@ Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
 Package hyperref Info: Link coloring ON on input line 191.
-
-(C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\versionStuart\
-drn\DRNversionStuart.out)
-(C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\versionStuart\
-drn\DRNversionStuart.out)
+ (DRNversionStuart.out) (DRNversionStuart.out)
 \@outlinefile=\write3
 \openout3 = `DRNversionStuart.out'.
 
@@ -875,125 +869,147 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `pcr' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
+LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10> not available
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 303.
 
-versionStuart/drn/DRNversionStuart.tex:302: ignored error: Infinite glue shrink
-age found in box being split [1]
-versionStuart/drn/DRNversionStuart.tex:302: ignored error: Infinite glue shrink
-age found in box being split [2]
-versionStuart/drn/DRNversionStuart.tex:302: ignored error: Infinite glue shrink
-age found in box being split [3] [4]
-(C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\versionStuart\
-drn\DRNversionStuart.toc
+ignored error: Infinite glue shrinkage found in box being split [1]
+ignored error: Infinite glue shrinkage found in box being split [2]
+ignored error: Infinite glue shrinkage found in box being split [3] [4]
+(DRNversionStuart.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 )
 \tf@toc=\write4
 \openout4 = `DRNversionStuart.toc'.
 
-LaTeX Info: Redefining \. on input line 306.
-LaTeX Info: Redefining \% on input line 306.
+LaTeX Info: Redefining \. on input line 308.
+LaTeX Info: Redefining \% on input line 308.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 306.
+(babel)             Reported on input line 308.
  [5]
-LaTeX Info: Redefining \. on input line 332.
-LaTeX Info: Redefining \% on input line 332.
+LaTeX Info: Redefining \. on input line 343.
+LaTeX Info: Redefining \% on input line 343.
  [6]
-LaTeX Info: Redefining \. on input line 391.
-LaTeX Info: Redefining \% on input line 391.
- [7]
-versionStuart/drn/DRNversionStuart.tex:420: ignored error: Infinite glue shrink
-age found in box being split
-LaTeX Info: Redefining \. on input line 420.
-LaTeX Info: Redefining \% on input line 420.
+<../imagenes/diagrama_ishikawa_drn.png, id=266, 8359.23pt x 2869.72125pt>
+File: ../imagenes/diagrama_ishikawa_drn.png Graphic file (type png)
+<use ../imagenes/diagrama_ishikawa_drn.png>
+Package pdftex.def Info: ../imagenes/diagrama_ishikawa_drn.png  used on input l
+ine 360.
+(pdftex.def)             Requested size: 501.78728pt x 172.26343pt.
+
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 393.
+LaTeX Info: Redefining \% on input line 393.
+ [7 <../imagenes/diagrama_ishikawa_drn.png (PNG copy)>]
+LaTeX Info: Redefining \. on input line 452.
+LaTeX Info: Redefining \% on input line 452.
  [8]
-LaTeX Font Info:    Font shape `T1/phv/b/it' in size <9> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 454.
-LaTeX Info: Redefining \. on input line 459.
-LaTeX Info: Redefining \% on input line 459.
+<../imagenes/diagrama_objetivos_drn.png, id=334, 2767.33875pt x 1839.87375pt>
+File: ../imagenes/diagrama_objetivos_drn.png Graphic file (type png)
+<use ../imagenes/diagrama_objetivos_drn.png>
+Package pdftex.def Info: ../imagenes/diagrama_objetivos_drn.png  used on input 
+line 456.
+(pdftex.def)             Requested size: 501.89984pt x 333.68967pt.
+LaTeX Info: Redefining \. on input line 460.
+LaTeX Info: Redefining \% on input line 460.
  [9]
-versionStuart/drn/DRNversionStuart.tex:502: ignored error: Infinite glue shrink
-age found in box being split
-LaTeX Info: Redefining \. on input line 502.
-LaTeX Info: Redefining \% on input line 502.
- [10]
-LaTeX Info: Redefining \. on input line 509.
-LaTeX Info: Redefining \% on input line 509.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 504.
+LaTeX Info: Redefining \% on input line 504.
+ [10 <../imagenes/diagrama_objetivos_drn.png (PNG copy)>]
+LaTeX Info: Redefining \. on input line 507.
+LaTeX Info: Redefining \% on input line 507.
  [11]
-versionStuart/drn/DRNversionStuart.tex:556: ignored error: Infinite glue shrink
-age found in box being split
-LaTeX Info: Redefining \. on input line 556.
-LaTeX Info: Redefining \% on input line 556.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 558.
+LaTeX Info: Redefining \% on input line 558.
  [12]
-versionStuart/drn/DRNversionStuart.tex:594: ignored error: Infinite glue shrink
-age found in box being split
-LaTeX Info: Redefining \. on input line 594.
-LaTeX Info: Redefining \% on input line 594.
- [13]
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 596.
 LaTeX Info: Redefining \% on input line 596.
+ [13]
+LaTeX Info: Redefining \. on input line 598.
+LaTeX Info: Redefining \% on input line 598.
  [14]
-versionStuart/drn/DRNversionStuart.tex:649: ignored error: Infinite glue shrink
-age found in box being split
-LaTeX Info: Redefining \. on input line 649.
-LaTeX Info: Redefining \% on input line 649.
- [15]
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 651.
 LaTeX Info: Redefining \% on input line 651.
+ [15]
+<../imagenes/diagrama_contexto_drn.png, id=537, 2683.02374pt x 1830.84pt>
+File: ../imagenes/diagrama_contexto_drn.png Graphic file (type png)
+<use ../imagenes/diagrama_contexto_drn.png>
+Package pdftex.def Info: ../imagenes/diagrama_contexto_drn.png  used on input l
+ine 660.
+(pdftex.def)             Requested size: 491.64357pt x 335.48743pt.
+LaTeX Info: Redefining \. on input line 664.
+LaTeX Info: Redefining \% on input line 664.
  [16]
-LaTeX Info: Redefining \. on input line 680.
-LaTeX Info: Redefining \% on input line 680.
- [17]
-LaTeX Info: Redefining \. on input line 705.
-LaTeX Info: Redefining \% on input line 705.
- [18]
-LaTeX Info: Redefining \. on input line 710.
-LaTeX Info: Redefining \% on input line 710.
+<../imagenes/diagrama_ecosistema_drn.png, id=548, 2427.0675pt x 1168.365pt>
+File: ../imagenes/diagrama_ecosistema_drn.png Graphic file (type png)
+<use ../imagenes/diagrama_ecosistema_drn.png>
+Package pdftex.def Info: ../imagenes/diagrama_ecosistema_drn.png  used on input
+ line 667.
+(pdftex.def)             Requested size: 491.66367pt x 236.68175pt.
+<../imagenes/diagrama_feature_tree_drn.png, id=555, 6724.12125pt x 2752.2825pt>
+
+File: ../imagenes/diagrama_feature_tree_drn.png Graphic file (type png)
+<use ../imagenes/diagrama_feature_tree_drn.png>
+Package pdftex.def Info: ../imagenes/diagrama_feature_tree_drn.png  used on inp
+ut line 674.
+(pdftex.def)             Requested size: 491.66733pt x 201.24672pt.
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10.95> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 675.
+LaTeX Info: Redefining \. on input line 678.
+LaTeX Info: Redefining \% on input line 678.
+
+[17 <../imagenes/diagrama_contexto_drn.png (PNG copy)> <../imagenes/diagrama_ec
+osistema_drn.png (PNG copy)>]
+LaTeX Info: Redefining \. on input line 694.
+LaTeX Info: Redefining \% on input line 694.
+ [18 <../imagenes/diagrama_feature_tree_drn.png (PNG copy)>]
+LaTeX Info: Redefining \. on input line 719.
+LaTeX Info: Redefining \% on input line 719.
  [19]
-versionStuart/drn/DRNversionStuart.tex:766: ignored error: Infinite glue shrink
-age found in box being split
-LaTeX Info: Redefining \. on input line 766.
-LaTeX Info: Redefining \% on input line 766.
+LaTeX Font Info:    Font shape `T1/phv/b/it' in size <9> not available
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 766.
+
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 775.
+LaTeX Info: Redefining \% on input line 775.
  [20]
-LaTeX Info: Redefining \. on input line 794.
-LaTeX Info: Redefining \% on input line 794.
+LaTeX Info: Redefining \. on input line 803.
+LaTeX Info: Redefining \% on input line 803.
  [21]
-LaTeX Info: Redefining \. on input line 820.
-LaTeX Info: Redefining \% on input line 820.
- [22]
-LaTeX Info: Redefining \. on input line 848.
-LaTeX Info: Redefining \% on input line 848.
+LaTeX Info: Redefining \. on input line 829.
+LaTeX Info: Redefining \% on input line 829.
+
+[22]
+LaTeX Info: Redefining \. on input line 857.
+LaTeX Info: Redefining \% on input line 857.
  [23]
-LaTeX Info: Redefining \. on input line 851.
-LaTeX Info: Redefining \% on input line 851.
+LaTeX Info: Redefining \. on input line 860.
+LaTeX Info: Redefining \% on input line 860.
  [24]
-versionStuart/drn/DRNversionStuart.tex:976: ignored error: Infinite glue shrink
-age found in box being split
-LaTeX Info: Redefining \. on input line 976.
-LaTeX Info: Redefining \% on input line 976.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 985.
+LaTeX Info: Redefining \% on input line 985.
  [25]
-versionStuart/drn/DRNversionStuart.tex:976: ignored error: Infinite glue shrink
-age found in box being split
-LaTeX Info: Redefining \. on input line 976.
-LaTeX Info: Redefining \% on input line 976.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 985.
+LaTeX Info: Redefining \% on input line 985.
  [26]
-versionStuart/drn/DRNversionStuart.tex:1045: ignored error: Infinite glue shrin
-kage found in box being split
-LaTeX Info: Redefining \. on input line 1045.
-LaTeX Info: Redefining \% on input line 1045.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1054.
+LaTeX Info: Redefining \% on input line 1054.
  [27]
-versionStuart/drn/DRNversionStuart.tex:1045: ignored error: Infinite glue shrin
-kage found in box being split
-LaTeX Info: Redefining \. on input line 1045.
-LaTeX Info: Redefining \% on input line 1045.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1054.
+LaTeX Info: Redefining \% on input line 1054.
  [28]
-LaTeX Info: Redefining \. on input line 1120.
-LaTeX Info: Redefining \% on input line 1120.
+LaTeX Info: Redefining \. on input line 1133.
+LaTeX Info: Redefining \% on input line 1133.
  [29]
-LaTeX Info: Redefining \. on input line 1124.
-LaTeX Info: Redefining \% on input line 1124.
- [30]
-(C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\versionStuart\
-drn\DRNversionStuart.aux
+(DRNversionStuart.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -1005,13 +1021,13 @@ Package rerunfilecheck Info: File `DRNversionStuart.out' has not changed.
 (rerunfilecheck)             Checksum: 1F93CFA0E743A25EFE785F539FB235D7;4425.
  ) 
 Here is how much of TeX's memory you used:
- 19969 strings out of 467871
- 329742 string characters out of 5418376
- 854139 words of memory out of 5000000
- 47844 multiletter control sequences out of 15000+600000
- 715633 words of font info for 492 fonts, out of 8000000 for 9000
+ 19773 strings out of 467871
+ 321394 string characters out of 5418376
+ 853411 words of memory out of 5000000
+ 47670 multiletter control sequences out of 15000+600000
+ 718348 words of font info for 480 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 76i,13n,83p,2731b,798s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 76i,13n,83p,2437b,793s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
 cmr10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsf
 onts/cm/cmr9.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/publ
@@ -1022,10 +1038,9 @@ eX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/M
 iKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Progra
 ms/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Pro
 grams/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisit
-os\versionStuart\drn\DRNversionStuart.pdf (31 pages, 359881 bytes).
+Output written on DRNversionStuart.pdf (30 pages, 1920842 bytes).
 PDF statistics:
- 1041 PDF objects out of 1200 (max. 8388607)
+ 991 PDF objects out of 1000 (max. 8388607)
  106 named destinations out of 1000 (max. 500000)
- 89265 words of extra memory for PDF output out of 106986 (max. 10000000)
+ 93898 words of extra memory for PDF output out of 106986 (max. 10000000)
 

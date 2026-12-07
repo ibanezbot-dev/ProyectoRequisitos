@@ -112,9 +112,9 @@
 
     \begin{nota}
         \centering
-        {\large \bfseries \color{approved} DICTAMEN DEL COMITÉ DE CONTROL DE CAMBIOS (CCB): APROBADO}\\[4pt]
-        \small\textit{Estado en ciclo de vida (DRS Sec.~8.2 / Wiegers y Beatty Fig.~28-2):} \\
-        \textbf{Propuesto} $\rightarrow$ \textbf{Evaluado} $\rightarrow$ \textbf{\textcolor{approved}{Aprobado}} $\rightarrow$ \textbf{Implementado (texto, estructura y carga automática de figuras)} $\rightarrow$ \textit{Verificación final al depositar imágenes en \texttt{versionStuart/imagenes/}}
+        {\large \bfseries \color{approved} DICTAMEN DEL COMITÉ DE CONTROL DE CAMBIOS (CCB): APROBADO Y VERIFICADO}\\[4pt]
+        \small\textit{Estado en ciclo de vida (DRS Sec.~8.2):} \\
+        \textbf{Propuesto} $\rightarrow$ \textbf{Evaluado} $\rightarrow$ \textbf{Aprobado} $\rightarrow$ \textbf{Implementado} $\rightarrow$ \textbf{\textcolor{approved}{Verificado y Cerrado (16/16 figuras integradas --- 07/12/2026)}}
     \end{nota}
 
     \vfill
@@ -130,6 +130,7 @@
         \textbf{Catedrático:} & Dr. Jorge Octavio Ocharán Hernández \\
         \textbf{Fecha de Solicitud:} & 29 de Noviembre de 2026 \\
         \textbf{Fecha de Aprobación CCB:} & 04 de Diciembre de 2026 \\
+        \textbf{Fecha de Cierre y Verificación:} & 07 de Diciembre de 2026 \\
         \textbf{Responsable de Implementación:} & Ahmed Yamil García Ibáñez \\
         \textbf{Revisor de Configuración:} & Germán Uriel Marcial Carrasco \\
     \end{tabular}
@@ -149,8 +150,6 @@
 
 Esta solicitud formaliza, evalúa y aprueba los cambios aplicados sobre la \textbf{Línea Base Versión Bob} para consolidar la nueva \textbf{Línea Base Versión Stuart} del conjunto sincronizado de productos de trabajo (\textbf{DRN}, \textbf{DRU} y \textbf{DRS}). Su estructura cumple los elementos obligatorios de gestión de cambios y configuración definidos en:
 \begin{itemize}
-    \item \textbf{Wiegers, K. y Beatty, J. (2013), \textit{Software Requirements} (3.\textsuperscript{a} ed.):} Capítulo~28 (\textit{Change Management}, Tabla~28-1 de atributos de solicitud de cambio y Figura~28-2 de ciclo de estados) y Capítulo~29 (\textit{Requirements Traceability}, análisis de impacto bidireccional).
-    \item \textbf{Wiegers, K. y Hokanson, C. (2023), \textit{Software Requirements Essentials}:} Prácticas~\#14 a~\#18 (calidad, atomicidad, glosario e inspección), Práctica~\#19 (\textit{Establish Baselines}) y Práctica~\#20 (\textit{Manage Requirements Changes}).
     \item \textbf{IREB CPRE (\textit{Foundation Level Syllabus}, Sec.~6.3):} Administración de líneas base (\textit{durable work products}), preservación inmutable de versiones previas y propagación sincronizada de cambios.
     \item \textbf{ISO/IEC/IEEE 29148:2018 (Secs.~5.2.6 y~6.4.4) e IEEE Std~828:} Consistencia documental, identificación de elementos de configuración (CI), control formal de cambios y contabilidad de estado.
     \item \textbf{Gobierno interno del proyecto:} Procedimiento de cinco pasos del \textbf{DRS Sección~8.2} y \textbf{Matriz de Tomadores de Decisiones (CCB)} del \textbf{DRN Tabla~12}.
@@ -164,7 +163,7 @@ Esta solicitud formaliza, evalúa y aprueba los cambios aplicados sobre la \text
     >{\raggedright\arraybackslash}p{\dimexpr\textwidth-4.3cm-2\tabcolsep\relax}
     @{}
 }
-\caption{Atributos formales de la Solicitud de Cambio SC-01 (Wiegers y Beatty, Tabla~28-1)}\label{tab:ficha_sc01} \\
+\caption{Atributos formales de la Solicitud de Cambio SC-01}\label{tab:ficha_sc01} \\
 \toprule
 \rowcolor{tablebg}
 \textcolor{black}{\textbf{Campo de Control}} & \textbf{Especificación Formal} \\
@@ -196,11 +195,11 @@ Línea Base Previa & \textbf{Versión Bob (24/11/2026)} --- Preservada inmutable
 \addlinespace
 Nueva Línea Base & \textbf{Versión Stuart (04/12/2026)} --- Consolidada en la carpeta unificada \texttt{versionStuart/}. \\
 \addlinespace
-Elementos de Configuración (CI) Afectados & \nolinkurl{versionStuart/drn/DRNversionStuart.tex/.pdf}, \nolinkurl{versionStuart/dru/DRUversionStuart.tex/.pdf}, \nolinkurl{versionStuart/drs/DRSversionStuart.tex/.pdf}, \nolinkurl{versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.tex/.pdf}, carpeta \nolinkurl{versionStuart/imagenes/} (15 activos gráficos estandarizados) y guías técnicas en \nolinkurl{diagramasPorHacer/}. \\
+Elementos de Configuración (CI) Afectados & \nolinkurl{versionStuart/drn/DRNversionStuart.tex/.pdf}, \nolinkurl{versionStuart/dru/DRUversionStuart.tex/.pdf}, \nolinkurl{versionStuart/drs/DRSversionStuart.tex/.pdf}, \nolinkurl{versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.tex/.pdf}, carpeta \nolinkurl{versionStuart/imagenes/} (16 activos gráficos estandarizados) y guías técnicas en \nolinkurl{diagramasPorHacer/}. \\
 \addlinespace
 Autoridad de Aprobación (CCB) & Comité de Control de Cambios conforme a \textbf{DRN Tabla~12} y \textbf{DRS Sec.~8.2}: Coordinación UAT (\textbf{ROL-03}), Administración UAT (\textbf{ROL-04}), representación estudiantil (\textbf{ROL-01}) y revisión técnica de configuración del Equipo 7. \\
 \addlinespace
-Estado Actual & \textbf{\textcolor{approved}{Aprobado}} (04/12/2026) e \textbf{Implementado} en fuentes \LaTeX{} y PDF; pendiente únicamente el depósito de las 15 imágenes generadas en Enterprise Architect 15.0.1514 dentro de \texttt{versionStuart/imagenes/} para cerrar la etapa \textbf{Verificado}. \\
+Estado Actual & \textbf{\textcolor{approved}{Verificado y Cerrado (07/12/2026)}} --- Aprobado por el CCB (04/12/2026), implementado en fuentes \LaTeX{} (DRN, DRU y DRS con depuración editorial final) y verificado con las \textbf{16/16 imágenes finales} generadas en Enterprise Architect 15.0.1514 integradas en \texttt{versionStuart/imagenes/} y compiladas sin errores. \\
 \end{longtable}
 \normalsize
 
@@ -255,13 +254,13 @@ Dado que los cambios modifican requisitos de línea base, añaden dos requisitos
 \bottomrule
 \endlastfoot
 
-SC-01.1 & Homologación técnica, tipográfica y editorial & Sustitución de guillemets por comillas inglesas altas (\texttt{csquotes[spanish=mexican]}, conservando \texttt{\textbackslash enquote\{\}} por \textbf{DEF-17}); eliminación de todos los \texttt{Overfull}/\texttt{Underfull \textbackslash hbox} con configuración global de \texttt{longtable}; fuentes vectoriales Type~1 (\texttt{courier}, 0 fuentes \texttt{.pk}); adición de \texttt{microtype} al DRS y retiro de \texttt{tikz} sin uso en DRU; portadas, historiales, pies de continuación y tablas de decisión unificadas; \textbf{Glosario Maestro idéntico de 42 términos} en Apéndice~A de los 3 documentos; macros navegables \texttt{\textbackslash ID} y \texttt{\textbackslash RN} con 125 anclas internas en el DRS. & Wiegers y Hokanson Prácticas~\#17 y~\#18; RAE; DEF-17 & DRN, DRU, DRS \\
+SC-01.1 & Homologación técnica, tipográfica y editorial & Sustitución de guillemets por comillas inglesas altas (\texttt{csquotes[spanish=mexican]}, conservando \texttt{\textbackslash enquote\{\}} por \textbf{DEF-17}); eliminación de todos los \texttt{Overfull}/\texttt{Underfull \textbackslash hbox} con configuración global de \texttt{longtable}; fuentes vectoriales Type~1 (\texttt{courier}, 0 fuentes \texttt{.pk}); adición de \texttt{microtype} al DRS y retiro de \texttt{tikz} sin uso en DRU; portadas, historiales, pies de continuación y tablas de decisión unificadas; \textbf{Glosario Maestro idéntico de 42 términos} en Apéndice~A de los 3 documentos; macros navegables \texttt{\textbackslash ID} y \texttt{\textbackslash RN} con 125 anclas internas en el DRS; depuración de citas redundantes de trazabilidad en prosa (conservando columnas y matrices formales) y retiro de referencias bibliográficas de manuales metodológicos. & ISO/IEC/IEEE 29148; RAE; DEF-17 & DRN, DRU, DRS \\
 \addlinespace
-SC-01.2 & Coherencia de diseño, ciclo de vida, privacidad y trazabilidad & Alta de \textbf{CU-03 FA-04} (actor secundario \textbf{ROL-02}) y \textbf{RS-03-05} para cierre de talleres docentes; alta de \textbf{CU-09 FA-02} y \textbf{RS-09-04} para reactivación tras contingencia (consolidando \textbf{41 RS funcionales}); formalización del 3.\textsuperscript{er} estado de \textbf{Equipo Especializado} (\enquote{En uso en sitio}); definición del estado inicial de \textbf{Expediente de Continuidad} en \textbf{CU-01 FA-03}/\textbf{RS-01-05}/\textbf{ME-02}; restricción de \textbf{ROL-05} en bitácora (\textbf{CU-08}, \textbf{RS-08-03}, \textbf{RN-03c}, \textbf{PC-01} con 5 pruebas por rol); corrección de citas (\textbf{DRU Tabla~17}, \textbf{DRN Tabla~12}); homologación de tipo \textit{Habilitador de acción} y prioridad \textit{Media/Baja}; aclaración de folios sin asignar \textbf{DEF-18}/\textbf{DEF-19}; simetría bidireccional al 100\% (0 diferencias DRN--DRU--DRS). & ISO/IEC/IEEE 29148 Sec.~5.2.6; Wiegers Prácticas~\#14--\#16 y Cap.~29; DOC-46, DOC-47, DOC-48, S2 & DRN, DRU, DRS \\
+SC-01.2 & Coherencia de diseño, ciclo de vida, privacidad y trazabilidad & Alta de \textbf{CU-03 FA-04} (actor secundario \textbf{ROL-02}) y \textbf{RS-03-05} para cierre de talleres docentes; alta de \textbf{CU-09 FA-02} y \textbf{RS-09-04} para reactivación tras contingencia (consolidando \textbf{41 RS funcionales}); formalización del 3.\textsuperscript{er} estado de \textbf{Equipo Especializado} (\enquote{En uso en sitio}); definición del estado inicial de \textbf{Expediente de Continuidad} en \textbf{CU-01 FA-03}/\textbf{RS-01-05}/\textbf{ME-02}; restricción de \textbf{ROL-05} en bitácora (\textbf{CU-08}, \textbf{RS-08-03}, \textbf{RN-03c}, \textbf{PC-01} con 5 pruebas por rol); corrección de citas (\textbf{DRU Tabla~17}, \textbf{DRN Tabla~12}); homologación de tipo \textit{Habilitador de acción} y prioridad \textit{Media/Baja}; aclaración de folios sin asignar \textbf{DEF-18}/\textbf{DEF-19}; simetría bidireccional al 100\% (0 diferencias DRN--DRU--DRS). & ISO/IEC/IEEE 29148 Sec.~5.2.6; DOC-46, DOC-47, DOC-48, S2 & DRN, DRU, DRS \\
 \addlinespace
-SC-01.3 & Renovación integral de modelos visuales y carga automática & Retiro de las 12 imágenes obsoletas/inconsistentes en la nueva versión; incorporación de la macro \texttt{\textbackslash incluirFigura} con búsqueda automática sobre \nolinkurl{versionStuart/imagenes/} y la carpeta de cada documento para insertar archivos \texttt{.pdf/.png/.jpg} sin editar \LaTeX{}; incorporación de 3 nuevos diagramas: \textbf{Ishikawa a 3 niveles} (DRN Fig.~1), \textbf{Objetivos de Negocio} (DRN Fig.~2) y \textbf{Estados del Dominio} (DRU Fig.~5); sustitución del cuadro estático en DRS Fig.~1 para compartir \texttt{modelo\_conceptual\_dominio} con DRU Fig.~6; actualización de citas cruzadas (\textbf{DRN Figs.~3 y~4}, \textbf{DRU Fig.~6}); elaboración de guías detalladas en \texttt{diagramasPorHacer/} (ASD-STE100 y paso a paso en Enterprise Architect 15.0.1514). & OMG UML~2.5.1; Larman Cap.~9; Wiegers Caps.~5, 12 y~15; Práctica~\#12; Nielsen; W3C WCAG~2.1/2.2 & DRN, DRU, DRS y \texttt{diagramasPorHacer/} \\
+SC-01.3 & Renovación integral de modelos visuales y carga automática & Retiro de las 12 imágenes obsoletas/inconsistentes en la nueva versión; incorporación de la macro \texttt{\textbackslash incluirFigura} con búsqueda automática sobre \nolinkurl{versionStuart/imagenes/} y la carpeta de cada documento para insertar archivos \texttt{.pdf/.png/.jpg} sin editar \LaTeX{}; incorporación de 4 nuevos diagramas: \textbf{Ishikawa a 3 niveles} (DRN Fig.~1), \textbf{Objetivos de Negocio} (DRN Fig.~2), \textbf{Árbol de Características (\textit{Feature Tree})} (DRN Fig.~5) y \textbf{Estados del Dominio} (DRU Fig.~5); sustitución del cuadro estático en DRS Fig.~1 para compartir \texttt{modelo\_conceptual\_dominio} con DRU Fig.~6; actualización de citas cruzadas (\textbf{DRN Figs.~3 y~4}, \textbf{DRU Fig.~6}); elaboración de guías detalladas en \texttt{diagramasPorHacer/} (ASD-STE100 y paso a paso en Enterprise Architect 15.0.1514). & OMG UML~2.5.1; W3C WCAG~2.1/2.2 & DRN, DRU, DRS y \texttt{diagramasPorHacer/} \\
 \addlinespace
-SC-01.4 & Gestión de configuración y apertura de \texttt{versionStuart/} & Archivado inmutable de \texttt{DRN/versionBob/}, \texttt{DRU/versionBob/} y \texttt{DRS/versionBob/} como línea base histórica previa; creación de la estructura modular \nolinkurl{versionStuart/} (\nolinkurl{drn/}, \nolinkurl{dru/}, \nolinkurl{drs/}, \nolinkurl{solicitudCambios/} e \nolinkurl{imagenes/} limpia con guía de nombres), promoción de versiones, portadas, encabezados y bibliografías a \textbf{Versión Stuart (04/12/2026)} y registro de trazabilidad \textbf{SC-01} en el Control de Revisiones de los 3 documentos. & IREB CPRE Sec.~6.3; IEEE~828; Wiegers Prácticas~\#19 y~\#20; DRS Sec.~8.2 & Repositorio completo (\texttt{versionStuart/}) \\
+SC-01.4 & Gestión de configuración y apertura de \texttt{versionStuart/} & Archivado inmutable de \texttt{DRN/versionBob/}, \texttt{DRU/versionBob/} y \texttt{DRS/versionBob/} como línea base histórica previa; creación de la estructura modular \nolinkurl{versionStuart/} (\nolinkurl{drn/}, \nolinkurl{dru/}, \nolinkurl{drs/}, \nolinkurl{solicitudCambios/} e \nolinkurl{imagenes/} limpia con guía de nombres), promoción de versiones, portadas, encabezados y bibliografías a \textbf{Versión Stuart (04/12/2026)} y registro de trazabilidad \textbf{SC-01} en el Control de Revisiones de los 3 documentos. & IREB CPRE Sec.~6.3; IEEE~828; DRS Sec.~8.2 & Repositorio completo (\texttt{versionStuart/}) \\
 \end{longtable}
 \normalsize
 
@@ -269,7 +268,7 @@ SC-01.4 & Gestión de configuración y apertura de \texttt{versionStuart/} & Arc
 % 4. ANÁLISIS DE IMPACTO BIDIRECCIONAL
 % =========================================================================
 \Needspace{8\baselineskip}
-\section{Análisis de Impacto Bidireccional (Wiegers Cap.~28--29)}
+\section{Análisis de Impacto Bidireccional}
 
 Conforme al paso~3 del procedimiento del \textbf{DRS Sección~8.2}, se evaluó el impacto en cascada sobre toda la jerarquía de requisitos, concluyendo \textbf{cero regresiones} y \textbf{cero requisitos huérfanos}:
 
@@ -301,15 +300,15 @@ Conforme al paso~3 del procedimiento del \textbf{DRS Sección~8.2}, se evaluó e
 \bottomrule
 \endlastfoot
 
-DRN (\texttt{DRNversionStuart}) & Secs.~1.2, 1.3, 1.4 (\textbf{ME-02}), 2.1 (\textbf{IN-01}, \textbf{IN-03}, \textbf{IN-04}), 2.2 (Figs.~1--4), 2.3, Tablas~4, 8, 11, 12 y Apéndice~A (Tabla~13). & Añade Fig.~1 (Ishikawa 3 niveles) y Fig.~2 (Objetivos); desplaza Contexto/Ecosistema a Figs.~3 y~4 (propagado a DRS Sec.~2.1). Mantiene intacta la numeración de \textbf{Tabla~12} (CCB). & \textbf{Bajo.} Referencias cruzadas verificadas automáticamente en \texttt{.aux}. \\
+DRN (\texttt{DRNversionStuart}) & Secs.~1.2, 1.3, 1.4 (\textbf{ME-02}), 2.1 (\textbf{IN-01}, \textbf{IN-03}, \textbf{IN-04}), 2.2 (Figs.~1--5), 2.3, Tablas~4, 8, 11, 12 y Apéndice~A (Tabla~13). & Añade Fig.~1 (Ishikawa 3 niveles), Fig.~2 (Objetivos) y Fig.~5 (\textit{Feature Tree}); desplaza Contexto/Ecosistema a Figs.~3 y~4 (propagado a DRS Sec.~2.1). Mantiene intacta la numeración de \textbf{Tabla~12} (CCB). & \textbf{Bajo.} Referencias cruzadas verificadas automáticamente en \texttt{.aux}. \\
 \addlinespace
-DRU (\texttt{DRUversionStuart}) & Tablas~5, 6 (\textbf{CU-01}), 8 (\textbf{CU-03} +\textbf{FA-04}), 10 (\textbf{CU-05}), 13 (\textbf{CU-08}), 14 (\textbf{CU-09} +\textbf{FA-02}), 17 (Estados), 18 (Diccionario), 20 (Reglas), 21--23 (Tablas de decisión), 24 (\textbf{PC-01}), 26 (Trazabilidad), 27 (Glosario) y Figs.~1--6. & Añade Fig.~5 (Estados del Dominio), desplazando Modelo Conceptual a Fig.~6 (propagado a DRS Sec.~4.1). Mantiene intactas \textbf{Tabla~3} y \textbf{Tabla~17}. & \textbf{Bajo.} 0 diferencias entre Tabla~5, Tabla~20, Tabla~26 y DRS Apéndice~C. \\
+DRU (\texttt{DRUversionStuart}) & Tablas~5, 6 (\textbf{CU-01}), 8 (\textbf{CU-03} +\textbf{FA-04}), 10 (\textbf{CU-05}), 13 (\textbf{CU-08}), 14 (\textbf{CU-09} +\textbf{FA-02}), 17 (Estados), 18--19 (Diccionario de Datos), 21 (Reglas), 22--24 (Tablas de decisión), 25 (\textbf{PC-01}), 27 (Trazabilidad), 28 (Glosario) y Figs.~1--6. & Añade Fig.~5 (Estados del Dominio), desplazando Modelo Conceptual a Fig.~6 (propagado a DRS Sec.~4.1), y agrega Tabla~19 (86 campos atómicos). Mantiene intactas \textbf{Tabla~3} y \textbf{Tabla~17}. & \textbf{Bajo.} 0 diferencias entre Tabla~5, Tabla~21, Tabla~27 y DRS Apéndice~C. \\
 \addlinespace
 DRS (\texttt{DRSversionStuart}) & Sec.~2.1, Sec.~3 (de 39 a \textbf{41 RS}: alta de \textbf{RS-03-05} y \textbf{RS-09-04}; ajustes en \textbf{RS-01-01/05}, \textbf{RS-02-01/04}, \textbf{RS-08-01/03}), Sec.~4 (Figs.~1, Tablas~13--14, Sec.~4.3), Sec.~6 (\textbf{PC-01}), Sec.~7 (Tabla~16 \textbf{DEF-18/19}, Figs.~2--6), Sec.~8 (Tabla~12), Apéndices~A, B y~C. & Incorpora 125 anclas clicables; elimina espacio estático en Fig.~1 conectándolo a \texttt{modelo\_conceptual\_dominio}; sincroniza 100\% con DRN y DRU. & \textbf{Bajo.} 0 advertencias \LaTeX{}, 0 enlaces rotos y 41 RS verificables en patrón \textit{Dado-Cuando-Entonces}. \\
 \addlinespace
 Asuntos Abiertos (\textbf{AA-01} a \textbf{AA-16}) & Referencias actualizadas en \textbf{AA-03}, \textbf{AA-04}, \textbf{AA-11}, \textbf{AA-12}, \textbf{AA-16} hacia \textbf{RS-03-05}, \textbf{RS-08-03} y \textbf{RS-09-04}. & Ningún asunto abierto se cierra arbitrariamente sin respuesta de los interesados (\textbf{ROL-03}, \textbf{ROL-04}, CENDHIU, DGAE, DGTI). & \textbf{Nulo.} Se preserva íntegra la gestión de incertidumbre (\texttt{[TBD]}). \\
 \addlinespace
-Riesgos (\textbf{RI-01} a \textbf{RI-05}) y Esfuerzo & \textbf{RI-01} (privacidad), \textbf{RI-02} (fallas de equipo), \textbf{RI-04} (validación directa). & \textbf{Reduce exposición} de \textbf{RI-01} (acotando \textbf{ROL-05} en \textbf{CU-08}), \textbf{RI-02} (cerrando reactivación en \textbf{RS-09-04}) y \textbf{RI-04} (corrigiendo Pantalla~2 y Pantalla~5). Esfuerzo de texto ya completado; esfuerzo remanente acotado a diseño de 15 figuras en EA~15.0.1514. & \textbf{Positivo.} Sin impacto adverso al cronograma ni al alcance de la Entrega Inicial (\textbf{IN-01}--\textbf{IN-06}). \\
+Riesgos (\textbf{RI-01} a \textbf{RI-05}) y Esfuerzo & \textbf{RI-01} (privacidad), \textbf{RI-02} (fallas de equipo), \textbf{RI-04} (validación directa). & \textbf{Reduce exposición} de \textbf{RI-01} (acotando \textbf{ROL-05} en \textbf{CU-08}), \textbf{RI-02} (cerrando reactivación en \textbf{RS-09-04}) y \textbf{RI-04} (corrigiendo Pantalla~2 y Pantalla~5). Esfuerzo completado al 100\%: textos homologados y 16/16 figuras finales diseñadas en EA~15.0.1514 e integradas en los tres PDF. & \textbf{Positivo.} Sin impacto adverso al cronograma ni al alcance de la Entrega Inicial (\textbf{IN-01}--\textbf{IN-06}). \\
 \end{longtable}
 \normalsize
 
@@ -319,7 +318,7 @@ Riesgos (\textbf{RI-01} a \textbf{RI-05}) y Esfuerzo & \textbf{RI-01} (privacida
 \Needspace{8\baselineskip}
 \section{Catálogo de Figuras Preparadas para Carga Automática}
 
-Como parte de \textbf{SC-01.3}, se retiraron todas las imágenes antiguas y obsoletas de la carpeta \nolinkurl{versionStuart/}. Cada figura en \nolinkurl{drn/DRNversionStuart.tex}, \nolinkurl{dru/DRUversionStuart.tex} y \nolinkurl{drs/DRSversionStuart.tex} emplea la macro \texttt{\textbackslash incluirFigura}, que busca cada gráfico en \nolinkurl{versionStuart/imagenes/} (o dentro de la subcarpeta del documento) con prioridad \texttt{.pdf > .png > .jpg > .jpeg}. Mientras un archivo no exista, el PDF compila sin errores mostrando un cuadro informativo con el nombre esperado.
+Como parte de \textbf{SC-01.3}, se retiraron todas las imágenes antiguas y obsoletas de la carpeta \nolinkurl{versionStuart/}. Cada figura en \nolinkurl{drn/DRNversionStuart.tex}, \nolinkurl{dru/DRUversionStuart.tex} y \nolinkurl{drs/DRSversionStuart.tex} emplea la macro \texttt{\textbackslash incluirFigura}, que busca cada gráfico en \nolinkurl{versionStuart/imagenes/} (o dentro de la subcarpeta del documento) con prioridad \texttt{.pdf > .png > .jpg > .jpeg}. A la fecha de cierre (07/12/2026), los \textbf{16 archivos gráficos finales (\texttt{.png})} se encuentran depositados en \nolinkurl{versionStuart/imagenes/} e incrustados automáticamente en los PDF oficiales.
 
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
@@ -331,13 +330,13 @@ Como parte de \textbf{SC-01.3}, se retiraron todas las imágenes antiguas y obso
     >{\raggedright\arraybackslash}p{\dimexpr\textwidth-8.9cm-6\tabcolsep\relax}
     @{}
 }
-\caption{Inventario exacto de los 15 archivos gráficos esperados en \texttt{versionStuart/imagenes/}}\label{tab:catalogo_imagenes_stuart} \\
+\caption{Inventario exacto de los 16 archivos gráficos esperados en \texttt{versionStuart/imagenes/}}\label{tab:catalogo_imagenes_stuart} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{\#} & \textnormal{\textbf{Nombre base exacto (sin ext.)}} & \textbf{Destino automático} & \textbf{Descripción del activo (ver guía EA 15.0.1514)} \\
 \midrule
 \endfirsthead
-\caption[]{Inventario exacto de los 15 archivos gráficos (continuación)} \\
+\caption[]{Inventario exacto de los 16 archivos gráficos (continuación)} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{\#} & \textnormal{\textbf{Nombre base exacto (sin ext.)}} & \textbf{Destino automático} & \textbf{Descripción del activo (ver guía EA 15.0.1514)} \\
@@ -353,19 +352,20 @@ Como parte de \textbf{SC-01.3}, se retiraron todas las imágenes antiguas y obso
 2 & diagrama\_objetivos\_drn & DRN Fig.~2 (Sec.~1.3) & Diagrama de Objetivos de Negocio en 4 capas (Problema $\rightarrow$ \textbf{OB} $\leftarrow$ \textbf{ME} $\leftarrow$ \textbf{IN}). \\
 3 & diagrama\_contexto\_drn & DRN Fig.~3 (Sec.~2.2) & Diagrama de Contexto (flechas sólidas corregidas en \textbf{ROL-02}/\textbf{ROL-04}, reporte periódico). \\
 4 & diagrama\_ecosistema\_drn & DRN Fig.~4 (Sec.~2.2) & Mapa de Ecosistema (DGTI en \textbf{ROL-06}, USBI independiente, Sala Braille, \textbf{ROL-07}). \\
+5 & diagrama\_feature\_tree\_drn & DRN Fig.~5 (Sec.~2.2) & Árbol de Características (\textit{Feature Tree}) de \textbf{IN-01} a \textbf{IN-06} (53 nodos L1/L2/L3 con distinción \texttt{[R2]}). \\
 \addlinespace
-5 & paquete1\_recepcion\_continuidad & DRU Fig.~1 (Sec.~2.4) & Paquete~1 UML 2.5.1 (\textbf{CU-02} corregido; \texttt{«extend»} \textbf{CU-01} $\rightarrow$ \textbf{CU-07}). \\
-6 & paquete2\_produccion\_validacion & DRU Fig.~2 (Sec.~2.4) & Paquete~2 UML 2.5.1 (\textbf{ROL-02} en \textbf{CU-03 FA-04}; \texttt{«extend»} \textbf{CU-09} $\rightarrow$ \textbf{CU-05}). \\
-7 & paquete3\_sitio\_reportes & DRU Fig.~3 (Sec.~2.4) & Paquete~3 UML 2.5.1 (\textbf{CU-09} corregido; \texttt{«extend»} \textbf{CU-09} $\rightarrow$ \textbf{CU-08}). \\
-8 & diagrama\_paquetes\_cu & DRU Fig.~4 (Sec.~2.4) & Arquitectura de Paquetes sin elementos residuales; dependencia Paq.~3 $\rightarrow$ Paq.~2. \\
-9 & diagrama\_estados\_dominio & DRU Fig.~5 (Sec.~4.1) & Máquinas de estado UML (9 estados Solicitud, 3 Equipo Especializado, 2 Expediente). \\
-10 & modelo\_conceptual\_dominio & \textbf{DRU Fig.~6 y DRS Fig.~1} & Modelo Conceptual de 12 entidades (con \textbf{EquipoEspecializado}, sin tipos C\#, 15 asociaciones). \\
+6 & paquete1\_recepcion\_continuidad & DRU Fig.~1 (Sec.~2.4) & Paquete~1 UML 2.5.1 (\textbf{CU-02} corregido; \texttt{«extend»} \textbf{CU-01} $\rightarrow$ \textbf{CU-07}). \\
+7 & paquete2\_produccion\_validacion & DRU Fig.~2 (Sec.~2.4) & Paquete~2 UML 2.5.1 (\textbf{ROL-02} en \textbf{CU-03 FA-04}; \texttt{«extend»} \textbf{CU-09} $\rightarrow$ \textbf{CU-05}). \\
+8 & paquete3\_sitio\_reportes & DRU Fig.~3 (Sec.~2.4) & Paquete~3 UML 2.5.1 (\textbf{CU-09} corregido; \texttt{«extend»} \textbf{CU-09} $\rightarrow$ \textbf{CU-08}). \\
+9 & diagrama\_paquetes\_cu & DRU Fig.~4 (Sec.~2.4) & Arquitectura de Paquetes sin elementos residuales; dependencia Paq.~3 $\rightarrow$ Paq.~2. \\
+10 & diagrama\_estados\_dominio & DRU Fig.~5 (Sec.~4.1) & Máquinas de estado UML (9 estados Solicitud, 3 Equipo Especializado, 2 Expediente). \\
+11 & modelo\_conceptual\_dominio & \textbf{DRU Fig.~6 y DRS Fig.~1} & Modelo Conceptual de 12 entidades (con \textbf{EquipoEspecializado}, sin tipos C\#, 15 asociaciones). \\
 \addlinespace
-11 & PantallaCU-01 & DRS Fig.~2 (Sec.~7.2.1) & Wireframe \textbf{CU-01} en español con consentimiento previo, \textbf{FA-04} y confirmación/cancelación. \\
-12 & PantallaCU-03 & DRS Fig.~3 (Sec.~7.2.1) & Wireframe \textbf{CU-03} (\textbf{ROL-03}) sin validación estudiantil; incluye \textbf{FA-01}, \textbf{FA-02} y \textbf{FA-04}. \\
-13 & PantallaCU-04 & DRS Fig.~4 (Sec.~7.2.1) & Wireframe \textbf{CU-04} sin plantillas en inglés, en días hábiles y con carga activa de \textbf{ROL-05}. \\
-14 & PantallaCU-05 & DRS Fig.~5 (Sec.~7.2.1) & Wireframe \textbf{CU-05} sin PII, con descarga de origen, \textbf{FA-01} y botón \textit{Reportar falla de equipo}. \\
-15 & PantallaCU-07CU-03 & DRS Fig.~6 (Sec.~7.2.1) & Wireframe \textbf{ROL-01} con columnas corregidas, 5 estados Tabla~17, botón \textbf{CU-03} y diálogo español. \\
+12 & PantallaCU-01 & DRS Fig.~2 (Sec.~7.2.1) & Wireframe \textbf{CU-01} en español con consentimiento previo, \textbf{FA-04} y confirmación/cancelación. \\
+13 & PantallaCU-03 & DRS Fig.~3 (Sec.~7.2.1) & Wireframe \textbf{CU-03} (\textbf{ROL-03}) sin validación estudiantil; incluye \textbf{FA-01}, \textbf{FA-02} y \textbf{FA-04}. \\
+14 & PantallaCU-04 & DRS Fig.~4 (Sec.~7.2.1) & Wireframe \textbf{CU-04} sin plantillas en inglés, en días hábiles y con carga activa de \textbf{ROL-05}. \\
+15 & PantallaCU-05 & DRS Fig.~5 (Sec.~7.2.1) & Wireframe \textbf{CU-05} sin PII, con descarga de origen, \textbf{FA-01} y botón \textit{Reportar falla de equipo}. \\
+16 & PantallaCU-07CU-03 & DRS Fig.~6 (Sec.~7.2.1) & Wireframe \textbf{ROL-01} con columnas corregidas, 5 estados Tabla~17, botón \textbf{CU-03} y diálogo español. \\
 \end{longtable}
 \normalsize
 
@@ -424,14 +424,14 @@ Revisión de Configuración y QA & Germán Uriel Marcial Carrasco (Revisor) & Ve
 \Needspace{8\baselineskip}
 \section{Registro de Verificación y Plan de Cierre}
 
-Para transitar \textbf{SC-01} del estado \textbf{Implementado} al cierre definitivo \textbf{Verificado} (paso~5 de \textbf{DRS Sec.~8.2}), se documenta el estado de comprobación de los entregables:
+Para formalizar el cierre definitivo de \textbf{SC-01} en estado \textbf{\textcolor{approved}{Verificado}} (paso~5 de \textbf{DRS Sec.~8.2}), se documenta la comprobación completa de todos los entregables:
 
 \begin{itemize}
     \item \textbf{[Cumplido --- 04/12/2026]} Archivo inmutable de la línea base previa (\nolinkurl{DRN/versionBob/}, \nolinkurl{DRU/versionBob/} y \nolinkurl{DRS/versionBob/}) sin alteración.
     \item \textbf{[Cumplido --- 04/12/2026]} Organización modular dentro de \nolinkurl{versionStuart/} en subcarpetas por documento (\nolinkurl{drn/}, \nolinkurl{dru/}, \nolinkurl{drs/} y \nolinkurl{solicitudCambios/}) junto con la carpeta compartida \nolinkurl{imagenes/}.
     \item \textbf{[Cumplido --- 04/12/2026]} Retiro total de imágenes antiguas y configuración de carga automática \texttt{\textbackslash incluirFigura} sobre \nolinkurl{versionStuart/imagenes/}.
     \item \textbf{[Cumplido --- 04/12/2026]} Compilación limpia con \texttt{pdflatex} (0 advertencias, 0 errores tipográficos de caja \texttt{Overfull}/\allowbreak\texttt{Underfull}, 0 enlaces rotos y fuentes 100\% Type~1), 42 términos idénticos en Apéndice~A y 0 diferencias de trazabilidad bidireccional entre DRN, DRU y DRS (41 RS).
-    \item \textbf{[Pendiente de cierre visual]} Depósito de los 15 archivos gráficos finales generados en Enterprise Architect 15.0.1514 (conforme a la guía \nolinkurl{diagramasPorHacer/guia_completa_diagramas_EA15_versionBob.md}) dentro de \nolinkurl{versionStuart/imagenes/} y recompilación final de los tres PDF de la \textbf{Versión Stuart}.
+    \item \textbf{[Cumplido --- 07/12/2026]} Depósito y auditoría visual de los \textbf{16/16 archivos gráficos finales} generados en Enterprise Architect 15.0.1514 dentro de \nolinkurl{versionStuart/imagenes/}, depuración editorial final (retiro de citas redundantes en prosa y de referencias a manuales metodológicos) y recompilación limpia de los PDF definitivos: \textbf{DRN} (30~págs., 5/5 figuras), \textbf{DRU} (63~págs., 6/6 figuras) y \textbf{DRS} (46~págs., 6/6 figuras), con 0 errores y 0 advertencias.
 \end{itemize}
 
 \end{document}

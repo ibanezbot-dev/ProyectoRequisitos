@@ -475,18 +475,18 @@ Tienes **dos opciones nativas** en EA 15.0.1514 (usa la Opción A si el profesor
 
 | # | Nombre exacto de la clase | Atributos conceptuales (sin tipos de código) |
 | :-: | :--- | :--- |
-| 1 | `SolicitudDeApoyo` | `FolioSolicitud`, `FechaSolicitud`, `RolSolicitante`, `MedioContacto`, `EntidadAcademica`, `ProgramaEducativo`, `CategoriaServicio`, `DescripcionNecesidad`, `PreferenciasFormato`, `EstadoSolicitud` *(9 estados)* |
+| 1 | `SolicitudDeApoyo` | `FolioSolicitud`, `FechaSolicitud`, `RolSolicitante`, `MedioContacto`, `EntidadAcademica`, `ProgramaEducativo`, `ExperienciaEducativa`, `CategoriaServicio`, `DescripcionNecesidad`, `PreferenciasFormato`, `EstadoSolicitud` *(9 estados)* |
 | 2 | `AutorizacionDeConsentimiento` | `IdConsentimiento`, `IdentificacionEstudiante`, `FechaHoraAutorizacion`, `AceptacionAvisoPrivacidad`, `AutorizacionTransferenciaDocentes` |
 | 3 | `MaterialDeOrigen` | `IdMaterialOrigen`, `TipoInsumoOriginal`, `ArchivoOEnlaceOrigen`, `EspecificacionesTecnicas` |
-| 4 | `AcuerdoDeAjusteValidado` | `IdAcuerdo`, `DictamenViabilidad`, `SugerenciaTecnicaUAT`, `FormatoValidadoEstudiante`, `ConfirmacionEstudiante`, `EnlaceExternoOAliado`, `NivelPrioridad`, `TiempoEstimadoEntrega`, `PrestadorAsignado` |
-| 5 | `MaterialAdaptado` | `IdMaterialAdaptado`, `ArchivoOReferenciaEntrega`, `FechaConclusion`, `NotasTecnicas`, `ConformidadEstudiante`, `ObservacionesRetroalimentacion` |
+| 4 | `AcuerdoDeAjusteValidado` | `IdAcuerdo`, `DictamenViabilidad`, `MotivoInviabilidadYOrientacion`, `SugerenciaTecnicaUAT`, `FormatoValidadoEstudiante`, `ConfirmacionEstudiante`, `EnlaceExternoOAliado`, `NivelPrioridad`, `TiempoEstimadoEntrega`, `PrestadorAsignado` |
+| 5 | `MaterialAdaptado` | `IdMaterialAdaptado`, `ArchivoOReferenciaEntrega`, `FechaConclusion`, `NotasTecnicas`, `ConformidadEstudiante`, `ObservacionesRetroalimentacion` *(equipo por asociación a `EquipoEspecializado`)* |
 | 6 | `EncuestaDeSatisfaccion` | `IdEncuesta`, `ServicioUtilizado`, `ValoracionSatisfaccion`, `ComentariosMejora`, `AceptacionUsoEstadistico` |
 | 7 | `ExpedienteDeContinuidad` | `IdExpediente`, `MatriculaEstudiante`, `ProgramaEducativo`, `CondicionFuncionalDeclarada`, `PeriodoEscolarVigente`, `CargaAcademicaSemestral`, `EstadoExpediente` *(2 estados)* |
 | 8 | `NotificacionPreventivaADocente` | `IdNotificacion`, `ExperienciaEducativa`, `PeriodoEscolar`, `EspecificacionesAjusteValidado`, `InvitacionTalleresUAT` |
 | 9 | **`EquipoEspecializado`** *(12.ª entidad — AGREGAR)* | `IdEquipoEspecializado`, `NombreOTipoEquipo`, `CategoriaRecurso`, `RegionAdscripcion`, `EstadoEquipo` *(3 estados: `Disponible`, `En uso en sitio`, `En revisión / mantenimiento`)* |
-| 10 | `ReporteDeContingenciaDeEquipo` | `IdReporteContingencia`, **`FechaHoraDeteccion`**, **`FechaHoraDiagnosticoResolucion`** *(ME-04)*, `ObservacionesFalla`, `ViaAtencionTecnica`, `AccionContingencia` |
-| 11 | `RegistroDeBitacoraEnSitio` | `NumeroConsecutivo`, `FechaUso`, `IdentificacionUsuario`, `EntidadODependencia`, `HoraEntradaSalida`, `ModalidadAcompanamiento`, **`VerificacionDevolucion`** *(RN-10d)* |
-| 12 | `ConcentradoEstadisticoDeServicios` | `IdConcentrado`, **`TipoCortePeriodico`** *(VAL-10)*, `PeriodoReportado`, `TotalUsuariosPorEntidad`, `FrecuenciaServicios`, `ResumenEncuestasEIncidencias` |
+| 10 | `ReporteDeContingenciaDeEquipo` | `IdReporteContingencia`, `RegionReporte`, `ResponsableReporte`, **`FechaHoraDeteccion`**, **`FechaHoraDiagnosticoResolucion`** *(ME-04)*, `ObservacionesFalla`, `ViaAtencionTecnica`, `AccionContingencia` *(equipo y solicitudes por asociación a `EquipoEspecializado` y `SolicitudDeApoyo`)* |
+| 11 | `RegistroDeBitacoraEnSitio` | `NumeroConsecutivo`, `FechaUso`, `NombreUsuario`, `IdentificacionUsuario`, `EntidadODependencia`, **`HoraEntrada`**, **`HoraSalida`** *(RN-10a: 8:00–16:00)*, `ModalidadAcompanamiento`, **`VerificacionDevolucion`** *(RN-10d; equipo por asociación a `EquipoEspecializado`)* |
+| 12 | `ConcentradoEstadisticoDeServicios` | `IdConcentrado`, **`TipoCortePeriodico`** *(VAL-10)*, `PeriodoReportado`, `TotalUsuariosPorEntidad`, `FrecuenciaServiciosYTiempos`, `TotalSesionesSitioEIncidencias`, `ResumenEncuestasSatisfaccion` *(0 campos PII)* |
 
 #### Las 15 asociaciones y multiplicidades exactas
 

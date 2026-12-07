@@ -1,11 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  4 DEC 2026 22:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  7 DEC 2026 14:44
 entering extended mode
  restricted \write18 enabled.
- file:line:error style messages enabled.
  %&-line parsing enabled.
-**./versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.t
-ex
-(versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.tex
+**./SC-01_Peticion_de_Cambios_LineaBase_Stuart.tex
+(SC-01_Peticion_de_Cambios_LineaBase_Stuart.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -688,8 +686,7 @@ LaTeX Font Info:    Trying to load font information for T1+phv on input line 98
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 )
-(C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\versionStuart\
-solicitudCambios\SC-01_Peticion_de_Cambios_LineaBase_Stuart.aux
+(SC-01_Peticion_de_Cambios_LineaBase_Stuart.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
@@ -794,11 +791,8 @@ Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
 Package hyperref Info: Link coloring ON on input line 98.
-
-(C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\versionStuart\
-solicitudCambios\SC-01_Peticion_de_Cambios_LineaBase_Stuart.out)
-(C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\versionStuart\
-solicitudCambios\SC-01_Peticion_de_Cambios_LineaBase_Stuart.out)
+ (SC-01_Peticion_de_Cambios_LineaBase_Stuart.out)
+(SC-01_Peticion_de_Cambios_LineaBase_Stuart.out)
 \@outlinefile=\write3
 \openout3 = `SC-01_Peticion_de_Cambios_LineaBase_Stuart.out'.
 
@@ -830,69 +824,69 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
 (Font)              Font shape `T1/phv/m/sl' tried instead on input line 116.
-LaTeX Font Info:    Trying to load font information for T1+pcr on input line 11
-7.
-
-(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
-File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
-)
-LaTeX Font Info:    Font shape `T1/pcr/m/it' in size <10> not available
-(Font)              Font shape `T1/pcr/m/sl' tried instead on input line 117.
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `pcr' (encoding: T1).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
 
 [1
 
 {C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/iban
 e/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-Package hyperref Info: Option `pageanchor' set `true' on input line 139.
+Package hyperref Info: Option `pageanchor' set `true' on input line 140.
 
-(C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\versionStuart\
-solicitudCambios\SC-01_Peticion_de_Cambios_LineaBase_Stuart.toc
+(SC-01_Peticion_de_Cambios_LineaBase_Stuart.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 )
 \tf@toc=\write4
 \openout4 = `SC-01_Peticion_de_Cambios_LineaBase_Stuart.toc'.
 
-LaTeX Info: Redefining \. on input line 142.
-LaTeX Info: Redefining \% on input line 142.
+LaTeX Info: Redefining \. on input line 143.
+LaTeX Info: Redefining \% on input line 143.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 142.
+(babel)             Reported on input line 143.
  [1]
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10.95> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 152.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 153.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10.95> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 152.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 153.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <9> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 180.
-LaTeX Info: Redefining \. on input line 210.
-LaTeX Info: Redefining \% on input line 210.
- [2]
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 179.
+LaTeX Font Info:    Trying to load font information for T1+pcr on input line 18
+6.
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
+File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `pcr' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Info: Redefining \. on input line 209.
+LaTeX Info: Redefining \% on input line 209.
+
+[2]
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <8> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 260.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 259.
+LaTeX Font Info:    Font shape `T1/phv/b/it' in size <8> not available
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 261.
 
-versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.tex:2
-65: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 265.
-LaTeX Info: Redefining \% on input line 265.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 264.
+LaTeX Info: Redefining \% on input line 264.
  [3]
-versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.tex:3
-13: ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 313.
-LaTeX Info: Redefining \% on input line 313.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 312.
+LaTeX Info: Redefining \% on input line 312.
  [4]
-LaTeX Info: Redefining \. on input line 375.
-LaTeX Info: Redefining \% on input line 375.
-
-[5]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 369.
+LaTeX Info: Redefining \% on input line 369.
+ [5]
+LaTeX Info: Redefining \. on input line 435.
+LaTeX Info: Redefining \% on input line 435.
+ [6]
 LaTeX Info: Redefining \. on input line 437.
 LaTeX Info: Redefining \% on input line 437.
- [6]
-(C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisitos\versionStuart\
-solicitudCambios\SC-01_Peticion_de_Cambios_LineaBase_Stuart.aux
+
+[7] (SC-01_Peticion_de_Cambios_LineaBase_Stuart.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -902,31 +896,29 @@ L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `SC-01_Peticion_de_Cambios_LineaBase_Stuart.o
 ut' has not changed.
-(rerunfilecheck)             Checksum: B058897BDF53C52969E3B25D1BFBCB11;2140.
+(rerunfilecheck)             Checksum: 40CB5BCD3CE92A3C42D8F45E81BEE66B;2017.
  ) 
 Here is how much of TeX's memory you used:
- 18939 strings out of 467871
- 310422 string characters out of 5418376
- 812355 words of memory out of 5000000
- 47149 multiletter control sequences out of 15000+600000
- 714069 words of font info for 341 fonts, out of 8000000 for 9000
+ 18946 strings out of 467871
+ 309776 string characters out of 5418376
+ 817324 words of memory out of 5000000
+ 47150 multiletter control sequences out of 15000+600000
+ 716914 words of font info for 345 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 76i,13n,83p,1232b,791s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 76i,13n,83p,1160b,791s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
 cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
 fonts/cm/cmsy8.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/ur
 w/courier/ucrb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/
 urw/courier/ucrr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type
-1/urw/courier/ucrro8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/t
-ype1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/font
-s/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/
-fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKT
-eX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on C:\Users\ibane\TercerSemestre\Requisitos\Pro\ProyectoRequisit
-os\versionStuart\solicitudCambios\SC-01_Peticion_de_Cambios_LineaBase_Stuart.pd
-f (7 pages, 140436 bytes).
+1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fon
+ts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/
+fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on SC-01_Peticion_de_Cambios_LineaBase_Stuart.pdf (8 pages, 1315
+80 bytes).
 PDF statistics:
- 131 PDF objects out of 1000 (max. 8388607)
- 23 named destinations out of 1000 (max. 500000)
- 100921 words of extra memory for PDF output out of 106986 (max. 10000000)
+ 130 PDF objects out of 1000 (max. 8388607)
+ 24 named destinations out of 1000 (max. 500000)
+ 105017 words of extra memory for PDF output out of 106986 (max. 10000000)
 

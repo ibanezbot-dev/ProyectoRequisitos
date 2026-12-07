@@ -7,13 +7,13 @@
 \contentsline {section}{\numberline {2}Modelo de Casos de Uso}{7}{section.2}%
 \contentsline {subsection}{\numberline {2.1}Clases de usuario}{7}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Diagrama de casos de uso}{12}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Descripción de cada caso}{14}{subsection.2.3}%
-\contentsline {section}{\numberline {3}Eventos y Tabla Evento-Respuesta}{36}{section.3}%
-\contentsline {section}{\numberline {4}Información y Reglas de Negocio}{39}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Datos que usan los casos de uso}{39}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Catálogo de reglas}{45}{subsection.4.2}%
-\contentsline {section}{\numberline {5}Necesidades de calidad observables}{47}{section.5}%
-\contentsline {section}{\numberline {6}Asuntos abiertos y trazabilidad}{49}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Asuntos abiertos}{49}{subsection.6.1}%
-\contentsline {subsection}{\numberline {6.2}Matriz de trazabilidad del DRU}{51}{subsection.6.2}%
-\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{52}{appendix.Alph1}%
+\contentsline {subsection}{\numberline {2.3}Descripción de cada caso}{16}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Eventos y Tabla Evento-Respuesta}{38}{section.3}%
+\contentsline {section}{\numberline {4}Información y Reglas de Negocio}{41}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Datos que usan los casos de uso}{41}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Catálogo de reglas}{53}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Necesidades de calidad observables}{55}{section.5}%
+\contentsline {section}{\numberline {6}Asuntos abiertos y trazabilidad}{57}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Asuntos abiertos}{57}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Matriz de trazabilidad del DRU}{59}{subsection.6.2}%
+\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{60}{appendix.Alph1}%
