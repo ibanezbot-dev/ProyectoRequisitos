@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  7 DEC 2026 13:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  7 DEC 2026 20:25
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -699,8 +699,8 @@ Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'spanish'.
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 17
-8.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 20
+0.
 
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
@@ -713,24 +713,24 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 )
 \openout1 = `DRUversionStuart.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 178.
-LaTeX Font Info:    ... okay on input line 178.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 178.
-LaTeX Font Info:    ... okay on input line 178.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 178.
-LaTeX Font Info:    ... okay on input line 178.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 178.
-LaTeX Font Info:    ... okay on input line 178.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 178.
-LaTeX Font Info:    ... okay on input line 178.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 178.
-LaTeX Font Info:    ... okay on input line 178.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 178.
-LaTeX Font Info:    ... okay on input line 178.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 178.
-LaTeX Font Info:    ... okay on input line 178.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 178.
-LaTeX Font Info:    ... okay on input line 178.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 200.
+LaTeX Font Info:    ... okay on input line 200.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -766,15 +766,15 @@ LaTeX Font Info:    ... okay on input line 178.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \. on input line 178.
-LaTeX Info: Redefining \% on input line 178.
-LaTeX Info: Redefining \microtypecontext on input line 178.
-Package microtype Info: Applying patch `item' on input line 178.
-Package microtype Info: Applying patch `toc' on input line 178.
-Package microtype Info: Applying patch `eqnum' on input line 178.
-Package microtype Info: Applying patch `footnote' on input line 178.
-Package microtype Info: Applying patch `verbatim' on input line 178.
-LaTeX Info: Redefining \microtypesetup on input line 178.
+LaTeX Info: Redefining \. on input line 200.
+LaTeX Info: Redefining \% on input line 200.
+LaTeX Info: Redefining \microtypecontext on input line 200.
+Package microtype Info: Applying patch `item' on input line 200.
+Package microtype Info: Applying patch `toc' on input line 200.
+Package microtype Info: Applying patch `eqnum' on input line 200.
+Package microtype Info: Applying patch `footnote' on input line 200.
+Package microtype Info: Applying patch `verbatim' on input line 200.
+LaTeX Info: Redefining \microtypesetup on input line 200.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -819,20 +819,20 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring ON on input line 178.
+Package hyperref Info: Link coloring ON on input line 200.
  (DRUversionStuart.out) (DRUversionStuart.out)
 \@outlinefile=\write3
 \openout3 = `DRUversionStuart.out'.
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 179.
+Package hyperref Info: Option `pageanchor' set `false' on input line 201.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <12> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 191.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 213.
 
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 195
+LaTeX Font Info:    Trying to load font information for U+msa on input line 217
 .
 
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
@@ -841,7 +841,7 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 195
+LaTeX Font Info:    Trying to load font information for U+msb on input line 217
 .
 
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
@@ -854,13 +854,11 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 
 {C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/iban
 e/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-Package hyperref Info: Option `pageanchor' set `true' on input line 209.
+Package hyperref Info: Option `pageanchor' set `true' on input line 231.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <9> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 244.
-LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 259.
-LaTeX Font Info:    Trying to load font information for T1+pcr on input line 26
-5.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 266.
+LaTeX Font Info:    Trying to load font information for T1+pcr on input line 30
+2.
 
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
 File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
@@ -870,8 +868,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 
-ignored error: Infinite glue shrinkage found in box being split [1]
-ignored error: Infinite glue shrinkage found in box being split [2] [3]
+ignored error: Infinite glue shrinkage found in box being split [1] [2]
 (DRUversionStuart.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
@@ -879,272 +876,253 @@ LaTeX Info: Redefining \% on input line 1.
 \tf@toc=\write4
 \openout4 = `DRUversionStuart.toc'.
 
-LaTeX Info: Redefining \. on input line 276.
-LaTeX Info: Redefining \% on input line 276.
+LaTeX Info: Redefining \. on input line 313.
+LaTeX Info: Redefining \% on input line 313.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 276.
- [4]
+(babel)             Reported on input line 313.
+ [3]
+LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 368.
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 330.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 368.
 LaTeX Font Info:    Font shape `T1/pcr/m/it' in size <10> not available
-(Font)              Font shape `T1/pcr/m/sl' tried instead on input line 346.
-
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 365.
-LaTeX Info: Redefining \% on input line 365.
+(Font)              Font shape `T1/pcr/m/sl' tried instead on input line 384.
+LaTeX Info: Redefining \. on input line 405.
+LaTeX Info: Redefining \% on input line 405.
+ [4]
+LaTeX Info: Redefining \. on input line 535.
+LaTeX Info: Redefining \% on input line 535.
  [5]
-LaTeX Info: Redefining \. on input line 443.
-LaTeX Info: Redefining \% on input line 443.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 535.
+LaTeX Info: Redefining \% on input line 535.
  [6]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 498.
-LaTeX Info: Redefining \% on input line 498.
+LaTeX Info: Redefining \. on input line 535.
+LaTeX Info: Redefining \% on input line 535.
  [7]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 498.
-LaTeX Info: Redefining \% on input line 498.
+LaTeX Info: Redefining \. on input line 583.
+LaTeX Info: Redefining \% on input line 583.
  [8]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 546.
-LaTeX Info: Redefining \% on input line 546.
+LaTeX Info: Redefining \. on input line 583.
+LaTeX Info: Redefining \% on input line 583.
  [9]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 546.
-LaTeX Info: Redefining \% on input line 546.
+LaTeX Info: Redefining \. on input line 635.
+LaTeX Info: Redefining \% on input line 635.
  [10]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 598.
-LaTeX Info: Redefining \% on input line 598.
- [11]
-<../imagenes/paquete1_recepcion_continuidad.png, id=388, 1090.0725pt x 1005.757
+<../imagenes/paquete1_recepcion_continuidad.png, id=357, 1090.0725pt x 1005.757
 5pt>
 File: ../imagenes/paquete1_recepcion_continuidad.png Graphic file (type png)
 <use ../imagenes/paquete1_recepcion_continuidad.png>
 Package pdftex.def Info: ../imagenes/paquete1_recepcion_continuidad.png  used o
-n input line 607.
-(pdftex.def)             Requested size: 481.41313pt x 444.17676pt.
-LaTeX Info: Redefining \. on input line 611.
-LaTeX Info: Redefining \% on input line 611.
- [12]
-<../imagenes/paquete2_produccion_validacion.png, id=400, 1821.80624pt x 1481.53
+n input line 646.
+(pdftex.def)             Requested size: 321.10287pt x 296.26619pt.
+<../imagenes/paquete2_produccion_validacion.png, id=364, 1821.80624pt x 1481.53
 5pt>
 File: ../imagenes/paquete2_produccion_validacion.png Graphic file (type png)
 <use ../imagenes/paquete2_produccion_validacion.png>
 Package pdftex.def Info: ../imagenes/paquete2_produccion_validacion.png  used o
-n input line 614.
-(pdftex.def)             Requested size: 481.41423pt x 391.4972pt.
-LaTeX Info: Redefining \. on input line 618.
-LaTeX Info: Redefining \% on input line 618.
-
-[13 <../imagenes/paquete1_recepcion_continuidad.png (PNG copy)>]
-<../imagenes/paquete3_sitio_reportes.png, id=410, 1924.18875pt x 1171.37625pt>
+n input line 656.
+(pdftex.def)             Requested size: 364.2992pt x 296.25653pt.
+LaTeX Info: Redefining \. on input line 660.
+LaTeX Info: Redefining \% on input line 660.
+ [11 <../imagenes/paquete1_recepcion_continuidad.png (PNG copy)>]
+<../imagenes/paquete3_sitio_reportes.png, id=374, 1924.18875pt x 1171.37625pt>
 File: ../imagenes/paquete3_sitio_reportes.png Graphic file (type png)
 <use ../imagenes/paquete3_sitio_reportes.png>
 Package pdftex.def Info: ../imagenes/paquete3_sitio_reportes.png  used on input
- line 621.
+ line 666.
 (pdftex.def)             Requested size: 481.4277pt x 293.0757pt.
-<../imagenes/diagrama_paquetes_cu.png, id=415, 1782.66pt x 740.7675pt>
+<../imagenes/diagrama_paquetes_cu.png, id=379, 1782.66pt x 740.7675pt>
 File: ../imagenes/diagrama_paquetes_cu.png Graphic file (type png)
 <use ../imagenes/diagrama_paquetes_cu.png>
 Package pdftex.def Info: ../imagenes/diagrama_paquetes_cu.png  used on input li
-ne 628.
+ne 676.
 (pdftex.def)             Requested size: 481.40625pt x 200.04381pt.
-LaTeX Info: Redefining \. on input line 632.
-LaTeX Info: Redefining \% on input line 632.
- [14 <../imagenes/paquete2_produccion_validacion.png (PNG copy)> <../imagenes/p
+LaTeX Info: Redefining \. on input line 680.
+LaTeX Info: Redefining \% on input line 680.
+ [12 <../imagenes/paquete2_produccion_validacion.png (PNG copy)> <../imagenes/p
 aquete3_sitio_reportes.png (PNG copy)>]
-LaTeX Info: Redefining \. on input line 633.
-LaTeX Info: Redefining \% on input line 633.
- [15 <../imagenes/diagrama_paquetes_cu.png (PNG copy)>]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 736.
-LaTeX Info: Redefining \% on input line 736.
+LaTeX Info: Redefining \. on input line 783.
+LaTeX Info: Redefining \% on input line 783.
+ [13 <../imagenes/diagrama_paquetes_cu.png (PNG copy)>]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 783.
+LaTeX Info: Redefining \% on input line 783.
+ [14]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 877.
+LaTeX Info: Redefining \% on input line 877.
+ [15]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 877.
+LaTeX Info: Redefining \% on input line 877.
  [16]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 736.
-LaTeX Info: Redefining \% on input line 736.
+LaTeX Info: Redefining \. on input line 969.
+LaTeX Info: Redefining \% on input line 969.
  [17]
-LaTeX Info: Redefining \. on input line 741.
-LaTeX Info: Redefining \% on input line 741.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 969.
+LaTeX Info: Redefining \% on input line 969.
  [18]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 831.
-LaTeX Info: Redefining \% on input line 831.
+LaTeX Info: Redefining \. on input line 1043.
+LaTeX Info: Redefining \% on input line 1043.
  [19]
-LaTeX Info: Redefining \. on input line 836.
-LaTeX Info: Redefining \% on input line 836.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1121.
+LaTeX Info: Redefining \% on input line 1121.
  [20]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 924.
-LaTeX Info: Redefining \% on input line 924.
+LaTeX Info: Redefining \. on input line 1121.
+LaTeX Info: Redefining \% on input line 1121.
  [21]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 924.
-LaTeX Info: Redefining \% on input line 924.
+LaTeX Info: Redefining \. on input line 1201.
+LaTeX Info: Redefining \% on input line 1201.
  [22]
-LaTeX Info: Redefining \. on input line 929.
-LaTeX Info: Redefining \% on input line 929.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1281.
+LaTeX Info: Redefining \% on input line 1281.
  [23]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 999.
-LaTeX Info: Redefining \% on input line 999.
+LaTeX Info: Redefining \. on input line 1281.
+LaTeX Info: Redefining \% on input line 1281.
  [24]
-LaTeX Info: Redefining \. on input line 1004.
-LaTeX Info: Redefining \% on input line 1004.
- [25]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1078.
-LaTeX Info: Redefining \% on input line 1078.
+LaTeX Info: Redefining \. on input line 1361.
+LaTeX Info: Redefining \% on input line 1361.
+ [25]
+LaTeX Info: Redefining \. on input line 1442.
+LaTeX Info: Redefining \% on input line 1442.
  [26]
-LaTeX Info: Redefining \. on input line 1083.
-LaTeX Info: Redefining \% on input line 1083.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1442.
+LaTeX Info: Redefining \% on input line 1442.
  [27]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1159.
-LaTeX Info: Redefining \% on input line 1159.
+LaTeX Info: Redefining \. on input line 1524.
+LaTeX Info: Redefining \% on input line 1524.
  [28]
-LaTeX Info: Redefining \. on input line 1164.
-LaTeX Info: Redefining \% on input line 1164.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1524.
+LaTeX Info: Redefining \% on input line 1524.
  [29]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1240.
-LaTeX Info: Redefining \% on input line 1240.
+LaTeX Info: Redefining \. on input line 1595.
+LaTeX Info: Redefining \% on input line 1595.
  [30]
-LaTeX Info: Redefining \. on input line 1245.
-LaTeX Info: Redefining \% on input line 1245.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1595.
+LaTeX Info: Redefining \% on input line 1595.
  [31]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1321.
-LaTeX Info: Redefining \% on input line 1321.
+LaTeX Info: Redefining \. on input line 1595.
+LaTeX Info: Redefining \% on input line 1595.
  [32]
-LaTeX Info: Redefining \. on input line 1326.
-LaTeX Info: Redefining \% on input line 1326.
+LaTeX Info: Redefining \. on input line 1669.
+LaTeX Info: Redefining \% on input line 1669.
  [33]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1403.
-LaTeX Info: Redefining \% on input line 1403.
+LaTeX Info: Redefining \. on input line 1669.
+LaTeX Info: Redefining \% on input line 1669.
  [34]
-LaTeX Info: Redefining \. on input line 1408.
-LaTeX Info: Redefining \% on input line 1408.
- [35]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1486.
-LaTeX Info: Redefining \% on input line 1486.
- [36]
-LaTeX Info: Redefining \. on input line 1488.
-LaTeX Info: Redefining \% on input line 1488.
- [37]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1558.
-LaTeX Info: Redefining \% on input line 1558.
- [38]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1558.
-LaTeX Info: Redefining \% on input line 1558.
- [39]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1558.
-LaTeX Info: Redefining \% on input line 1558.
- [40]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1631.
-LaTeX Info: Redefining \% on input line 1631.
- [41]
-<../imagenes/diagrama_estados_dominio.png, id=1043, 3140.73375pt x 1833.85126pt
->
+<../imagenes/diagrama_estados_dominio.png, id=994, 3140.73375pt x 1833.85126pt>
+
 File: ../imagenes/diagrama_estados_dominio.png Graphic file (type png)
 <use ../imagenes/diagrama_estados_dominio.png>
 Package pdftex.def Info: ../imagenes/diagrama_estados_dominio.png  used on inpu
-t line 1635.
+t line 1673.
 (pdftex.def)             Requested size: 501.90466pt x 293.05843pt.
-LaTeX Info: Redefining \. on input line 1639.
-LaTeX Info: Redefining \% on input line 1639.
+LaTeX Info: Redefining \. on input line 1739.
+LaTeX Info: Redefining \% on input line 1739.
+ [35 <../imagenes/diagrama_estados_dominio.png (PNG copy)>]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1739.
+LaTeX Info: Redefining \% on input line 1739.
+ [36]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1739.
+LaTeX Info: Redefining \% on input line 1739.
+ [37]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1955.
+LaTeX Info: Redefining \% on input line 1955.
+ [38]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1955.
+LaTeX Info: Redefining \% on input line 1955.
+ [39]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1955.
+LaTeX Info: Redefining \% on input line 1955.
+ [40]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1955.
+LaTeX Info: Redefining \% on input line 1955.
+ [41]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1955.
+LaTeX Info: Redefining \% on input line 1955.
  [42]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1701.
-LaTeX Info: Redefining \% on input line 1701.
- [43 <../imagenes/diagrama_estados_dominio.png (PNG copy)>]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1701.
-LaTeX Info: Redefining \% on input line 1701.
- [44]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1701.
-LaTeX Info: Redefining \% on input line 1701.
- [45]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1917.
-LaTeX Info: Redefining \% on input line 1917.
- [46]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1917.
-LaTeX Info: Redefining \% on input line 1917.
- [47]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1917.
-LaTeX Info: Redefining \% on input line 1917.
- [48]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1917.
-LaTeX Info: Redefining \% on input line 1917.
- [49]
-LaTeX Info: Redefining \. on input line 1920.
-LaTeX Info: Redefining \% on input line 1920.
- [50]
-<../imagenes/modelo_conceptual_dominio.png, id=1487, 3276.24pt x 2634.84375pt>
+<../imagenes/modelo_conceptual_dominio.png, id=1434, 3276.24pt x 2634.84375pt>
 File: ../imagenes/modelo_conceptual_dominio.png Graphic file (type png)
 <use ../imagenes/modelo_conceptual_dominio.png>
 Package pdftex.def Info: ../imagenes/modelo_conceptual_dominio.png  used on inp
-ut line 1971.
-(pdftex.def)             Requested size: 501.86299pt x 403.61224pt.
-LaTeX Info: Redefining \. on input line 1975.
-LaTeX Info: Redefining \% on input line 1975.
-
-[51]
-LaTeX Info: Redefining \. on input line 1976.
-LaTeX Info: Redefining \% on input line 1976.
- [52 <../imagenes/modelo_conceptual_dominio.png (PNG copy)>]
+ut line 2010.
+(pdftex.def)             Requested size: 491.16484pt x 395.0085pt.
+LaTeX Info: Redefining \. on input line 2014.
+LaTeX Info: Redefining \% on input line 2014.
+ [43]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 2052.
-LaTeX Info: Redefining \% on input line 2052.
- [53]
-LaTeX Info: Redefining \. on input line 2080.
-LaTeX Info: Redefining \% on input line 2080.
- [54]
+LaTeX Info: Redefining \. on input line 2091.
+LaTeX Info: Redefining \% on input line 2091.
+ [44 <../imagenes/modelo_conceptual_dominio.png (PNG copy)>]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 2091.
+LaTeX Info: Redefining \% on input line 2091.
+ [45]
+LaTeX Info: Redefining \. on input line 2159.
+LaTeX Info: Redefining \% on input line 2159.
+ [46]
+LaTeX Info: Redefining \. on input line 2159.
+LaTeX Info: Redefining \% on input line 2159.
+
+[47]
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <9> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 2123.
-LaTeX Info: Redefining \. on input line 2162.
-LaTeX Info: Redefining \% on input line 2162.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 2163.
 
-[55]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 2162.
-LaTeX Info: Redefining \% on input line 2162.
- [56]
+LaTeX Info: Redefining \. on input line 2202.
+LaTeX Info: Redefining \% on input line 2202.
+ [48
+
+]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 2237.
-LaTeX Info: Redefining \% on input line 2237.
- [57]
-LaTeX Info: Redefining \. on input line 2239.
-LaTeX Info: Redefining \% on input line 2239.
- [58]
+LaTeX Info: Redefining \. on input line 2278.
+LaTeX Info: Redefining \% on input line 2278.
+ [49]
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <8> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 2300.
-LaTeX Info: Redefining \. on input line 2306.
-LaTeX Info: Redefining \% on input line 2306.
-
-[59]
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 2341.
+LaTeX Info: Redefining \. on input line 2342.
+LaTeX Info: Redefining \% on input line 2342.
+ [50]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 2426.
-LaTeX Info: Redefining \% on input line 2426.
- [60]
+LaTeX Info: Redefining \. on input line 2467.
+LaTeX Info: Redefining \% on input line 2467.
+ [51]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 2426.
-LaTeX Info: Redefining \% on input line 2426.
- [61]
-LaTeX Info: Redefining \. on input line 2428.
-LaTeX Info: Redefining \% on input line 2428.
- [62]
+LaTeX Info: Redefining \. on input line 2467.
+LaTeX Info: Redefining \% on input line 2467.
+ [52]
+LaTeX Info: Redefining \. on input line 2469.
+LaTeX Info: Redefining \% on input line 2469.
+ [53]
 (DRUversionStuart.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
@@ -1157,11 +1135,11 @@ Package rerunfilecheck Info: File `DRUversionStuart.out' has not changed.
 (rerunfilecheck)             Checksum: 7C898898F64A2297F7CEC0A5957EE52A;3300.
  ) 
 Here is how much of TeX's memory you used:
- 20102 strings out of 467871
- 324898 string characters out of 5418376
- 1083636 words of memory out of 5000000
- 47748 multiletter control sequences out of 15000+600000
- 735263 words of font info for 594 fonts, out of 8000000 for 9000
+ 20094 strings out of 467871
+ 324878 string characters out of 5418376
+ 1088254 words of memory out of 5000000
+ 47752 multiletter control sequences out of 15000+600000
+ 735012 words of font info for 592 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  76i,13n,83p,2452b,820s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
@@ -1179,9 +1157,9 @@ pData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrro8a.pfb><C:/Users/ibane
 ane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/User
 s/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/U
 sers/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRUversionStuart.pdf (63 pages, 1480157 bytes).
+Output written on DRUversionStuart.pdf (54 pages, 1467911 bytes).
 PDF statistics:
- 2205 PDF objects out of 2487 (max. 8388607)
- 199 named destinations out of 1000 (max. 500000)
+ 2148 PDF objects out of 2487 (max. 8388607)
+ 190 named destinations out of 1000 (max. 500000)
  109743 words of extra memory for PDF output out of 128383 (max. 10000000)
 

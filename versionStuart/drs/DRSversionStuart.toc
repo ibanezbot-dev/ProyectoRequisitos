@@ -1,46 +1,46 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {section}{Control de Revisiones y Cambios}{1}{Doc-Start}%
-\contentsline {section}{\numberline {1}Introducción}{5}{section.1}%
-\contentsline {subsection}{\numberline {1.1}Propósito}{5}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}Convenciones}{5}{subsection.1.2}%
-\contentsline {subsection}{\numberline {1.3}Alcance}{6}{subsection.1.3}%
-\contentsline {subsection}{\numberline {1.4}Referencias}{6}{subsection.1.4}%
-\contentsline {section}{\numberline {2}Descripción General}{8}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Perspectiva del Producto}{8}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Clases de Usuario}{8}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Entorno de Operación}{8}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Restricciones}{8}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Supuestos y Dependencias}{8}{subsection.2.5}%
-\contentsline {section}{\numberline {3}Requisitos Funcionales por Caso de Uso}{10}{section.3}%
-\contentsline {subsection}{\numberline {3.1}CU-01: Solicitar ajuste razonable}{10}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}CU-02: Solicitar apoyo docente}{11}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}CU-03: Validar solicitud}{12}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}CU-04: Delegar solicitud}{13}{subsection.3.4}%
-\contentsline {subsection}{\numberline {3.5}CU-05: Elaborar material adaptado}{13}{subsection.3.5}%
-\contentsline {subsection}{\numberline {3.6}CU-06: Revisar material adaptado}{14}{subsection.3.6}%
-\contentsline {subsection}{\numberline {3.7}CU-07: Dar continuidad intersemestral}{15}{subsection.3.7}%
-\contentsline {subsection}{\numberline {3.8}CU-08: Registrar uso presencial}{15}{subsection.3.8}%
-\contentsline {subsection}{\numberline {3.9}CU-09: Gestionar contingencia técnica}{16}{subsection.3.9}%
-\contentsline {subsection}{\numberline {3.10}CU-10: Generar concentrado estadístico}{17}{subsection.3.10}%
-\contentsline {section}{\numberline {4}Requisitos de Datos}{19}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Modelo de Datos}{19}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Diccionario de Datos}{20}{subsection.4.2}%
-\contentsline {subsection}{\numberline {4.3}Reportes}{23}{subsection.4.3}%
-\contentsline {subsection}{\numberline {4.4}Obtención, Conservación y Eliminación de Datos}{24}{subsection.4.4}%
-\contentsline {section}{\numberline {5}Interfaces Externas}{25}{section.5}%
-\contentsline {subsection}{\numberline {5.1}Interfaces de Usuario}{25}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Interfaces de Software}{25}{subsection.5.2}%
-\contentsline {subsection}{\numberline {5.3}Interfaces de Hardware y Comunicaciones}{25}{subsection.5.3}%
-\contentsline {section}{\numberline {6}Requisitos de Calidad y Lineamientos de Capacidad}{26}{section.6}%
-\contentsline {section}{\numberline {7}Verificación y Validación}{28}{section.7}%
-\contentsline {subsection}{\numberline {7.1}Registro de Inspección Formal}{28}{subsection.7.1}%
-\contentsline {subsection}{\numberline {7.2}Validación}{29}{subsection.7.2}%
-\contentsline {subsubsection}{\numberline {7.2.1}Prototipo de Baja Fidelidad y Guion de Evaluación}{29}{subsubsection.7.2.1}%
-\contentsline {subsubsection}{\numberline {7.2.2}Recorrido Paso a Paso de CU-01 frente a los Requisitos de Software}{33}{subsubsection.7.2.2}%
-\contentsline {subsubsection}{\numberline {7.2.3}Registro de Observaciones de Validación con Interesados}{34}{subsubsection.7.2.3}%
-\contentsline {section}{\numberline {8}Asuntos Abiertos y Gestión de Cambios}{36}{section.8}%
-\contentsline {subsection}{\numberline {8.1}Asuntos Abiertos}{36}{subsection.8.1}%
-\contentsline {subsection}{\numberline {8.2}Gobierno de Línea Base y Control de Cambios}{37}{subsection.8.2}%
-\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{38}{appendix.Alph1}%
-\contentsline {section}{\numberline {B}Catálogo Maestro de Reglas de Negocio y Tablas de Decisión}{41}{appendix.Alph2}%
-\contentsline {section}{\numberline {C}Matriz de Trazabilidad Bidireccional Completa}{44}{appendix.Alph3}%
+\contentsline {section}{\numberline {1}Introducción}{3}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Propósito}{3}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Convenciones}{3}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Alcance}{4}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Referencias}{4}{subsection.1.4}%
+\contentsline {section}{\numberline {2}Descripción General}{5}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Perspectiva del Producto}{5}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Clases de Usuario}{5}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Entorno de Operación}{5}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Restricciones}{5}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Supuestos y Dependencias}{5}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Requisitos Funcionales por Caso de Uso}{6}{section.3}%
+\contentsline {subsection}{\numberline {3.1}CU-01: Solicitar ajuste razonable}{6}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}CU-02: Solicitar apoyo docente}{7}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}CU-03: Validar solicitud}{8}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}CU-04: Delegar solicitud}{9}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}CU-05: Elaborar material adaptado}{9}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}CU-06: Revisar material adaptado}{10}{subsection.3.6}%
+\contentsline {subsection}{\numberline {3.7}CU-07: Dar continuidad intersemestral}{10}{subsection.3.7}%
+\contentsline {subsection}{\numberline {3.8}CU-08: Registrar uso presencial}{11}{subsection.3.8}%
+\contentsline {subsection}{\numberline {3.9}CU-09: Gestionar contingencia técnica}{12}{subsection.3.9}%
+\contentsline {subsection}{\numberline {3.10}CU-10: Generar concentrado estadístico}{13}{subsection.3.10}%
+\contentsline {section}{\numberline {4}Requisitos de Datos}{14}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Modelo de Datos}{14}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Diccionario de Datos}{15}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Reportes}{18}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Obtención, Conservación y Eliminación de Datos}{18}{subsection.4.4}%
+\contentsline {section}{\numberline {5}Interfaces Externas}{19}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Interfaces de Usuario}{19}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Interfaces de Software}{19}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Interfaces de Hardware y Comunicaciones}{20}{subsection.5.3}%
+\contentsline {section}{\numberline {6}Requisitos de Calidad y Lineamientos de Capacidad}{20}{section.6}%
+\contentsline {section}{\numberline {7}Verificación y Validación}{21}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Registro de Inspección Formal}{21}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Validación}{22}{subsection.7.2}%
+\contentsline {subsubsection}{\numberline {7.2.1}Prototipo de Baja Fidelidad y Guion de Evaluación}{22}{subsubsection.7.2.1}%
+\contentsline {subsubsection}{\numberline {7.2.2}Recorrido Paso a Paso de CU-01 frente a los Requisitos de Software}{25}{subsubsection.7.2.2}%
+\contentsline {subsubsection}{\numberline {7.2.3}Registro de Observaciones de Validación con Interesados}{26}{subsubsection.7.2.3}%
+\contentsline {section}{\numberline {8}Asuntos Abiertos y Gestión de Cambios}{27}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Asuntos Abiertos}{27}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Gobierno de Línea Base y Control de Cambios}{28}{subsection.8.2}%
+\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{29}{appendix.Alph1}%
+\contentsline {section}{\numberline {B}Catálogo Maestro de Reglas de Negocio y Tablas de Decisión}{31}{appendix.Alph2}%
+\contentsline {section}{\numberline {C}Matriz de Trazabilidad Bidireccional Completa}{35}{appendix.Alph3}%

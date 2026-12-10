@@ -188,6 +188,28 @@
     innerbottommargin=8pt
 ]{instruccion}
 
+% --- OPTIMIZACIÓN DE PAGINACIÓN Y FLOTANTES ---
+\setlength{\LTpre}{6pt plus 2pt minus 2pt}
+\setlength{\LTpost}{6pt plus 2pt minus 2pt}
+\setlength{\defaultaddspace}{0.3em}
+\titlespacing*{\section}{0pt}{10pt plus 2pt minus 2pt}{5pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 2pt}{4pt plus 1pt}
+\titlespacing*{\subsubsection}{0pt}{6pt plus 2pt minus 1pt}{3pt plus 1pt}
+\captionsetup{skip=4pt, belowskip=2pt}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.70}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\makeatletter
+\newcommand{\flushfloats}{\ifx\@deferlist\@empty\else\clearpage\fi}
+\makeatother
+
 \begin{document}
 \hypersetup{pageanchor=false}
 
@@ -260,47 +282,47 @@
 \bottomrule
 \endlastfoot
 
-0.1 & 25/10/2026 & Especificación inicial de Docentes y Facultades de la Universidad Veracruzana como interesados del dominio. & T0.2 & \integranteG & \integranteE \\
+0.1 & 25/10/2026 & Especificación inicial de Docentes y Facultades de la UV como interesados del dominio. & T0.2 & \integranteG & \integranteE \\
 \addlinespace
-0.2 & 05/11/2026 & Revisión de antecedentes con evidencia empírica (\ID{RC}{P05-02}, \ID{RC}{R03-01}, \ID{E}{10}), incorporación de \interesadoAdm\ al catálogo de interesados y corrección de flujos de datos en el diagrama de contexto y mapa de ecosistema. & T0.3 & \integranteG & \integranteA \\
+0.2 & 05/11/2026 & Revisión de antecedentes, alta de \interesadoAdm\ y corrección de flujos en Contexto y Ecosistema. & T0.3 & \integranteG & \integranteA \\
 \addlinespace
-0.3 & 08/11/2026 & Redacción de antecedentes institucionales (sección 1.1), análisis de causa raíz con el método de los 5 Por qué, declaración estructurada del problema y necesidades candidatas (\ID{NC}{01} a \ID{NC}{04}) (sección 1.2). & T1.1 & \integranteA & \integranteE \\
+0.3 & 08/11/2026 & Redacción de antecedentes, análisis 5 Por qué, declaración del problema y necesidades \ID{NC}{01}--\ID{NC}{04}. & T1.1 & \integranteA & \integranteE \\
 \addlinespace
-0.3 & 08/11/2026 & Definición inicial de objetivos de negocio (\ID{OB}{01} a \ID{OB}{03}), declaración de la visión del producto, matriz de riesgos (\ID{RI}{01} a \ID{RI}{05}) y supuestos/dependencias (secciones 1.3 a 1.7). & T1.2 & \integranteE & \integranteA \\
+0.3 & 08/11/2026 & Definición inicial de objetivos (\ID{OB}{01}--\ID{OB}{03}), visión del producto, riesgos (\ID{RI}{01}--\ID{RI}{05}), supuestos y dependencias. & T1.2 & \integranteE & \integranteA \\
 \addlinespace
-0.3 & 08/11/2026 & Definición de características principales (\ID{IN}{01} a \ID{IN}{05}), alcance de entregas inicial y subsecuentes, y limitaciones/exclusiones (secciones 2.1 a 2.5). & T1.3 & \integranteA & \integranteG \\
+0.3 & 08/11/2026 & Definición de características (\ID{IN}{01}--\ID{IN}{05}), alcance de entregas inicial/subsecuentes y exclusiones. & T1.3 & \integranteA & \integranteG \\
 \addlinespace
-0.3 & 08/11/2026 & Elaboración de perfiles de interesados (\ID{ROL}{01} a \textbf{ROL-08}, posteriormente depurados a \ID{ROL}{01}--\ID{ROL}{07}), matriz de prioridades del proyecto, tabla de decisiones del proyecto, consideraciones de despliegue, reglas de negocio y glosario. & T1.4 & \integranteE & \integranteG \\
+0.3 & 08/11/2026 & Perfiles de interesados (\ID{ROL}{01}--\ID{ROL}{07}), prioridades y toma de decisiones, consideraciones de despliegue y glosario inicial. & T1.4 & \integranteE & \integranteG \\
 \addlinespace
-0.4 & 10/11/2026 & Adición de la característica \ID{IN}{06} (registro de bitácora de uso en sitio y reporte de fallas de equipamiento especializado) en la sección 2.1 y vinculación con el objetivo \ID{OB}{04} en la sección 1.3 para alinear el DRN con el DRU (\textbf{CU-01} a \textbf{CU-10}). Se explicita en \ID{IN}{04} la solicitud de talleres y asesorías docentes (\textbf{CU-02}, \textbf{FA-01}). & T2.0.1 & \integranteE & \integranteA \\
+0.4 & 10/11/2026 & Alta de \ID{IN}{06} (bitácora y fallas de equipo), enlace con \ID{OB}{04} y detalle de talleres docentes en \ID{IN}{04}. & T2.0.1 & \integranteE & \integranteA \\
 \addlinespace
-0.4 & 10/11/2026 & Traslado desde el DRU de las medidas de resultado del servicio de la UAT (\textbf{PC-02} días de entrega de material, \textbf{PC-03} seguimiento entre semestres, difusión de \textbf{PC-04} y \textbf{PC-05} equipos reparados/canalizados) a la sección 1.4 (\textit{Métricas de Éxito}, \ID{ME}{01} a \ID{ME}{04}), vinculando cada métrica con su objetivo \ID{OB}{01} a \ID{OB}{04}. & T2.0.2 & \integranteA & \integranteE \\
+0.4 & 10/11/2026 & Incorporación de métricas de éxito (\ID{ME}{01}--\ID{ME}{04}) trasladadas desde el DRU y vinculadas a \ID{OB}{01}--\ID{OB}{04}. & T2.0.2 & \integranteA & \integranteE \\
 \addlinespace
-0.4 & 10/11/2026 & Reestructuración completa de la tabla de asuntos abiertos (\ID{AA}{01} a \ID{AA}{12}) separando los ID de evidencia en una columna propia e indicando qué decisión espera cada asunto y qué elemento del DRN y del DRU modifica. & T2.0.3 & \integranteE & \integranteG \\
+0.4 & 10/11/2026 & Ampliación de asuntos abiertos (\ID{AA}{01}--\ID{AA}{12}) detallando decisiones pendientes e impacto en DRN y DRU. & T2.0.3 & \integranteE & \integranteG \\
 \addlinespace
-0.4 & 11/11/2026 & Homologación de la descripción de \textit{Prestador de servicio social} entre \ID{ROL}{05} y el glosario; adopción de la definición institucional de \textit{Ajustes razonables} de \ID{DOC}{46}; distinción de las dependencias universitarias como interesadas no actoras; homologación bibliográfica (\ID{DOC}{45} a \ID{DOC}{51}) y de reglas con el DRU. & T2.0.4 & \integranteA & \integranteE \\
+0.4 & 11/11/2026 & Homologación de \ID{ROL}{05}, definición de ajustes razonables, dependencias no actoras y referencias (\ID{DOC}{45}--\ID{DOC}{51}). & T2.0.4 & \integranteA & \integranteE \\
 \addlinespace
-0.5 & 15/11/2026 & Homologación del glosario con el glosario unificado del DRU (solo los términos usados en el DRN). & T3.3 & \integranteE & \integranteG \\
+0.5 & 15/11/2026 & Homologación del glosario del DRN con los términos del dominio definidos en el DRU. & T3.3 & \integranteE & \integranteG \\
 \addlinespace
-0.5 & 15/11/2026 & Adición de \ID{AA}{13} a la tabla de asuntos abiertos y unificación de referencias cruzadas. & T3.7 & \integranteA & \integranteE \\
+0.5 & 15/11/2026 & Incorporación de \ID{AA}{13} en asuntos abiertos y unificación de referencias cruzadas. & T3.7 & \integranteA & \integranteE \\
 \addlinespace
-0.5 & 15/11/2026 & Corrección de la Figura 2 (\ID{ROL}{07} $\rightarrow$ \ID{ROL}{06} para DGTI), del cuadro de fecha y del formato de montos. & Coherencia & \integranteG & \integranteA \\
+0.5 & 15/11/2026 & Corrección de clasificación de DGTI (\ID{ROL}{07} $\rightarrow$ \ID{ROL}{06}) en el Mapa de Ecosistema. & Coherencia & \integranteG & \integranteA \\
 \addlinespace
-0.6 & 22/11/2026 & Auditoría frente a la segunda sesión de licitación del 18/11/2026 (\textbf{S2-P01} a \textbf{S2-R7}) en la Sección 1: precisión en 1.1 y 1.2 sobre la delimitación tecnológica de la UAT, el uso de WhatsApp/teléfono personal como canal informal, la no aplicación actual de la tesina \ID{DOC}{51} ni de las consultas del Protocolo 2024 en facultad y la independencia operativa frente a la USBI (solo recomendación sin seguimiento articulado); incorporación de la línea base preliminar de $\approx 150$ solicitudes/periodo (\ID{ME}{03}) y picos de demanda en inicio de semestre y exámenes finales (\ID{RI}{03}); actualización de 1.5, \ID{RI}{01} a \ID{RI}{05}, \ID{SU}{01}, \ID{SU}{04} y \ID{DE}{01} a \ID{DE}{04}. & S2-Aud.1 & \integranteE & \integranteG \\
+0.6 & 22/11/2026 & Actualización de la Sección~1 con la segunda entrevista: delimitación tecnológica UAT, canales informales, USBI independiente, línea base ($\approx 150$ solicitudes/periodo), riesgos y dependencias. & S2-Aud.1 & \integranteE & \integranteG \\
 \addlinespace
-0.6 & 22/11/2026 & Actualización de Alcance, Contexto y Glosario con evidencia de la segunda sesión: corrección de la relación con USBI en \ID{IN}{06}, 2.3 (punto 7), 2.4 (punto 3) y \ID{ROL}{06}; distinción entre talleres UAT y cursos ProFA en \ID{IN}{04}, 2.3 (punto 2) y \ID{ROL}{06}; incorporación de la exclusión \ID{OUT}{07} y ratificación definitiva de \ID{OUT}{01}; ajustes en \ID{IN}{01} a \ID{IN}{05}, \ID{ROL}{01} a \ID{ROL}{04}, \ID{ROL}{07}, Tablas~\ref{tab:prioridades_proyecto}--\ref{tab:decisiones_proyecto} y 3.3; actualización de cinco términos y alta de \textit{ProFA} y \textit{WCAG} en el Glosario. & S2-Aud.2 & \integranteE & \integranteG \\
+0.6 & 22/11/2026 & Actualización de alcance, roles y glosario con la segunda entrevista: relación USBI, talleres UAT frente a ProFA, alta de \ID{OUT}{07} y ratificación de \ID{OUT}{01}. & S2-Aud.2 & \integranteE & \integranteG \\
 \addlinespace
-0.6 & 22/11/2026 & Reestructuración del Apéndice B (Tabla~\ref{tab:asuntos_abiertos}) al formato compacto de cinco columnas con columna \textit{Estado} (\textit{No elicitado} / \textit{Parcialmente elicitado}); actualización de \ID{AA}{03}, \ID{AA}{04}, \ID{AA}{07}, \ID{AA}{08} y \ID{AA}{12}; alta de \ID{AA}{14}, \ID{AA}{15} y \ID{AA}{16}. & S2-Aud.3 & \integranteE & \integranteG \\
+0.6 & 22/11/2026 & Actualización de asuntos abiertos (\ID{AA}{03}, \ID{AA}{04}, \ID{AA}{07}, \ID{AA}{08}, \ID{AA}{12}), incorporación de estado de elicitación y alta de \ID{AA}{14}--\ID{AA}{16}. & S2-Aud.3 & \integranteE & \integranteG \\
 \addlinespace
-0.7 & 22/11/2026 & Verificación de alineación de objetivos (\ID{OB}{01} a \ID{OB}{04}), alcance (\ID{IN}{01} a \ID{IN}{06}, \ID{OUT}{01} a \ID{OUT}{07}) y asuntos abiertos (\ID{AA}{01} a \ID{AA}{16}) frente al registro formal de validación con interesados del DRS (\textbf{VAL-01} a \textbf{VAL-14}). & T4.4 & \integranteG & \integranteE \\
+0.7 & 22/11/2026 & Verificación de objetivos, alcance y asuntos abiertos frente al registro formal de validación (\textbf{VAL-01}--\textbf{VAL-14}). & T4.4 & \integranteG & \integranteE \\
 \addlinespace
-Bob & 24/11/2026 & Cierre a \textbf{Línea Base (Versión Bob)} tras auditoría integral de trazabilidad: simetría estricta \ID{OB}{01}--\ID{OB}{04} $\leftrightarrow$ \ID{IN}{01}--\ID{IN}{06} $\leftrightarrow$ \textbf{NU}/\textbf{CU}; homologación de todas las referencias a reglas atómicas (\RN{01a} a \RN{10d}) y a la transcripción oficial \textbf{S2}; delimitación precisa de \ID{IN}{04} y 3.3 frente a manuales estáticos; marcaje explícito de metas propuestas en \ID{ME}{01}--\ID{ME}{04} y corrección de desbordamiento tipográfico en \ID{ME}{02}; actualización de pies de figura de 2.2, ajuste de anchos de columnas en Tablas 3, 8 y 10; depuración de \ID{AA}{03} y \ID{AA}{04}; alta de \textit{USBI / DGB} y aclaraciones sobre \ID{DOC}{51} en el Glosario; incorporación del Apéndice C (Referencias) con anclajes activos para \ID{DOC}{45}--\ID{DOC}{51}. & LB-Aud & \integranteE & \integranteG \\
+Bob & 24/11/2026 & Cierre de \textbf{Línea Base Bob}: simetría \ID{OB}{01}--\ID{OB}{04} $\leftrightarrow$ \ID{IN}{01}--\ID{IN}{06} $\leftrightarrow$ \textbf{NU}/\textbf{CU}, reglas atómicas (\RN{01a}--\RN{10d}), metas propuestas en \ID{ME}{01}--\ID{ME}{04}, depuración de \ID{AA}{03}--\ID{AA}{04} y alta del Apéndice~C (Referencias). & LB-Aud & \integranteE & \integranteG \\
 \addlinespace
-Bob & 29/11/2026 & Homologación editorial, técnica y de trazabilidad de la Línea Base Bob entre DRN, DRU y DRS: cambio de comillas tipográficas (\texttt{spanish=mexican}), corrección de advertencias \texttt{Overfull} en \texttt{longtable}, alineación de nombre de archivo (\texttt{DRNversionBob.tex}), unificación de tabla de control de cambios y glosario maestro de 42 términos (Apéndice~A), precisión de estados nominales en \ID{ME}{02} y sincronización simétrica de \ID{OB}{01}/\ID{OB}{03} e \ID{IN}{01}/\ID{IN}{04} con \textbf{CU-01}--\textbf{CU-08}. & LB-Hom & \integranteA & \integranteE \\
+Bob & 29/11/2026 & Homologación de trazabilidad entre DRN, DRU y DRS: glosario maestro de 42 términos, precisión de estados en \ID{ME}{02} y sincronización de \ID{OB}{01}/\ID{OB}{03} e \ID{IN}{01}/\ID{IN}{04} con \textbf{CU-01}--\textbf{CU-08}. & LB-Hom & \integranteA & \integranteE \\
 \addlinespace
-Stuart & 04/12/2026 & Apertura de nueva \textbf{Línea Base (Versión Stuart)} aprobada mediante Solicitud de Cambio \textbf{SC-01} (archivando inmutablemente la Versión Bob): retiro de diagramas obsoletos e incorporación de carga automática condicional (\texttt{\textbackslash incluirFigura}) para \textbf{4 modelos visuales} en \texttt{versionStuart/imagenes/}, integrando el \textbf{Diagrama de Ishikawa a 3 niveles} (Sección~1.2, Figura~1), el \textbf{Diagrama de Objetivos de Negocio} (Sección~1.3, Figura~2) y las versiones depuradas del \textbf{Diagrama de Contexto} (Figura~3) y el \textbf{Mapa de Ecosistema} (Figura~4). & SC-01 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+Stuart & 04/12/2026 & Apertura de \textbf{Línea Base Stuart} (\textbf{SC-01}): incorporación del análisis Ishikawa a 3 niveles (Figura~1), modelo de Objetivos de Negocio (Figura~2) y actualización de Contexto y Ecosistema (Figuras~3 y~4). & SC-01 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
 \addlinespace
-Stuart & 06/12/2026 & Incorporación del \textbf{Árbol de Características (\textit{Feature Tree}, Figura~\ref{fig:feature_tree})} en la Sección~2.2 con carga automática (\texttt{diagrama\_feature\_tree\_drn}), descomponiendo jerárquicamente \ID{IN}{01} a \ID{IN}{06} en subcaracterísticas de primer, segundo y tercer nivel. & SC-01-FT & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+Stuart & 06/12/2026 & Incorporación del Árbol de Características (Figura~\ref{fig:feature_tree}) descomponiendo \ID{IN}{01}--\ID{IN}{06} y capacidades \texttt{[R2]} en tres niveles. & SC-01-FT & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
 \end{longtable}
 
 \newpage
@@ -310,7 +332,8 @@ Stuart & 06/12/2026 & Incorporación del \textbf{Árbol de Características (\te
 % =========================================================================
 % 1. REQUISITOS DE NEGOCIO (1. BUSINESS REQUIREMENTS)
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Requisitos de Negocio}
 
 \subsection{Antecedentes}
@@ -331,7 +354,7 @@ Sin embargo, la evidencia empírica recabada en las dos sesiones de entrevista c
     \item Cuando un equipo especializado (como una impresora Braille o 3D) sufre un desperfecto a mitad de la elaboración de un material o enfrenta límites de desgaste/capacidad, la UAT se apoya internamente en los \textit{Prestadores de servicio social} para revisarlo con ayuda de manuales, puede recuperar equipos prestados en otras facultades (\ID{AA}{03}) o recomendar al solicitante verificar disponibilidad en la USBI (DGB), sin que exista canalización formal ni seguimiento articulado por operar de forma independiente. Además, dado que el mantenimiento correctivo mayor supera los \$20,000~MXN y la UAT no cuenta con un fondo monetario propio, depende presupuestalmente de gestiones ante el CENDHIU y otras dependencias (\ID{AA}{11}).
 \end{enumerate}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Problema u Oportunidad de Negocio}
 
 \subsubsection*{Análisis de Causa Raíz}
@@ -355,9 +378,9 @@ A continuación se presenta un análisis de causa raíz del problema central ide
     La ausencia de un sistema institucional accesible y centrado en la persona que integre bajo aviso de privacidad el ciclo de vida de las solicitudes de apoyo, la validación directa con el estudiante, el \textbf{Expediente de Continuidad} intersemestral, la bitácora de uso y contingencias de equipamiento en sitio y la emisión automatizada del \textbf{Concentrado Estadístico de Servicios}.
 \end{enumerate}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
-    \incluirFigura[width=0.98\textwidth,height=0.62\textheight,keepaspectratio]{diagrama_ishikawa_drn}{Diagrama de Ishikawa a 3 Niveles (Causa-Efecto --- UAT)}{6 categorías (Nivel 1), 18 causas secundarias (Nivel 2) y 36 subcausas raíz específicas (Nivel 3) trazadas a la evidencia de la Línea Base Stuart.}
+    \incluirFigura[width=0.98\textwidth,height=0.45\textheight,keepaspectratio]{diagrama_ishikawa_drn}{Diagrama de Ishikawa a 3 Niveles (Causa-Efecto --- UAT)}{6 categorías (Nivel 1), 18 causas secundarias (Nivel 2) y 36 subcausas raíz específicas (Nivel 3) trazadas a la evidencia de la Línea Base Stuart.}
     \caption{Diagrama de Ishikawa a tres niveles (causa-efecto) del problema central identificado en la operación de la UAT.}
     \label{fig:diagrama_ishikawa}
 \end{figure}
@@ -421,7 +444,7 @@ Una solución exitosa sería & Contar con un sistema web institucional y accesib
 \ID{NC}{04}\label{id:NC-04} & \enquote{Necesitamos que el proceso priorice las necesidades funcionales validadas con el estudiante y proteja su privacidad mediante consentimiento escrito, sin exigir diagnósticos médicos estigmatizantes.} & \interesadoEst\ (\ID{ROL}{01}), \interesadoAdm\ (\ID{ROL}{04}), \interesadoCoord\ (\ID{ROL}{03}) & \ID{RC}{P03-02}, \ID{RC}{P09-01}, \ID{RC}{P09-02}, \ID{E}{09}, \ID{DOC}{46} $\rightarrow$ \textbf{NU-02}, \textbf{NU-03}, \textbf{CU-01} a \textbf{CU-06} \\
 \end{longtable}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Objetivos de Negocio}
 
 \small
@@ -451,14 +474,17 @@ Una solución exitosa sería & Contar con un sistema web institucional y accesib
 \ID{OB}{04}\label{id:OB-04} & \textbf{Control operativo del equipamiento en sitio y sustento estadístico institucional:} Asegurar el registro sistemático del uso de instalaciones en sitio, de las encuestas de satisfacción y de las fallas o contingencias del equipamiento especializado, generando concentrados estadísticos confiables que sustituyan el vaciado manual en Word y respalden la solicitud de recursos ante el CENDHIU y dependencias universitarias. & \textbf{Alcance:} \ID{IN}{05}, \ID{IN}{06} \newline \textbf{Métrica:} \ID{ME}{04} \newline \textbf{DRU:} \textbf{NU-07}, \textbf{NU-08}; \textbf{CU-05} (\textbf{EX-01}), \textbf{CU-06}, \textbf{CU-08}, \textbf{CU-09}, \textbf{CU-10} & \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-01}, \ID{RC}{R01-02}, \ID{RC}{R07-01}, \ID{RC}{R07-02}, \ID{E}{06}, \ID{DOC}{47}, \ID{DOC}{50}, \ID{S2}{P04}, \ID{S2}{P05} \\
 \end{longtable}
 
-\begin{figure}[H]
+\begin{center}
+\begin{minipage}{\textwidth}
     \centering
-    \incluirFigura[width=0.98\textwidth,height=0.60\textheight,keepaspectratio]{diagrama_objetivos_drn}{Diagrama de Objetivos de Negocio (4 Capas --- Línea Base Stuart)}{Trazabilidad visual desde el Problema Central (\ID{NC}{01}--\ID{NC}{04}) hacia los Objetivos (\ID{OB}{01}--\ID{OB}{04}), Métricas de Éxito (\ID{ME}{01}--\ID{ME}{04}) y Características Dentro del Alcance (\ID{IN}{01}--\ID{IN}{06}).}
-    \caption{Diagrama de Objetivos de Negocio: relación jerárquica entre problema de negocio, objetivos (\ID{OB}{01}--\ID{OB}{04}), métricas de éxito (\ID{ME}{01}--\ID{ME}{04}) y características del alcance (\ID{IN}{01}--\ID{IN}{06}).}
+    \captionsetup{hypcap=false}
+    \incluirFigura[width=0.98\textwidth,height=0.39\textheight,keepaspectratio]{diagrama_objetivos_drn}{Diagrama de Objetivos de Negocio (4 Capas --- Línea Base Stuart)}{Trazabilidad visual desde el Problema Central (\ID{NC}{01}--\ID{NC}{04}) hacia los Objetivos (\ID{OB}{01}--\ID{OB}{04}), Métricas de Éxito (\ID{ME}{01}--\ID{ME}{04}) y Características Dentro del Alcance (\ID{IN}{01}--\ID{IN}{06}).}
+    \captionof{figure}{Diagrama de Objetivos de Negocio: relación jerárquica entre problema de negocio, objetivos (\ID{OB}{01}--\ID{OB}{04}), métricas de éxito (\ID{ME}{01}--\ID{ME}{04}) y características del alcance (\ID{IN}{01}--\ID{IN}{06}).}
     \label{fig:diagrama_objetivos}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Métricas de Éxito}
 
 \footnotesize
@@ -504,12 +530,12 @@ Una solución exitosa sería & Contar con un sistema web institucional y accesib
 \end{longtable}
 \small
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Declaración de la Visión}
 
 \textbf{Para} los \textit{Estudiantes en situación de discapacidad} (\ID{ROL}{01}), los \textit{Docentes} (\ID{ROL}{02}), la \textit{Coordinación de la UAT} (\ID{ROL}{03}), la \textit{Administración de la UAT} (\ID{ROL}{04}) y los \textit{Prestadores de servicio social} (\ID{ROL}{05}) de la Universidad Veracruzana, \textbf{quienes} enfrentan la falta de un procedimiento institucional sistematizado para solicitar, validar directamente, dar seguimiento y mantener la continuidad intersemestral de los ajustes razonables curriculares, la adaptación de materiales didácticos, las asesorías docentes y el control del equipamiento accesible sin perder información ni vulnerar la privacidad estudiantil, \textbf{el} \textit{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares} \textbf{es una} plataforma web institucional y accesible \textbf{que} articula el registro directo de solicitudes de apoyo (\textbf{CU-01}, \textbf{CU-02}), el resguardo de la \textbf{Autorización de Consentimiento} por escrito sobre datos personales sensibles, la evaluación de viabilidad y validación directa del formato con el estudiante (\textbf{CU-03}), la priorización y delegación con vista técnica restringida (\textbf{CU-04}, \textbf{CU-05}), la evaluación de satisfacción (\textbf{CU-06}), la actualización intersemestral del \textbf{Expediente de Continuidad} con emisión de la \textbf{Notificación Preventiva a Docente} (\textbf{CU-07}), el \textbf{Registro de Bitácora en Sitio} (\textbf{CU-08}), el \textbf{Reporte de Contingencia de Equipo} (\textbf{CU-09}) y la generación automatizada del \textbf{Concentrado Estadístico de Servicios} (\textbf{CU-10}). \textbf{A diferencia de} la práctica actual, en la que las peticiones se reciben de forma dispersa por correo electrónico, redes sociales, de manera presencial o mediante teléfono personal y WhatsApp, se concentran manualmente en archivos de Microsoft Word y encuestas sueltas y dependen de que el estudiante vuelva a gestionar o mediar sus apoyos con cada nuevo profesor al cambiar de semestre, \textbf{nuestro producto} ofrece un canal institucional estandarizado, trazable y alineado con el \textit{Reglamento y Protocolo de Inclusión} de la UV, la \textit{Guía de Uso de las UAT}, la \textit{Ley General de Protección de Datos Personales} y las pautas de accesibilidad digital WCAG de la W3C.
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Riesgos de Negocio}
 
 \footnotesize
@@ -557,7 +583,7 @@ Una solución exitosa sería & Contar con un sistema web institucional y accesib
 \ID{RI}{05}\label{id:RI-05} & \textbf{Retraso en la definición del enlace interinstitucional con DGAE y CENDHIU para nuevo ingreso y cambio de semestre:} Demora en habilitar notificaciones automáticas de aspirantes admitidos con discapacidad (\textbf{EV-09}, tras el examen de admisión donde sí colabora la UAT) o carga automática de Experiencias Educativas. & Alta & Medio & Desacoplar la Entrega Inicial permitiendo la autoidentificación voluntaria (\textbf{CU-01} \textbf{FA-03}) y la confirmación directa del \textbf{Expediente de Continuidad} entre la Coordinación de la UAT y el estudiante al inicio de cada semestre (\textbf{CU-07}), dejando la integración automática con DGAE/CENDHIU para entregas subsecuentes (\ID{AA}{01}, \ID{AA}{05}). & \ID{RC}{P05-02}, \ID{RC}{R03-01}, \ID{RC}{CIE-01}, \ID{DOC}{46}, \ID{S2}{P16}, \ID{AA}{01}, \ID{AA}{05} \\
 \end{longtable}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Supuestos y Dependencias de Negocio}
 
 \small
@@ -595,15 +621,14 @@ Una solución exitosa sería & Contar con un sistema web institucional y accesib
 \ID{DE}{04}\label{id:DE-04} & Dependencia & \textbf{Dependencia de la DGTI y de la participación activa de Servicio Social, Docentes y Estudiantes:} El despliegue institucional y los lineamientos de accesibilidad web (conformidad con pautas W3C/WCAG) dependen de la Dirección General de Tecnologías de la Información (\ID{AA}{12}); asimismo, la operación diaria depende de los \textit{Prestadores de servicio social} (\ID{ROL}{05}) y de que los estudiantes otorguen su consentimiento escrito y validen los formatos. \\
 \end{longtable}
 
-\newpage
-
 % =========================================================================
 % 2. ALCANCE Y LIMITACIONES (2. SCOPE AND LIMITATIONS)
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Alcance y Limitaciones}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Características Principales}
 
 \small
@@ -650,33 +675,33 @@ Una solución exitosa sería & Contar con un sistema web institucional y accesib
 \ID{IN}{06}\label{id:IN-06} & \textbf{Registro de bitácora de uso en sitio y gestión de contingencias por fallas de equipamiento especializado} & Permite a la \textit{\interesadoAdm} y al \textit{\interesadoServ} registrar las sesiones presenciales de uso de equipo en horario de 8:00 a 16:00 h en el \textbf{Registro de Bitácora en Sitio} (\textbf{CU-08}, \RN{10a}--\RN{10d}), así como registrar el \textbf{Reporte de Contingencia de Equipo} (\textbf{CU-09}, incluido también desde \textbf{CU-05} \textbf{EX-01} y \textbf{CU-08} \textbf{FA-02}), actualizando las solicitudes afectadas a \enquote{En contingencia por falla de equipo} y documentando la reparación interna, la recomendación de respaldo en la USBI (sin seguimiento articulado) o la gestión de mantenimiento ante el CENDHIU (\RN{08a}, \RN{08b}). & \textbf{Obj.:} \ID{OB}{01}, \ID{OB}{04} \newline \textbf{Nec.:} \textbf{NU-04}, \textbf{NU-07}, \textbf{NU-08} \newline \textbf{Casos:} \textbf{CU-05} (\textbf{EX-01}), \textbf{CU-08}, \textbf{CU-09}, \textbf{CU-10} & \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-02}, \ID{RC}{R02-01}, \ID{RC}{R02-02}, \ID{RC}{R07-01}, \ID{RC}{R07-02}, \ID{E}{06}, \ID{E}{11}, \ID{I}{01}, \ID{DOC}{47}, \ID{DOC}{50} (Art. 106), \ID{S2}{P07}, \ID{S2}{P08} \\
 \end{longtable}
 
-\Needspace{10\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Modelos Visuales de Representación del Alcance}
 
 Los modelos de las Figuras~\ref{fig:diagrama_contexto}, \ref{fig:diagrama_ecosistema} y~\ref{fig:feature_tree} delimitan la frontera y estructura funcional del sistema conforme al alcance de la Entrega Inicial (Versión Stuart): únicamente las cinco clases de usuario directo (\ID{ROL}{01} a \ID{ROL}{05}) intercambian datos directamente con el sistema, mientras que las dependencias universitarias vinculadas (\ID{ROL}{06}: CENDHIU/PUEI, DGAE, DGTI, Dirección FEI, ProFA y USBI/DGB como instancia independiente) y los aliados consultivos externos operan fuera de la frontera automatizada, y los solicitantes externos (\ID{ROL}{07}) permanecen condicionados por \ID{AA}{10} y \ID{OUT}{06}. Por su parte, la Figura~\ref{fig:feature_tree} (\textit{Feature Tree}) descompone jerárquicamente las seis características principales (\ID{IN}{01} a \ID{IN}{06}, Tabla~\ref{tab:caracteristicas_in}) en sus subcaracterísticas de primer, segundo y tercer nivel.
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
-    \incluirFigura[width=0.96\textwidth,height=0.62\textheight,keepaspectratio]{diagrama_contexto_drn}{Diagrama de Contexto del Sistema (UAT --- Entrega Inicial)}{Cinco actores directos (\ID{ROL}{01} a \ID{ROL}{05}), flujos direccionales corregidos y Concentrado Estadístico Periódico (sin marca de agua).}
+    \incluirFigura[width=0.96\textwidth,height=0.45\textheight,keepaspectratio]{diagrama_contexto_drn}{Diagrama de Contexto del Sistema (UAT --- Entrega Inicial)}{Cinco actores directos (\ID{ROL}{01} a \ID{ROL}{05}), flujos direccionales corregidos y Concentrado Estadístico Periódico (sin marca de agua).}
     \caption{Diagrama de Contexto del Sistema (frontera del alcance inicial con los cinco actores directos \ID{ROL}{01} a \ID{ROL}{05} y sus flujos principales de datos).}
     \label{fig:diagrama_contexto}
 \end{figure}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
-    \incluirFigura[width=0.96\textwidth,height=0.62\textheight,keepaspectratio]{diagrama_ecosistema_drn}{Mapa de Ecosistema Institucional (UAT --- UV)}{Dependencias UV (\ID{ROL}{06}, incluyendo DGTI corregida y USBI independiente), aliados consultivos externos (Sala Braille) y \ID{ROL}{07} condicionado.}
+    \incluirFigura[width=0.96\textwidth,height=0.45\textheight,keepaspectratio]{diagrama_ecosistema_drn}{Mapa de Ecosistema Institucional (UAT --- UV)}{Dependencias UV (\ID{ROL}{06}, incluyendo DGTI corregida y USBI independiente), aliados consultivos externos (Sala Braille) y \ID{ROL}{07} condicionado.}
     \caption{Mapa de Ecosistema Institucional del Sistema de Apoyo a la UAT (distinguiendo actores directos \ID{ROL}{01}--\ID{ROL}{05}, gestiones mediadas con \ID{ROL}{06}/aliados, operación independiente de USBI y enlaces diferidos).}
     \label{fig:diagrama_ecosistema}
 \end{figure}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
-    \incluirFigura[width=0.96\textwidth,height=0.62\textheight,keepaspectratio]{diagrama_feature_tree_drn}{Árbol de Características (\textit{Feature Tree} --- \ID{IN}{01} a \ID{IN}{06})}{Descomposición jerárquica de las 6 características principales del alcance inicial (\ID{IN}{01}--\ID{IN}{06}) en subcaracterísticas L1/L2/L3 trazadas a \textbf{CU-01}--\textbf{CU-10}.}
+    \incluirFigura[width=0.96\textwidth,height=0.45\textheight,keepaspectratio]{diagrama_feature_tree_drn}{Árbol de Características (\textit{Feature Tree} --- \ID{IN}{01} a \ID{IN}{06})}{Descomposición jerárquica de las 6 características principales del alcance inicial (\ID{IN}{01}--\ID{IN}{06}) en subcaracterísticas L1/L2/L3 trazadas a \textbf{CU-01}--\textbf{CU-10}.}
     \caption{Árbol de Características (\textit{Feature Tree}) del Sistema de Apoyo a la UAT, descomponiendo jerárquicamente las seis características principales (\ID{IN}{01} a \ID{IN}{06}, Tabla~\ref{tab:caracteristicas_in}) y señalando con \texttt{[R2]} las capacidades diferidas a Entregas Subsecuentes (Sección~2.4).}
     \label{fig:feature_tree}
 \end{figure}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Alcance de la Entrega Inicial}
 
 La \textbf{Entrega Inicial (Línea Base Stuart)} comprende la implementación completa de las seis características principales (\ID{IN}{01} a \ID{IN}{06}) operando de forma autónoma dentro de la UAT a través de los diez casos de uso esenciales del DRU (\textbf{CU-01} a \textbf{CU-10}):
@@ -691,7 +716,7 @@ La \textbf{Entrega Inicial (Línea Base Stuart)} comprende la implementación co
     \item \textbf{Emisión del Concentrado Estadístico de Servicios (\ID{IN}{05}, \ID{IN}{06} $\rightarrow$ \textbf{CU-10}):} Generación y exportación anonimizada del concentrado en los cortes periódicos establecidos (\textbf{EV-12a} y \textbf{EV-12b}, cuya periodicidad definitiva se ratificará en \ID{AA}{08}, \RN{03c}).
 \end{enumerate}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Alcance de Entregas Subsecuentes}
 
 La \textbf{Entrega Subsecuente} incorporará las funciones que dependen de definiciones y autorizaciones interinstitucionales externas registradas como asuntos abiertos:
@@ -702,7 +727,7 @@ La \textbf{Entrega Subsecuente} incorporará las funciones que dependen de defin
     \item \textbf{Módulo eventual de reservación previa en línea, atención a egresados o registro de solicitudes externas no curriculares:} Condicionado por las decisiones de negocio de \ID{AA}{09} (reserva anticipada vs. llegada presencial en \textbf{CU-08}), \ID{AA}{10} (inclusión o exclusión definitiva de \ID{ROL}{07} y \textbf{EV-07}) y \ID{AA}{14} (gestión de egresados en la plataforma).
 \end{enumerate}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Limitaciones y Exclusiones}
 
 Quedan explícitamente fuera de la frontera del sistema (\ID{OUT}{01} a \ID{OUT}{07}) los siguientes elementos:
@@ -716,15 +741,14 @@ Quedan explícitamente fuera de la frontera del sistema (\ID{OUT}{01} a \ID{OUT}
     \item \textbf{\ID{OUT}{07}\label{id:OUT-07} --- Ajustes pedagógicos no tecnológicos, gestión de cronogramas docentes, plataforma LMS/repositorio multimedia propio y administración de cursos formales del ProFA:} Conforme a la delimitación de responsabilidades de la UAT, la unidad atiende exclusivamente aspectos tecnológicos de accesibilidad, evaluación técnica y asesoría/capacitación; quedan fuera del sistema la definición o aplicación de ajustes pedagógicos no tecnológicos (como formas de respuesta orales u organización del tiempo en aula/examen), el control de los cronogramas internos de cada materia, la gestión de contenidos multimedia de un repositorio LMS independiente (los manuales y tutoriales existentes se enlazan como referencia estática institucional) y la inscripción, cupos, calendarios o constancias de cursos institucionales del ProFA (\ID{AA}{16}).
 \end{itemize}
 
-\newpage
-
 % =========================================================================
 % 3. CONTEXTO DEL NEGOCIO (3. BUSINESS CONTEXT)
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Contexto del Negocio}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Perfiles de los Interesados y Clases de Usuario}
 
 \subsubsection*{A. Clases de Usuarios que Interactúan Directamente con el Sistema (Actores en el DRU)}
@@ -802,12 +826,12 @@ Quedan explícitamente fuera de la frontera del sistema (\ID{OUT}{01} a \ID{OUT}
 \ID{ROL}{07}\label{id:ROL-07} & Solicitante externo & Estudiantes sin discapacidad de diversas licenciaturas que acuden a la UAT para imprimir \textit{flyers} accesibles o usar equipo en sitio, así como usuarios externos a la UV (colegios, dependencias externas o empresas que solicitan cuentos, libros o menús en Braille). & \textbf{Condicionado por el alcance del proyecto:} El uso presencial académico se anota en la bitácora (\textbf{CU-08}), mientras que el registro de solicitudes externas no curriculares (\textbf{EV-07}, sujetas a otros procesos de cobro en casos masivos) se mantiene bloqueado y sujeto a la decisión de alcance de \ID{AA}{10}. & \ID{RC}{P01-01}, \ID{RC}{P01-02}, \ID{RC}{P01-03}, \ID{RC}{P01-04}, \ID{RC}{P06-01}, \ID{RC}{R07-01}, \ID{E}{01}, \ID{DOC}{47}, \ID{S2}{P08}, \ID{S2}{P17}, \ID{AA}{10} \\
 \end{longtable}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Prioridades del Proyecto y Toma de Decisiones}
 
 Para guiar la resolución de conflictos y los ajustes de alcance durante el proyecto, se establecen la Matriz de Prioridades (Tabla~\ref{tab:prioridades_proyecto}) y la Matriz de Tomadores de Decisiones (Tabla~\ref{tab:decisiones_proyecto}):
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Matriz de Prioridades del Proyecto}\label{tab:prioridades_proyecto}
 \small
@@ -827,7 +851,7 @@ Costo / Recursos de Desarrollo & Impulsor (\textit{Driver}) & El proyecto es des
 \end{tabularx}
 \end{table}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Matriz de Tomadores de Decisiones del Proyecto}\label{tab:decisiones_proyecto}
 \small
@@ -847,7 +871,7 @@ Cambios y Aceptación & Evaluar modificaciones sobre la Línea Base (Versión St
 \end{tabularx}
 \end{table}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Consideraciones de Despliegue y Operación}
 
 \begin{enumerate}
@@ -857,14 +881,13 @@ Cambios y Aceptación & Evaluar modificaciones sobre la Línea Base (Versión St
     \item \textbf{Inducción operativa para prestadores de servicio social:} Dada la rotación semestral de los \textit{Prestadores de servicio social} (\ID{ROL}{05}), la operación del sistema se acompañará de enlaces estáticos hacia los manuales técnicos y tutoriales en video institucionales con los que ya cuenta la unidad (\textbf{CU-08} \textbf{FA-01}), sin incorporar un gestor LMS propio (\ID{OUT}{07}).
 \end{enumerate}
 
-\newpage
-
 % =========================================================================
 % APÉNDICES: GLOSARIO, ASUNTOS ABIERTOS Y REFERENCIAS
 % =========================================================================
 \appendix
 
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Glosario de Términos del Dominio}
 
 Este glosario maestro de 42 términos está homologado en formato y contenido con el Apéndice~A del \textbf{DRU Versión Stuart} y el Apéndice~A del \textbf{DRS Versión Stuart} para garantizar terminología única en toda la cadena de requisitos.
@@ -985,7 +1008,8 @@ W3C / WCAG & \textit{World Wide Web Consortium / Web Content Accessibility Guide
 \end{longtable}
 \normalsize
 
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Asuntos Abiertos}
 
 \footnotesize
@@ -1054,7 +1078,8 @@ W3C / WCAG & \textit{World Wide Web Consortium / Web Content Accessibility Guide
 \end{longtable}
 \small
 
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Referencias}
 
 \begingroup

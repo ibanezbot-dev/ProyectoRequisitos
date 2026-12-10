@@ -175,6 +175,28 @@
 \newcommand{\ID@AA}[1]{\hyperref[id:AA-#1]{\textbf{AA-#1}}}
 \makeatother
 
+% --- OPTIMIZACIÓN DE PAGINACIÓN Y FLOTANTES ---
+\setlength{\LTpre}{6pt plus 2pt minus 2pt}
+\setlength{\LTpost}{6pt plus 2pt minus 2pt}
+\setlength{\defaultaddspace}{0.3em}
+\titlespacing*{\section}{0pt}{10pt plus 2pt minus 2pt}{5pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 2pt}{4pt plus 1pt}
+\titlespacing*{\subsubsection}{0pt}{6pt plus 2pt minus 1pt}{3pt plus 1pt}
+\captionsetup{skip=4pt, belowskip=2pt}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.70}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\makeatletter
+\newcommand{\flushfloats}{\ifx\@deferlist\@empty\else\clearpage\fi}
+\makeatother
+
 \begin{document}
 \hypersetup{pageanchor=false}
 
@@ -247,28 +269,43 @@
 \bottomrule
 \endlastfoot
 
-0.1 & 22/10/2026 & Redacción inicial del propósito, relación con el DRN, tabla de convenciones y referencias preliminares. & T1.4 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
-0.1 & 24/10/2026 & Identificación inicial de clases de usuario (\ID{ROL}{01} a \ID{ROL}{07}) y declaración de necesidades de usuario (\ID{NU}{01} a \ID{NU}{08}). & T1.5 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+0.1 & 22/10/2026 & Redacción inicial del propósito, relación con el DRN, convenciones y referencias preliminares. & T1.4 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
+\addlinespace
+0.1 & 24/10/2026 & Identificación de clases de usuario (\ID{ROL}{01}--\ID{ROL}{07}) y necesidades de usuario (\ID{NU}{01}--\ID{NU}{08}). & T1.5 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+\addlinespace
 0.1 & 26/10/2026 & Consolidación preliminar de casos de uso esenciales y tabla de eventos del dominio. & T1.6 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
-0.2 & 02/11/2026 & Especificación detallada de casos de uso en nivel esencial (cabeceras, flujos normales, alternos y excepciones). & T2.1 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
-0.2 & 03/11/2026 & Elaboración del diccionario de datos de interacción, modelo conceptual del dominio y catálogo de reglas de negocio (\textbf{RN-01} a \textbf{RN-10}). & T2.2 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
-0.2 & 04/11/2026 & Definición de necesidades de calidad observables (PC), tabla de asuntos abiertos (AA), matriz de trazabilidad y glosario. & T2.3 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
-0.3 & 08/11/2026 & Actualización de referencias, diagrama de casos de uso y primera separación de los casos de uso \ID{CU}{01} a \ID{CU}{08}. & T2.4 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
-0.4 & 11/11/2026 & Descomposición de \ID{CU}{01} en \ID{CU}{01} (estudiante) y \ID{CU}{02} (docente), y separación de evaluación/validación (\ID{CU}{03}) respecto de asignación/delegación (\ID{CU}{04}), consolidando los 10 casos de uso (\ID{CU}{01} a \ID{CU}{10}) y alineando con el DRN (\ID{IN}{06}). & T3.1 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
-0.4 & 11/11/2026 & Corrección de \ID{EV}{08}, \ID{EV}{09} y \ID{EV}{12a}/\ID{EV}{12b}, traslado de \ID{PC}{02}, \ID{PC}{03}, difusión y \ID{PC}{05} al DRN, especificación de pruebas en \ID{PC}{01} y \ID{PC}{04}, explicación del modelo conceptual (T2.2), unificación de estados y actualización de \ID{AA}{01} a \ID{AA}{12}. & T3.2 & Germán Uriel Marcial Carrasco & Emilio Brito Zeferino \\
-0.5 & 15/11/2026 & Homologación del glosario con el DRN (incorporación de \textit{Carga académica semestral}, \textit{Derechos ARCO}, \textit{Navegación por teclado}, \textit{PII} y demás términos del dominio). & T3.3 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
-0.5 & 15/11/2026 & Incorporación de tablas de decisión en la sección 4.2 junto con el catálogo de reglas de negocio. & T3.4 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
-0.5 & 15/11/2026 & Actualización de referencias bibliográficas, incorporación de \ID{AA}{13} y corrección de referencias cruzadas. & Coherencia & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
-0.6 & 22/11/2026 & Verificación y validación integral frente al DRN y la segunda sesión de entrevista (\ID{S2}{P01} a \ID{S2}{R7}): corrección de relación independiente con USBI; delimitación tecnológica de la UAT frente a ProFA (\ID{OUT}{07}); adición de \textit{Garantía de éxito} y \textit{Garantía mínima} en \ID{CU}{01}--\ID{CU}{10}; incorporación del Catálogo de 19 Reglas atómicas (\RN{01a} a \RN{10d}) y separación de 3 Tablas de Decisión; homologación de \ID{AA}{01}--\ID{AA}{16}. & VyV-S2 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
-0.6 & 22/11/2026 & Reducción de los nombres de los diez casos de uso (\ID{CU}{01} a \ID{CU}{10}) a 2--3 palabras en todo el documento y unificación de estilo en fichas de la sección 2.3. & Estilo-CU & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
-0.7 & 22/11/2026 & Verificación de coherencia con la validación formal del DRS (\textbf{VAL-01} a \textbf{VAL-14}) y precisión en \ID{CU}{03} (\ID{FA}{02}) para incluir aliados consultivos externos (p.\,ej., Sala Braille de la Escuela Normal). & T4.4 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
-Bob & 24/11/2026 & Cierre a \textbf{Línea Base (Versión Bob)} tras auditoría integral de trazabilidad: alineación con DRN y DRS Versión Bob y la transcripción oficial \textbf{S2} (corrección de \ID{S2}{P14} en \ID{CU}{03}); corrección de relaciones UML condicionales de \texttt{«include»} a \texttt{«extend»} (\ID{CU}{01}$\rightarrow$\ID{CU}{07}, \ID{CU}{09}$\rightarrow$\ID{CU}{05}, \ID{CU}{09}$\rightarrow$\ID{CU}{08}); reparación de etiquetas duplicadas de figuras y referencia rota en \ID{AA}{12}; incorporación de la entidad \textbf{Equipo Especializado} y marcas de tiempo para \textbf{ME-04} en el modelo conceptual y diccionario; homologación de trazabilidad simétrica en Tabla~\ref{tab:casos_consolidados}; reincorporación de la \textbf{Sección 6.2 (Matriz de Trazabilidad)} y del \textbf{Apéndice A (Glosario de Términos del Dominio)}. & LB-Aud & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
 \addlinespace
-Bob & 29/11/2026 & Homologación editorial, técnica y de trazabilidad de la Línea Base Bob entre DRN, DRU y DRS: cambio de comillas tipográficas (\texttt{spanish=mexican}), eliminación de \texttt{tikz} sin uso y de advertencias \texttt{Overfull} en \texttt{longtable}, alineación de nombre de archivo (\texttt{DRUversionBob.tex}), adición de \ID{FA}{04} en \ID{CU}{03} (cierre de talleres docentes) y \ID{FA}{02} en \ID{CU}{09} (reactivación tras contingencia), formalización del estado \enquote{En uso en sitio} en Tabla~\ref{tab:estados_dominio}, precisión de permisos de \ID{ROL}{05} en \ID{CU}{08}, alineación de Tabla~\ref{tab:decision1} (\textbf{Media/Baja}), sincronización simétrica de Tablas~\ref{tab:casos_consolidados}, \ref{tab:reglas} y \ref{tab:matriz_trazabilidad_dru}, y unificación del glosario maestro de 42 términos. & LB-Hom & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+0.2 & 02/11/2026 & Especificación detallada de casos de uso (cabeceras, flujos normales, alternos y excepciones). & T2.1 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
 \addlinespace
-Stuart & 04/12/2026 & Apertura de nueva \textbf{Línea Base (Versión Stuart)} aprobada mediante Solicitud de Cambio \textbf{SC-01} (archivando inmutablemente la Versión Bob): retiro de imágenes desactualizadas e incorporación de carga automática condicional (\texttt{\textbackslash incluirFigura}) en \texttt{versionStuart/imagenes/} para los \textbf{4 diagramas UML de Casos de Uso y Paquetes} (Figuras~1 a~4), el \textbf{Diagrama de Estados del Dominio} (Figura~5, trazado a Tabla~17) y el \textbf{Modelo Conceptual de 12 entidades} (Figura~6, compartido con DRS Figura~1). & SC-01 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+0.2 & 03/11/2026 & Elaboración del diccionario de datos, modelo conceptual del dominio y reglas de negocio (\textbf{RN-01}--\textbf{RN-10}). & T2.2 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
 \addlinespace
-Stuart & 06/12/2026 & Auditoría y estandarización del Diccionario de Datos (Sección~4.1): separación explícita respecto del Glosario (Apéndice~A) en Tabla~\ref{tab:diccionario_datos}; incorporación del Diccionario de Datos a Nivel de Campo (Tabla~\ref{tab:diccionario_campos}, 86 campos atómicos \texttt{DD-001}--\texttt{DD-086} con tipos conceptuales puros, referencia a Tabla~\ref{tab:estados_dominio} como Catálogo de Datos y matriz de acceso \ID{ROL}{05} por \ID{PC}{01}); y homologación 1 a 1 con las 12 entidades de la Figura~\ref{fig:modelo_conceptual} (\texttt{PreferenciasFormato}, \texttt{ConfirmacionEstudiante}, asociación \texttt{EquipoEspecializado}, marcas temporales de \ID{ME}{04}, separación \texttt{HoraEntrada}/\texttt{HoraSalida} y \texttt{TipoCortePeriodico}). & SC-01-DD & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+0.2 & 04/11/2026 & Definición de necesidades de calidad (PC), asuntos abiertos (AA), matriz de trazabilidad y glosario. & T2.3 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
+\addlinespace
+0.3 & 08/11/2026 & Actualización de referencias, diagrama de casos de uso y primera separación de \ID{CU}{01}--\ID{CU}{08}. & T2.4 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+\addlinespace
+0.4 & 11/11/2026 & Descomposición en 10 casos de uso (\ID{CU}{01}--\ID{CU}{10}), separando solicitud docente (\ID{CU}{02}) y delegación (\ID{CU}{04}), alineados con \ID{IN}{06}. & T3.1 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
+\addlinespace
+0.4 & 11/11/2026 & Corrección de eventos (\ID{EV}{08}, \ID{EV}{09}, \ID{EV}{12a}/\ID{EV}{12b}), traslado de métricas al DRN, pruebas de \ID{PC}{01}/\ID{PC}{04}, unificación de estados y \ID{AA}{01}--\ID{AA}{12}. & T3.2 & Germán Uriel Marcial Carrasco & Emilio Brito Zeferino \\
+\addlinespace
+0.5 & 15/11/2026 & Homologación del glosario con el DRN e incorporación de nuevos términos del dominio. & T3.3 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+\addlinespace
+0.5 & 15/11/2026 & Incorporación de tablas de decisión en la sección 4.2 junto al catálogo de reglas de negocio. & T3.4 & Ahmed Yamil García Ibáñez & Emilio Brito Zeferino \\
+\addlinespace
+0.5 & 15/11/2026 & Actualización de referencias bibliográficas, alta de \ID{AA}{13} y corrección de referencias cruzadas. & Coherencia & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
+\addlinespace
+0.6 & 22/11/2026 & Actualización con la segunda entrevista: USBI independiente, delimitación frente a ProFA (\ID{OUT}{07}), garantías en \ID{CU}{01}--\ID{CU}{10}, 19 reglas atómicas (\RN{01a}--\RN{10d}), 3 tablas de decisión y \ID{AA}{01}--\ID{AA}{16}. & VyV-S2 & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+\addlinespace
+0.6 & 22/11/2026 & Estandarización de los nombres breves de \ID{CU}{01} a \ID{CU}{10} en todo el documento. & Estilo-CU & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+\addlinespace
+0.7 & 22/11/2026 & Alineación con la validación formal (\textbf{VAL-01}--\textbf{VAL-14}) e inclusión de aliados consultivos externos en \ID{CU}{03} (\ID{FA}{02}). & T4.4 & Germán Uriel Marcial Carrasco & Ahmed Yamil García Ibáñez \\
+\addlinespace
+Bob & 24/11/2026 & Cierre de \textbf{Línea Base Bob}: corrección de extensiones \texttt{«extend»} entre casos de uso, alta de la entidad \textbf{Equipo Especializado} y marcas de \textbf{ME-04}, trazabilidad simétrica (Tabla~\ref{tab:casos_consolidados}) y reincorporación de Matriz de Trazabilidad y Glosario. & LB-Aud & Emilio Brito Zeferino & Germán Uriel Marcial Carrasco \\
+\addlinespace
+Bob & 29/11/2026 & Homologación entre DRN, DRU y DRS: alta de \ID{CU}{03} \ID{FA}{04} (talleres docentes) y \ID{CU}{09} \ID{FA}{02} (reactivación), estado \enquote{En uso en sitio}, restricción de \ID{ROL}{05} en \ID{CU}{08} y glosario maestro de 42 términos. & LB-Hom & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+\addlinespace
+Stuart & 04/12/2026 & Apertura de \textbf{Línea Base Stuart} (\textbf{SC-01}): actualización de paquetes y casos de uso (Figuras~1--4), alta del Diagrama de Estados del Dominio (Figura~5) y Modelo Conceptual de 12 entidades (Figura~6). & SC-01 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+\addlinespace
+Stuart & 06/12/2026 & Estandarización del Diccionario de Datos (Sección~4.1): separación respecto del Glosario, alta de 86 campos atómicos (\texttt{DD-001}--\texttt{DD-086}) con matriz de acceso \ID{ROL}{05} y correspondencia 1 a 1 con las 12 entidades del modelo conceptual. & SC-01-DD & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
 \end{longtable}
 
 \newpage
@@ -278,10 +315,11 @@ Stuart & 06/12/2026 & Auditoría y estandarización del Diccionario de Datos (Se
 % =========================================================================
 % 1. INTRODUCCIÓN
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Introducción}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Propósito y Relación con el DRN}
 
 El propósito del presente Documento de Requisitos de Usuario (DRU) es definir y documentar las necesidades y expectativas de los usuarios con respecto al \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}. Este documento se relaciona directamente con el \textbf{Documento de Requisitos de Negocio (DRN Versión Stuart --- Línea Base)}, ya que proporciona una visión detallada y verificable de los requisitos desde la perspectiva del usuario final y sirve como base directa para derivar los requisitos funcionales y no funcionales en el \textbf{Documento de Requisitos de Software (DRS Versión Stuart --- Línea Base)}.
@@ -293,7 +331,7 @@ Este documento constituye el segundo nivel de especificación en la jerarquía d
     \item Respeta estrictamente las fronteras y exclusiones definidas en el DRN Versión Stuart (\ID{OUT}{01} a \ID{OUT}{07}, incluyendo la frontera estrictamente tecnológica de la UAT, la exclusión de un repositorio LMS propio y la administración de cursos del ProFA), absteniéndose de describir arquitectura interna, diseño de pantallas o procesos fuera del alcance curricular.
 \end{itemize}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Convenciones}
 
 Para garantizar la trazabilidad y el manejo riguroso de la incertidumbre a lo largo del documento, se utilizan los siguientes prefijos de identificación y marcas formales:
@@ -364,7 +402,7 @@ Para garantizar la trazabilidad y el manejo riguroso de la incertidumbre a lo la
 \textbf{[TBD: \textit{Pregunta} $\rightarrow$ \textit{Responsable}]} & Dato cuantitativo o regla por determinar, indicando la pregunta pendiente y el rol responsable de responderla & \textit{[TBD: Plazo máximo de entrega $\rightarrow$ Coordinación UAT]} \\
 \end{longtable}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Referencias}
 
 \begingroup
@@ -440,15 +478,14 @@ Páginas 8, 13--14, 30--31, 201--202 y 203.
 \end{thebibliography}
 \endgroup
 
-\newpage
-
 % =========================================================================
 % 2. MODELO DE CASOS DE USO
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Modelo de Casos de Uso}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Clases de usuario}
 
 \small
@@ -597,42 +634,52 @@ Páginas 8, 13--14, 30--31, 201--202 y 203.
 \textbf{\ID{CU}{10}} \label{id:CU-10} & Generar concentrado estadístico & Administración de la UAT o Coordinación de la UAT & \ID{OB}{04} $\rightarrow$ \ID{IN}{05}, \ID{IN}{06} $\rightarrow$ \ID{NU}{08} & \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{RC}{R01-02}, \ID{RC}{CIE-02}, \ID{RC}{CIE-03}, \ID{DOC}{47}, \ID{S2}{P04}, \ID{S2}{P05} \\
 \end{longtable}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Diagrama de casos de uso}
 
 El modelo de casos de uso del \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares} se organiza en tres paquetes funcionales que abarcan los diez casos de uso (\ID{CU}{01} a \ID{CU}{10}) y los cinco actores directos (\ID{ROL}{01} a \ID{ROL}{05}). Conforme a la especificación UML~2.5, las invocaciones condicionales originadas en flujos alternos o excepciones se modelan mediante relaciones \texttt{«extend»} (caso extensor $\rightarrow$ caso base con punto de extensión explícito): \textbf{\ID{CU}{01}} extiende a \textbf{\ID{CU}{07}} (\ID{FA}{01}), y \textbf{\ID{CU}{09}} extiende a \textbf{\ID{CU}{05}} (\ID{EX}{01}) y a \textbf{\ID{CU}{08}} (\ID{FA}{02}). Las dependencias universitarias vinculadas (\ID{ROL}{06}) no figuran como actores porque operan fuera de la frontera del sistema.
 
-\begin{figure}[H]
+\begin{center}
+\begin{minipage}{\textwidth}
     \centering
-    \incluirFigura[width=0.94\textwidth,height=0.64\textheight,keepaspectratio]{paquete1_recepcion_continuidad}{Paquete 1: Recepción y Continuidad (\ID{CU}{01}, \ID{CU}{02}, \ID{CU}{07})}{Incluye \ID{CU}{02}: Solicitar apoyo docente y extensión UML 2.5.1 \texttt{«extend»} desde \ID{CU}{01} hacia \ID{CU}{07} (\ID{FA}{01}).}
-    \caption{Paquete 1: Recepción y continuidad (\ID{CU}{01}, \ID{CU}{02}, \ID{CU}{07}).}
+    \captionsetup{hypcap=false}
+    \incluirFigura[width=0.94\textwidth,height=0.39\textheight,keepaspectratio]{paquete1_recepcion_continuidad}{Paquete 1: Recepción y Continuidad (\ID{CU}{01}, \ID{CU}{02}, \ID{CU}{07})}{Incluye \ID{CU}{02}: Solicitar apoyo docente y extensión UML 2.5.1 \texttt{«extend»} desde \ID{CU}{01} hacia \ID{CU}{07} (\ID{FA}{01}).}
+    \captionof{figure}{Paquete 1: Recepción y continuidad (\ID{CU}{01}, \ID{CU}{02}, \ID{CU}{07}).}
     \label{fig:paquete1}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\begin{figure}[H]
+\begin{center}
+\begin{minipage}{\textwidth}
     \centering
-    \incluirFigura[width=0.94\textwidth,height=0.64\textheight,keepaspectratio]{paquete2_produccion_validacion}{Paquete 2: Producción y Validación (\ID{CU}{03} a \ID{CU}{06})}{Incluye actor secundario \ID{ROL}{02} en \ID{CU}{03} (\ID{FA}{04}) y \texttt{«extend»} desde \ID{CU}{09} (Gestionar contingencia técnica) hacia \ID{CU}{05} (\ID{EX}{01}).}
-    \caption{Paquete 2: Producción y validación de materiales (\ID{CU}{03} a \ID{CU}{06}).}
+    \captionsetup{hypcap=false}
+    \incluirFigura[width=0.94\textwidth,height=0.39\textheight,keepaspectratio]{paquete2_produccion_validacion}{Paquete 2: Producción y Validación (\ID{CU}{03} a \ID{CU}{06})}{Incluye actor secundario \ID{ROL}{02} en \ID{CU}{03} (\ID{FA}{04}) y \texttt{«extend»} desde \ID{CU}{09} (Gestionar contingencia técnica) hacia \ID{CU}{05} (\ID{EX}{01}).}
+    \captionof{figure}{Paquete 2: Producción y validación de materiales (\ID{CU}{03} a \ID{CU}{06}).}
     \label{fig:paquete2}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\begin{figure}[H]
+\begin{center}
+\begin{minipage}{\textwidth}
     \centering
-    \incluirFigura[width=0.94\textwidth,height=0.64\textheight,keepaspectratio]{paquete3_sitio_reportes}{Paquete 3: Operación en Sitio y Reportes (\ID{CU}{08}, \ID{CU}{09}, \ID{CU}{10})}{Incluye \ID{CU}{09}: Gestionar contingencia técnica y extensión UML 2.5.1 \texttt{«extend»} desde \ID{CU}{09} hacia \ID{CU}{08} (\ID{FA}{02}).}
-    \caption{Paquete 3: Operación en sitio y reportes (\ID{CU}{08} a \ID{CU}{10}).}
+    \captionsetup{hypcap=false}
+    \incluirFigura[width=0.94\textwidth,height=0.39\textheight,keepaspectratio]{paquete3_sitio_reportes}{Paquete 3: Operación en Sitio y Reportes (\ID{CU}{08}, \ID{CU}{09}, \ID{CU}{10})}{Incluye \ID{CU}{09}: Gestionar contingencia técnica y extensión UML 2.5.1 \texttt{«extend»} desde \ID{CU}{09} hacia \ID{CU}{08} (\ID{FA}{02}).}
+    \captionof{figure}{Paquete 3: Operación en sitio y reportes (\ID{CU}{08} a \ID{CU}{10}).}
     \label{fig:paquete3}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\begin{figure}[H]
+\begin{center}
+\begin{minipage}{\textwidth}
     \centering
-    \incluirFigura[width=0.94\textwidth,height=0.64\textheight,keepaspectratio]{diagrama_paquetes_cu}{Arquitectura de Paquetes del Modelo de Casos de Uso (\ID{CU}{01} a \ID{CU}{10})}{Tres paquetes depurados sin elementos residuales y dependencia \texttt{«extend»} desde Paquete~3 hacia Paquete~2 (\ID{CU}{09} extiende a \ID{CU}{05}).}
-    \caption{Arquitectura de paquetes del modelo de casos de uso (\ID{CU}{01} a \ID{CU}{10}).}
+    \captionsetup{hypcap=false}
+    \incluirFigura[width=0.94\textwidth,height=0.39\textheight,keepaspectratio]{diagrama_paquetes_cu}{Arquitectura de Paquetes del Modelo de Casos de Uso (\ID{CU}{01} a \ID{CU}{10})}{Tres paquetes depurados sin elementos residuales y dependencia \texttt{«extend»} desde Paquete~3 hacia Paquete~2 (\ID{CU}{09} extiende a \ID{CU}{05}).}
+    \captionof{figure}{Arquitectura de paquetes del modelo de casos de uso (\ID{CU}{01} a \ID{CU}{10}).}
     \label{fig:paquetes_cu}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\newpage
-
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Descripción de cada caso}
 
 % =========================================================================
@@ -738,7 +785,6 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P01-01}, \ID{RC}{P01-02}, \I
 % =========================================================================
 % CASO DE USO CU-02
 % =========================================================================
-\newpage
 \small
 \setlength{\tabcolsep}{5pt}
 \begin{longtable}{
@@ -833,7 +879,6 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P01-01}, \ID{RC}{P01-02}, \I
 % =========================================================================
 % CASO DE USO CU-03
 % =========================================================================
-\newpage
 \small
 \setlength{\tabcolsep}{5pt}
 \begin{longtable}{
@@ -926,7 +971,6 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P03-01}, \ID{RC}{P03-02}, \I
 % =========================================================================
 % CASO DE USO CU-04
 % =========================================================================
-\newpage
 \small
 \setlength{\tabcolsep}{5pt}
 \begin{longtable}{
@@ -1001,7 +1045,6 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P05-01}, \ID{RC}{P09-01}, \I
 % =========================================================================
 % CASO DE USO CU-05
 % =========================================================================
-\newpage
 \small
 \setlength{\tabcolsep}{5pt}
 \begin{longtable}{
@@ -1080,7 +1123,6 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P03-01}, \ID{RC}{P05-01}, \I
 % =========================================================================
 % CASO DE USO CU-06
 % =========================================================================
-\newpage
 \small
 \setlength{\tabcolsep}{5pt}
 \begin{longtable}{
@@ -1161,7 +1203,6 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P03-01}, \ID{RC}{P03-02}, \I
 % =========================================================================
 % CASO DE USO CU-07
 % =========================================================================
-\newpage
 \small
 \setlength{\tabcolsep}{5pt}
 \begin{longtable}{
@@ -1242,7 +1283,6 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P05-02}, \ID{RC}{P07-02}, \I
 % =========================================================================
 % CASO DE USO CU-08
 % =========================================================================
-\newpage
 \small
 \setlength{\tabcolsep}{5pt}
 \begin{longtable}{
@@ -1323,7 +1363,6 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{R02-01}, \ID{RC}{R04-01}, \I
 % =========================================================================
 % CASO DE USO CU-09
 % =========================================================================
-\newpage
 \small
 \setlength{\tabcolsep}{5pt}
 \begin{longtable}{
@@ -1405,7 +1444,6 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P06-01}, \ID{RC}{P06-02}, \I
 % =========================================================================
 % CASO DE USO CU-10
 % =========================================================================
-\newpage
 \small
 \setlength{\tabcolsep}{5pt}
 \begin{longtable}{
@@ -1485,12 +1523,11 @@ Incluye y extiende & Ninguno. \\
 Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P01-01}, \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{RC}{R01-02}, \ID{RC}{CIE-02}, \ID{RC}{CIE-03}, \ID{DOC}{47} (Sección 8.2 y Anexo 2), \ID{S2}{P04}, \ID{S2}{P05}. \newline \textbf{Inferencias e Incertidumbres:} [Estructura exacta de campos del concentrado actual en Word y preguntas de la encuesta $\rightarrow$ \ID{AA}{07}], [Desglose histórico y periodicidad definitiva de cortes $\rightarrow$ \ID{AA}{08}]. \\
 \end{longtable}
 
-\newpage
-
 % =========================================================================
 % 3. EVENTOS Y TABLA EVENTO-RESPUESTA
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Eventos y Tabla Evento-Respuesta}
 
 \small
@@ -1560,13 +1597,14 @@ Evidencia & \textbf{Afirmaciones directas:} \ID{RC}{P01-01}, \ID{RC}{P09-01}, \I
 % =========================================================================
 % 4. INFORMACIÓN Y REGLAS DE NEGOCIO
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Información y Reglas de Negocio}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Datos que usan los casos de uso}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsubsection*{Catálogo de estados del dominio}
 
 Para preservar la integridad referencial y la consistencia terminológica a lo largo de la especificación, el ciclo de vida de las entidades principales del dominio se rige exclusivamente por los estados nominales definidos en la Tabla~\ref{tab:estados_dominio}:
@@ -1630,14 +1668,14 @@ Equipo Especializado & \enquote{En uso en sitio} & Estado temporal asignado al r
 Equipo Especializado & \enquote{En revisión / mantenimiento} & Estado de indisponibilidad temporal registrado ante un desperfecto técnico mientras se ejecuta su revisión interna o mantenimiento externo (\ID{CU}{09}, POS-01, aplica \RN{08a}). \\
 \end{longtable}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
-    \incluirFigura[width=0.98\textwidth,height=0.60\textheight,keepaspectratio]{diagrama_estados_dominio}{Diagrama de Estados del Dominio (Tabla~\ref{tab:estados_dominio})}{Máquinas de estado UML para Solicitud de Apoyo (9 estados), Equipo Especializado (3 estados) y Expediente de Continuidad (2 estados).}
+    \incluirFigura[width=0.98\textwidth,height=0.52\textheight,keepaspectratio]{diagrama_estados_dominio}{Diagrama de Estados del Dominio (Tabla~\ref{tab:estados_dominio})}{Máquinas de estado UML para Solicitud de Apoyo (9 estados), Equipo Especializado (3 estados) y Expediente de Continuidad (2 estados).}
     \caption{Diagrama de estados del dominio homologado con el catálogo unificado de la Tabla~\ref{tab:estados_dominio}.}
     \label{fig:diagrama_estados}
 \end{figure}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsubsection*{Diccionario de Datos de Interacción (Resumen de los 12 Objetos de Datos de Negocio)}
 
 El \textbf{Diccionario de Datos de Interacción} se mantiene estrictamente separado del \textbf{Glosario de Términos del Dominio} (ubicado en el Apéndice~A, Tabla~\ref{tab:glosario_dru}). La Tabla~\ref{tab:diccionario_datos} resume los \textbf{12 Objetos de Datos de Negocio} intercambiados en los casos de uso (\ID{CU}{01} a \ID{CU}{10}), mientras que la Tabla~\ref{tab:diccionario_campos} detalla su especificación atómica a nivel de campo individual.
@@ -1700,7 +1738,7 @@ El \textbf{Diccionario de Datos de Interacción} se mantiene estrictamente separ
 \textbf{Registro de Bitácora en Sitio} & Formato de registro de usuarios Anexo 1, Solamente se anota. & Asiento de asistencia presencial de un usuario a las instalaciones de la UAT en horario de 8:00 a 16:00 h para utilizar hardware o software especializado (\RN{10a}--\RN{10d}). \textbf{Contiene:} Número consecutivo, fecha de uso, nombre del usuario, identificación institucional/oficial, entidad o dependencia, referencia al objeto asociado \textbf{Equipo Especializado}, hora de entrada y hora de salida como campos independientes (\texttt{08:00}--\texttt{16:00}), modalidad de acompañamiento y verificación física de devolución íntegra (\RN{10d}). & \ID{ROL}{04}, \ID{ROL}{05}, \ID{ROL}{01} & \ID{ROL}{04}, \ID{ROL}{03} & \ID{RC}{R02-01}, \ID{RC}{R04-01}, \ID{RC}{R07-01}, \ID{RC}{R07-02}, \ID{RC}{R07-03}, \ID{E}{11}, \ID{DOC}{47}, \ID{DOC}{50}, \ID{S2}{P06} \\
 \end{longtable}
 
-\Needspace{10\baselineskip}
+\Needspace{4\baselineskip}
 \subsubsection*{Diccionario de Datos a Nivel de Campo}
 
 La Tabla~\ref{tab:diccionario_campos} descompone los \textbf{12 Objetos de Datos de Negocio} de la Tabla~\ref{tab:diccionario_datos} en sus \textbf{86 campos atómicos (\texttt{DD-001} a \texttt{DD-086})}. El diccionario emplea exclusivamente tipos de datos conceptuales (\textit{Alfanumérico}, \textit{Alfabético}, \textit{Numérico}, \textit{Booleano}, \textit{Fecha}, \textit{Hora}, \textit{Fecha y Hora} y \textit{Archivo/Enlace}), delega los dominios de estado a la Tabla~\ref{tab:estados_dominio} como \textbf{Catálogo de Datos} único, excluye todo atributo de diagnóstico médico o evidencia fotográfica/video (\RN{03a}, \RN{03b}) y especifica de forma verificable la matriz de acceso de \ID{ROL}{05} (\RN{03c}, \ID{PC}{01}, \ID{AA}{04}).
@@ -1917,8 +1955,7 @@ DD-086 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios &
 \end{longtable}
 }
 
-\newpage
-\Needspace{10\baselineskip}
+\Needspace{4\baselineskip}
 \subsubsection*{Análisis y fundamentación del modelo conceptual del dominio}
 
 En la Figura~\ref{fig:modelo_conceptual} se estructura el modelo conceptual de datos del dominio, cuyo propósito es representar las doce entidades de información, sus atributos esenciales de dominio (libres de tipos de implementación) y las asociaciones estructurales que respaldan las interacciones de los casos de uso (\ID{CU}{01} a \ID{CU}{10}).
@@ -1966,15 +2003,17 @@ Incertidumbres descubiertas (Asuntos Abiertos) & El análisis de atributos funda
 Consistencia con el Diccionario de Datos & Se verificó que las doce clases representadas en la Figura~\ref{fig:modelo_conceptual} y sus atributos coinciden 1 a 1 con el resumen de Objetos de Datos de Negocio (Tabla~\ref{tab:diccionario_datos}), con los 86 campos atómicos del Diccionario de Datos a Nivel de Campo (Tabla~\ref{tab:diccionario_campos}, \texttt{DD-001} a \texttt{DD-086}) y con el modelo de datos del DRS Versión Stuart. \\
 \end{longtable}
 
-\begin{figure}[H]
+\begin{center}
+\begin{minipage}{\textwidth}
 \centering
-\incluirFigura[width=0.98\textwidth,height=0.62\textheight,keepaspectratio]{modelo_conceptual_dominio}{Modelo Conceptual del Dominio (12 Entidades --- Línea Base Stuart)}{12 entidades conceptuales libres de tipos C\#/operaciones, homologadas 1 a 1 con DD-001 a DD-086 (incluyendo EquipoEspecializado, marcas temporales de \ID{ME}{04}, HoraEntrada/HoraSalida independientes, VerificacionDevolucion, TipoCortePeriodico y 15 asociaciones exactas).}
-\caption{Modelo Conceptual del Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (12 entidades de dominio).}
+\captionsetup{hypcap=false}
+\incluirFigura[width=0.98\textwidth,height=0.52\textheight,keepaspectratio]{modelo_conceptual_dominio}{Modelo Conceptual del Dominio (12 Entidades --- Línea Base Stuart)}{12 entidades conceptuales libres de tipos C\#/operaciones, homologadas 1 a 1 con DD-001 a DD-086 (incluyendo EquipoEspecializado, marcas temporales de \ID{ME}{04}, HoraEntrada/HoraSalida independientes, VerificacionDevolucion, TipoCortePeriodico y 15 asociaciones exactas).}
+\captionof{figure}{Modelo Conceptual del Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares (12 entidades de dominio).}
 \label{fig:modelo_conceptual}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\newpage
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Catálogo de reglas}
 
 Conforme al principio de atomicidad y mantenimiento de reglas de negocio, la Tabla~\ref{tab:reglas} documenta el catálogo maestro de \textbf{19 reglas atómicas} (\RN{01a} a \RN{10d}) derivadas de la evidencia documental y empírica del proyecto, homologado íntegramente con el DRS Versión Stuart (Apéndice B).
@@ -2051,12 +2090,12 @@ RN-10c\label{rn:10c} & Todo usuario presencial debe quedar registrado en la bit�
 RN-10d\label{rn:10d} & Al finalizar cada sesión presencial en sitio, el responsable de la UAT debe verificar físicamente que el equipo se devuelva en las mismas condiciones en que fue prestado antes de cerrar el registro. & Restricción & Estática & \ID{DOC}{47} (Sección 7.3), \ID{DOC}{50} (Art. 106) & \ID{CU}{08} (pasos 6--7, \ID{FA}{02}) \\
 \end{longtable}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsubsection*{Tablas de Decisión del Dominio}
 
 Para precisar la lógica combinatoria de las reglas de negocio más críticas (\RN{01a}, \RN{02a}, \RN{02b}, \RN{05}, \RN{06}, \RN{08a}, \RN{08b} y \RN{09b}), las siguientes tres tablas de decisión independientes sintetizan las condiciones evaluadas y las acciones ejecutadas por el sistema:
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering\small
 \caption{Tabla de Decisión 1: Consentimiento, viabilidad técnica, validación directa y priorización de solicitudes (\ID{CU}{01} a \ID{CU}{04})}\label{tab:decision1}
 \begin{tabularx}{\textwidth}{X c c c c c}
@@ -2078,7 +2117,7 @@ Para precisar la lógica combinatoria de las reglas de negocio más críticas (\
 \end{tabularx}
 \end{table}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering\small
 \caption{Tabla de Decisión 2: Gestión de contingencias por falla de equipo especializado (\ID{CU}{05}, \ID{CU}{08}, \ID{CU}{09})}\label{tab:decision2}
 \begin{tabularx}{\textwidth}{X c c c}
@@ -2096,7 +2135,7 @@ Para precisar la lógica combinatoria de las reglas de negocio más críticas (\
 \end{tabularx}
 \end{table}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering\small
 \caption{Tabla de Decisión 3: Continuidad intersemestral y notificación preventiva a docentes (\ID{CU}{07})}\label{tab:decision3}
 \begin{tabularx}{\textwidth}{X c c c}
@@ -2117,7 +2156,8 @@ Para precisar la lógica combinatoria de las reglas de negocio más críticas (\
 % =========================================================================
 % 5. NECESIDADES DE CALIDAD OBSERVABLES
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Necesidades de calidad observables}
 
 Las medidas sobre los días de entrega de un material (\ID{PC}{02}), la cantidad de estudiantes con seguimiento entre semestres (\ID{PC}{03}), la difusión de los servicios de la UAT (primera parte de \ID{PC}{04}) y la cantidad de equipos reparados por servicio social (\ID{PC}{05}) evalúan los resultados operativos del servicio de la UAT y se trasladaron a la \textbf{Sección 1.4 (\textit{Métricas de Éxito}, ME-01 a ME-04) del DRN Versión Stuart}, vinculadas con los objetivos \ID{OB}{01} a \ID{OB}{04}. En la Tabla~\ref{tab:calidad_observable} se especifican las preocupaciones de calidad observables directamente al utilizar el sistema (\textbf{\ID{PC}{01}} y \textbf{\ID{PC}{04}}).
@@ -2165,10 +2205,11 @@ Las medidas sobre los días de entrega de un material (\ID{PC}{02}), la cantidad
 % =========================================================================
 % 6. ASUNTOS ABIERTOS Y TRAZABILIDAD
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Asuntos abiertos y trazabilidad}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Asuntos abiertos}
 
 \footnotesize
@@ -2236,7 +2277,7 @@ Las medidas sobre los días de entrega de un material (\ID{PC}{02}), la cantidad
 \ID{AA}{16}\label{id:AA-16} & ¿Debe \ID{CU}{02} (\ID{FA}{01}) distinguir talleres UAT de recomendaciones al ProFA e incluir orientación hacia instancias normativas ante barreras no tecnológicas? & Coordinación de la UAT y CENDHIU / PUEI & Catálogo de solicitudes docentes (\ID{IN}{04}, \ID{CU}{02} \ID{FA}{01}, \RN{09a}) y frontera con \ID{OUT}{07}. & No elicitado \\
 \end{longtable}
 
-\Needspace{8\baselineskip}
+\Needspace{4\baselineskip}
 \subsection{Matriz de trazabilidad del DRU}
 
 Para garantizar la trazabilidad bidireccional completa, la Tabla~\ref{tab:matriz_trazabilidad_dru} consolida los enlaces completos entre los objetivos y características del \textbf{DRN Versión Stuart}, las necesidades de usuario, los roles, los casos de uso (\ID{CU}{01} a \ID{CU}{10}), los eventos del dominio, las reglas de negocio atómicas, las necesidades de calidad observables y los asuntos abiertos que los condicionan.
@@ -2303,9 +2344,9 @@ Para garantizar la trazabilidad bidireccional completa, la Tabla~\ref{tab:matriz
 % =========================================================================
 % APÉNDICE A: GLOSARIO DE TÉRMINOS DEL DOMINIO
 % =========================================================================
-\newpage
 \appendix
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Glosario de Términos del Dominio}
 
 Este glosario se encuentra homologado con el Apéndice~A del \textbf{DRN Versión Stuart} y el Apéndice~A del \textbf{DRS Versión Stuart} para garantizar terminología única en toda la cadena de requisitos.

@@ -95,6 +95,28 @@
 \g@addto@macro{\UrlBreaks}{\UrlOrds\do\_\do\/\do\-\do\.}
 \makeatother
 
+% --- OPTIMIZACIÓN DE PAGINACIÓN Y FLOTANTES ---
+\setlength{\LTpre}{4pt plus 1pt minus 1pt}
+\setlength{\LTpost}{4pt plus 1pt minus 1pt}
+\setlength{\defaultaddspace}{0.22em}
+\titlespacing*{\section}{0pt}{8pt plus 2pt minus 2pt}{4pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 2pt}{4pt plus 1pt}
+\titlespacing*{\subsubsection}{0pt}{6pt plus 2pt minus 1pt}{3pt plus 1pt}
+\captionsetup{skip=4pt, belowskip=2pt}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.70}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\makeatletter
+\newcommand{\flushfloats}{\ifx\@deferlist\@empty\else\clearpage\fi}
+\makeatother
+
 \begin{document}
 \hypersetup{pageanchor=false}
 
@@ -140,12 +162,13 @@
 \hypersetup{pageanchor=true}
 
 \tableofcontents
-\newpage
+\vspace{6pt}
 
 % =========================================================================
 % 1. FICHA DE CONTROL Y MARCO NORMATIVO
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Ficha de Control de la Solicitud de Cambio}
 
 Esta solicitud formaliza, evalúa y aprueba los cambios aplicados sobre la \textbf{Línea Base Versión Bob} para consolidar la nueva \textbf{Línea Base Versión Stuart} del conjunto sincronizado de productos de trabajo (\textbf{DRN}, \textbf{DRU} y \textbf{DRS}). Su estructura cumple los elementos obligatorios de gestión de cambios y configuración definidos en:
@@ -206,7 +229,8 @@ Estado Actual & \textbf{\textcolor{approved}{Verificado y Cerrado (07/12/2026)}}
 % =========================================================================
 % 2. JUSTIFICACIÓN DE NEGOCIO Y ORIGEN DEL CAMBIO
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Justificación de Negocio y Fundamentación}
 
 Durante la auditoría de calidad aplicada a la \textbf{Línea Base Versión Bob}, se detectaron cuatro grupos de hallazgos que comprometían los atributos de calidad exigidos por \textbf{ISO/IEC/IEEE 29148:2018} (\textit{Completo}, \textit{Consistente}, \textit{No ambiguo}, \textit{Verificable} y \textit{Trazable}):
@@ -222,7 +246,8 @@ Dado que los cambios modifican requisitos de línea base, añaden dos requisitos
 % =========================================================================
 % 3. DESCRIPCIÓN DETALLADA DE LOS CAMBIOS APROBADOS
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Descripción Detallada de los Cambios (SC-01.1 a SC-01.4)}
 
 \scriptsize
@@ -267,7 +292,8 @@ SC-01.4 & Gestión de configuración y apertura de \texttt{versionStuart/} & Arc
 % =========================================================================
 % 4. ANÁLISIS DE IMPACTO BIDIRECCIONAL
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Análisis de Impacto Bidireccional}
 
 Conforme al paso~3 del procedimiento del \textbf{DRS Sección~8.2}, se evaluó el impacto en cascada sobre toda la jerarquía de requisitos, concluyendo \textbf{cero regresiones} y \textbf{cero requisitos huérfanos}:
@@ -315,7 +341,8 @@ Riesgos (\textbf{RI-01} a \textbf{RI-05}) y Esfuerzo & \textbf{RI-01} (privacida
 % =========================================================================
 % 5. CATÁLOGO DE FIGURAS DE CARGA AUTOMÁTICA EN versionStuart/
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Catálogo de Figuras Preparadas para Carga Automática}
 
 Como parte de \textbf{SC-01.3}, se retiraron todas las imágenes antiguas y obsoletas de la carpeta \nolinkurl{versionStuart/}. Cada figura en \nolinkurl{drn/DRNversionStuart.tex}, \nolinkurl{dru/DRUversionStuart.tex} y \nolinkurl{drs/DRSversionStuart.tex} emplea la macro \texttt{\textbackslash incluirFigura}, que busca cada gráfico en \nolinkurl{versionStuart/imagenes/} (o dentro de la subcarpeta del documento) con prioridad \texttt{.pdf > .png > .jpg > .jpeg}. A la fecha de cierre (07/12/2026), los \textbf{16 archivos gráficos finales (\texttt{.png})} se encuentran depositados en \nolinkurl{versionStuart/imagenes/} e incrustados automáticamente en los PDF oficiales.
@@ -372,7 +399,8 @@ Como parte de \textbf{SC-01.3}, se retiraron todas las imágenes antiguas y obso
 % =========================================================================
 % 6. DICTAMEN Y APROBACIÓN DEL COMITÉ DE CONTROL DE CAMBIOS (CCB)
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Dictamen del Comité de Control de Cambios (CCB)}
 
 Conforme a la \textbf{Matriz de Tomadores de Decisiones del DRN Versión Stuart (Tabla~12)} y al paso~4 del \textbf{DRS Sección~8.2}, se somete la Solicitud de Cambio \textbf{SC-01} a resolución formal del Comité de Control de Cambios y del equipo de ingeniería de requisitos:
@@ -421,7 +449,8 @@ Revisión de Configuración y QA & Germán Uriel Marcial Carrasco (Revisor) & Ve
 % =========================================================================
 % 7. REGISTRO DE VERIFICACIÓN Y CRITERIOS DE CIERRE
 % =========================================================================
-\Needspace{8\baselineskip}
+\flushfloats
+\Needspace{5\baselineskip}
 \section{Registro de Verificación y Plan de Cierre}
 
 Para formalizar el cierre definitivo de \textbf{SC-01} en estado \textbf{\textcolor{approved}{Verificado}} (paso~5 de \textbf{DRS Sec.~8.2}), se documenta la comprobación completa de todos los entregables:
@@ -431,7 +460,7 @@ Para formalizar el cierre definitivo de \textbf{SC-01} en estado \textbf{\textco
     \item \textbf{[Cumplido --- 04/12/2026]} Organización modular dentro de \nolinkurl{versionStuart/} en subcarpetas por documento (\nolinkurl{drn/}, \nolinkurl{dru/}, \nolinkurl{drs/} y \nolinkurl{solicitudCambios/}) junto con la carpeta compartida \nolinkurl{imagenes/}.
     \item \textbf{[Cumplido --- 04/12/2026]} Retiro total de imágenes antiguas y configuración de carga automática \texttt{\textbackslash incluirFigura} sobre \nolinkurl{versionStuart/imagenes/}.
     \item \textbf{[Cumplido --- 04/12/2026]} Compilación limpia con \texttt{pdflatex} (0 advertencias, 0 errores tipográficos de caja \texttt{Overfull}/\allowbreak\texttt{Underfull}, 0 enlaces rotos y fuentes 100\% Type~1), 42 términos idénticos en Apéndice~A y 0 diferencias de trazabilidad bidireccional entre DRN, DRU y DRS (41 RS).
-    \item \textbf{[Cumplido --- 07/12/2026]} Depósito y auditoría visual de los \textbf{16/16 archivos gráficos finales} generados en Enterprise Architect 15.0.1514 dentro de \nolinkurl{versionStuart/imagenes/}, depuración editorial final (retiro de citas redundantes en prosa y de referencias a manuales metodológicos) y recompilación limpia de los PDF definitivos: \textbf{DRN} (30~págs., 5/5 figuras), \textbf{DRU} (63~págs., 6/6 figuras) y \textbf{DRS} (46~págs., 6/6 figuras), con 0 errores y 0 advertencias.
+    \item \textbf{[Cumplido --- 07/12/2026]} Depósito y auditoría visual de los \textbf{16/16 archivos gráficos finales} generados en Enterprise Architect 15.0.1514 dentro de \nolinkurl{versionStuart/imagenes/}, depuración editorial final (retiro de citas redundantes en prosa, referencias a manuales metodológicos y saltos de página innecesarios) y recompilación limpia de los PDF definitivos: \textbf{DRN} (27~págs., 5/5 figuras), \textbf{DRU} (54~págs., 6/6 figuras) y \textbf{DRS} (37~págs., 6/6 figuras), con 0 errores y 0 advertencias.
 \end{itemize}
 
 \end{document}
