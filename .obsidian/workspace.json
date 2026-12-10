@@ -4,61 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "2340ddcc0ed7ae70",
+        "id": "75df08ce747bf2da",
         "type": "tabs",
         "children": [
           {
-            "id": "420cb25cac5ef57d",
+            "id": "716bdf4368b99f16",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "diagramasPorHacer/guia_completa_diagramas_EA15_versionBob.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "guia_completa_diagramas_EA15_versionBob"
-            }
-          },
-          {
-            "id": "738d3c5cadfac248",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "DRN/versionBob/DRNversionBob.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "DRNversionBob"
-            }
-          },
-          {
-            "id": "81bca5b02ab55552",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "versionStuart/SC-01_Peticion_de_Cambios_LineaBase_Stuart.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "SC-01_Peticion_de_Cambios_LineaBase_Stuart"
-            }
-          },
-          {
-            "id": "cb65f57519f3d874",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "DRS/versionBob/DRSversionBob.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "DRSversionBob"
+              "title": "Nueva pestaña"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -71,21 +30,6 @@
         "id": "d96954a193c3410c",
         "type": "tabs",
         "children": [
-          {
-            "id": "f5d9e795739f0200",
-            "type": "leaf",
-            "state": {
-              "type": "file-explorer",
-              "state": {
-                "sortOrder": "alphabetical",
-                "autoReveal": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-folder-closed",
-              "title": "Explorador de archivos"
-            }
-          },
           {
             "id": "ae2182dbc09014c9",
             "type": "leaf",
@@ -225,8 +169,11 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "81bca5b02ab55552",
+  "active": "716bdf4368b99f16",
   "lastOpenFiles": [
+    "diagramasPorHacer/guia_completa_diagramas_EA15_versionBob.md",
+    "DRN/versionBob/DRNversionBob.pdf",
+    "DRS/versionBob/DRSversionBob.pdf",
     "versionStuart/dru/DRUversionStuart.synctex(busy)",
     "versionStuart/drn/DRNversionStuart.synctex(busy)",
     "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.toc",
@@ -235,11 +182,7 @@
     "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.pdf",
     "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.out",
     "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.log",
-    "versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.aux",
-    "versionStuart/solicitudCambios",
-    "versionStuart/drs/DRSversionStuart.toc",
     "versionStuart/imagenes/diagrama_ishikawa_drn.png",
-    "diagramasPorHacer/guia_completa_diagramas_EA15_versionBob.md",
     "diagramasPorHacer/guia_cambios_diagramas_versionBob_ASD-STE100.md",
     "diagramasPorHacer/diagramas_de_contexto_y_ecosistema_drn_v0_6.md",
     "diagramasPorHacer/diagramas_de_casos_de_uso_por_paquetes_mermaid_y_dru.md",
