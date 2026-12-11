@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  10 DEC 2026 20:38
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  10 DEC 2026 20:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -913,43 +913,46 @@ ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 635.
 LaTeX Info: Redefining \% on input line 635.
  [10]
-<../imagenes/paquete1_recepcion_continuidad.png, id=357, 1090.0725pt x 1005.757
+<../imagenes/paquete1_recepcion_continuidad.png, id=355, 1090.0725pt x 1005.757
 5pt>
 File: ../imagenes/paquete1_recepcion_continuidad.png Graphic file (type png)
 <use ../imagenes/paquete1_recepcion_continuidad.png>
 Package pdftex.def Info: ../imagenes/paquete1_recepcion_continuidad.png  used o
 n input line 646.
 (pdftex.def)             Requested size: 321.10287pt x 296.26619pt.
-<../imagenes/paquete2_produccion_validacion.png, id=364, 1821.80624pt x 1481.53
+LaTeX Info: Redefining \. on input line 650.
+LaTeX Info: Redefining \% on input line 650.
+ [11]
+<../imagenes/paquete2_produccion_validacion.png, id=366, 1821.80624pt x 1481.53
 5pt>
 File: ../imagenes/paquete2_produccion_validacion.png Graphic file (type png)
 <use ../imagenes/paquete2_produccion_validacion.png>
 Package pdftex.def Info: ../imagenes/paquete2_produccion_validacion.png  used o
 n input line 656.
 (pdftex.def)             Requested size: 364.2992pt x 296.25653pt.
-LaTeX Info: Redefining \. on input line 660.
-LaTeX Info: Redefining \% on input line 660.
- [11 <../imagenes/paquete1_recepcion_continuidad.png (PNG copy)>]
-<../imagenes/paquete3_sitio_reportes.png, id=374, 1924.18875pt x 1171.37625pt>
+<../imagenes/paquete3_sitio_reportes.png, id=371, 1924.18875pt x 1171.37625pt>
 File: ../imagenes/paquete3_sitio_reportes.png Graphic file (type png)
 <use ../imagenes/paquete3_sitio_reportes.png>
 Package pdftex.def Info: ../imagenes/paquete3_sitio_reportes.png  used on input
  line 666.
 (pdftex.def)             Requested size: 481.4277pt x 293.0757pt.
-<../imagenes/diagrama_paquetes_cu.png, id=379, 1782.66pt x 740.7675pt>
+LaTeX Info: Redefining \. on input line 670.
+LaTeX Info: Redefining \% on input line 670.
+
+[12 <../imagenes/paquete1_recepcion_continuidad.png (PNG copy)> <../imagenes/pa
+quete2_produccion_validacion.png (PNG copy)>]
+<../imagenes/diagrama_paquetes_cu.png, id=383, 1782.66pt x 740.7675pt>
 File: ../imagenes/diagrama_paquetes_cu.png Graphic file (type png)
 <use ../imagenes/diagrama_paquetes_cu.png>
 Package pdftex.def Info: ../imagenes/diagrama_paquetes_cu.png  used on input li
 ne 676.
 (pdftex.def)             Requested size: 481.40625pt x 200.04381pt.
-LaTeX Info: Redefining \. on input line 680.
-LaTeX Info: Redefining \% on input line 680.
- [12 <../imagenes/paquete2_produccion_validacion.png (PNG copy)> <../imagenes/p
-aquete3_sitio_reportes.png (PNG copy)>]
+
 ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 783.
 LaTeX Info: Redefining \% on input line 783.
- [13 <../imagenes/diagrama_paquetes_cu.png (PNG copy)>]
+ [13 <../imagenes/paquete3_sitio_reportes.png (PNG copy)> <../imagenes/diagrama
+_paquetes_cu.png (PNG copy)>]
 ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 783.
 LaTeX Info: Redefining \% on input line 783.
@@ -975,8 +978,8 @@ LaTeX Info: Redefining \. on input line 1043.
 LaTeX Info: Redefining \% on input line 1043.
  [19]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1121.
-LaTeX Info: Redefining \% on input line 1121.
+LaTeX Info: Redefining \. on input line 1043.
+LaTeX Info: Redefining \% on input line 1043.
  [20]
 ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1121.
@@ -986,7 +989,6 @@ ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1201.
 LaTeX Info: Redefining \% on input line 1201.
  [22]
-ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1281.
 LaTeX Info: Redefining \% on input line 1281.
  [23]
@@ -998,14 +1000,14 @@ ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1361.
 LaTeX Info: Redefining \% on input line 1361.
  [25]
-LaTeX Info: Redefining \. on input line 1442.
-LaTeX Info: Redefining \% on input line 1442.
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1361.
+LaTeX Info: Redefining \% on input line 1361.
  [26]
 ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1442.
 LaTeX Info: Redefining \% on input line 1442.
  [27]
-ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1524.
 LaTeX Info: Redefining \% on input line 1524.
  [28]
@@ -1032,7 +1034,7 @@ ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1669.
 LaTeX Info: Redefining \% on input line 1669.
  [34]
-<../imagenes/diagrama_estados_dominio.png, id=994, 3140.73375pt x 1833.85126pt>
+<../imagenes/diagrama_estados_dominio.png, id=987, 3140.73375pt x 1833.85126pt>
 
 File: ../imagenes/diagrama_estados_dominio.png Graphic file (type png)
 <use ../imagenes/diagrama_estados_dominio.png>
@@ -1070,7 +1072,7 @@ ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1958.
 LaTeX Info: Redefining \% on input line 1958.
  [42]
-<../imagenes/modelo_conceptual_dominio.png, id=1434, 3276.24pt x 2634.84375pt>
+<../imagenes/modelo_conceptual_dominio.png, id=1426, 3276.24pt x 2634.84375pt>
 File: ../imagenes/modelo_conceptual_dominio.png Graphic file (type png)
 <use ../imagenes/modelo_conceptual_dominio.png>
 Package pdftex.def Info: ../imagenes/modelo_conceptual_dominio.png  used on inp
@@ -1132,11 +1134,11 @@ Package rerunfilecheck Info: File `DRUversionStuart.out' has not changed.
 (rerunfilecheck)             Checksum: 7C898898F64A2297F7CEC0A5957EE52A;3300.
  ) 
 Here is how much of TeX's memory you used:
- 20090 strings out of 467871
- 324739 string characters out of 5418376
- 1088220 words of memory out of 5000000
+ 19967 strings out of 467871
+ 323674 string characters out of 5418376
+ 1085631 words of memory out of 5000000
  47748 multiletter control sequences out of 15000+600000
- 735012 words of font info for 592 fonts, out of 8000000 for 9000
+ 729705 words of font info for 510 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  76i,13n,83p,2452b,820s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
@@ -1154,9 +1156,9 @@ pData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrro8a.pfb><C:/Users/ibane
 ane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/User
 s/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/U
 sers/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRUversionStuart.pdf (54 pages, 1467072 bytes).
+Output written on DRUversionStuart.pdf (54 pages, 1446219 bytes).
 PDF statistics:
- 2148 PDF objects out of 2487 (max. 8388607)
+ 2140 PDF objects out of 2487 (max. 8388607)
  190 named destinations out of 1000 (max. 500000)
  109743 words of extra memory for PDF output out of 128383 (max. 10000000)
 

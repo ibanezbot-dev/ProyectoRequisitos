@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  7 DEC 2026 20:25
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  10 DEC 2026 20:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -865,6 +865,8 @@ LaTeX Font Info:    Font shape `T1/phv/m/it' in size <8> not available
 (Font)              Font shape `T1/phv/m/sl' tried instead on input line 284.
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <8> not available
 (Font)              Font shape `T1/phv/b/sl' tried instead on input line 286.
+
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 289.
 LaTeX Info: Redefining \% on input line 289.
  [2]
@@ -872,14 +874,13 @@ ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 338.
 LaTeX Info: Redefining \% on input line 338.
  [3]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 396.
-LaTeX Info: Redefining \% on input line 396.
+LaTeX Info: Redefining \. on input line 446.
+LaTeX Info: Redefining \% on input line 446.
  [4]
 LaTeX Info: Redefining \. on input line 466.
 LaTeX Info: Redefining \% on input line 466.
- [5]
-(SC-01_Peticion_de_Cambios_LineaBase_Stuart.aux
+
+[5] (SC-01_Peticion_de_Cambios_LineaBase_Stuart.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -894,7 +895,7 @@ ut' has not changed.
 Here is how much of TeX's memory you used:
  18954 strings out of 467871
  309856 string characters out of 5418376
- 820186 words of memory out of 5000000
+ 823186 words of memory out of 5000000
  47151 multiletter control sequences out of 15000+600000
  717261 words of font info for 351 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -908,8 +909,8 @@ urw/courier/ucrr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type
 ype1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fon
 ts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/
 fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on SC-01_Peticion_de_Cambios_LineaBase_Stuart.pdf (6 pages, 1296
-00 bytes).
+Output written on SC-01_Peticion_de_Cambios_LineaBase_Stuart.pdf (6 pages, 1294
+25 bytes).
 PDF statistics:
  120 PDF objects out of 1000 (max. 8388607)
  22 named destinations out of 1000 (max. 500000)

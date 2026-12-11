@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  10 DEC 2026 20:38
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  10 DEC 2026 20:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -932,13 +932,13 @@ ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 679.
 LaTeX Info: Redefining \% on input line 679.
  [13]
-<../imagenes/diagrama_contexto_drn.png, id=489, 2683.02374pt x 1830.84pt>
+<../imagenes/diagrama_contexto_drn.png, id=487, 2683.02374pt x 1830.84pt>
 File: ../imagenes/diagrama_contexto_drn.png Graphic file (type png)
 <use ../imagenes/diagrama_contexto_drn.png>
 Package pdftex.def Info: ../imagenes/diagrama_contexto_drn.png  used on input l
 ine 690.
 (pdftex.def)             Requested size: 491.64357pt x 335.48743pt.
-<../imagenes/diagrama_ecosistema_drn.png, id=494, 2427.0675pt x 1168.365pt>
+<../imagenes/diagrama_ecosistema_drn.png, id=492, 2427.0675pt x 1168.365pt>
 File: ../imagenes/diagrama_ecosistema_drn.png Graphic file (type png)
 <use ../imagenes/diagrama_ecosistema_drn.png>
 Package pdftex.def Info: ../imagenes/diagrama_ecosistema_drn.png  used on input
@@ -947,7 +947,7 @@ Package pdftex.def Info: ../imagenes/diagrama_ecosistema_drn.png  used on input
 LaTeX Info: Redefining \. on input line 704.
 LaTeX Info: Redefining \% on input line 704.
  [14 <../imagenes/diagrama_contexto_drn.png (PNG copy)>]
-<../imagenes/diagrama_feature_tree_drn.png, id=509, 6724.12125pt x 2752.2825pt>
+<../imagenes/diagrama_feature_tree_drn.png, id=507, 6724.12125pt x 2752.2825pt>
 
 File: ../imagenes/diagrama_feature_tree_drn.png Graphic file (type png)
 <use ../imagenes/diagrama_feature_tree_drn.png>
@@ -1010,11 +1010,11 @@ Package rerunfilecheck Info: File `DRNversionStuart.out' has not changed.
 (rerunfilecheck)             Checksum: 1F93CFA0E743A25EFE785F539FB235D7;4425.
  ) 
 Here is how much of TeX's memory you used:
- 19767 strings out of 467871
- 321303 string characters out of 5418376
- 853653 words of memory out of 5000000
+ 19747 strings out of 467871
+ 321135 string characters out of 5418376
+ 853511 words of memory out of 5000000
  47671 multiletter control sequences out of 15000+600000
- 718251 words of font info for 478 fonts, out of 8000000 for 9000
+ 717690 words of font info for 465 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  76i,13n,83p,2437b,796s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
@@ -1027,9 +1027,9 @@ eX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/M
 iKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Progra
 ms/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Pro
 grams/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRNversionStuart.pdf (26 pages, 1904229 bytes).
+Output written on DRNversionStuart.pdf (26 pages, 1900201 bytes).
 PDF statistics:
- 939 PDF objects out of 1000 (max. 8388607)
+ 936 PDF objects out of 1000 (max. 8388607)
  102 named destinations out of 1000 (max. 500000)
  93898 words of extra memory for PDF output out of 106986 (max. 10000000)
 

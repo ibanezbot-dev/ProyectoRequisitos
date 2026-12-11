@@ -4,5 +4,5 @@
 \contentsline {section}{\numberline {3}Descripción Detallada de los Cambios (SC-01.1 a SC-01.4)}{2}{section.3}%
 \contentsline {section}{\numberline {4}Análisis de Impacto Bidireccional}{3}{section.4}%
 \contentsline {section}{\numberline {5}Catálogo de Figuras Preparadas para Carga Automática}{4}{section.5}%
-\contentsline {section}{\numberline {6}Dictamen del Comité de Control de Cambios (CCB)}{5}{section.6}%
+\contentsline {section}{\numberline {6}Dictamen del Comité de Control de Cambios (CCB)}{4}{section.6}%
 \contentsline {section}{\numberline {7}Registro de Verificación y Plan de Cierre}{5}{section.7}%

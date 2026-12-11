@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796956686.92197 "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex" "DRUversionStuart.pdf" "DRUversionStuart" 1796956688.58792 0
+["pdflatex"] 1796957696.62504 "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex" "DRUversionStuart.pdf" "DRUversionStuart" 1796957698.75937 0
   "../imagenes/diagrama_estados_dominio.png" 1796695165 199570 704dc20ff6b1417febb6ab298d742b4e ""
   "../imagenes/diagrama_paquetes_cu.png" 1796626965 50716 0aeecfcab4d1d335b93654ccffc425a9 ""
   "../imagenes/modelo_conceptual_dominio.png" 1796633661 280741 4e880c02aa27d920a9fceafe8009a39a ""
@@ -164,11 +164,11 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1790507212 2294 840ca847edaf2be963de3005b9031aad ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
-  "DRUversionStuart.aux" 1796956688 22351 aeddcf13021dfbf4c09e60eefb3576de "pdflatex"
-  "DRUversionStuart.out" 1796956688 3300 7c898898f64a2297f7cec0a5957ee52a "pdflatex"
-  "DRUversionStuart.tex" 1796956684 247926 19391c912a738d5aa723e30552880dc5 ""
-  "DRUversionStuart.toc" 1796956688 1585 52728ec7256b0a19f164ce8c71337198 "pdflatex"
-  "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex" 1796956684 247926 19391c912a738d5aa723e30552880dc5 ""
+  "DRUversionStuart.aux" 1796957697 22352 a535affd9f63d25e6748763e418c8617 "pdflatex"
+  "DRUversionStuart.out" 1796957697 3300 7c898898f64a2297f7cec0a5957ee52a "pdflatex"
+  "DRUversionStuart.tex" 1796957694 248376 7ebcd95855010336b603065b318dbe6b ""
+  "DRUversionStuart.toc" 1796957697 1585 52728ec7256b0a19f164ce8c71337198 "pdflatex"
+  "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex" 1796957694 248376 7ebcd95855010336b603065b318dbe6b ""
   (generated)
   "DRUversionStuart.aux"
   "DRUversionStuart.log"
