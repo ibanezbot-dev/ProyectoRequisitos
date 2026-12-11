@@ -107,7 +107,7 @@
 % --- CONFIGURACIÓN DE ENCABEZADOS Y PIES DE PÁGINA ---
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Software --- Versión Stuart (Línea Base)}}}
+\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Software - Versión Stuart}}}
 \fancyhead[R]{\parbox[b]{0.48\textwidth}{\raggedleft\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
@@ -957,9 +957,11 @@ El modelo conceptual del dominio se integra por doce entidades estables: \textbf
 \end{minipage}
 \end{center}
 
-\begin{table}[!htbp]
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
 \centering
-\caption{Entidades del modelo conceptual de datos (12 entidades --- Línea Base Stuart)}\label{tab:entidades_drs}
+\captionof{table}{Entidades del modelo conceptual de datos (12 entidades --- Línea Base Stuart)}\label{tab:entidades_drs}
 \small
 \begin{tabularx}{\textwidth}{>{\bfseries\raggedright\arraybackslash}p{4.3cm} X >{\raggedright\arraybackslash}p{2.9cm}}
 \toprule
@@ -980,7 +982,8 @@ Registro de Bitácora en Sitio & Asiento presencial de 8:00 a 16:00 h, acompaña
 Concentrado Estadístico de Servicios & Reporte anonimizado consolidado en corte operativo periódico (\textbf{EV-12a}) o semestral (\textbf{EV-12b}). & CU-10 \\
 \bottomrule
 \end{tabularx}
-\end{table}
+\end{minipage}
+\end{center}
 
 \Needspace{4\baselineskip}
 \subsection{Diccionario de Datos}
@@ -1309,40 +1312,55 @@ Se elaboró un prototipo desechable de baja fidelidad (\textit{wireframes} está
 \textit{¿La secuencia de captura de consentimiento previo y datos funcionales (\textbf{CU-01}), dictamen de viabilidad y validación directa (\textbf{CU-03}), delegación y vista técnica restringida sin datos personales sensibles (\textbf{CU-04}/\textbf{CU-05}) y seguimiento del estudiante refleja fielmente el trabajo cotidiano de la UAT y muestra únicamente la información necesaria para cada rol?}
 \end{instruccion}
 
-\begin{figure}[!htbp]
-    \centering
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
+\centering
     \incluirFigura[width=0.95\textwidth,height=0.41\textheight,keepaspectratio]{PantallaCU-01}{Prototipo Pantalla 1 --- Consentimiento y Captura (CU-01)}{Incluye aviso previo, consentimiento obligatorio, carga opcional de Material de Origen (FA-04), preferencias de formato y resumen con Confirmar/Cancelar.}
-    \caption{Prototipo de baja fidelidad: Pantalla 1 --- Consentimiento informado y captura de solicitud (CU-01).}
+    \captionof{figure}{Prototipo de baja fidelidad: Pantalla 1 --- Consentimiento informado y captura de solicitud (CU-01).}
     \label{fig:proto_cu01}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\begin{figure}[!htbp]
-    \centering
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
+\centering
     \incluirFigura[width=0.95\textwidth,height=0.41\textheight,keepaspectratio]{PantallaCU-03}{Prototipo Pantalla 2 --- Dictamen de Viabilidad y Validación (CU-03)}{Vista ROL-03 sin botón de validación estudiantil; incluye sugerencia técnica, inviabilidad (FA-01), enlace externo (FA-02) y cierre de talleres docentes (FA-04).}
-    \caption{Prototipo de baja fidelidad: Pantalla 2 --- Dictamen de viabilidad técnica y validación (CU-03).}
+    \captionof{figure}{Prototipo de baja fidelidad: Pantalla 2 --- Dictamen de viabilidad técnica y validación (CU-03).}
     \label{fig:proto_cu03}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\begin{figure}[!htbp]
-    \centering
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
+\centering
     \incluirFigura[width=0.95\textwidth,height=0.41\textheight,keepaspectratio]{PantallaCU-04}{Prototipo Pantalla 3 --- Priorización y Delegación (CU-04)}{Cola en español con estados oficiales, tiempo estimado en días hábiles, carga activa de ROL-05 y aviso de vista técnica restringida.}
-    \caption{Prototipo de baja fidelidad: Pantalla 3 --- Priorización y delegación (CU-04).}
+    \captionof{figure}{Prototipo de baja fidelidad: Pantalla 3 --- Priorización y delegación (CU-04).}
     \label{fig:proto_cu04}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\begin{figure}[!htbp]
-    \centering
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
+\centering
     \incluirFigura[width=0.95\textwidth,height=0.41\textheight,keepaspectratio]{PantallaCU-05}{Prototipo Pantalla 4 --- Vista Técnica Restringida y Entrega (CU-05)}{Cero campos de PII; incluye descarga de Material de Origen, observaciones de reajuste (FA-01) y botón Reportar falla de equipo (EX-01 / RS-05-02).}
-    \caption{Prototipo de baja fidelidad: Pantalla 4 --- Vista técnica restringida y entrega de material (CU-05).}
+    \captionof{figure}{Prototipo de baja fidelidad: Pantalla 4 --- Vista técnica restringida y entrega de material (CU-05).}
     \label{fig:proto_cu05}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\begin{figure}[!htbp]
-    \centering
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
+\centering
     \incluirFigura[width=0.95\textwidth,height=0.41\textheight,keepaspectratio]{PantallaCU-07CU-03}{Prototipo Pantalla 5 --- Seguimiento, Validación y Reserva Docente (ROL-01)}{Columnas Folio | Solicitud | Estado, los 5 estados oficiales de DRU Tabla 17, botón Confirmar formato (CU-03), preferencia docente (CU-07) y diálogo en español.}
-    \caption{Prototipo de baja fidelidad: Pantalla 5 --- Seguimiento y preferencia de notificación docente (ROL-01).}
+    \captionof{figure}{Prototipo de baja fidelidad: Pantalla 5 --- Seguimiento y preferencia de notificación docente (ROL-01).}
     \label{fig:proto_seguimiento}
-\end{figure}
+\end{minipage}
+\end{center}
 
 \textbf{Guion de evaluación con interesados (\textbf{ROL-03}, \textbf{ROL-04} y \textbf{ROL-01}):}
 \begin{itemize}
@@ -1754,9 +1772,11 @@ RN-10c\label{rn:10c} & Todo usuario presencial debe quedar registrado en la bit�
 RN-10d\label{rn:10d} & Al finalizar cada sesión presencial en sitio, el responsable de la UAT debe verificar físicamente que el equipo se devuelva en las mismas condiciones en que fue prestado antes de cerrar el registro. & Restricción & Estática & \ID{DOC}{47} (Sección~7.3), \ID{DOC}{50} (Art.~106) & CU-08; \ID{RS}{08-02}, \ID{RS}{08-04} \\
 \end{longtable}
 
-\begin{table}[!htbp]
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
 \centering\small
-\caption{Tabla de Decisión 1: Consentimiento, viabilidad, validación directa y priorización (\textbf{CU-01} a \textbf{CU-04}; \textbf{RS-01-01} a \textbf{RS-04-03})}\label{tab:dec1_drs}
+\captionof{table}{Tabla de Decisión 1: Consentimiento, viabilidad, validación directa y priorización (\textbf{CU-01} a \textbf{CU-04}; \textbf{RS-01-01} a \textbf{RS-04-03})}\label{tab:dec1_drs}
 \begin{tabularx}{\textwidth}{X c c c c c}
 \toprule
 \rowcolor{tablebg}
@@ -1774,11 +1794,14 @@ RN-10d\label{rn:10d} & Al finalizar cada sesión presencial en sitio, el respons
 \textbf{A5:} Asignar prioridad Media/Baja y delegar bajo vista restringida (\ID{RS}{04-01} a \ID{RS}{04-03}) & & & & & \textbf{X} \\
 \bottomrule
 \end{tabularx}
-\end{table}
+\end{minipage}
+\end{center}
 
-\begin{table}[!htbp]
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
 \centering\small
-\caption{Tabla de Decisión 2: Gestión de contingencias por falla de equipo especializado (\textbf{CU-05}, \textbf{CU-08}, \textbf{CU-09}; \textbf{RS-05-02}, \textbf{RS-08-04}, \textbf{RS-09-01} a \textbf{RS-09-04})}\label{tab:dec2_drs}
+\captionof{table}{Tabla de Decisión 2: Gestión de contingencias por falla de equipo especializado (\textbf{CU-05}, \textbf{CU-08}, \textbf{CU-09}; \textbf{RS-05-02}, \textbf{RS-08-04}, \textbf{RS-09-01} a \textbf{RS-09-04})}\label{tab:dec2_drs}
 \begin{tabularx}{\textwidth}{X c c c}
 \toprule
 \rowcolor{tablebg}
@@ -1792,11 +1815,14 @@ RN-10d\label{rn:10d} & Al finalizar cada sesión presencial en sitio, el respons
 \textbf{A3:} Cambiar equipo a \enquote{En revisión / mantenimiento}, solicitudes a \enquote{En contingencia por falla de equipo}, registrar gestión CENDHIU/facultades o recomendación independiente a USBI y avisar al alumno (\ID{RS}{05-02}, \ID{RS}{08-04}, \ID{RS}{09-01}, \ID{RS}{09-03}; reactivación en \ID{RS}{09-04}) & & & \textbf{X} \\
 \bottomrule
 \end{tabularx}
-\end{table}
+\end{minipage}
+\end{center}
 
-\begin{table}[!htbp]
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
 \centering\small
-\caption{Tabla de Decisión 3: Continuidad intersemestral y notificación preventiva a docentes (\textbf{CU-07}; \textbf{RS-07-01} a \textbf{RS-07-04})}\label{tab:dec3_drs}
+\captionof{table}{Tabla de Decisión 3: Continuidad intersemestral y notificación preventiva a docentes (\textbf{CU-07}; \textbf{RS-07-01} a \textbf{RS-07-04})}\label{tab:dec3_drs}
 \begin{tabularx}{\textwidth}{X c c c}
 \toprule
 \rowcolor{tablebg}
@@ -1810,7 +1836,8 @@ RN-10d\label{rn:10d} & Al finalizar cada sesión presencial en sitio, el respons
 \textbf{A3:} Actualizar a \enquote{Continuidad activa (reserva ante docentes)} sin avisar a profesores (\ID{RS}{07-01}) & & & \textbf{X} \\
 \bottomrule
 \end{tabularx}
-\end{table}
+\end{minipage}
+\end{center}
 
 % =========================================================================
 % APÉNDICE C: MATRIZ DE TRAZABILIDAD BIDIRECCIONAL COMPLETA

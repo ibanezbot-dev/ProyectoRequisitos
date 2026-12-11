@@ -11,13 +11,13 @@
 \contentsline {section}{\numberline {2}Alcance y Limitaciones}{12}{section.2}%
 \contentsline {subsection}{\numberline {2.1}Características Principales}{12}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Modelos Visuales de Representación del Alcance}{14}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Alcance de la Entrega Inicial}{16}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.3}Alcance de la Entrega Inicial}{15}{subsection.2.3}%
 \contentsline {subsection}{\numberline {2.4}Alcance de Entregas Subsecuentes}{16}{subsection.2.4}%
 \contentsline {subsection}{\numberline {2.5}Limitaciones y Exclusiones}{16}{subsection.2.5}%
 \contentsline {section}{\numberline {3}Contexto del Negocio}{17}{section.3}%
 \contentsline {subsection}{\numberline {3.1}Perfiles de los Interesados y Clases de Usuario}{17}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Prioridades del Proyecto y Toma de Decisiones}{20}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.2}Prioridades del Proyecto y Toma de Decisiones}{19}{subsection.3.2}%
 \contentsline {subsection}{\numberline {3.3}Consideraciones de Despliegue y Operación}{20}{subsection.3.3}%
-\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{22}{appendix.Alph1}%
-\contentsline {section}{\numberline {B}Asuntos Abiertos}{24}{appendix.Alph2}%
-\contentsline {section}{\numberline {C}Referencias}{25}{appendix.Alph3}%
+\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{21}{appendix.Alph1}%
+\contentsline {section}{\numberline {B}Asuntos Abiertos}{23}{appendix.Alph2}%
+\contentsline {section}{\numberline {C}Referencias}{24}{appendix.Alph3}%

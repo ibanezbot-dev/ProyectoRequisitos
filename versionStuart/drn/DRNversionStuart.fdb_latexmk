@@ -1,7 +1,9 @@
 # Fdb version 4
-["pdflatex"] 1796610236.98893 "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/drn/DRNversionStuart.tex" "DRNversionStuart.pdf" "DRNversionStuart" 1796610238.18419 0
+["pdflatex"] 1796956619.7807 "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/drn/DRNversionStuart.tex" "DRNversionStuart.pdf" "DRNversionStuart" 1796956620.98316 0
   "../imagenes/diagrama_contexto_drn.png" 1796586754 159274 54e43ede9b509886b54b4c7841a3c29b ""
-  "../imagenes/diagrama_ecosistema_drn.png" 1796606292 78263 be47da48333819b955fc0a9793b77ad9 ""
+  "../imagenes/diagrama_ecosistema_drn.png" 1796633634 119307 8126be94a3b2e96539b179da647fe0ce ""
+  "../imagenes/diagrama_feature_tree_drn.png" 1796675978 557856 bffceb322968006dc648a955598df592 ""
+  "../imagenes/diagrama_ishikawa_drn.png" 1796671493 502811 cd6697181e7e3fa3b04b1cd3b8e57cc2 ""
   "../imagenes/diagrama_objetivos_drn.png" 1796584477 240869 bf155436f3870eeefcc28ef491f8189b ""
   "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1795364750 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1774489468 13333487 93dcce76164bd62c47fa034c6e15b1c0 ""
@@ -149,11 +151,11 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1790507212 2294 840ca847edaf2be963de3005b9031aad ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
-  "DRNversionStuart.aux" 1796610238 16244 66b693893def071d4751efa686883225 "pdflatex"
-  "DRNversionStuart.out" 1796610238 4425 1f93cfa0e743a25efe785f539fb235d7 "pdflatex"
-  "DRNversionStuart.tex" 1796610235 130675 f23cf3f1891ab50e05f12a6bf313d9c1 ""
-  "DRNversionStuart.toc" 1796610238 2042 f64708dc51f775d1d7cf97194cfadac3 "pdflatex"
-  "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/drn/DRNversionStuart.tex" 1796610235 130675 f23cf3f1891ab50e05f12a6bf313d9c1 ""
+  "DRNversionStuart.aux" 1796956620 17087 c438aa1e31731e215c6b7f94ad04922a "pdflatex"
+  "DRNversionStuart.out" 1796956620 4425 1f93cfa0e743a25efe785f539fb235d7 "pdflatex"
+  "DRNversionStuart.tex" 1796956618 123401 20d02f06d50d220af2c9c5532b0bb04d ""
+  "DRNversionStuart.toc" 1796956620 2040 e75fc822413cf4041b0377f3bba47c27 "pdflatex"
+  "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/drn/DRNversionStuart.tex" 1796956618 123401 20d02f06d50d220af2c9c5532b0bb04d ""
   (generated)
   "DRNversionStuart.aux"
   "DRNversionStuart.log"

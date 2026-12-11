@@ -1,5 +1,11 @@
 # Fdb version 4
-["pdflatex"] 1796607130.60108 "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex" "DRUversionStuart.pdf" "DRUversionStuart" 1796607132.42491 0
+["pdflatex"] 1796956686.92197 "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex" "DRUversionStuart.pdf" "DRUversionStuart" 1796956688.58792 0
+  "../imagenes/diagrama_estados_dominio.png" 1796695165 199570 704dc20ff6b1417febb6ab298d742b4e ""
+  "../imagenes/diagrama_paquetes_cu.png" 1796626965 50716 0aeecfcab4d1d335b93654ccffc425a9 ""
+  "../imagenes/modelo_conceptual_dominio.png" 1796633661 280741 4e880c02aa27d920a9fceafe8009a39a ""
+  "../imagenes/paquete1_recepcion_continuidad.png" 1796609346 67299 6beb0721d8f5b7f6d9e3d27c4cab4a49 ""
+  "../imagenes/paquete2_produccion_validacion.png" 1796612747 109358 379190545cbbf81f226d1796c614ed5f ""
+  "../imagenes/paquete3_sitio_reportes.png" 1796626961 93039 6e4d79a77dd8c70f1c7ba93cce117fd2 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1795364750 82641 abcbe3180462766c4b61d6c8fe88f8e8 ""
   "C:/Users/ibane/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1774489468 13333487 93dcce76164bd62c47fa034c6e15b1c0 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -158,11 +164,11 @@
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-abspage.sty" 1790507212 2294 840ca847edaf2be963de3005b9031aad ""
   "C:/Users/ibane/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
-  "DRUversionStuart.aux" 1796607132 22633 75652e3da9f1ca55ee63e68934efba0f "pdflatex"
-  "DRUversionStuart.out" 1796607132 3300 7c898898f64a2297f7cec0a5957ee52a "pdflatex"
-  "DRUversionStuart.tex" 1796607130 257613 01b2baab717d34fbac30c0754272f419 ""
-  "DRUversionStuart.toc" 1796607132 1585 02737b4aca777505c23976a2a76dbf41 "pdflatex"
-  "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex" 1796607130 257613 01b2baab717d34fbac30c0754272f419 ""
+  "DRUversionStuart.aux" 1796956688 22351 aeddcf13021dfbf4c09e60eefb3576de "pdflatex"
+  "DRUversionStuart.out" 1796956688 3300 7c898898f64a2297f7cec0a5957ee52a "pdflatex"
+  "DRUversionStuart.tex" 1796956684 247926 19391c912a738d5aa723e30552880dc5 ""
+  "DRUversionStuart.toc" 1796956688 1585 52728ec7256b0a19f164ce8c71337198 "pdflatex"
+  "c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex" 1796956684 247926 19391c912a738d5aa723e30552880dc5 ""
   (generated)
   "DRUversionStuart.aux"
   "DRUversionStuart.log"

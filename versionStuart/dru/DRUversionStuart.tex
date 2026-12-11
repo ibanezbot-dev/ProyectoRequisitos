@@ -108,7 +108,7 @@
 % --- CONFIGURACIÓN DE ENCABEZADOS Y PIES DE PÁGINA ---
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Usuario --- Versión Stuart (Línea Base)}}}
+\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Usuario - Versión Stuart}}}
 \fancyhead[R]{\parbox[b]{0.48\textwidth}{\raggedleft\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
@@ -1668,12 +1668,15 @@ Equipo Especializado & \enquote{En uso en sitio} & Estado temporal asignado al r
 Equipo Especializado & \enquote{En revisión / mantenimiento} & Estado de indisponibilidad temporal registrado ante un desperfecto técnico mientras se ejecuta su revisión interna o mantenimiento externo (\ID{CU}{09}, POS-01, aplica \RN{08a}). \\
 \end{longtable}
 
-\begin{figure}[!htbp]
-    \centering
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
+\centering
     \incluirFigura[width=0.98\textwidth,height=0.52\textheight,keepaspectratio]{diagrama_estados_dominio}{Diagrama de Estados del Dominio (Tabla~\ref{tab:estados_dominio})}{Máquinas de estado UML para Solicitud de Apoyo (9 estados), Equipo Especializado (3 estados) y Expediente de Continuidad (2 estados).}
-    \caption{Diagrama de estados del dominio homologado con el catálogo unificado de la Tabla~\ref{tab:estados_dominio}.}
+    \captionof{figure}{Diagrama de estados del dominio homologado con el catálogo unificado de la Tabla~\ref{tab:estados_dominio}.}
     \label{fig:diagrama_estados}
-\end{figure}
+\end{minipage}
+\end{center}
 
 \Needspace{4\baselineskip}
 \subsubsection*{Diccionario de Datos de Interacción (Resumen de los 12 Objetos de Datos de Negocio)}
@@ -2095,9 +2098,11 @@ RN-10d\label{rn:10d} & Al finalizar cada sesión presencial en sitio, el respons
 
 Para precisar la lógica combinatoria de las reglas de negocio más críticas (\RN{01a}, \RN{02a}, \RN{02b}, \RN{05}, \RN{06}, \RN{08a}, \RN{08b} y \RN{09b}), las siguientes tres tablas de decisión independientes sintetizan las condiciones evaluadas y las acciones ejecutadas por el sistema:
 
-\begin{table}[!htbp]
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
 \centering\small
-\caption{Tabla de Decisión 1: Consentimiento, viabilidad técnica, validación directa y priorización de solicitudes (\ID{CU}{01} a \ID{CU}{04})}\label{tab:decision1}
+\captionof{table}{Tabla de Decisión 1: Consentimiento, viabilidad técnica, validación directa y priorización de solicitudes (\ID{CU}{01} a \ID{CU}{04})}\label{tab:decision1}
 \begin{tabularx}{\textwidth}{X c c c c c}
 \toprule
 \rowcolor{tablebg}
@@ -2115,11 +2120,14 @@ Para precisar la lógica combinatoria de las reglas de negocio más críticas (\
 \textbf{A5:} Asignar \textbf{prioridad Media/Baja} y delegar con vista restringida (\ID{CU}{04} paso 4, \RN{03c}) & & & & & \textbf{X} \\
 \bottomrule
 \end{tabularx}
-\end{table}
+\end{minipage}
+\end{center}
 
-\begin{table}[!htbp]
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
 \centering\small
-\caption{Tabla de Decisión 2: Gestión de contingencias por falla de equipo especializado (\ID{CU}{05}, \ID{CU}{08}, \ID{CU}{09})}\label{tab:decision2}
+\captionof{table}{Tabla de Decisión 2: Gestión de contingencias por falla de equipo especializado (\ID{CU}{05}, \ID{CU}{08}, \ID{CU}{09})}\label{tab:decision2}
 \begin{tabularx}{\textwidth}{X c c c}
 \toprule
 \rowcolor{tablebg}
@@ -2133,11 +2141,14 @@ Para precisar la lógica combinatoria de las reglas de negocio más críticas (\
 \textbf{A3:} Cambiar equipo a \enquote{En revisión / mantenimiento}, solicitudes a \enquote{En contingencia por falla de equipo}, avisar al alumno y registrar gestión ante CENDHIU/facultades o recomendación a USBI (\ID{CU}{09}, \RN{08a}, \RN{08b}; reactivación en \ID{FA}{02}) & & & \textbf{X} \\
 \bottomrule
 \end{tabularx}
-\end{table}
+\end{minipage}
+\end{center}
 
-\begin{table}[!htbp]
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
 \centering\small
-\caption{Tabla de Decisión 3: Continuidad intersemestral y notificación preventiva a docentes (\ID{CU}{07})}\label{tab:decision3}
+\captionof{table}{Tabla de Decisión 3: Continuidad intersemestral y notificación preventiva a docentes (\ID{CU}{07})}\label{tab:decision3}
 \begin{tabularx}{\textwidth}{X c c c}
 \toprule
 \rowcolor{tablebg}
@@ -2151,7 +2162,8 @@ Para precisar la lógica combinatoria de las reglas de negocio más críticas (\
 \textbf{A3:} Actualizar expediente a \enquote{Continuidad activa (reserva ante docentes)} sin avisar a profesores (\ID{CU}{07} \ID{FA}{02}, \RN{02b}) & & & \textbf{X} \\
 \bottomrule
 \end{tabularx}
-\end{table}
+\end{minipage}
+\end{center}
 
 % =========================================================================
 % 5. NECESIDADES DE CALIDAD OBSERVABLES

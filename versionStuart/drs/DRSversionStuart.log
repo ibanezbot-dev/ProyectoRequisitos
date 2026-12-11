@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  7 DEC 2026 20:25
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  10 DEC 2026 20:38
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -927,8 +927,12 @@ ut line 954.
 LaTeX Info: Redefining \. on input line 958.
 LaTeX Info: Redefining \% on input line 958.
  [14]
+LaTeX Info: Redefining \. on input line 988.
+LaTeX Info: Redefining \% on input line 988.
+
+[15 <../imagenes/modelo_conceptual_dominio.png (PNG copy)>]
 LaTeX Font Info:    Trying to load font information for T1+pcr on input line 10
-64.
+67.
 
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
 File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
@@ -939,123 +943,117 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
 
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1117.
-LaTeX Info: Redefining \% on input line 1117.
- [15 <../imagenes/modelo_conceptual_dominio.png (PNG copy)>]
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1117.
-LaTeX Info: Redefining \% on input line 1117.
+LaTeX Info: Redefining \. on input line 1120.
+LaTeX Info: Redefining \% on input line 1120.
  [16]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1117.
-LaTeX Info: Redefining \% on input line 1117.
+LaTeX Info: Redefining \. on input line 1120.
+LaTeX Info: Redefining \% on input line 1120.
  [17]
-LaTeX Info: Redefining \. on input line 1132.
-LaTeX Info: Redefining \% on input line 1132.
+LaTeX Info: Redefining \. on input line 1127.
+LaTeX Info: Redefining \% on input line 1127.
  [18]
-LaTeX Info: Redefining \. on input line 1154.
-LaTeX Info: Redefining \% on input line 1154.
+LaTeX Info: Redefining \. on input line 1162.
+LaTeX Info: Redefining \% on input line 1162.
 
 [19]
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10.95> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 1162.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 1165.
 
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1210.
-LaTeX Info: Redefining \% on input line 1210.
+LaTeX Info: Redefining \. on input line 1213.
+LaTeX Info: Redefining \% on input line 1213.
  [20]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1299.
-LaTeX Info: Redefining \% on input line 1299.
+LaTeX Info: Redefining \. on input line 1302.
+LaTeX Info: Redefining \% on input line 1302.
  [21]
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10.95> not available
-(Font)              Font shape `T1/phv/b/sl' tried instead on input line 1309.
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 1312.
 <../imagenes/PantallaCU-01.png, id=850, 1493.58pt x 1493.58pt>
 File: ../imagenes/PantallaCU-01.png Graphic file (type png)
 <use ../imagenes/PantallaCU-01.png>
-Package pdftex.def Info: ../imagenes/PantallaCU-01.png  used on input line 1314
+Package pdftex.def Info: ../imagenes/PantallaCU-01.png  used on input line 1319
 .
 (pdftex.def)             Requested size: 311.4732pt x 311.4732pt.
-<../imagenes/PantallaCU-03.png, id=852, 1493.58pt x 975.645pt>
+LaTeX Info: Redefining \. on input line 1323.
+LaTeX Info: Redefining \% on input line 1323.
+ [22]
+<../imagenes/PantallaCU-03.png, id=856, 1493.58pt x 975.645pt>
 File: ../imagenes/PantallaCU-03.png Graphic file (type png)
 <use ../imagenes/PantallaCU-03.png>
-Package pdftex.def Info: ../imagenes/PantallaCU-03.png  used on input line 1321
+Package pdftex.def Info: ../imagenes/PantallaCU-03.png  used on input line 1329
 .
 (pdftex.def)             Requested size: 476.81586pt x 311.46841pt.
-<../imagenes/PantallaCU-04.png, id=853, 1493.58pt x 975.645pt>
+<../imagenes/PantallaCU-04.png, id=857, 1493.58pt x 975.645pt>
 File: ../imagenes/PantallaCU-04.png Graphic file (type png)
 <use ../imagenes/PantallaCU-04.png>
-Package pdftex.def Info: ../imagenes/PantallaCU-04.png  used on input line 1328
+Package pdftex.def Info: ../imagenes/PantallaCU-04.png  used on input line 1339
 .
 (pdftex.def)             Requested size: 476.81586pt x 311.46841pt.
-<../imagenes/PantallaCU-05.png, id=854, 1493.58pt x 975.645pt>
+LaTeX Info: Redefining \. on input line 1343.
+LaTeX Info: Redefining \% on input line 1343.
+
+[23 <../imagenes/PantallaCU-01.png> <../imagenes/PantallaCU-03.png>]
+<../imagenes/PantallaCU-05.png, id=866, 1493.58pt x 975.645pt>
 File: ../imagenes/PantallaCU-05.png Graphic file (type png)
 <use ../imagenes/PantallaCU-05.png>
-Package pdftex.def Info: ../imagenes/PantallaCU-05.png  used on input line 1335
+Package pdftex.def Info: ../imagenes/PantallaCU-05.png  used on input line 1349
 .
 (pdftex.def)             Requested size: 476.81586pt x 311.46841pt.
-<../imagenes/PantallaCU-07CU-03.png, id=855, 1493.58pt x 1186.4325pt>
+<../imagenes/PantallaCU-07CU-03.png, id=867, 1493.58pt x 1186.4325pt>
 File: ../imagenes/PantallaCU-07CU-03.png Graphic file (type png)
 <use ../imagenes/PantallaCU-07CU-03.png>
 Package pdftex.def Info: ../imagenes/PantallaCU-07CU-03.png  used on input line
- 1342.
+ 1359.
 (pdftex.def)             Requested size: 392.10481pt x 311.47035pt.
-LaTeX Info: Redefining \. on input line 1350.
-LaTeX Info: Redefining \% on input line 1350.
- [22]
-LaTeX Info: Redefining \. on input line 1350.
-LaTeX Info: Redefining \% on input line 1350.
-
-[23 <../imagenes/PantallaCU-01.png> <../imagenes/PantallaCU-03.png>]
-LaTeX Info: Redefining \. on input line 1350.
-LaTeX Info: Redefining \% on input line 1350.
+LaTeX Info: Redefining \. on input line 1363.
+LaTeX Info: Redefining \% on input line 1363.
  [24 <../imagenes/PantallaCU-04.png> <../imagenes/PantallaCU-05.png>]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1404.
-LaTeX Info: Redefining \% on input line 1404.
+LaTeX Info: Redefining \. on input line 1422.
+LaTeX Info: Redefining \% on input line 1422.
  [25 <../imagenes/PantallaCU-07CU-03.png>]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1467.
-LaTeX Info: Redefining \% on input line 1467.
+LaTeX Info: Redefining \. on input line 1485.
+LaTeX Info: Redefining \% on input line 1485.
  [26]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1540.
-LaTeX Info: Redefining \% on input line 1540.
+LaTeX Info: Redefining \. on input line 1558.
+LaTeX Info: Redefining \% on input line 1558.
  [27]
-LaTeX Info: Redefining \. on input line 1551.
-LaTeX Info: Redefining \% on input line 1551.
+LaTeX Info: Redefining \. on input line 1567.
+LaTeX Info: Redefining \% on input line 1567.
  [28]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1676.
-LaTeX Info: Redefining \% on input line 1676.
+LaTeX Info: Redefining \. on input line 1694.
+LaTeX Info: Redefining \% on input line 1694.
  [29]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1676.
-LaTeX Info: Redefining \% on input line 1676.
+LaTeX Info: Redefining \. on input line 1694.
+LaTeX Info: Redefining \% on input line 1694.
  [30]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1755.
-LaTeX Info: Redefining \% on input line 1755.
+LaTeX Info: Redefining \. on input line 1773.
+LaTeX Info: Redefining \% on input line 1773.
  [31]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1755.
-LaTeX Info: Redefining \% on input line 1755.
+LaTeX Info: Redefining \. on input line 1773.
+LaTeX Info: Redefining \% on input line 1773.
  [32]
-LaTeX Info: Redefining \. on input line 1818.
-LaTeX Info: Redefining \% on input line 1818.
+LaTeX Info: Redefining \. on input line 1819.
+LaTeX Info: Redefining \% on input line 1819.
  [33]
-LaTeX Info: Redefining \. on input line 1818.
-LaTeX Info: Redefining \% on input line 1818.
-
-[34]
 ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 1924.
-LaTeX Info: Redefining \% on input line 1924.
- [35
-
-]
-LaTeX Info: Redefining \. on input line 1926.
-LaTeX Info: Redefining \% on input line 1926.
+LaTeX Info: Redefining \. on input line 1951.
+LaTeX Info: Redefining \% on input line 1951.
+ [34]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 1951.
+LaTeX Info: Redefining \% on input line 1951.
+ [35]
+LaTeX Info: Redefining \. on input line 1953.
+LaTeX Info: Redefining \% on input line 1953.
  [36]
 (DRSversionStuart.aux
 LaTeX Info: Redefining \. on input line 12.
@@ -1069,11 +1067,11 @@ Package rerunfilecheck Info: File `DRSversionStuart.out' has not changed.
 (rerunfilecheck)             Checksum: 37F038162D489B7AA04BDE80C564DB72;9327.
  ) 
 Here is how much of TeX's memory you used:
- 20102 strings out of 467871
- 325013 string characters out of 5418376
- 932510 words of memory out of 5000000
- 47781 multiletter control sequences out of 15000+600000
- 732129 words of font info for 609 fonts, out of 8000000 for 9000
+ 20118 strings out of 467871
+ 325090 string characters out of 5418376
+ 941133 words of memory out of 5000000
+ 47789 multiletter control sequences out of 15000+600000
+ 733776 words of font info for 617 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  76i,13n,83p,1721b,793s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
@@ -1086,9 +1084,9 @@ eX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/M
 iKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Progra
 ms/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Pro
 grams/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRSversionStuart.pdf (37 pages, 1266636 bytes).
+Output written on DRSversionStuart.pdf (37 pages, 1265007 bytes).
 PDF statistics:
  1697 PDF objects out of 1728 (max. 8388607)
  132 named destinations out of 1000 (max. 500000)
- 104327 words of extra memory for PDF output out of 106986 (max. 10000000)
+ 106375 words of extra memory for PDF output out of 106986 (max. 10000000)
 

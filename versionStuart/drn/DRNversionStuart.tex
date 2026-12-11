@@ -153,7 +153,7 @@
 % --- CONFIGURACIÓN DE ENCABEZADOS Y PIES DE PÁGINA ---
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Negocio --- Versión Stuart (Línea Base)}}}
+\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Negocio - Versión Stuart}}}
 \fancyhead[R]{\parbox[b]{0.48\textwidth}{\raggedleft\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
@@ -378,12 +378,15 @@ A continuación se presenta un análisis de causa raíz del problema central ide
     La ausencia de un sistema institucional accesible y centrado en la persona que integre bajo aviso de privacidad el ciclo de vida de las solicitudes de apoyo, la validación directa con el estudiante, el \textbf{Expediente de Continuidad} intersemestral, la bitácora de uso y contingencias de equipamiento en sitio y la emisión automatizada del \textbf{Concentrado Estadístico de Servicios}.
 \end{enumerate}
 
-\begin{figure}[!htbp]
-    \centering
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
+\centering
     \incluirFigura[width=0.98\textwidth,height=0.45\textheight,keepaspectratio]{diagrama_ishikawa_drn}{Diagrama de Ishikawa a 3 Niveles (Causa-Efecto --- UAT)}{6 categorías (Nivel 1), 18 causas secundarias (Nivel 2) y 36 subcausas raíz específicas (Nivel 3) trazadas a la evidencia de la Línea Base Stuart.}
-    \caption{Diagrama de Ishikawa a tres niveles (causa-efecto) del problema central identificado en la operación de la UAT.}
+    \captionof{figure}{Diagrama de Ishikawa a tres niveles (causa-efecto) del problema central identificado en la operación de la UAT.}
     \label{fig:diagrama_ishikawa}
-\end{figure}
+\end{minipage}
+\end{center}
 
 \subsubsection*{Declaración Estructurada del Problema y Oportunidad de Negocio}
 
@@ -680,26 +683,35 @@ Una solución exitosa sería & Contar con un sistema web institucional y accesib
 
 Los modelos de las Figuras~\ref{fig:diagrama_contexto}, \ref{fig:diagrama_ecosistema} y~\ref{fig:feature_tree} delimitan la frontera y estructura funcional del sistema conforme al alcance de la Entrega Inicial (Versión Stuart): únicamente las cinco clases de usuario directo (\ID{ROL}{01} a \ID{ROL}{05}) intercambian datos directamente con el sistema, mientras que las dependencias universitarias vinculadas (\ID{ROL}{06}: CENDHIU/PUEI, DGAE, DGTI, Dirección FEI, ProFA y USBI/DGB como instancia independiente) y los aliados consultivos externos operan fuera de la frontera automatizada, y los solicitantes externos (\ID{ROL}{07}) permanecen condicionados por \ID{AA}{10} y \ID{OUT}{06}. Por su parte, la Figura~\ref{fig:feature_tree} (\textit{Feature Tree}) descompone jerárquicamente las seis características principales (\ID{IN}{01} a \ID{IN}{06}, Tabla~\ref{tab:caracteristicas_in}) en sus subcaracterísticas de primer, segundo y tercer nivel.
 
-\begin{figure}[!htbp]
-    \centering
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
+\centering
     \incluirFigura[width=0.96\textwidth,height=0.45\textheight,keepaspectratio]{diagrama_contexto_drn}{Diagrama de Contexto del Sistema (UAT --- Entrega Inicial)}{Cinco actores directos (\ID{ROL}{01} a \ID{ROL}{05}), flujos direccionales corregidos y Concentrado Estadístico Periódico (sin marca de agua).}
-    \caption{Diagrama de Contexto del Sistema (frontera del alcance inicial con los cinco actores directos \ID{ROL}{01} a \ID{ROL}{05} y sus flujos principales de datos).}
+    \captionof{figure}{Diagrama de Contexto del Sistema (frontera del alcance inicial con los cinco actores directos \ID{ROL}{01} a \ID{ROL}{05} y sus flujos principales de datos).}
     \label{fig:diagrama_contexto}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\begin{figure}[!htbp]
-    \centering
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
+\centering
     \incluirFigura[width=0.96\textwidth,height=0.45\textheight,keepaspectratio]{diagrama_ecosistema_drn}{Mapa de Ecosistema Institucional (UAT --- UV)}{Dependencias UV (\ID{ROL}{06}, incluyendo DGTI corregida y USBI independiente), aliados consultivos externos (Sala Braille) y \ID{ROL}{07} condicionado.}
-    \caption{Mapa de Ecosistema Institucional del Sistema de Apoyo a la UAT (distinguiendo actores directos \ID{ROL}{01}--\ID{ROL}{05}, gestiones mediadas con \ID{ROL}{06}/aliados, operación independiente de USBI y enlaces diferidos).}
+    \captionof{figure}{Mapa de Ecosistema Institucional del Sistema de Apoyo a la UAT (distinguiendo actores directos \ID{ROL}{01}--\ID{ROL}{05}, gestiones mediadas con \ID{ROL}{06}/aliados, operación independiente de USBI y enlaces diferidos).}
     \label{fig:diagrama_ecosistema}
-\end{figure}
+\end{minipage}
+\end{center}
 
-\begin{figure}[!htbp]
-    \centering
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
+\centering
     \incluirFigura[width=0.96\textwidth,height=0.45\textheight,keepaspectratio]{diagrama_feature_tree_drn}{Árbol de Características (\textit{Feature Tree} --- \ID{IN}{01} a \ID{IN}{06})}{Descomposición jerárquica de las 6 características principales del alcance inicial (\ID{IN}{01}--\ID{IN}{06}) en subcaracterísticas L1/L2/L3 trazadas a \textbf{CU-01}--\textbf{CU-10}.}
-    \caption{Árbol de Características (\textit{Feature Tree}) del Sistema de Apoyo a la UAT, descomponiendo jerárquicamente las seis características principales (\ID{IN}{01} a \ID{IN}{06}, Tabla~\ref{tab:caracteristicas_in}) y señalando con \texttt{[R2]} las capacidades diferidas a Entregas Subsecuentes (Sección~2.4).}
+    \captionof{figure}{Árbol de Características (\textit{Feature Tree}) del Sistema de Apoyo a la UAT, descomponiendo jerárquicamente las seis características principales (\ID{IN}{01} a \ID{IN}{06}, Tabla~\ref{tab:caracteristicas_in}) y señalando con \texttt{[R2]} las capacidades diferidas a Entregas Subsecuentes (Sección~2.4).}
     \label{fig:feature_tree}
-\end{figure}
+\end{minipage}
+\end{center}
 
 \Needspace{4\baselineskip}
 \subsection{Alcance de la Entrega Inicial}
@@ -831,9 +843,11 @@ Quedan explícitamente fuera de la frontera del sistema (\ID{OUT}{01} a \ID{OUT}
 
 Para guiar la resolución de conflictos y los ajustes de alcance durante el proyecto, se establecen la Matriz de Prioridades (Tabla~\ref{tab:prioridades_proyecto}) y la Matriz de Tomadores de Decisiones (Tabla~\ref{tab:decisiones_proyecto}):
 
-\begin{table}[!htbp]
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
 \centering
-\caption{Matriz de Prioridades del Proyecto}\label{tab:prioridades_proyecto}
+\captionof{table}{Matriz de Prioridades del Proyecto}\label{tab:prioridades_proyecto}
 \small
 \begin{tabularx}{\textwidth}{>{\bfseries\color{primary}\raggedright\arraybackslash}p{4.4cm} >{\bfseries\centering\arraybackslash}p{3.6cm} X}
 \toprule
@@ -849,11 +863,14 @@ Características / Alcance (\textit{Scope}) & Grado de libertad (\textit{Degree 
 Costo / Recursos de Desarrollo & Impulsor (\textit{Driver}) & El proyecto es desarrollado por el Equipo 7 dentro del curso académico utilizando herramientas e infraestructura institucional existente, sin presupuesto adicional de licenciamiento comercial. \\
 \bottomrule
 \end{tabularx}
-\end{table}
+\end{minipage}
+\end{center}
 
-\begin{table}[!htbp]
+\begin{center}
+\begin{minipage}{\textwidth}
+\captionsetup{hypcap=false}
 \centering
-\caption{Matriz de Tomadores de Decisiones del Proyecto}\label{tab:decisiones_proyecto}
+\captionof{table}{Matriz de Tomadores de Decisiones del Proyecto}\label{tab:decisiones_proyecto}
 \small
 \begin{tabularx}{\textwidth}{>{\bfseries\color{primary}\raggedright\arraybackslash}p{2.8cm} X >{\raggedright\arraybackslash}p{4.5cm}}
 \toprule
@@ -869,7 +886,8 @@ Privacidad y Acceso por Rol & Aprobar la lista definitiva de campos visibles y o
 Cambios y Aceptación & Evaluar modificaciones sobre la Línea Base (Versión Stuart) del DRN, DRU y DRS, y validar que los prototipos cumplan con las necesidades operativas y con el umbral de accesibilidad con lector de pantalla (\textbf{PC-04}, \ID{AA}{12}). & \interesadoCoord\ (\ID{ROL}{03}) con participación de \interesadoEst\ (\ID{ROL}{01}) \\
 \bottomrule
 \end{tabularx}
-\end{table}
+\end{minipage}
+\end{center}
 
 \Needspace{4\baselineskip}
 \subsection{Consideraciones de Despliegue y Operación}
