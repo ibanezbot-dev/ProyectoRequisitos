@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  10 DEC 2026 20:55
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  11 DEC 2026 00:46
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -855,32 +855,233 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 
+Underfull \hbox (badness 10000) in paragraph at lines 221--222
+[]|$\T1/pcr/m/n/10 versionStuart / drn / DRNversionStuart . tex / .pdf$\T1/phv/
+m/n/10 (+20) , $\T1/pcr/m/n/10 versionStuart / dru /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 221--222
+\T1/pcr/m/n/10 DRUversionStuart . tex / .pdf$\T1/phv/m/n/10 (+20) , $\T1/pcr/m/
+n/10 versionStuart / drs / DRSversionStuart .
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 221--222
+\T1/pcr/m/n/10 tex / .pdf$\T1/phv/m/n/10 (+20) , $\T1/pcr/m/n/10 versionStuart 
+/ solicitudCambios / SC -[] 01 _ Peticion _ de _
+ []
+
 ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 226.
 LaTeX Info: Redefining \% on input line 226.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
 (babel)             Reported on input line 226.
  [1]
+Underfull \hbox (badness 8151) in paragraph at lines 267--268
+[]|\T1/phv/b/n/8 (+20) Documentos Im-pac-ta-
+ []
+
+
+Underfull \hbox (badness 8151) in paragraph at lines 273--274
+[]|\T1/phv/b/n/8 (+20) Documentos Im-pac-ta-
+ []
+
+
+Underfull \hbox (badness 2418) in paragraph at lines 282--282
+[]|\T1/phv/m/n/8 (+20) Sustitución de gui-lle-mets por co-mi-llas in-gle-sas al
+-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 282--282
+\T1/phv/m/n/8 (+20) tas (\T1/pcr/m/n/8 csquotes[spanish=mexican]\T1/phv/m/n/8 (
++20) , con-ser-van-do
+ []
+
+
+Underfull \hbox (badness 1127) in paragraph at lines 282--282
+\T1/phv/m/n/8 (+20) re-dun-dan-tes de tra-za-bi-li-dad en pro-sa (con-ser-van-d
+o
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 282--282
+[]|\T1/phv/m/n/8 (+20) ISO/IEC/IEEE
+ []
+
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <8> not available
 (Font)              Font shape `T1/phv/m/sl' tried instead on input line 284.
+
+Underfull \hbox (badness 10000) in paragraph at lines 284--284
+[]|\T1/phv/m/n/8 (+20) ISO/IEC/IEEE
+ []
+
+
+Underfull \hbox (badness 2644) in paragraph at lines 284--284
+\T1/phv/m/n/8 (+20) 29148 Sec. 5.2.6;
+ []
+
+
+Underfull \hbox (badness 7613) in paragraph at lines 284--284
+\T1/phv/m/n/8 (+20) DOC-46, DOC-47,
+ []
+
 LaTeX Font Info:    Font shape `T1/phv/b/it' in size <8> not available
 (Font)              Font shape `T1/phv/b/sl' tried instead on input line 286.
+
+Underfull \hbox (badness 1226) in paragraph at lines 286--286
+[]|\T1/phv/m/n/8 (+20) Retiro de las 12 imá-ge-nes ob-so-le-tas/inconsistentes
+ []
+
+
+Underfull \hbox (badness 4366) in paragraph at lines 286--286
+\T1/phv/m/n/8 (+20) en la nue-va ver-sión; in-cor-po-ra-ción de la ma-cro
+ []
+
+
+Underfull \hbox (badness 2790) in paragraph at lines 286--286
+\T1/pcr/m/n/8 \incluirFigura \T1/phv/m/n/8 (+20) con bús-que-da au-to-má-ti-ca 
+so-bre
+ []
+
+
+Underfull \hbox (badness 5681) in paragraph at lines 286--286
+[]|\T1/phv/m/n/8 (+20) OMG UML 2.5.1;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 286--287
+[]|\T1/phv/m/n/8 (+20) DRN, DRU, DRS y
+ []
+
+
+Underfull \hbox (badness 1152) in paragraph at lines 288--288
+[]|\T1/phv/m/n/8 (+20) Gestión de con-fi-gu-ra-
+ []
+
+
+Underfull \hbox (badness 7888) in paragraph at lines 288--288
+\T1/phv/m/n/8 (+20) ción y aper-tu-ra de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 288--288
+[]|\T1/phv/m/n/8 (+20) Archivado in-mu-ta-ble de \T1/pcr/m/n/8 DRN/versionBob/\
+T1/phv/m/n/8 (+20) ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 288--288
+\T1/pcr/m/n/8 DRU/versionBob/ \T1/phv/m/n/8 (+20) y \T1/pcr/m/n/8 DRS/versionBo
+b/ \T1/phv/m/n/8 (+20) co-mo
+ []
+
+
+Underfull \hbox (badness 2753) in paragraph at lines 288--288
+\T1/phv/m/n/8 (+20) ra mo-du-lar $\T1/pcr/m/n/8 versionStuart/$ \T1/phv/m/n/8 (
++20) ($\T1/pcr/m/n/8 drn/$\T1/phv/m/n/8 (+20) , $\T1/pcr/m/n/8 dru/$\T1/phv/m/n
+/8 (+20) , $\T1/pcr/m/n/8 drs/$\T1/phv/m/n/8 (+20) ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 288--288
+[]|\T1/phv/m/n/8 (+20) IREB CPRE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 288--289
+[]|\T1/phv/m/n/8 (+20) Repositorio com-ple-to
+ []
 
 ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 289.
 LaTeX Info: Redefining \% on input line 289.
  [2]
+Underfull \hbox (badness 10000) in paragraph at lines 329--329
+[]|\T1/phv/b/n/8 (+20) DRN
+ []
+
+
+Underfull \hbox (badness 1067) in paragraph at lines 329--329
+[]|\T1/phv/m/n/8 (+20) Añade Fig. 1 (Ishi-ka-wa 3 ni-ve-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 331--331
+[]|\T1/phv/b/n/8 (+20) DRU
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 333--333
+[]|\T1/phv/b/n/8 (+20) DRS
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 333--333
+[]|\T1/phv/m/n/8 (+20) Incorpora 125 an-clas cli-ca-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 333--333
+\T1/phv/m/n/8 (+20) bles; eli-mi-na es-pa-cio es-tá-ti-
+ []
+
+
+Underfull \hbox (badness 3792) in paragraph at lines 333--333
+\T1/phv/m/n/8 (+20) co en Fig. 1 co-nec-tán-do-lo a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 333--333
+\T1/pcr/m/n/8 modelo_conceptual_dominio\T1/phv/m/n/8 (+20) ;
+ []
+
 ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 338.
 LaTeX Info: Redefining \% on input line 338.
  [3]
+Underfull \hbox (badness 10000) in paragraph at lines 437--437
+[]|\T1/phv/m/n/10 (+20) Coordinación UAT
+ []
+
+
+Underfull \hbox (badness 1052) in paragraph at lines 437--437
+\T1/phv/b/n/10 (+20) 02\T1/phv/m/n/10 (+20) /\T1/phv/b/n/10 (+20) RS-09-04 \T1/
+phv/m/n/10 (+20) sin ex-pan-dir
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 439--439
+[]|\T1/phv/m/n/10 (+20) Administración UAT
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 443--443
+[]|\T1/phv/m/n/10 (+20) Aprobación ex-plí-ci-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 443--443
+\T1/phv/m/n/10 (+20) ta de mi-gra-ción a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 443--443
+\T1/pcr/m/n/10 versionStuart/\T1/phv/m/n/10 (+20) , re-ti-
+ []
+
+
+Underfull \hbox (badness 1629) in paragraph at lines 445--445
+[]|\T1/phv/m/n/10 (+20) Verificación de 0 erro-res
+ []
+
 LaTeX Info: Redefining \. on input line 446.
 LaTeX Info: Redefining \% on input line 446.
- [4]
+[4]
 LaTeX Info: Redefining \. on input line 466.
 LaTeX Info: Redefining \% on input line 466.
-
-[5] (SC-01_Peticion_de_Cambios_LineaBase_Stuart.aux
+ [5] (SC-01_Peticion_de_Cambios_LineaBase_Stuart.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -893,11 +1094,11 @@ ut' has not changed.
 (rerunfilecheck)             Checksum: 40CB5BCD3CE92A3C42D8F45E81BEE66B;2017.
  ) 
 Here is how much of TeX's memory you used:
- 18954 strings out of 467871
- 309856 string characters out of 5418376
- 823186 words of memory out of 5000000
+ 19094 strings out of 467871
+ 311073 string characters out of 5418376
+ 824186 words of memory out of 5000000
  47151 multiletter control sequences out of 15000+600000
- 717261 words of font info for 351 fonts, out of 8000000 for 9000
+ 723129 words of font info for 447 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  76i,13n,83p,1160b,791s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
@@ -909,8 +1110,8 @@ urw/courier/ucrr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type
 ype1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fon
 ts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/
 fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on SC-01_Peticion_de_Cambios_LineaBase_Stuart.pdf (6 pages, 1294
-25 bytes).
+Output written on SC-01_Peticion_de_Cambios_LineaBase_Stuart.pdf (6 pages, 1325
+86 bytes).
 PDF statistics:
  120 PDF objects out of 1000 (max. 8388607)
  22 named destinations out of 1000 (max. 500000)

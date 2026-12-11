@@ -18,6 +18,6 @@
 \contentsline {subsection}{\numberline {3.1}Perfiles de los Interesados y Clases de Usuario}{17}{subsection.3.1}%
 \contentsline {subsection}{\numberline {3.2}Prioridades del Proyecto y Toma de Decisiones}{19}{subsection.3.2}%
 \contentsline {subsection}{\numberline {3.3}Consideraciones de Despliegue y Operación}{20}{subsection.3.3}%
-\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{21}{appendix.Alph1}%
+\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{20}{appendix.Alph1}%
 \contentsline {section}{\numberline {B}Asuntos Abiertos}{23}{appendix.Alph2}%
 \contentsline {section}{\numberline {C}Referencias}{24}{appendix.Alph3}%

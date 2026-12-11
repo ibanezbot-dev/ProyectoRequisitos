@@ -8,12 +8,12 @@
 \contentsline {subsection}{\numberline {2.1}Clases de usuario}{5}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Diagrama de casos de uso}{11}{subsection.2.2}%
 \contentsline {subsection}{\numberline {2.3}Descripción de cada caso}{13}{subsection.2.3}%
-\contentsline {section}{\numberline {3}Eventos y Tabla Evento-Respuesta}{30}{section.3}%
-\contentsline {section}{\numberline {4}Información y Reglas de Negocio}{33}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Datos que usan los casos de uso}{33}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Catálogo de reglas}{44}{subsection.4.2}%
-\contentsline {section}{\numberline {5}Necesidades de calidad observables}{47}{section.5}%
-\contentsline {section}{\numberline {6}Asuntos abiertos y trazabilidad}{49}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Asuntos abiertos}{49}{subsection.6.1}%
-\contentsline {subsection}{\numberline {6.2}Matriz de trazabilidad del DRU}{50}{subsection.6.2}%
-\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{51}{appendix.Alph1}%
+\contentsline {section}{\numberline {3}Eventos y Tabla Evento-Respuesta}{29}{section.3}%
+\contentsline {section}{\numberline {4}Información y Reglas de Negocio}{32}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Datos que usan los casos de uso}{32}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Catálogo de reglas}{43}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Necesidades de calidad observables}{46}{section.5}%
+\contentsline {section}{\numberline {6}Asuntos abiertos y trazabilidad}{48}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Asuntos abiertos}{48}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Matriz de trazabilidad del DRU}{49}{subsection.6.2}%
+\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{49}{appendix.Alph1}%
