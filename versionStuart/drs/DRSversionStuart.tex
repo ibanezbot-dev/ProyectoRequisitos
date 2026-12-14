@@ -107,7 +107,7 @@
 % --- CONFIGURACIÓN DE ENCABEZADOS Y PIES DE PÁGINA ---
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Software - Versión Stuart}}}
+\fancyhead[L]{\parbox[b]{0.48\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Documento de Requisitos de Software}}}
 \fancyhead[R]{\parbox[b]{0.48\textwidth}{\raggedleft\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
@@ -219,7 +219,7 @@
                                          & Germán Uriel Marcial Carrasco \\
         \textbf{Equipo:} & 7 \\
         \textbf{Catedrático:} & Dr. Jorge Octavio Ocharán Hernández \\
-        \textbf{Fecha de Emisión:} & 04 de Diciembre de 2026 \\
+        \textbf{Fecha de Emisión:} & 15 de Diciembre de 2026 \\
         \textbf{Estado del Documento:} & Línea Base (Versión Stuart) \\
         \textbf{Responsable:} & Ahmed Yamil García Ibáñez \\
         \textbf{Revisor:} & Germán Uriel Marcial Carrasco \\
@@ -293,9 +293,9 @@ Stuart & 04/12/2026 & Apertura de \textbf{Línea Base Stuart} (\textbf{SC-01}): 
 \section{Introducción}
 
 \subsection{Propósito}
-El propósito de este Documento de Requisitos de Software (DRS --- \textbf{Versión Stuart, Línea Base}) es especificar de forma completa, atómica, no ambigua y verificable los requisitos funcionales, de datos, de interfaces externas, de calidad y de capacidad operativa del \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares} para la Unidad de Accesibilidad Tecnológica (UAT) de la Facultad de Estadística e Informática (FEI) de la Universidad Veracruzana.
+El propósito de este Documento de Requisitos de Software (DRS) es especificar de forma completa, atómica, no ambigua y verificable los requisitos funcionales, de datos, de interfaces externas, de calidad y de capacidad operativa del \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares} para la Unidad de Accesibilidad Tecnológica (UAT) de la Facultad de Estadística e Informática (FEI) de la Universidad Veracruzana.
 
-Este documento constituye el tercer nivel de la jerarquía de requisitos del proyecto y mantiene trazabilidad bidireccional estricta con el \textbf{DRN Versión Stuart (Línea Base)} y el \textbf{DRU Versión Stuart (Línea Base)}, transformando los objetivos de negocio (\textbf{OB-01} a \textbf{OB-04}), las características dentro del alcance (\textbf{IN-01} a \textbf{IN-06}), las necesidades de usuario (\textbf{NU-01} a \textbf{NU-08}), los diez casos de uso esenciales (\textbf{CU-01} a \textbf{CU-10}) y las diecinueve reglas de negocio atómicas (\RN{01a} a \RN{10d}) en obligaciones comprobables de software para el diseño, la implementación y las pruebas de aceptación.
+Este documento constituye el tercer nivel de la jerarquía de requisitos del proyecto y mantiene trazabilidad bidireccional estricta con el \textbf{DRN} y el \textbf{DRU}, transformando los objetivos de negocio (\textbf{OB-01} a \textbf{OB-04}), las características dentro del alcance (\textbf{IN-01} a \textbf{IN-06}), las necesidades de usuario (\textbf{NU-01} a \textbf{NU-08}), los diez casos de uso esenciales (\textbf{CU-01} a \textbf{CU-10}) y las diecinueve reglas de negocio atómicas (\RN{01a} a \RN{10d}) en obligaciones comprobables de software para el diseño, la implementación y las pruebas de aceptación.
 
 \subsection{Convenciones}
 Para garantizar la trazabilidad, la consistencia sintáctica y el manejo riguroso de la incertidumbre en todo el documento, se emplean las convenciones de la Tabla~\ref{tab:convenciones_drs}:
@@ -309,7 +309,7 @@ Para garantizar la trazabilidad, la consistencia sintáctica y el manejo riguros
     >{\arraybackslash}p{\dimexpr\textwidth-12.6cm-4\tabcolsep\relax}
     @{}
 }
-\caption{Tabla de convenciones usadas en el DRS (Versión Stuart)}\label{tab:convenciones_drs} \\
+\caption{Tabla de convenciones usadas en el DRS}\label{tab:convenciones_drs} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{Prefijo / Marca} & \textbf{Significado} & \textbf{Ejemplo} \\
@@ -370,9 +370,9 @@ Para garantizar la trazabilidad, la consistencia sintáctica y el manejo riguros
 \end{longtable}
 
 \subsection{Alcance}
-La \textbf{Entrega Inicial (Línea Base Stuart)} implementa de forma autónoma dentro de la UAT las seis características dentro del alcance (\textbf{IN-01} a \textbf{IN-06}) mediante los diez casos de uso del DRU Versión Stuart (\textbf{CU-01} a \textbf{CU-10}): recepción directa de solicitudes de estudiantes y docentes con resguardo de \textbf{Autorización de Consentimiento} por escrito (\textbf{IN-01}); evaluación de viabilidad técnica, validación directa con el estudiante, priorización académica, delegación bajo vista técnica restringida y entrega/revisión de \textbf{Material Adaptado} (\textbf{IN-02}); seguimiento intersemestral mediante el \textbf{Expediente de Continuidad} y autoidentificación voluntaria (\textbf{IN-03}); notificación preventiva a docentes y solicitud de talleres/asesorías docentes específicas de la UAT (\textbf{IN-04}); evaluación de satisfacción y generación del \textbf{Concentrado Estadístico de Servicios} anonimizado (\textbf{IN-05}); y digitalización del \textbf{Registro de Bitácora en Sitio} y del \textbf{Reporte de Contingencia de Equipo} (\textbf{IN-06}).
+La \textbf{Entrega Inicial} implementa de forma autónoma dentro de la UAT las seis características dentro del alcance (\textbf{IN-01} a \textbf{IN-06}) mediante los diez casos de uso del DRU Versión Stuart (\textbf{CU-01} a \textbf{CU-10}): recepción directa de solicitudes de estudiantes y docentes con resguardo de \textbf{Autorización de Consentimiento} por escrito (\textbf{IN-01}); evaluación de viabilidad técnica, validación directa con el estudiante, priorización académica, delegación bajo vista técnica restringida y entrega/revisión de \textbf{Material Adaptado} (\textbf{IN-02}); seguimiento intersemestral mediante el \textbf{Expediente de Continuidad} y autoidentificación voluntaria (\textbf{IN-03}); notificación preventiva a docentes y solicitud de talleres/asesorías docentes específicas de la UAT (\textbf{IN-04}); evaluación de satisfacción y generación del \textbf{Concentrado Estadístico de Servicios} anonimizado (\textbf{IN-05}); y digitalización del \textbf{Registro de Bitácora en Sitio} y del \textbf{Reporte de Contingencia de Equipo} (\textbf{IN-06}).
 
-Quedan explícitamente fuera de la frontera del sistema las exclusiones \textbf{OUT-01} a \textbf{OUT-07} del \textbf{DRN Versión Stuart, Sección~2.5}: atención clínica o exigencia de certificados médicos (\textbf{OUT-01}); gestión contable o cobros externos (\textbf{OUT-02}); procesamiento nativo de impresión Braille/3D o lectores (\textbf{OUT-03}); préstamo a domicilio (\textbf{OUT-04}); telemetría directa a hardware (\textbf{OUT-05}); reservación en línea y solicitudes externas no curriculares en la Entrega Inicial (\textbf{OUT-06}); y ajustes pedagógicos no tecnológicos, cronogramas internos docentes, repositorio LMS propio y administración de cursos del ProFA (\textbf{OUT-07}). Las integraciones automatizadas con DGAE (\textbf{EV-09}) y eventuales convenios electrónicos con USBI se difieren a Entregas Subsecuentes (\textbf{DRN Versión Stuart, Sección~2.4}).
+Quedan explícitamente fuera de la frontera del sistema las exclusiones \textbf{OUT-01} a \textbf{OUT-07} del \textbf{DRN Versión Stuart, Sección~2.5}: atención clínica o exigencia de certificados médicos (\textbf{OUT-01}); gestión contable o cobros externos (\textbf{OUT-02}); procesamiento nativo de impresión Braille/3D o lectores (\textbf{OUT-03}); préstamo a domicilio (\textbf{OUT-04}); telemetría directa a hardware (\textbf{OUT-05}); reservación en línea y solicitudes externas no curriculares en la Entrega Inicial (\textbf{OUT-06}); y ajustes pedagógicos no tecnológicos, cronogramas internos docentes, repositorio LMS propio y administración de cursos del ProFA (\textbf{OUT-07}). Las integraciones automatizadas con DGAE (\textbf{EV-09}) y eventuales convenios electrónicos con USBI se difieren a Entregas Subsecuentes.
 
 \subsection{Referencias}
 \begingroup
@@ -440,7 +440,7 @@ Cruz Gómez, S. y Diez Domínguez, E. N. (2023).
 
 \end{thebibliography}
 \endgroup
-
+\newpage
 % =========================================================================
 % 2. DESCRIPCIÓN GENERAL
 % =========================================================================
@@ -449,10 +449,10 @@ Cruz Gómez, S. y Diez Domínguez, E. N. (2023).
 \section{Descripción General}
 
 \subsection{Perspectiva del Producto}
-El sistema opera como plataforma web institucional y accesible dentro del ecosistema universitario delineado en el \textbf{DRN Versión Stuart, Sección~2.2 (Figuras~3 y~4)}. Actúa como nodo centralizador del flujo de trabajo entre los cinco actores directos de la UAT, sustituyendo el registro manual fragmentado en documentos de Microsoft Word, los canales informales dispersos como WhatsApp/teléfono personal y el subregistro en atenciones grupales. Las dependencias universitarias vinculadas (\textbf{ROL-06}: CENDHIU/PUEI, DGAE, DGTI, Dirección FEI, ProFA y USBI/DGB como instancia independiente) operan fuera de la frontera automatizada en la Entrega Inicial.
+El sistema opera como plataforma institucional accesible dentro del ecosistema universitario delineado en el \textbf{DRN, Sección~2.2 (Figuras~3 y~4)}. Actúa como nodo centralizador del flujo de trabajo entre los cinco actores directos de la UAT, sustituyendo el registro manual fragmentado en documentos de Microsoft Word, los canales informales dispersos como WhatsApp/teléfono personal y el subregistro en atenciones grupales. Las dependencias universitarias vinculadas (\textbf{ROL-06}: CENDHIU/PUEI, DGAE, DGTI, Dirección FEI, ProFA y USBI/DGB como instancia independiente) operan fuera de la frontera automatizada en la Entrega Inicial.
 
 \subsection{Clases de Usuario}
-Las clases de usuario directo que interactúan con el sistema se encuentran caracterizadas en el \textbf{DRU Versión Stuart, Sección~2.1 (Tabla~3)} y en el \textbf{DRN Versión Stuart, Sección~3.1}:
+Las clases de usuario directo que interactúan con el sistema se encuentran caracterizadas en el \textbf{DRU, Sección~2.1 (Tabla~3)} y en el \textbf{DRN, Sección~3.1}:
 \begin{itemize}
     \item \textbf{ROL-01 --- Estudiante en situación de discapacidad:} Actor central que otorga su \textbf{Autorización de Consentimiento}, registra solicitudes directas (\textbf{CU-01}), tiene la última palabra validando formatos (\textbf{CU-03}) y productos (\textbf{CU-06}), renueva su \textbf{Expediente de Continuidad} (\textbf{CU-07}) y utiliza equipos en sitio (\textbf{CU-08}). (\textit{Atención a egresados sujeta a \ID{AA}{14}.})
     \item \textbf{ROL-02 --- Docente:} Registra solicitudes de adaptación de material o examen para alumnos (sujetas a consentimiento y validación del estudiante) o solicita talleres/asesorías específicas de la UAT (\textbf{CU-02}), y recibe la \textbf{Notificación Preventiva a Docente} (\textbf{CU-07}).
@@ -463,7 +463,7 @@ Las clases de usuario directo que interactúan con el sistema se encuentran cara
 Las dependencias universitarias (\textbf{ROL-06}) son interesados indirectos no actores, y los solicitantes externos (\textbf{ROL-07}) permanecen condicionados por la decisión de alcance de \ID{AA}{10} y \textbf{OUT-06}.
 
 \subsection{Entorno de Operación}
-El sistema operará como aplicación web alojada en la infraestructura de red institucional de la Universidad Veracruzana (región Xalapa, FEI, con diseño extensible a las cinco regiones). El registro de solicitudes, validación y seguimiento (\textbf{CU-01} a \textbf{CU-07} y \textbf{CU-10}) operará de forma web asíncrona, mientras que el registro presencial de uso de equipamiento (\textbf{CU-08}) funcionará estrictamente en la ventana física de atención de la UAT de \textbf{8:00 a 16:00 horas} en días hábiles escolares (\RN{10a}, \textbf{SU-02}). En sitio, el sistema coexistirá con lectores de pantalla (\textbf{JAWS PRO}, \textbf{NVDA}), magnificadores (\textbf{ZoomText}) y software de voz (\textbf{Dragon Naturally Speaking}).
+El sistema operará como una plataforma institucional accesible alojada en la infraestructura tecnológica institucional de la Universidad Veracruzana (región Xalapa, FEI, con diseño extensible a las cinco regiones). El registro de solicitudes, validación y seguimiento (\textbf{CU-01} a \textbf{CU-07} y \textbf{CU-10}) operará de forma digital asíncrona, mientras que el registro presencial de uso de equipamiento (\textbf{CU-08}) funcionará estrictamente en la ventana física de atención de la UAT de \textbf{8:00 a 16:00 horas} en días hábiles escolares (\RN{10a}, \textbf{SU-02}). En sitio, la plataforma coexistirá con lectores de pantalla (\textbf{JAWS PRO}, \textbf{NVDA}), magnificadores (\textbf{ZoomText}) y software de voz (\textbf{Dragon Naturally Speaking}).
 
 \subsection{Restricciones}
 \begin{itemize}
@@ -668,7 +668,7 @@ Permite a la Administración de la UAT (\textbf{ROL-04}) asignar prioridad acad�
 
 RS-04-01\label{id:RS-04-01} & El SISTEMA debe permitir a \textbf{ROL-04} asignar un nivel de prioridad (Alta/Media/Baja) y reordenar la cola en picos de demanda (dando prelación a materiales o exámenes para clases próximas sobre revisiones extensas, \textbf{FA-01}) para toda solicitud en estado \enquote{Validada por el estudiante}. & CU-04 p.~3--4, FA-01, EX-01; \RN{05}; \ID{VAL}{11} & Media (Operatividad; Decide: ROL-04) & Línea Base & \textbf{Dado} solicitudes en estado \enquote{Validada por el estudiante} en \textbf{CU-04}, \textbf{cuando} \textbf{ROL-04} asigna prioridad Alta a un examen próximo y Baja a un libro extenso (\textbf{FA-01}), \textbf{entonces} el sistema registra ambas prioridades en sus respectivos acuerdos y ordena la cola conforme a dicha prelación. & Validado (\ID{VAL}{11}) \\
 \addlinespace
-RS-04-02\label{id:RS-04-02} & Al delegar una solicitud a \textbf{ROL-05}, el SISTEMA debe exponerle únicamente el folio, el \textbf{Material de Origen} y las especificaciones del \textbf{Acuerdo de Ajuste Validado}, ocultando nombre, matrícula, medio de contacto y condición declarada del estudiante [TBD: campos definitivos por rol $\rightarrow$ \ID{AA}{04}]. & CU-04 p.~7; CU-05 p.~1; \RN{03c}; \ID{PC}{01} & Alta (Privacidad \RN{03c}; Decide: ROL-04) & Línea Base (\ID{AA}{04}) & \textbf{Dado} una solicitud en \enquote{En elaboración} asignada a \textbf{ROL-05}, \textbf{cuando} \textbf{ROL-05} la abre en \textbf{CU-05}, \textbf{entonces} visualiza solo folio, \textbf{Material de Origen} y formato acordado, y 0 campos de nombre, matrícula, contacto o condición aparecen en pantalla o respuesta del servidor (\ID{PC}{01}). & Sin validar (\ID{AA}{04}) \\
+RS-04-02\label{id:RS-04-02} & Al delegar una solicitud a \textbf{ROL-05}, el SISTEMA debe exponerle únicamente el folio, el \textbf{Material de Origen} y las especificaciones del \textbf{Acuerdo de Ajuste Validado}, ocultando nombre, matrícula, medio de contacto y condición declarada del estudiante [TBD: campos definitivos por rol $\rightarrow$ \ID{AA}{04}]. & CU-04 p.~7; CU-05 p.~1; \RN{03c}; \ID{PC}{01} & Alta (Privacidad \RN{03c}; Decide: ROL-04) & Línea Base (\ID{AA}{04}) & \textbf{Dado} una solicitud en \enquote{En elaboración} asignada a \textbf{ROL-05}, \textbf{cuando} \textbf{ROL-05} la abre en \textbf{CU-05}, \textbf{entonces} visualiza solo folio, \textbf{Material de Origen} y formato acordado, y 0 campos de nombre, matrícula, contacto o condición aparecen en la interfaz o en los datos devueltos por el sistema (\ID{PC}{01}). & Sin validar (\ID{AA}{04}) \\
 \addlinespace
 RS-04-03\label{id:RS-04-03} & El SISTEMA debe permitir a \textbf{ROL-04} registrar el tiempo estimado de entrega en días hábiles [TBD: catálogo de plazos máximos $\rightarrow$ \ID{AA}{06}], actualizar el \textbf{Acuerdo de Ajuste Validado}, cambiar la solicitud a \enquote{En elaboración} e informar el plazo al estudiante; si faltan datos obligatorios (\textbf{EX-01}) o cancela antes de confirmar (\textbf{EX-02}), debe mantener sin cambio la solicitud. & CU-04 p.~4--8, EX-01, EX-02, POS-01, POS-02; \RN{05}; ME-01 & Media (ME-01; Decide: ROL-04) & Línea Base (\ID{AA}{06}) & \textbf{Dado} una solicitud validada en \textbf{CU-04}, \textbf{cuando} \textbf{ROL-04} captura prioridad, plazo estimado y prestador asignado y confirma, \textbf{entonces} se actualiza el \textbf{Acuerdo de Ajuste Validado}, el estado cambia a \enquote{En elaboración} y \textbf{ROL-01} recibe el aviso con el plazo; \textbf{cuando} omite un dato (\textbf{EX-01}) o cancela (\textbf{EX-02}), la solicitud permanece sin cambio. & Sin validar (\ID{AA}{06}) \\
 \end{longtable}
@@ -942,17 +942,17 @@ RS-10-03\label{id:RS-10-03} & Al cierre de semestre (\textbf{EV-12b}), el SISTEM
 \flushfloats
 \Needspace{5\baselineskip}
 \section{Requisitos de Datos}
-Los datos manipulados por \ID{RS}{01-01} a \ID{RS}{10-03} se estructuran en un modelo conceptual de \textbf{12 entidades}, un diccionario de datos primitivos, tres reportes exportables y políticas de ciclo de vida, en plena homologación con el \textbf{DRU Versión Stuart, Sección~4}.
+Los datos manipulados por \ID{RS}{01-01} a \ID{RS}{10-03} se estructuran en un modelo conceptual de \textbf{12 entidades}, un diccionario de datos primitivos, tres reportes exportables y políticas de ciclo de vida, en plena homologación con el \textbf{DRU, Sección~4}.
 
 \subsection{Modelo de Datos}
-El modelo conceptual del dominio se integra por doce entidades estables: \textbf{Solicitud de Apoyo}, \textbf{Autorización de Consentimiento}, \textbf{Material de Origen}, \textbf{Acuerdo de Ajuste Validado}, \textbf{Material Adaptado}, \textbf{Encuesta de Satisfacción}, \textbf{Expediente de Continuidad}, \textbf{Notificación Preventiva a Docente}, \textbf{Equipo Especializado} (incorporada en Versión Bob), \textbf{Reporte de Contingencia de Equipo} (con marcas temporales de detección y diagnóstico/resolución para \textbf{ME-04}), \textbf{Registro de Bitácora en Sitio} y \textbf{Concentrado Estadístico de Servicios}.
+El modelo conceptual del dominio se integra por doce entidades estables: \textbf{Solicitud de Apoyo}, \textbf{Autorización de Consentimiento}, \textbf{Material de Origen}, \textbf{Acuerdo de Ajuste Validado}, \textbf{Material Adaptado}, \textbf{Encuesta de Satisfacción}, \textbf{Expediente de Continuidad}, \textbf{Notificación Preventiva a Docente}, \textbf{Equipo Especializado}, \textbf{Reporte de Contingencia de Equipo} (con marcas temporales de detección y diagnóstico/resolución para \textbf{ME-04}), \textbf{Registro de Bitácora en Sitio} y \textbf{Concentrado Estadístico de Servicios}.
 
 \begin{center}
 \begin{minipage}{\textwidth}
     \centering
     \captionsetup{hypcap=false}
-    \incluirFigura[width=0.98\textwidth,height=0.50\textheight,keepaspectratio]{modelo_conceptual_dominio}{Modelo Conceptual del Dominio (12 Entidades --- Línea Base Stuart)}{Comparte el mismo archivo \texttt{modelo\_conceptual\_dominio} que la Figura~6 del DRU Versión Stuart (12 entidades incluyendo EquipoEspecializado y 15 asociaciones exactas).}
-    \captionof{figure}{Modelo conceptual del dominio con las 12 entidades homologadas con el DRU Versión Stuart (Figura~6).}
+    \incluirFigura[width=0.98\textwidth,height=0.50\textheight,keepaspectratio]{modelo_conceptual_dominio}{Modelo Conceptual del Dominio (12 Entidades --- Línea Base Stuart)}{Comparte el mismo archivo \texttt{modelo\_conceptual\_dominio} que la Figura~6 del DRU .}
+    \captionof{figure}{Modelo conceptual del dominio con las 12 entidades homologadas con el DRU (Figura~6).}
     \label{fig:modelo_datos_drs}
 \end{minipage}
 \end{center}
@@ -961,7 +961,7 @@ El modelo conceptual del dominio se integra por doce entidades estables: \textbf
 \begin{minipage}{\textwidth}
 \captionsetup{hypcap=false}
 \centering
-\captionof{table}{Entidades del modelo conceptual de datos (12 entidades --- Línea Base Stuart)}\label{tab:entidades_drs}
+\captionof{table}{Entidades del modelo conceptual de datos}\label{tab:entidades_drs}
 \small
 \begin{tabularx}{\textwidth}{@{} >{\bfseries\arraybackslash}p{4.3cm} >{\arraybackslash}X >{\arraybackslash}p{2.9cm} @{}}
 \toprule
@@ -1001,7 +1001,7 @@ La Tabla~\ref{tab:diccionario_primitivos} define los elementos de datos primitiv
     >{\arraybackslash}p{2.4cm}
     @{}
 }
-\caption{Diccionario de Datos --- Elementos de Datos Primitivos (Orden Alfabético, Versión Stuart)}\label{tab:diccionario_primitivos} \\
+\caption{Diccionario de Datos --- Elementos de Datos Primitivos}\label{tab:diccionario_primitivos} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{Elemento de dato} & \textbf{Descripción} & \textbf{Tipo en palabras del dominio} & \textbf{Longitud} & \textbf{Valores permitidos} & \textbf{Fuente} \\
@@ -1121,7 +1121,7 @@ Vía de Atención Técnica & Modalidad de atención aplicada a un equipo con fal
 \normalsize
 
 \subsection{Reportes}
-El sistema debe generar y exportar tres reportes estandarizados que sustituyen los documentos sueltos de Microsoft Word (\textbf{DRN Stuart} Sección~3.3):
+El sistema debe generar y exportar tres reportes estandarizados que sustituyen los documentos sueltos de Microsoft Word:
 \begin{enumerate}
     \item \textbf{Concentrado Estadístico de Servicios (\textbf{CU-10}; \ID{RS}{10-01} a \ID{RS}{10-03}):} Reporte estrictamente anonimizado (0 nombres, matrículas o contactos) en corte operativo periódico (\textbf{EV-12a}) o semestral acumulado (\textbf{EV-12b}), incluyendo desglose por categoría con conteo explícito en cero (\ID{RS}{10-02}), tiempos promedio de atención (\textbf{ME-01}), cobertura de continuidad (\textbf{ME-02}), solicitudes directas y talleres docentes (\textbf{ME-03}) e incidencias/tiempos de atención de equipo (\textbf{ME-04}). Columnas exactas del archivo actual de Word y fechas de corte sujetas a \ID{AA}{07} y \ID{AA}{08}.
     \item \textbf{Registro de Bitácora en Sitio (\textbf{CU-08}; \ID{RS}{08-01} a \ID{RS}{08-04}):} Exportación conforme al Anexo~1 de \ID{DOC}{47}. Por contener nombre y matrícula del usuario presencial, \textbf{ROL-05} únicamente registra el alta y cierre de la sesión presencial activa, quedando la consulta histórica, la exportación y cualquier cruce con solicitudes o expedientes restringidos exclusivamente a \textbf{ROL-03} y \textbf{ROL-04} (\RN{03c}, \ID{PC}{01}).
@@ -1143,7 +1143,7 @@ El sistema debe generar y exportar tres reportes estandarizados que sustituyen l
 \section{Interfaces Externas}
 
 \subsection{Interfaces de Usuario}
-Todas las interfaces web utilizadas por \textbf{ROL-01} (\textbf{CU-01}, \textbf{CU-03}, \textbf{CU-06} y \textbf{CU-07}) deben proporcionar estructura semántica compatible con tecnologías de asistencia (\textbf{JAWS PRO}, \textbf{NVDA} y \textbf{ZoomText}), operabilidad completa mediante teclado sin ratón (\texttt{Tab}, \texttt{Shift+Tab}, \texttt{Enter}, \texttt{Espacio}) sin trampas de foco, mensajes de error anunciados por lector de pantalla (\textbf{EX-02}) y cumplimiento de las pautas \textbf{W3C/WCAG} exigidas por \ID{DOC}{46} p.~53 (\ID{PC}{04}, \ID{AA}{12}). Asimismo, las vistas para \textbf{ROL-05} (\textbf{CU-05}) deben implementar la \textbf{Vista Técnica Restringida} sin exposición de PII (\ID{RS}{04-02}, \ID{PC}{01}).
+Todas las interfaces de usuario de la plataforma institucional utilizadas por \textbf{ROL-01} (\textbf{CU-01}, \textbf{CU-03}, \textbf{CU-06} y \textbf{CU-07}) deben proporcionar estructura semántica compatible con tecnologías de asistencia (\textbf{JAWS PRO}, \textbf{NVDA} y \textbf{ZoomText}), operabilidad completa mediante teclado sin ratón (\texttt{Tab}, \texttt{Shift+Tab}, \texttt{Enter}, \texttt{Espacio}) sin trampas de foco, mensajes de error anunciados por lector de pantalla (\textbf{EX-02}) y cumplimiento de las pautas \textbf{W3C/WCAG} exigidas por \ID{DOC}{46} p.~53 (\ID{PC}{04}, \ID{AA}{12}). Asimismo, las vistas para \textbf{ROL-05} (\textbf{CU-05}) deben implementar la \textbf{Vista Técnica Restringida} sin exposición de PII (\ID{RS}{04-02}, \ID{PC}{01}).
 
 \subsection{Interfaces de Software}
 \begin{itemize}
@@ -1153,7 +1153,7 @@ Todas las interfaces web utilizadas por \textbf{ROL-01} (\textbf{CU-01}, \textbf
 \end{itemize}
 
 \subsection{Interfaces de Hardware y Comunicaciones}
-Conforme a \textbf{OUT-05}, el sistema \textbf{no} establece interfaz física ni telemetría directa con impresoras Braille, impresoras 3D ni líneas Braille; toda disponibilidad o falla es registrada manualmente por el personal de la UAT (\textbf{CU-08}, \textbf{CU-09}). Toda comunicación entre el navegador del usuario y el servidor de aplicación debe cursar por canal cifrado \textbf{HTTPS/TLS} en protección de datos personales sensibles.
+Conforme a \textbf{OUT-05}, la plataforma institucional \textbf{no} establece interfaz física ni telemetría directa con impresoras Braille, impresoras 3D ni líneas Braille; toda disponibilidad o falla es registrada manualmente por el personal de la UAT (\textbf{CU-08}, \textbf{CU-09}). Toda transmisión de datos entre la interfaz del usuario y la infraestructura institucional de la plataforma debe cursar por un canal de comunicación cifrado en protección de datos personales sensibles (\RN{03c}, \ID{PC}{01}).
 
 % =========================================================================
 % 6. REQUISITOS DE CALIDAD Y LINEAMIENTOS DE CAPACIDAD
@@ -1162,7 +1162,7 @@ Conforme a \textbf{OUT-05}, el sistema \textbf{no} establece interfaz física ni
 \Needspace{5\baselineskip}
 \section{Requisitos de Calidad y Lineamientos de Capacidad}
 
-Bajo criterios de especificación de atributos de calidad (\textit{precisos, necesarios, medibles, verificables y realistas}) que cubren \textbf{capacidad, eficiencia, escalabilidad, disponibilidad y modificabilidad}, la Tabla~\ref{tab:calidad_capacidad} consolida las necesidades de calidad observables heredadas del \textbf{DRU Versión Stuart} (\ID{PC}{01} y \ID{PC}{04}) junto con los cinco requisitos no funcionales operativos (\ID{RNF}{CAP-01}, \ID{RNF}{EFI-01}, \ID{RNF}{ESC-01}, \ID{RNF}{DIS-01} y \ID{RNF}{MAN-01}) derivados del perfil de demanda de la UAT (\textbf{RI-03} y \textbf{DRN Stuart} Sección~3.2). Las métricas de resultado del servicio (\textbf{ME-01} a \textbf{ME-04}) permanecen gobernadas en el \textbf{DRN Versión Stuart, Sección~1.4} y se alimentan de los datos registrados en \textbf{CU-04} a \textbf{CU-10}.
+Bajo criterios de especificación de atributos de calidad (\textit{precisos, necesarios, medibles, verificables y realistas}) que cubren \textbf{capacidad, eficiencia, escalabilidad, disponibilidad y modificabilidad}, la Tabla~\ref{tab:calidad_capacidad} consolida las necesidades de calidad observables heredadas del \textbf{DRU} (\ID{PC}{01} y \ID{PC}{04}) junto con los cinco requisitos no funcionales operativos (\ID{RNF}{CAP-01}, \ID{RNF}{EFI-01}, \ID{RNF}{ESC-01}, \ID{RNF}{DIS-01} y \ID{RNF}{MAN-01}) derivados del perfil de demanda de la UAT (\textbf{RI-03} y \textbf{DRN} Sección~3.2). Las métricas de resultado del servicio (\textbf{ME-01} a \textbf{ME-04}) permanecen gobernadas en el \textbf{DRN, Sección~1.4} y se alimentan de los datos registrados en \textbf{CU-04} a \textbf{CU-10}.
 
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
@@ -1176,7 +1176,7 @@ Bajo criterios de especificación de atributos de calidad (\textit{precisos, nec
     >{\arraybackslash}p{\dimexpr\textwidth-14.8cm-10\tabcolsep\relax}
     @{}
 }
-\caption{Requisitos de Calidad Comprobables y Lineamientos de Capacidad Operativa (Versión Stuart)}\label{tab:calidad_capacidad} \\
+\caption{Requisitos de Calidad Comprobables y Lineamientos de Capacidad Operativa}\label{tab:calidad_capacidad} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Atributo / Categoría} & \textbf{Especificación Verificable} & \textbf{Escala y Método de Medición} & \textbf{Umbral / Criterio de Aceptación} & \textbf{Origen} \\
@@ -1207,7 +1207,7 @@ RNF-EFI-01\label{id:RNF-EFI-01} & Eficiencia de Recursos y Márgenes de Capacida
 \addlinespace
 RNF-ESC-01\label{id:RNF-ESC-01} & Escalabilidad Multirregional y Crecimiento & La arquitectura de datos y los catálogos del sistema deben soportar el crecimiento semestral de usuarios, solicitudes y archivos adjuntos, así como la extensión futura hacia las cinco regiones universitarias de la UV (Xalapa, Veracruz, Orizaba-Córdoba, Poza Rica-Tuxpan y Coatzacoalcos-Minatitlán) mediante el atributo \texttt{Ubicación o Región de Adscripción}, sin requerir rediseño estructural. & Revisión arquitectónica y prueba de escalamiento incrementando el volumen simulado de solicitudes y habilitando sedes regionales adicionales sin degradación funcional ni pérdida de aislamiento de datos. & Escalamiento sin modificación del modelo de datos principal hacia las 5 regiones UV y crecimiento proyectado de demanda [TBD: tasa anual esperada de crecimiento de solicitudes y almacenamiento $\rightarrow$ Coord.~UAT, PUEI y DGTI] (\ID{AA}{08}, \textbf{DE-04}). & \ID{DOC}{47} Sec.~3; Sec.~4.2; criterios de escalabilidad operativa; DE-04 \\
 \addlinespace
-RNF-DIS-01\label{id:RNF-DIS-01} & Disponibilidad y Continuidad de Operación & Los flujos web de registro y seguimiento (\textbf{CU-01} a \textbf{CU-07}, \textbf{CU-10}) deben operar de forma asíncrona, mientras que el registro presencial (\textbf{CU-08}) debe estar disponible ininterrumpidamente durante la ventana operativa de la UAT de 8:00 a 16:00 h en días hábiles escolares (\RN{10a}, \textbf{SU-02}). & Monitoreo de disponibilidad del servicio web institucional durante días hábiles del periodo escolar, diferenciando la franja crítica de ventanilla (8:00--16:00 h) y el acceso asíncrono. & [TBD: Porcentaje mínimo de disponibilidad mensual y ventana de mantenimiento programado fuera del horario 8:00--16:00 h $\rightarrow$ DGTI y Adm.~UAT] (\textbf{DE-04}, \textbf{SU-02}). & DRN Stuart SU-02, DE-04, Sec.~3.3; \RN{10a}; \ID{DOC}{47} \\
+RNF-DIS-01\label{id:RNF-DIS-01} & Disponibilidad y Continuidad de Operación & Los flujos digitales de registro y seguimiento (\textbf{CU-01} a \textbf{CU-07}, \textbf{CU-10}) deben operar de forma asíncrona, mientras que el registro presencial (\textbf{CU-08}) debe estar disponible ininterrumpidamente durante la ventana operativa de la UAT de 8:00 a 16:00 h en días hábiles escolares (\RN{10a}, \textbf{SU-02}). & Monitoreo de disponibilidad de la plataforma institucional durante días hábiles del periodo escolar, diferenciando la franja crítica de ventanilla (8:00--16:00 h) y el acceso asíncrono. & [TBD: Porcentaje mínimo de disponibilidad mensual y ventana de mantenimiento programado fuera del horario 8:00--16:00 h $\rightarrow$ DGTI y Adm.~UAT] (\textbf{DE-04}, \textbf{SU-02}). & DRN Stuart SU-02, DE-04, Sec.~3.3; \RN{10a}; \ID{DOC}{47} \\
 \addlinespace
 RNF-MAN-01\label{id:RNF-MAN-01} & Modificabilidad de Reglas Dinámicas y Catálogos & Conforme al principio de mantenimiento de reglas de negocio, las reglas clasificadas como \textbf{Dinámicas} (\RN{05}, \RN{08a}, \RN{08b}, \RN{09b}, \RN{10a}) y los catálogos operativos (servicios, equipos, dependencias, regiones y fechas de corte) deben ser parametrizables por \textbf{ROL-03}/\textbf{ROL-04} sin modificar ni recompilar código fuente. & Prueba de mantenimiento configurando un cambio de horario operativo (\RN{10a}), agregando un nuevo \textbf{Equipo Especializado} o ajustando una fecha de corte (\ID{AA}{08}) desde administración. & 100\% de los cambios sobre reglas dinámicas y catálogos se aplican mediante configuración administrativa sin alterar código fuente y preservando la integridad de registros históricos. & Apéndice~B (Volatilidad dinámica); DRU Stuart Sec.~4.2; \ID{AA}{08}, \ID{AA}{09} \\
 \end{longtable}
@@ -1237,7 +1237,7 @@ La Tabla~\ref{tab:inspeccion_drs} conserva la trazabilidad íntegra de los \text
     >{\arraybackslash}p{2.1cm}
     @{}
 }
-\caption{Registro de Inspección Formal del DRS (21 defectos registrados: DEF-01 a DEF-17 y DEF-20 a DEF-23)}\label{tab:inspeccion_drs} \\
+\caption{Registro de Inspección Formal del DRS}\label{tab:inspeccion_drs} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Sección / RS} & \textbf{Defecto Identificado} & \textbf{Caract.} & \textbf{Grav.} & \textbf{Encontró} & \textbf{Decisión} & \textbf{Estado} \\
@@ -1493,7 +1493,7 @@ VAL-14\label{id:VAL-14} & ROL-03 & S2-P14 & \ID{RS}{03-04} (CU-03 FA-01) & Confi
 \section{Asuntos Abiertos y Gestión de Cambios}
 
 \subsection{Asuntos Abiertos}
-La Tabla~\ref{tab:asuntos_abiertos_drs} está homologada en su totalidad con el \textbf{DRN Versión Stuart (Apéndice~B)} y el \textbf{DRU Versión Stuart (Sección~6.1)}:
+La Tabla~\ref{tab:asuntos_abiertos_drs} está homologada en su totalidad con el \textbf{DRN} y el \textbf{DRU}:
 
 \footnotesize
 \setlength{\tabcolsep}{4pt}
@@ -1506,7 +1506,7 @@ La Tabla~\ref{tab:asuntos_abiertos_drs} está homologada en su totalidad con el 
     >{\arraybackslash}p{\dimexpr\textwidth-14.5cm-8\tabcolsep\relax}
     @{}
 }
-\caption{Tabla de Asuntos Abiertos Homologada entre DRN, DRU y DRS --- Versión Stuart (\textbf{AA-01} a \textbf{AA-16})}\label{tab:asuntos_abiertos_drs} \\
+\caption{Tabla de Asuntos Abiertos Homologada entre DRN, DRU y DRS}\label{tab:asuntos_abiertos_drs} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{ID} & \textbf{Qué no sabemos} & \textbf{Quién puede responder} & \textbf{¿Qué decisión bloquea en el DRS?} & \textbf{Estado} \\
@@ -1579,7 +1579,7 @@ Con la emisión de la \textbf{Versión Stuart}, el conjunto sincronizado de prod
 \flushfloats
 \Needspace{5\baselineskip}
 \section{Glosario de Términos del Dominio}
-Este glosario está homologado con el Apéndice~A del \textbf{DRN Versión Stuart} y el Apéndice~A del \textbf{DRU Versión Stuart}.
+Este glosario está homologado con el Apéndice~A del \textbf{DRN} y el Apéndice~A del \textbf{DRU}.
 
 \footnotesize
 \setlength{\tabcolsep}{4pt}
@@ -1590,7 +1590,7 @@ Este glosario está homologado con el Apéndice~A del \textbf{DRN Versión Stuar
     >{\arraybackslash}p{3.4cm}
     @{}
 }
-\caption{Glosario unificado de términos del dominio (DRS Versión Stuart)}\label{tab:glosario_drs} \\
+\caption{Glosario unificado de términos del dominio}\label{tab:glosario_drs} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{Término / Acrónimo} & \textbf{Definición Unificada del Dominio} & \textbf{Fuente} \\
@@ -1610,7 +1610,7 @@ Este glosario está homologado con el Apéndice~A del \textbf{DRN Versión Stuar
 
 Accesibilidad & Combinación de elementos constructivos, operativos y digitales que permiten a cualquier persona con discapacidad entrar, desplazarse, salir, orientarse y comunicarse de manera segura, autónoma y cómoda en los entornos, equipamiento e información universitarios. & \ID{DOC}{47} (Glosario, p.~28); \ID{DOC}{46}. \\
 \addlinespace
-Accesibilidad digital & Capacidad de un entorno digital, plataforma web o aplicación para ser percibido, operado y comprendido por cualquier persona, garantizando navegación íntegra por teclado sin ratón y compatibilidad semántica con lectores de pantalla bajo pautas W3C/WCAG. & \ID{DOC}{46} (p.~53); \ID{DOC}{47}; \ID{RC}{R02-01}; \ID{PC}{04}; \ID{S2}{P03}. \\
+Accesibilidad digital & Capacidad de un entorno digital, plataforma institucional o aplicación para ser percibido, operado y comprendido por cualquier persona, garantizando navegación íntegra por teclado sin ratón y compatibilidad semántica con lectores de pantalla bajo pautas W3C/WCAG. & \ID{DOC}{46} (p.~53); \ID{DOC}{47}; \ID{RC}{R02-01}; \ID{PC}{04}; \ID{S2}{P03}. \\
 \addlinespace
 Acuerdo de Ajuste Validado & Determinación técnica acordada directamente entre la Coordinación de la UAT (\ID{ROL}{03}) y el Estudiante en situación de discapacidad (\ID{ROL}{01}) sobre el formato exacto con que se elaborará un apoyo (\ID{CU}{03}), complementada con prioridad, tiempo estimado y Prestador de servicio social (\ID{ROL}{05}) asignado (\ID{CU}{04}). & \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{RC}{P05-01}; \ID{S2}{P02}. \\
 \addlinespace
@@ -1624,7 +1624,7 @@ Autorización de Consentimiento & Manifestación expresa, libre, informada y por
 \addlinespace
 Aviso de privacidad & Documento puesto a disposición del usuario antes de recabar datos personales o respuestas de satisfacción, informando las finalidades exclusivas de atención académica, estadística y mejora continua. & \ID{DOC}{48} (Art.~3 frac.~III); \ID{RC}{P09-01}. \\
 \addlinespace
-Canales de contacto inicial & Medios institucionales (correo electrónico, redes sociales oficiales, atención presencial o plataforma web) (así como llamadas y mensajería de WhatsApp a teléfono personal en la práctica informal vigente) mediante los cuales un estudiante o docente establece el primer contacto con la UAT. & \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{E}{03}, \ID{S2}{R7}. \\
+Canales de contacto inicial & Medios institucionales (correo electrónico, redes sociales oficiales, atención presencial o la plataforma institucional accesible) (así como llamadas y mensajería de WhatsApp a teléfono personal en la práctica informal vigente) mediante los cuales un estudiante o docente establece el primer contacto con la UAT. & \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{E}{03}, \ID{S2}{R7}. \\
 \addlinespace
 Carga académica semestral & Conjunto de Experiencias Educativas y docentes titulares en los que un estudiante se encuentra inscrito en un periodo escolar vigente, confirmado en \ID{CU}{07} para emitir notificaciones preventivas. & \ID{DOC}{45}; \ID{CU}{07}; \ID{AA}{05}. \\
 \addlinespace
@@ -1638,7 +1638,7 @@ Derechos ARCO & Derechos de Acceso, Rectificación, Cancelación y Oposición al
 \addlinespace
 DGAE & Dirección General de Administración Escolar de la UV, encargada del ingreso e inscripción escolar (enlace automatizado diferido a Entregas Subsecuentes por \ID{AA}{01} y \ID{AA}{05}). & \ID{DOC}{46}; \ID{DE}{02}; \ID{RC}{P05-02}; \ID{S2}{P16}. \\
 \addlinespace
-DGTI & Dirección General de Tecnologías de la Información de la UV, responsable de infraestructura tecnológica, autenticación institucional y lineamientos de accesibilidad web W3C/WCAG. & \ID{DOC}{46} (Art.~7 frac.~X); \ID{DE}{04}; \ID{S2}{R4}; \ID{AA}{12}. \\
+DGTI & Dirección General de Tecnologías de la Información de la UV, responsable de infraestructura tecnológica, autenticación institucional y lineamientos de accesibilidad digital W3C/WCAG. & \ID{DOC}{46} (Art.~7 frac.~X); \ID{DE}{04}; \ID{S2}{R4}; \ID{AA}{12}. \\
 \addlinespace
 DIAC / PIAR & Documento Individual de Adaptación Curricular y Plan Individual de Ajustes Razonables: instrumentos pedagógicos de referencia teórica documentados en \ID{DOC}{51} (\textit{sin aplicación operativa vigente en la UAT}). & \ID{DOC}{51}; \ID{S2}{P15}. \\
 \addlinespace
@@ -1690,7 +1690,7 @@ USBI / DGB & Unidad de Servicios Bibliotecarios y de Información / Dirección G
 \addlinespace
 Vista técnica restringida & Proyección controlada en \ID{CU}{04} y \ID{CU}{05} para \ID{ROL}{05} que muestra únicamente folio, Material de Origen y especificaciones técnicas del Acuerdo de Ajuste Validado, ocultando nombre, matrícula, contacto y condición del estudiante. & \ID{DOC}{46}; \ID{DOC}{48}; \RN{03c}; \ID{PC}{01}; \ID{AA}{04}. \\
 \addlinespace
-W3C / WCAG & \textit{World Wide Web Consortium / Web Content Accessibility Guidelines}. Pautas internacionales de accesibilidad web empleadas por la UAT como referencia técnica y exigidas por el Protocolo UV. & \ID{DOC}{46} (p.~53); \ID{S2}{P03}, \ID{S2}{R4}; \ID{AA}{12}. \\
+W3C / WCAG & \textit{World Wide Web Consortium / Web Content Accessibility Guidelines}. Pautas internacionales de accesibilidad digital empleadas por la UAT como referencia técnica y exigidas por el Protocolo UV. & \ID{DOC}{46} (p.~53); \ID{S2}{P03}, \ID{S2}{R4}; \ID{AA}{12}. \\
 \end{longtable}
 \normalsize
 
@@ -1701,7 +1701,7 @@ W3C / WCAG & \textit{World Wide Web Consortium / Web Content Accessibility Guide
 \Needspace{5\baselineskip}
 \section{Catálogo Maestro de Reglas de Negocio y Tablas de Decisión}
 
-Conforme al principio de atomicidad y mantenimiento de reglas de negocio, la Tabla~\ref{tab:reglas_drs} replica en sincronía estricta las \textbf{19 reglas atómicas (\RN{01a} a \RN{10d})} del \textbf{DRU Versión Stuart (Sección~4.2)} enlazadas con sus requisitos de software derivados, seguidas por las tres tablas de decisión del dominio.
+Conforme al principio de atomicidad y mantenimiento de reglas de negocio, la Tabla~\ref{tab:reglas_drs} replica en sincronía estricta las \textbf{19 reglas atómicas (\RN{01a} a \RN{10d})} del \textbf{DRU} enlazadas con sus requisitos de software derivados, seguidas por las tres tablas de decisión del dominio.
 
 \footnotesize
 \setlength{\tabcolsep}{3.5pt}
@@ -1846,7 +1846,7 @@ RN-10d\label{rn:10d} & Al finalizar cada sesión presencial en sitio, el respons
 \Needspace{5\baselineskip}
 \section{Matriz de Trazabilidad Bidireccional Completa}
 
-La Tabla~\ref{tab:trazabilidad_drs_stuart} enlaza de forma bidireccional los \textbf{41 requisitos funcionales (\ID{RS}{01-01} a \ID{RS}{10-03})} y los \textbf{7 requisitos de calidad y capacidad (\ID{PC}{01}, \ID{PC}{04}, \ID{RNF}{CAP-01}, \ID{RNF}{EFI-01}, \ID{RNF}{ESC-01}, \ID{RNF}{DIS-01}, \ID{RNF}{MAN-01})} con los objetivos (\textbf{OB}) y alcance (\textbf{IN}) del \textbf{DRN Versión Stuart}, las necesidades (\textbf{NU}), casos de uso (\textbf{CU}) y reglas atómicas (\RN{01a} a \RN{10d}) del \textbf{DRU Versión Stuart}, las observaciones de validación (\textbf{VAL}) y los asuntos abiertos (\textbf{AA}).
+La Tabla~\ref{tab:trazabilidad_drs_stuart} enlaza de forma bidireccional los \textbf{41 requisitos funcionales (\ID{RS}{01-01} a \ID{RS}{10-03})} y los \textbf{7 requisitos de calidad y capacidad (\ID{PC}{01}, \ID{PC}{04}, \ID{RNF}{CAP-01}, \ID{RNF}{EFI-01}, \ID{RNF}{ESC-01}, \ID{RNF}{DIS-01}, \ID{RNF}{MAN-01})} con los objetivos (\textbf{OB}) y alcance (\textbf{IN}) del \textbf{DRN}, las necesidades (\textbf{NU}), casos de uso (\textbf{CU}) y reglas atómicas (\RN{01a} a \RN{10d}) del \textbf{DRU}, las observaciones de validación (\textbf{VAL}) y los asuntos abiertos (\textbf{AA}).
 
 \scriptsize
 \setlength{\tabcolsep}{2.5pt}
@@ -1863,7 +1863,7 @@ La Tabla~\ref{tab:trazabilidad_drs_stuart} enlaza de forma bidireccional los \te
     >{\arraybackslash}p{\dimexpr\textwidth-13.90cm-16\tabcolsep\relax}
     @{}
 }
-\caption{Matriz de Trazabilidad Bidireccional Completa del DRS (Versión Stuart --- Línea Base)}\label{tab:trazabilidad_drs_stuart} \\
+\caption{Matriz de Trazabilidad Bidireccional Completa del DRS}\label{tab:trazabilidad_drs_stuart} \\
 \toprule
 \rowcolor{tablebg}
 \textbf{RS / RNF} & \textbf{OB (DRN)} & \textbf{IN (DRN)} & \textbf{NU (DRU)} & \textbf{CU (Paso / Flujo)} & \textbf{RN Atómicas} & \textbf{PC / RNF} & \textbf{VAL} & \textbf{AA} \\
@@ -1946,8 +1946,6 @@ La Tabla~\ref{tab:trazabilidad_drs_stuart} enlaza de forma bidireccional los \te
 \ID{RNF}{ESC-01} & OB-02, OB-04 & IN-03, IN-05, IN-06 & NU-05, NU-08 & CU-07 a CU-10 (5 regiones UV) & --- & \ID{RNF}{CAP-01} & \ID{VAL}{13} & \ID{AA}{01}, \ID{AA}{08} \\
 \ID{RNF}{DIS-01} & OB-01, OB-04 & IN-01, IN-06 & NU-01, NU-08 & CU-01, CU-02, CU-08 (8:00--16:00 h) & \RN{10a} & --- & --- & \ID{AA}{09} \\
 \ID{RNF}{MAN-01} & OB-01, OB-02, OB-04 & IN-02, IN-04 a IN-06 & NU-04, NU-06 a NU-08 & CU-04, CU-07 a CU-10 & \RN{05}, \RN{08a}, \RN{08b}, \RN{09b}, \RN{10a} & --- & \ID{VAL}{09}, \ID{VAL}{10} & \ID{AA}{05}, \ID{AA}{08}, \ID{AA}{09} \\
-\midrule
-\multicolumn{9}{@{}p{\textwidth}@{}}{\textit{Nota de verificación de completitud:} 0 requisitos huérfanos. Se verifica cobertura del 100\% sobre \textbf{OB-01} a \textbf{OB-04}, \textbf{IN-01} a \textbf{IN-06}, \textbf{NU-01} a \textbf{NU-08}, \textbf{CU-01} a \textbf{CU-10}, las 19 reglas atómicas (\textbf{RN-01a} a \textbf{RN-10d}), las 14 observaciones de validación (\textbf{VAL-01} a \textbf{VAL-14}; con \textbf{VAL-13} respaldando el alcance autónomo inicial de Sec.~1.3 y Sec.~5.2) y los 16 asuntos abiertos (\textbf{AA-01} a \textbf{AA-16}). Los dos eventos bloqueados fuera de la Entrega Inicial trazan explícitamente a sus decisiones pendientes: \textbf{EV-07} (\textbf{ROL-07}) $\rightarrow$ \textbf{OUT-06} / \textbf{AA-10}, y \textbf{EV-09} (DGAE/CENDHIU) $\rightarrow$ \textbf{DE-02} / \textbf{AA-01}.} \\
 \end{longtable}
 
 \end{document}

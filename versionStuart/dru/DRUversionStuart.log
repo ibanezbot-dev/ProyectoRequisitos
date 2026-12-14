@@ -1,10 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  13 DEC 2026 20:37
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  13 DEC 2026 20:53
 entering extended mode
  restricted \write18 enabled.
- file:line:error style messages enabled.
  %&-line parsing enabled.
-**c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex
-(c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex
+**./DRUversionStuart.tex
+(DRUversionStuart.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -23,14 +22,18 @@ File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 \abovecaptionskip=\skip49
 \belowcaptionskip=\skip50
 \bibindent=\dimen148
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
 Package: geometry 2026/03/07 v6.0 Page Geometry
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks17
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ))
 \Gm@cnth=\count283
@@ -45,25 +48,38 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 \Gm@layouthoffset=\dimen155
 \Gm@layoutvoffset=\dimen156
 \Gm@dimlist=\toks18
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks19
 \inpenc@posthook=\toks20
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
-Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
 \babel@savecnt=\count286
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2068.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2070.
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2072.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2073.
-LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2074.
-LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2076.
-LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2101.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2068.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2070.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2072.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2073.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2074.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2076.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2101.
 \U@D=\dimen157
 \l@unhyphenated=\language79
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
 \bbl@readstream=\read2
 \bbl@dirlevel=\count287
 Package babel Info: Configuration files are deprecated, as
@@ -74,11 +90,16 @@ Package babel Info: Configuration files are deprecated, as
 * Local config file bblopts.cfg used
 *
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
-File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/es\babel-spanish.tex)
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/es\babel
+-spanish.tex)
 Package babel Info: Importing font and identification data for spanish
 (babel)             from babel-es.ini. Reported on input line 4320.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/babel-spanish\spanish.ldf
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/babel-spanish\spanish.l
+df
 Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
 \es@quottoks=\toks21
 \es@quotdepth=\count288
@@ -86,13 +107,16 @@ Package babel Info: Making " an active character on input line 570.
 Package babel Info: Making < an active character on input line 722.
 Package babel Info: Making > an active character on input line 722.
 ))
-LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) on input line 8.
-LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1) on input line 8.
+LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) 
+on input line 8.
+LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1)
+ on input line 8.
  (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\helvet.sty
 Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\courier.sty
 Package: courier 2020/03/25 PSNFSS-v9.3 (WaS) 
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
 Package: enumitem 2025/02/06 v3.11 Customized lists
 \labelindent=\skip51
 \enit@outerparindent=\dimen158
@@ -100,9 +124,11 @@ Package: enumitem 2025/02/06 v3.11 Customized lists
 \enit@inbox=\box53
 \enit@count@id=\count289
 \enitdp@description=\count290
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.sty
 Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count291
 )
@@ -113,18 +139,21 @@ Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \csq@maxlvl=\count296
 \csq@tshold=\count297
 \csq@ltx@everypar=\toks23
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.def
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.def
 File: csquotes.def 2026-05-19 v5.2p csquotes generic definitions (JAW)
 )
 Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
 Package csquotes Info: ... configuration file loaded successfully.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.cfg
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.cfg
 File: csquotes.cfg 
 )
 Package csquotes Info: Redefining alias 'spanish' -> 'spanish/mexican'.
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \@emptytoks=\toks24
 \symAMSa=\mathgroup4
@@ -139,14 +168,17 @@ Package: amsmath 2025/07/09 v2.17z AMS math features
 For additional information on amsmath, use the `?' option.
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks25
 \ex@=\dimen159
-)) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+))
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
 \pmbraise@=\dimen160
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
 \inf@bad=\count298
@@ -196,7 +228,8 @@ LaTeX Info: Redefining \Relbar on input line 970.
 \mathdisplay@stack=\toks29
 LaTeX Info: Redefining \[ on input line 2950.
 LaTeX Info: Redefining \] on input line 2951.
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
 Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
 \MT@toks=\toks30
 \MT@tempbox=\box56
@@ -210,28 +243,36 @@ LaTeX Info: Redefining \textls on input line 1449.
 LaTeX Info: Redefining \microtypecontext on input line 2053.
 LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
 \MT@listname@count=\count311
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdftex.def
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdf
+tex.def
 File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
+
 LaTeX Info: Redefining \lsstyle on input line 944.
 LaTeX Info: Redefining \lslig on input line 944.
 \MT@outer@space=\skip55
 )
 Package microtype Info: Loading configuration file microtype.cfg.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
 File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
 )
 LaTeX Info: Redefining \microtypesetup on input line 3065.
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/needspace\needspace.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/needspace\needspace.sty
 Package: needspace 2025/03/13 v1.3e reserve vertical space
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: pdftex.def on input line 274.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
 File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
 Package xcolor Info: Model `RGB' extended on input line 1365.
@@ -243,7 +284,7 @@ Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
 Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
 Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \col@sep=\dimen169
 \ar@mcellbox=\box57
@@ -256,7 +297,8 @@ Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \everycr=\toks33
 \minrowclearance=\skip58
 \rownum=\count312
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/ragged2e\ragged2e.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/ragged2e\ragged2e.sty
 Package: ragged2e 2023/06/22 v3.6 ragged2e Package
 \CenteringLeftskip=\skip59
 \RaggedLeftLeftskip=\skip60
@@ -272,7 +314,8 @@ Package: ragged2e 2023/06/22 v3.6 ragged2e Package
 \RaggedLeftParindent=\skip70
 \RaggedRightParindent=\skip71
 \JustifyingParindent=\skip72
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \heavyrulewidth=\dimen171
 \lightrulewidth=\dimen172
@@ -291,13 +334,15 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@thisruleclass=\count315
 \@lastruleclass=\count316
 \@thisrulewidth=\dimen183
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
 Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
 \multirow@colwidth=\skip73
 \multirow@cntb=\count317
 \multirow@dima=\skip74
 \bigstrutjot=\dimen184
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
 Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
 \TX@col@width=\dimen185
 \TX@old@table=\dimen186
@@ -306,7 +351,8 @@ Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
 \TX@delta=\dimen189
 \TX@cols=\count318
 \TX@ftn=\toks34
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
 Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
 \LTleft=\skip75
 \LTright=\skip76
@@ -324,8 +370,10 @@ Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
 \c@LT@tables=\count322
 \c@LT@chunks=\count323
 \LT@p@ftn=\toks35
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
 Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
 \f@nch@headwidth=\skip79
 \f@nch@offset@elh=\skip80
 \f@nch@offset@erh=\skip81
@@ -341,7 +389,8 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \f@nch@widthC=\skip91
 \f@nch@widthR=\skip92
 \@temptokenb=\toks36
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \ttl@box=\box64
 \beforetitleunit=\skip93
@@ -352,35 +401,53 @@ Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \titlewidth=\dimen193
 \titlewidthlast=\dimen194
 \titlewidthfirst=\dimen195
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/mdframed\mdframed.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/mdframed\mdframed.sty
 Package: mdframed 2013/07/01 1.9b: mdframed
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
-)) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xparse.sty (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+))
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+e.sty
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
 Package: expl3 2025-12-24 L3 programming layer (loader) 
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count324
 ))
 Package: xparse 2025-10-09 L3 Experimental document command parser
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-abspage.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-abspage.sty
 Package: zref-abspage 2026-09-16 v2.38 Module abspage for zref (HO)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-base.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-base.sty
 Package: zref-base 2026-09-16 v2.38 Module base for zref (HO)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
 Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/auxhook\auxhook.sty
 Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
@@ -433,7 +500,8 @@ Package zref Info: New property: abspage on input line 68.
 \mdf@subsubtitlebelowskip@length=\skip132
 \mdf@subsubtitleinneraboveskip@length=\skip133
 \mdf@subsubtitleinnerbelowskip@length=\skip134
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/mdframed\md-frame-0.mdf
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/mdframed\md-frame-0.mdf
 File: md-frame-0.mdf 2013/07/01\ 1.9b: md-frame-0
 )
 \mdf@frametitlebox=\box65
@@ -481,7 +549,8 @@ File: md-frame-0.mdf 2013/07/01\ 1.9b: md-frame-0
 Package zref Info: New property: mdf@pagevalue on input line 895.
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@tempdima=\dimen196
 \captionmargin=\dimen197
@@ -496,7 +565,8 @@ Package caption Info: Standard document class detected.
 \c@caption@flags=\count332
 \c@continuedfloat=\count333
 Package caption Info: longtable package is loaded.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 )) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
@@ -505,35 +575,49 @@ Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \float@box=\box70
 \@float@everytoks=\toks39
 \@floatcapt=\box71
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
 Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
 Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: pdftex.def on input line 106.
 )
 \Gin@req@height=\dimen260
 \Gin@req@width=\dimen261
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 ) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
 Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 )
 \c@section@level=\count335
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
-Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
 )
 \@linkdim=\dimen262
 \Hy@linkcounter=\count336
@@ -560,16 +644,21 @@ Package hyperref Info: Backreferencing OFF on input line 4215.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4462.
 \c@Hy@tempcnt=\count339
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4801.
 \XeTeXLinkMargin=\dimen263
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
-Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
 ))
 \Fld@menulength=\count340
 \Field@Width=\dimen264
@@ -586,17 +675,23 @@ Package hyperref Info: PDF/A mode OFF on input line 6108.
 \c@Hfootnote=\count343
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
 File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
 \HyAnn@Count=\count344
 \Fld@listcount=\count345
 \c@bookmark@seq@number=\count346
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
-Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
 )
 \Hy@SectionHShift=\skip162
 )
@@ -604,10 +699,13 @@ Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'spanish'.
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 200.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 20
+0.
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
-) (DRUversionStuart.aux
+)
+(DRUversionStuart.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
@@ -691,7 +789,9 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `phv' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count347
 \scratchdimen=\dimen266
@@ -704,10 +804,15 @@ Package microtype Info: Loading generic protrusion settings for font family
 \MPnumerator=\count351
 \makeMPintoPDFobject=\count352
 \everyMPtoPDFconversion=\toks41
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
-Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
 Package caption Info: Begin \AtBeginDocument code.
@@ -722,23 +827,33 @@ Package hyperref Info: Link coloring ON on input line 200.
 Package hyperref Info: Option `pageanchor' set `false' on input line 201.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <12> not available
 (Font)              Font shape `T1/phv/m/sl' tried instead on input line 213.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
-File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 217.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+LaTeX Font Info:    Trying to load font information for U+msa on input line 217
+.
+
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 217.
- (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-) (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
-File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
-) [1
+LaTeX Font Info:    Trying to load font information for U+msb on input line 217
+.
 
-{C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+(C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+[1
+
+{C:/Users/ibane/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/iban
+e/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
 Package hyperref Info: Option `pageanchor' set `true' on input line 231.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <9> not available
 (Font)              Font shape `T1/phv/m/sl' tried instead on input line 266.
@@ -797,7 +912,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 300--300
 []|\T1/phv/m/n/10 (+20) Germán Uriel
  []
 
-LaTeX Font Info:    Trying to load font information for T1+pcr on input line 302.
+LaTeX Font Info:    Trying to load font information for T1+pcr on input line 30
+2.
 (C:\Users\ibane\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
 File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
 )
@@ -825,7 +941,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 308--309
 []|\T1/phv/m/n/10 (+20) Germán Uriel
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:309: ignored error: Infinite glue shrinkage found in box being split [1] [2] (DRUversionStuart.toc
+ignored error: Infinite glue shrinkage found in box being split [1] [2]
+(DRUversionStuart.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 )
@@ -845,12 +962,14 @@ LaTeX Font Info:    Font shape `T1/pcr/m/it' in size <10> not available
 (Font)              Font shape `T1/pcr/m/sl' tried instead on input line 384.
 
 Underfull \hbox (badness 10000) in paragraph at lines 392--392
-[]|\T1/phv/b/n/10 (+20) RC-PXX-XX \T1/phv/m/n/10 (+20) / \T1/phv/b/n/10 (+20) RC-
+[]|\T1/phv/b/n/10 (+20) RC-PXX-XX \T1/phv/m/n/10 (+20) / \T1/phv/b/n/10 (+20) R
+C-
  []
 
 
 Underfull \hbox (badness 1953) in paragraph at lines 402--402
-[]|\T1/phv/b/n/10 (+20) [TBD: \T1/phv/b/sl/10 (+20) Pre-gun-ta $\OMS/cmsy/m/n/10 !$
+[]|\T1/phv/b/n/10 (+20) [TBD: \T1/phv/b/sl/10 (+20) Pre-gun-ta $\OMS/cmsy/m/n/1
+0 !$
  []
 
 LaTeX Info: Redefining \. on input line 405.
@@ -895,7 +1014,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 527--527
 
 
 Underfull \hbox (badness 2134) in paragraph at lines 527--528
-[][]\T1/phv/b/n/10 (+20) DOC-46[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P09\T1/phv/m/n/10 (+20) ,
+[][]\T1/phv/b/n/10 (+20) DOC-46[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) 
+S2-P02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P09\T1/phv/m/n/10 (+20) ,
  []
 
 
@@ -905,27 +1025,33 @@ Underfull \hbox (badness 10000) in paragraph at lines 529--529
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 529--530
-[]|\T1/phv/b/n/10 (+20) RC-P01-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-P01-02\T1/phv/m/n/10 (+20) ,
+[]|\T1/phv/b/n/10 (+20) RC-P01-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC
+-P01-02\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 529--530
-\T1/phv/b/n/10 (+20) RC-P03-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-P05-02\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) RC-P03-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-P0
+5-02\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 1442) in paragraph at lines 529--530
-\T1/phv/b/n/10 (+20) R03-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R08-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-01\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) R03-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R08-0
+1\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-01\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 529--530
-\T1/phv/b/n/10 (+20) E-07\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-46[][]\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-47[][]\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-07\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-46
+[][]\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-47[][]\T1/phv/m/n/10 (+
+20) ,
  []
 
 
 Underfull \hbox (badness 5446) in paragraph at lines 529--530
-\T1/phv/b/n/10 (+20) S2-P06\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P16\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P19\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) S2-P06\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P16\T
+1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P19\T1/phv/m/n/10 (+20) ,
  []
 
 
@@ -945,27 +1071,32 @@ Underfull \hbox (badness 10000) in paragraph at lines 533--533
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 533--534
-[]|\T1/phv/b/n/10 (+20) RC-P01-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-P03-01\T1/phv/m/n/10 (+20) ,
+[]|\T1/phv/b/n/10 (+20) RC-P01-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC
+-P03-01\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 533--534
-\T1/phv/b/n/10 (+20) RC-P09-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-P09-02\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) RC-P09-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-P0
+9-02\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 533--534
-\T1/phv/b/n/10 (+20) RC-P10-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R02-01\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) RC-P10-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R0
+2-01\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 533--534
-\T1/phv/b/n/10 (+20) RC-R02-03\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R07-01\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) RC-R02-03\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R0
+7-01\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 533--534
-\T1/phv/b/n/10 (+20) S2-P05\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P10\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-R2\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) S2-P05\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P10\T
+1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-R2\T1/phv/m/n/10 (+20) ,
  []
 
 
@@ -980,12 +1111,15 @@ Underfull \hbox (badness 10000) in paragraph at lines 537--537
 
 
 Underfull \hbox (badness 4108) in paragraph at lines 537--538
-\T1/phv/b/n/10 (+20) 01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-04\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-06\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-46[][]\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) 01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-04\T1/phv/
+m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-06\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/
+10 (+20) DOC-46[][]\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 2134) in paragraph at lines 537--538
-[][]\T1/phv/b/n/10 (+20) DOC-49[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P04\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P07\T1/phv/m/n/10 (+20) ,
+[][]\T1/phv/b/n/10 (+20) DOC-49[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) 
+S2-P04\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P07\T1/phv/m/n/10 (+20) ,
  []
 
 
@@ -998,11 +1132,11 @@ Underfull \hbox (badness 10000) in paragraph at lines 539--539
 \T1/phv/m/n/10 (+20) di-cio-na-do
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:540: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 540.
 LaTeX Info: Redefining \% on input line 540.
  [6]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:540: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 540.
 LaTeX Info: Redefining \% on input line 540.
  [7]
@@ -1057,22 +1191,27 @@ Underfull \hbox (badness 1629) in paragraph at lines 589--589
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 589--590
-[]|\T1/phv/b/n/10 (+20) RC-P05-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-P07-01\T1/phv/m/n/10 (+20) ,
+[]|\T1/phv/b/n/10 (+20) RC-P05-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC
+-P07-01\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 589--590
-\T1/phv/b/n/10 (+20) RC-P07-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R03-02\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) RC-P07-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R0
+3-02\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 589--590
-\T1/phv/b/n/10 (+20) RC-R08-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-CIE-01\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) RC-R08-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-CI
+E-01\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 589--590
-\T1/phv/b/n/10 (+20) E-07\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-46[][]\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-47[][]\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-07\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-46
+[][]\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-47[][]\T1/phv/m/n/10 (+
+20) ,
  []
 
 
@@ -1082,7 +1221,9 @@ Underfull \hbox (badness 1629) in paragraph at lines 591--591
 
 
 Underfull \hbox (badness 2689) in paragraph at lines 591--592
-\T1/phv/b/n/10 (+20) R02-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-06\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-11\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) I-01\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) R02-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-06\T1/
+phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-11\T1/phv/m/n/10 (+20) , \T1/phv/b/n/
+10 (+20) I-01\T1/phv/m/n/10 (+20) ,
  []
 
 
@@ -1092,24 +1233,27 @@ Underfull \hbox (badness 10000) in paragraph at lines 593--593
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 593--594
-[]|\T1/phv/b/n/10 (+20) RC-P09-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-P10-01\T1/phv/m/n/10 (+20) ,
+[]|\T1/phv/b/n/10 (+20) RC-P09-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC
+-P10-01\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 593--594
-\T1/phv/b/n/10 (+20) RC-R01-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R07-01\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) RC-R01-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R0
+7-01\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 4132) in paragraph at lines 593--594
-\T1/phv/b/n/10 (+20) CIE-03\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-47[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P04\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) CIE-03\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-
+47[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P04\T1/phv/m/n/10 (+20) ,
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:594: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 594.
 LaTeX Info: Redefining \% on input line 594.
  [8]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:594: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 594.
 LaTeX Info: Redefining \% on input line 594.
  [9]
@@ -1124,7 +1268,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 622--622
 
 
 Underfull \hbox (badness 2384) in paragraph at lines 633--633
-[]|\T1/phv/b/n/10 (+20) OB-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) OB-02 \T1/phv/m/n/10 (+20) (\T1/phv/b/n/10 (+20) FA-01\T1/phv/m/n/10 (+20) ),
+[]|\T1/phv/b/n/10 (+20) OB-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) OB-02 
+\T1/phv/m/n/10 (+20) (\T1/phv/b/n/10 (+20) FA-01\T1/phv/m/n/10 (+20) ),
  []
 
 
@@ -1139,22 +1284,26 @@ Underfull \hbox (badness 10000) in paragraph at lines 641--641
 
 
 Underfull \hbox (badness 3492) in paragraph at lines 641--641
-[]|\T1/phv/b/n/10 (+20) OB-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) OB-04 \T1/phv/m/n/10 (+20) (\T1/phv/b/n/10 (+20) EX-01\T1/phv/m/n/10 (+20) )
+[]|\T1/phv/b/n/10 (+20) OB-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) OB-04 
+\T1/phv/m/n/10 (+20) (\T1/phv/b/n/10 (+20) EX-01\T1/phv/m/n/10 (+20) )
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 645--646
-[]|\T1/phv/b/n/10 (+20) RC-P05-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-P07-02\T1/phv/m/n/10 (+20) ,
+[]|\T1/phv/b/n/10 (+20) RC-P05-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC
+-P07-02\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 645--646
-\T1/phv/b/n/10 (+20) RC-R01-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R03-01\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) RC-R01-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R0
+3-01\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 645--646
-\T1/phv/b/n/10 (+20) RC-R03-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-CIE-01\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) RC-R03-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-CI
+E-01\T1/phv/m/n/10 (+20) ,
  []
 
 
@@ -1164,12 +1313,14 @@ Underfull \hbox (badness 3449) in paragraph at lines 647--647
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 647--648
-[]|\T1/phv/b/n/10 (+20) RC-R02-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R04-01\T1/phv/m/n/10 (+20) ,
+[]|\T1/phv/b/n/10 (+20) RC-R02-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC
+-R04-01\T1/phv/m/n/10 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 647--648
-\T1/phv/b/n/10 (+20) RC-R07-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R07-02\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) RC-R07-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) RC-R0
+7-02\T1/phv/m/n/10 (+20) ,
  []
 
 
@@ -1182,42 +1333,51 @@ Underfull \hbox (badness 3449) in paragraph at lines 651--651
 []|\T1/phv/m/n/10 (+20) Administración de la
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:652: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 652.
 LaTeX Info: Redefining \% on input line 652.
  [10]
-<../imagenes/paquete1_recepcion_continuidad.png, id=427, 1090.0725pt x 1005.7575pt>
+<../imagenes/paquete1_recepcion_continuidad.png, id=427, 1090.0725pt x 1005.757
+5pt>
 File: ../imagenes/paquete1_recepcion_continuidad.png Graphic file (type png)
 <use ../imagenes/paquete1_recepcion_continuidad.png>
-Package pdftex.def Info: ../imagenes/paquete1_recepcion_continuidad.png  used on input line 665.
+Package pdftex.def Info: ../imagenes/paquete1_recepcion_continuidad.png  used o
+n input line 665.
 (pdftex.def)             Requested size: 271.70242pt x 250.68677pt.
 LaTeX Info: Redefining \. on input line 669.
 LaTeX Info: Redefining \% on input line 669.
  [11]
-<../imagenes/paquete2_produccion_validacion.png, id=446, 1821.80624pt x 1481.535pt>
+<../imagenes/paquete2_produccion_validacion.png, id=446, 1821.80624pt x 1481.53
+5pt>
 File: ../imagenes/paquete2_produccion_validacion.png Graphic file (type png)
 <use ../imagenes/paquete2_produccion_validacion.png>
-Package pdftex.def Info: ../imagenes/paquete2_produccion_validacion.png  used on input line 676.
+Package pdftex.def Info: ../imagenes/paquete2_produccion_validacion.png  used o
+n input line 676.
 (pdftex.def)             Requested size: 308.25745pt x 250.68208pt.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10.95> not available
 (Font)              Font shape `T1/phv/m/sl' tried instead on input line 685.
 <../imagenes/paquete3_sitio_reportes.png, id=455, 1924.18875pt x 1171.37625pt>
 File: ../imagenes/paquete3_sitio_reportes.png Graphic file (type png)
 <use ../imagenes/paquete3_sitio_reportes.png>
-Package pdftex.def Info: ../imagenes/paquete3_sitio_reportes.png  used on input line 687.
+Package pdftex.def Info: ../imagenes/paquete3_sitio_reportes.png  used on input
+ line 687.
 (pdftex.def)             Requested size: 411.81343pt x 250.69707pt.
 LaTeX Info: Redefining \. on input line 691.
 LaTeX Info: Redefining \% on input line 691.
- [12 <../imagenes/paquete1_recepcion_continuidad.png (PNG copy)> <../imagenes/paquete2_produccion_validacion.png (PNG copy)>]
+
+[12 <../imagenes/paquete1_recepcion_continuidad.png (PNG copy)> <../imagenes/pa
+quete2_produccion_validacion.png (PNG copy)>]
 <../imagenes/diagrama_paquetes_cu.png, id=470, 1782.66pt x 740.7675pt>
 File: ../imagenes/diagrama_paquetes_cu.png Graphic file (type png)
 <use ../imagenes/diagrama_paquetes_cu.png>
-Package pdftex.def Info: ../imagenes/diagrama_paquetes_cu.png  used on input line 698.
+Package pdftex.def Info: ../imagenes/diagrama_paquetes_cu.png  used on input li
+ne 698.
 (pdftex.def)             Requested size: 481.40625pt x 200.04381pt.
 LaTeX Info: Redefining \. on input line 704.
 LaTeX Info: Redefining \% on input line 704.
- [13 <../imagenes/paquete3_sitio_reportes.png (PNG copy)> <../imagenes/diagrama_paquetes_cu.png (PNG copy)>]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:807: ignored error: Infinite glue shrinkage found in box being split
+ [13 <../imagenes/paquete3_sitio_reportes.png (PNG copy)> <../imagenes/diagrama
+_paquetes_cu.png (PNG copy)>]
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 807.
 LaTeX Info: Redefining \% on input line 807.
  [14
@@ -1226,7 +1386,7 @@ LaTeX Info: Redefining \% on input line 807.
 LaTeX Info: Redefining \. on input line 808.
 LaTeX Info: Redefining \% on input line 808.
  [15]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:904: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 904.
 LaTeX Info: Redefining \% on input line 904.
  [16
@@ -1235,7 +1395,7 @@ LaTeX Info: Redefining \% on input line 904.
 LaTeX Info: Redefining \. on input line 905.
 LaTeX Info: Redefining \% on input line 905.
  [17]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:999: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 999.
 LaTeX Info: Redefining \% on input line 999.
  [18
@@ -1244,7 +1404,7 @@ LaTeX Info: Redefining \% on input line 999.
 LaTeX Info: Redefining \. on input line 1005.
 LaTeX Info: Redefining \% on input line 1005.
  [19]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1086: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1086.
 LaTeX Info: Redefining \% on input line 1086.
  [20
@@ -1253,7 +1413,7 @@ LaTeX Info: Redefining \% on input line 1086.
 LaTeX Info: Redefining \. on input line 1092.
 LaTeX Info: Redefining \% on input line 1092.
  [21]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1177: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1177.
 LaTeX Info: Redefining \% on input line 1177.
  [22
@@ -1262,7 +1422,7 @@ LaTeX Info: Redefining \% on input line 1177.
 LaTeX Info: Redefining \. on input line 1183.
 LaTeX Info: Redefining \% on input line 1183.
  [23]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1259: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1259.
 LaTeX Info: Redefining \% on input line 1259.
  [24
@@ -1271,7 +1431,7 @@ LaTeX Info: Redefining \% on input line 1259.
 LaTeX Info: Redefining \. on input line 1265.
 LaTeX Info: Redefining \% on input line 1265.
  [25]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1347: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1347.
 LaTeX Info: Redefining \% on input line 1347.
  [26
@@ -1280,7 +1440,7 @@ LaTeX Info: Redefining \% on input line 1347.
 LaTeX Info: Redefining \. on input line 1353.
 LaTeX Info: Redefining \% on input line 1353.
  [27]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1432: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1432.
 LaTeX Info: Redefining \% on input line 1432.
  [28
@@ -1289,7 +1449,7 @@ LaTeX Info: Redefining \% on input line 1432.
 LaTeX Info: Redefining \. on input line 1438.
 LaTeX Info: Redefining \% on input line 1438.
  [29]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1519: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1519.
 LaTeX Info: Redefining \% on input line 1519.
  [30
@@ -1298,7 +1458,7 @@ LaTeX Info: Redefining \% on input line 1519.
 LaTeX Info: Redefining \. on input line 1525.
 LaTeX Info: Redefining \% on input line 1525.
  [31]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1607: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1607.
 LaTeX Info: Redefining \% on input line 1607.
  [32
@@ -1343,7 +1503,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1651--1651
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1651--1651
-\T1/phv/b/n/10 (+20) E-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-03\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-03\T1/ph
+v/m/n/10 (+20) ,
  []
 
 
@@ -1368,7 +1529,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1653--1653
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1653--1653
-\T1/phv/b/n/10 (+20) E-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-03\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-03\T1/ph
+v/m/n/10 (+20) ,
  []
 
 
@@ -1458,7 +1620,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1657--1657
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1657--1657
-\T1/phv/b/n/10 (+20) E-05\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-09\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-05\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-09\T1/ph
+v/m/n/10 (+20) ,
  []
 
 
@@ -1573,7 +1736,9 @@ Underfull \hbox (badness 10000) in paragraph at lines 1663--1663
 
 
 Underfull \hbox (badness 5756) in paragraph at lines 1663--1664
-[]|[][]\T1/phv/b/n/10 (+20) CU-02[][] \T1/phv/m/n/10 (+20) (\T1/phv/b/n/10 (+20) FA-01\T1/phv/m/n/10 (+20) ), ([][]\T1/phv/b/n/10 (+20) AA-08[][]\T1/phv/m/n/10 (+20) ,
+[]|[][]\T1/phv/b/n/10 (+20) CU-02[][] \T1/phv/m/n/10 (+20) (\T1/phv/b/n/10 (+20
+) FA-01\T1/phv/m/n/10 (+20) ), ([][]\T1/phv/b/n/10 (+20) AA-08[][]\T1/phv/m/n/1
+0 (+20) ,
  []
 
 
@@ -1603,7 +1768,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1665--1665
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1665--1665
-\T1/phv/b/n/10 (+20) 47[][]\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-50[][]\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) 47[][]\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-
+50[][]\T1/phv/m/n/10 (+20) ,
  []
 
 
@@ -1653,7 +1819,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1667--1667
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1667--1667
-\T1/phv/b/n/10 (+20) 47[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P08\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) 47[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P08\T
+1/phv/m/n/10 (+20) ,
  []
 
 
@@ -1678,7 +1845,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1669--1669
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1669--1669
-\T1/phv/b/n/10 (+20) 50[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P07\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) 50[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P07\T
+1/phv/m/n/10 (+20) ,
  []
 
 
@@ -1743,7 +1911,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1673--1673
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1673--1673
-\T1/phv/b/n/10 (+20) E-10\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) I-02\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-10\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) I-02\T1/ph
+v/m/n/10 (+20) ,
  []
 
 
@@ -1753,7 +1922,8 @@ Underfull \hbox (badness 4595) in paragraph at lines 1673--1673
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1673--1673
-\T1/phv/b/n/10 (+20) 46[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P12\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) 46[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P12\T
+1/phv/m/n/10 (+20) ,
  []
 
 
@@ -1833,14 +2003,16 @@ Underfull \hbox (badness 1990) in paragraph at lines 1679--1679
 
 
 Underfull \hbox (badness 5756) in paragraph at lines 1679--1680
-[]|[][]\T1/phv/b/n/10 (+20) CU-10[][] \T1/phv/m/n/10 (+20) (\T1/phv/b/n/10 (+20) FA-01\T1/phv/m/n/10 (+20) ), ([][]\T1/phv/b/n/10 (+20) AA-07[][]\T1/phv/m/n/10 (+20) ,
+[]|[][]\T1/phv/b/n/10 (+20) CU-10[][] \T1/phv/m/n/10 (+20) (\T1/phv/b/n/10 (+20
+) FA-01\T1/phv/m/n/10 (+20) ), ([][]\T1/phv/b/n/10 (+20) AA-07[][]\T1/phv/m/n/1
+0 (+20) ,
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1680: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1680.
 LaTeX Info: Redefining \% on input line 1680.
  [34]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1680: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1680.
 LaTeX Info: Redefining \% on input line 1680.
  [35]
@@ -1886,14 +2058,16 @@ Underfull \hbox (badness 1867) in paragraph at lines 1754--1754
 []|\T1/phv/b/n/10 (+20) ^^P  En re-vi-sión / man-te-ni-
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1755: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1755.
 LaTeX Info: Redefining \% on input line 1755.
  [37]
-<../imagenes/diagrama_estados_dominio.png, id=1065, 3140.73375pt x 1833.85126pt>
+<../imagenes/diagrama_estados_dominio.png, id=1065, 3140.73375pt x 1833.85126pt
+>
 File: ../imagenes/diagrama_estados_dominio.png Graphic file (type png)
 <use ../imagenes/diagrama_estados_dominio.png>
-Package pdftex.def Info: ../imagenes/diagrama_estados_dominio.png  used on input line 1761.
+Package pdftex.def Info: ../imagenes/diagrama_estados_dominio.png  used on inpu
+t line 1761.
 (pdftex.def)             Requested size: 501.90466pt x 293.05843pt.
 
 Underfull \hbox (badness 10000) in paragraph at lines 1787--1787
@@ -1977,7 +2151,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1805--1806
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1805--1806
-\T1/phv/b/n/10 (+20) E-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-03\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-03\T1/ph
+v/m/n/10 (+20) ,
  []
 
 
@@ -2017,7 +2192,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1807--1808
 
 
 Underfull \hbox (badness 1642) in paragraph at lines 1807--1808
-\T1/phv/b/n/10 (+20) 46[][]\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-47[][]\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) 46[][]\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-
+47[][]\T1/phv/m/n/10 (+20) ,
  []
 
 
@@ -2092,7 +2268,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1809--1810
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1809--1810
-\T1/phv/b/n/10 (+20) E-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-05\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-01\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-05\T1/ph
+v/m/n/10 (+20) ,
  []
 
 
@@ -2222,7 +2399,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1813--1814
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1813--1814
-\T1/phv/b/n/10 (+20) E-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-03\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-02\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-03\T1/ph
+v/m/n/10 (+20) ,
  []
 
 
@@ -2342,7 +2520,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1817--1818
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1817--1818
-\T1/phv/b/n/10 (+20) E-10\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) I-02\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-10\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) I-02\T1/ph
+v/m/n/10 (+20) ,
  []
 
 
@@ -2397,7 +2576,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1819--1820
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1819--1820
-\T1/phv/b/n/10 (+20) E-07\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-10\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-07\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-10\T1/ph
+v/m/n/10 (+20) ,
  []
 
 
@@ -2562,7 +2742,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1823--1824
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1823--1824
-\T1/phv/b/n/10 (+20) E-06\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-11\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) E-06\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) E-11\T1/ph
+v/m/n/10 (+20) ,
  []
 
 
@@ -2572,7 +2753,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1823--1824
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1823--1824
-\T1/phv/b/n/10 (+20) 47[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P07\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) 47[][]\T1/phv/m/n/10 (+20) , \T1/phv/b/n/10 (+20) S2-P07\T
+1/phv/m/n/10 (+20) ,
  []
 
 
@@ -2742,17 +2924,18 @@ Underfull \hbox (badness 10000) in paragraph at lines 1827--1828
 
 
 Underfull \hbox (badness 1642) in paragraph at lines 1827--1828
-\T1/phv/b/n/10 (+20) 47[][]\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-50[][]\T1/phv/m/n/10 (+20) ,
+\T1/phv/b/n/10 (+20) 47[][]\T1/phv/m/n/10 (+20) , [][]\T1/phv/b/n/10 (+20) DOC-
+50[][]\T1/phv/m/n/10 (+20) ,
  []
 
 LaTeX Info: Redefining \. on input line 1828.
 LaTeX Info: Redefining \% on input line 1828.
 [38 <../imagenes/diagrama_estados_dominio.png (PNG copy)>]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1828: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1828.
 LaTeX Info: Redefining \% on input line 1828.
  [39]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:1828: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 1828.
 LaTeX Info: Redefining \% on input line 1828.
  [40]
@@ -2812,12 +2995,14 @@ Underfull \hbox (badness 3989) in paragraph at lines 1878--1878
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1878--1878
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6
+.6 (+20) RN-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1880--1880
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6
+.6 (+20) RN-
  []
 
 
@@ -2827,7 +3012,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1882--1882
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1882--1882
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6
+.6 (+20) RN-
  []
 
 
@@ -2847,12 +3033,14 @@ Underfull \hbox (badness 4013) in paragraph at lines 1884--1884
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1884--1884
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6
+.6 (+20) RN-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1886--1886
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6
+.6 (+20) RN-
  []
 
 
@@ -2872,12 +3060,14 @@ Underfull \hbox (badness 3989) in paragraph at lines 1888--1888
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1888--1888
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-03a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-03a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1888--1888
-\T1/phv/b/n/6.6 (+20) 03b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-04[][]\T1/phv/m/n/6.6 (+20) ,
+\T1/phv/b/n/6.6 (+20) 03b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) 
+RN-04[][]\T1/phv/m/n/6.6 (+20) ,
  []
 
 
@@ -2897,22 +3087,26 @@ Underfull \hbox (badness 3989) in paragraph at lines 1890--1890
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1890--1890
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-01a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-01a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1892--1892
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-01a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-01a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
 Underfull \hbox (badness 7613) in paragraph at lines 1892--1892
-\T1/phv/b/n/6.6 (+20) 01b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-02a[][]\T1/phv/m/n/6.6 (+20) ,
+\T1/phv/b/n/6.6 (+20) 01b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) 
+RN-02a[][]\T1/phv/m/n/6.6 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1892--1892
-[][]\T1/phv/b/n/6.6 (+20) RN-06[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[][]\T1/phv/b/n/6.6 (+20) RN-06[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 
+(+20) RN-
  []
 
 
@@ -2942,17 +3136,20 @@ Underfull \hbox (badness 6016) in paragraph at lines 1896--1896
 
 
 Underfull \hbox (badness 1189) in paragraph at lines 1896--1896
-\T1/phv/m/n/6.6 (+20) y DG-TI] ([][]\T1/phv/b/n/6.6 (+20) AA-07[][]\T1/phv/m/n/6.6 (+20) ,
+\T1/phv/m/n/6.6 (+20) y DG-TI] ([][]\T1/phv/b/n/6.6 (+20) AA-07[][]\T1/phv/m/n/
+6.6 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1896--1896
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-02a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-02a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
 Underfull \hbox (badness 7613) in paragraph at lines 1896--1896
-\T1/phv/b/n/6.6 (+20) 03a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-03b[][]\T1/phv/m/n/6.6 (+20) ,
+\T1/phv/b/n/6.6 (+20) 03a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) 
+RN-03b[][]\T1/phv/m/n/6.6 (+20) ,
  []
 
 
@@ -2967,7 +3164,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1898--1898
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1898--1898
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-02a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-02a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -2997,7 +3195,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1902--1902
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1902--1902
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-02b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-02b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3012,7 +3211,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1906--1906
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1906--1906
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-03b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-03b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3032,7 +3232,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1908--1908
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1908--1908
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-03b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-03b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3132,7 +3333,8 @@ Underfull \hbox (badness 1668) in paragraph at lines 1918--1918
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1918--1918
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-01a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-01a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3157,7 +3359,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1920--1920
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1920--1920
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-01a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-01a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3172,7 +3375,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1922--1922
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1922--1922
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-01a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-01a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3262,12 +3466,14 @@ Underfull \hbox (badness 10000) in paragraph at lines 1934--1934
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1934--1934
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-01b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-01b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
 Underfull \hbox (badness 2057) in paragraph at lines 1936--1936
-[]|\T1/phv/m/n/6.6 (+20) Fecha ca-len-da-rio $\OMS/cmsy/m/n/7 ^^U$ \T1/pcr/m/n/6.6 Fecha
+[]|\T1/phv/m/n/6.6 (+20) Fecha ca-len-da-rio $\OMS/cmsy/m/n/7 ^^U$ \T1/pcr/m/n/
+6.6 Fecha
  []
 
 
@@ -3282,7 +3488,8 @@ Underfull \hbox (badness 7397) in paragraph at lines 1938--1938
 
 
 Underfull \hbox (badness 3019) in paragraph at lines 1938--1938
-\T1/phv/m/n/6.6 (+20) cia-do en [][]\T1/phv/b/n/6.6 (+20) CU-05[][] \T1/phv/m/n/6.6 (+20) (sin du-pli-
+\T1/phv/m/n/6.6 (+20) cia-do en [][]\T1/phv/b/n/6.6 (+20) CU-05[][] \T1/phv/m/n
+/6.6 (+20) (sin du-pli-
  []
 
 
@@ -3317,12 +3524,14 @@ Underfull \hbox (badness 3989) in paragraph at lines 1944--1944
 
 
 Underfull \hbox (badness 1158) in paragraph at lines 1944--1944
-\T1/phv/m/n/6.6 (+20) das por [][]\T1/phv/b/n/6.6 (+20) ROL-01[][]\T1/phv/m/n/6.6 (+20) ; obli-ga-to-rio
+\T1/phv/m/n/6.6 (+20) das por [][]\T1/phv/b/n/6.6 (+20) ROL-01[][]\T1/phv/m/n/6
+.6 (+20) ; obli-ga-to-rio
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1944--1944
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-01b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-01b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3337,7 +3546,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1946--1946
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1946--1946
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-07[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-07[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6
+.6 (+20) RN-
  []
 
 
@@ -3382,7 +3592,8 @@ Underfull \hbox (badness 3989) in paragraph at lines 1952--1952
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1952--1952
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-07[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-07[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6
+.6 (+20) RN-
  []
 
 
@@ -3397,7 +3608,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1954--1954
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1954--1954
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-07[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-07[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6
+.6 (+20) RN-
  []
 
 
@@ -3432,7 +3644,8 @@ Underfull \hbox (badness 3826) in paragraph at lines 1956--1956
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1956--1956
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-09a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-09a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3447,7 +3660,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1958--1958
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1958--1958
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-02a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-02a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3482,12 +3696,14 @@ Underfull \hbox (badness 1472) in paragraph at lines 1962--1962
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1962--1962
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-03a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-03a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
 Underfull \hbox (badness 7613) in paragraph at lines 1962--1962
-\T1/phv/b/n/6.6 (+20) 03b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-03c[][]\T1/phv/m/n/6.6 (+20) ,
+\T1/phv/b/n/6.6 (+20) 03b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) 
+RN-03c[][]\T1/phv/m/n/6.6 (+20) ,
  []
 
 
@@ -3537,7 +3753,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1968--1968
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1968--1968
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-02b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-02b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3627,17 +3844,20 @@ Underfull \hbox (badness 10000) in paragraph at lines 1976--1976
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1976--1976
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-02b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-02b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1976--1976
-\T1/phv/b/n/6.6 (+20) 03a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-03c[][]\T1/phv/m/n/6.6 (+20) ,
+\T1/phv/b/n/6.6 (+20) 03a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) 
+RN-03c[][]\T1/phv/m/n/6.6 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1976--1976
-[][]\T1/phv/b/n/6.6 (+20) RN-09a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[][]\T1/phv/b/n/6.6 (+20) RN-09a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6
+ (+20) RN-
  []
 
 
@@ -3667,7 +3887,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1980--1980
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1980--1980
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3737,7 +3958,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1988--1988
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1988--1988
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3777,7 +3999,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1992--1992
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1992--1992
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3877,12 +4100,14 @@ Underfull \hbox (badness 6961) in paragraph at lines 2000--2000
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2000--2000
-\T1/phv/m/n/6.6 (+20) pa-ra-ción in-ter-na (\T1/phv/b/n/6.6 (+20) FA-01\T1/phv/m/n/6.6 (+20) ),
+\T1/phv/m/n/6.6 (+20) pa-ra-ción in-ter-na (\T1/phv/b/n/6.6 (+20) FA-01\T1/phv/
+m/n/6.6 (+20) ),
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2000--2000
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3932,7 +4157,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2004--2004
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2004--2004
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -3967,7 +4193,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2006--2006
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2006--2006
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-08a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -4017,7 +4244,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2012--2012
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2012--2012
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-10a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-10a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -4037,12 +4265,14 @@ Underfull \hbox (badness 10000) in paragraph at lines 2014--2014
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2014--2014
-\T1/phv/m/n/6.6 (+20) UAT] ([][]\T1/phv/b/n/6.6 (+20) AA-04[][]\T1/phv/m/n/6.6 (+20) ,
+\T1/phv/m/n/6.6 (+20) UAT] ([][]\T1/phv/b/n/6.6 (+20) AA-04[][]\T1/phv/m/n/6.6 
+(+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2014--2014
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-10c[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-10c[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -4062,12 +4292,14 @@ Underfull \hbox (badness 1509) in paragraph at lines 2016--2016
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2016--2016
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-10b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-10b[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2016--2016
-\T1/phv/b/n/6.6 (+20) 10c[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-03c[][]\T1/phv/m/n/6.6 (+20) ,
+\T1/phv/b/n/6.6 (+20) 10c[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) 
+RN-03c[][]\T1/phv/m/n/6.6 (+20) ,
  []
 
 
@@ -4097,7 +4329,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2020--2020
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2020--2020
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-10a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-10a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -4123,16 +4356,19 @@ Underfull \hbox (badness 10000) in paragraph at lines 2024--2024
 
 Underfull \hbox (badness 1635) in paragraph at lines 2024--2024
 \OML/cmm/m/it/7 >$ \T1/pcr/m/n/6.6 HoraEntrada \T1/phv/m/n/6.6 (+20) den-tro de
+
  []
 
 
 Underfull \hbox (badness 1248) in paragraph at lines 2024--2024
-\T1/pcr/m/n/6.6 08:00\T1/phv/m/n/6.6 (+20) --\T1/pcr/m/n/6.6 16:00\T1/phv/m/n/6.6 (+20) ; obli-ga-to-ria al
+\T1/pcr/m/n/6.6 08:00\T1/phv/m/n/6.6 (+20) --\T1/pcr/m/n/6.6 16:00\T1/phv/m/n/6
+.6 (+20) ; obli-ga-to-ria al
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2024--2024
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-10a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-10a[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -4162,7 +4398,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2028--2028
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2028--2028
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-10d[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-10d[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
 
@@ -4352,22 +4589,23 @@ Underfull \hbox (badness 10000) in paragraph at lines 2042--2042
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2042--2042
-[]|[][]\T1/phv/b/n/6.6 (+20) RN-03c[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/6.6 (+20) RN-
+[]|[][]\T1/phv/b/n/6.6 (+20) RN-03c[][]\T1/phv/m/n/6.6 (+20) , [][]\T1/phv/b/n/
+6.6 (+20) RN-
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:2043: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 2043.
 LaTeX Info: Redefining \% on input line 2043.
  [41]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:2043: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 2043.
 LaTeX Info: Redefining \% on input line 2043.
  [42]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:2043: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 2043.
 LaTeX Info: Redefining \% on input line 2043.
  [43]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:2043: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 2043.
 LaTeX Info: Redefining \% on input line 2043.
  [44]
@@ -4391,48 +4629,57 @@ LaTeX Info: Redefining \% on input line 2092.
 <../imagenes/modelo_conceptual_dominio.png, id=1546, 3276.24pt x 2634.84375pt>
 File: ../imagenes/modelo_conceptual_dominio.png Graphic file (type png)
 <use ../imagenes/modelo_conceptual_dominio.png>
-Package pdftex.def Info: ../imagenes/modelo_conceptual_dominio.png  used on input line 2098.
+Package pdftex.def Info: ../imagenes/modelo_conceptual_dominio.png  used on inp
+ut line 2098.
 (pdftex.def)             Requested size: 491.16484pt x 395.0085pt.
 LaTeX Info: Redefining \. on input line 2104.
 LaTeX Info: Redefining \% on input line 2104.
  [46 <../imagenes/modelo_conceptual_dominio.png (PNG copy)>]
 Underfull \hbox (badness 1082) in paragraph at lines 2142--2142
-\T1/phv/b/n/9 (+20) 02\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-03\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-
+\T1/phv/b/n/9 (+20) 02\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-03\T1/phv/m/n
+/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2144--2144
-\T1/phv/b/n/9 (+20) R01-01\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-08\T1/phv/m/n/9 (+20) ,
+\T1/phv/b/n/9 (+20) R01-01\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-08\T1/phv
+/m/n/9 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2144--2145
-[]|[][]\T1/phv/b/n/9 (+20) CU-05[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) FA-01\T1/phv/m/n/9 (+20) ),
+[]|[][]\T1/phv/b/n/9 (+20) CU-05[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) F
+A-01\T1/phv/m/n/9 (+20) ),
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2144--2145
-[][]\T1/phv/b/n/9 (+20) CU-06[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) EV-04[][]\T1/phv/m/n/9 (+20) ,
+[][]\T1/phv/b/n/9 (+20) CU-06[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) 
+EV-04[][]\T1/phv/m/n/9 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2146--2146
-\T1/phv/b/n/9 (+20) P09-02\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-09\T1/phv/m/n/9 (+20) ,
+\T1/phv/b/n/9 (+20) P09-02\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-09\T1/phv
+/m/n/9 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2146--2146
-[][]\T1/phv/b/n/9 (+20) DOC-46[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-
+[][]\T1/phv/b/n/9 (+20) DOC-46[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20)
+ DOC-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2146--2146
-\T1/phv/b/n/9 (+20) 47[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-48[][]\T1/phv/m/n/9 (+20) ,
+\T1/phv/b/n/9 (+20) 47[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-48[
+][]\T1/phv/m/n/9 (+20) ,
  []
 
 
 Underfull \hbox (badness 6825) in paragraph at lines 2146--2147
-\T1/phv/b/n/9 (+20) 03[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) FA-02\T1/phv/m/n/9 (+20) ), [][]\T1/phv/b/n/9 (+20) EV-
+\T1/phv/b/n/9 (+20) 03[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) FA-02\T1/ph
+v/m/n/9 (+20) ), [][]\T1/phv/b/n/9 (+20) EV-
  []
 
 
@@ -4452,7 +4699,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2150--2150
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2150--2151
-[]|[][]\T1/phv/b/n/9 (+20) CU-01[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) CU-02[][]\T1/phv/m/n/9 (+20) ,
+[]|[][]\T1/phv/b/n/9 (+20) CU-01[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+2
+0) CU-02[][]\T1/phv/m/n/9 (+20) ,
  []
 
 
@@ -4467,52 +4715,62 @@ Underfull \hbox (badness 10000) in paragraph at lines 2154--2154
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2154--2154
-\T1/phv/b/n/9 (+20) E-09\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-46[][]\T1/phv/m/n/9 (+20) ,
+\T1/phv/b/n/9 (+20) E-09\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-46[][
+]\T1/phv/m/n/9 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2156--2156
-\T1/phv/b/n/9 (+20) P09-01\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-03\T1/phv/m/n/9 (+20) ,
+\T1/phv/b/n/9 (+20) P09-01\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-03\T1/phv
+/m/n/9 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2158--2158
-\T1/phv/b/n/9 (+20) R02-03\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-05\T1/phv/m/n/9 (+20) ,
+\T1/phv/b/n/9 (+20) R02-03\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-05\T1/phv
+/m/n/9 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2158--2159
-[]|[][]\T1/phv/b/n/9 (+20) CU-04[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) EV-02b[][]\T1/phv/m/n/9 (+20) ,
+[]|[][]\T1/phv/b/n/9 (+20) CU-04[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+2
+0) EV-02b[][]\T1/phv/m/n/9 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2160--2161
-[]|[][]\T1/phv/b/n/9 (+20) CU-03[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) EX-01\T1/phv/m/n/9 (+20) ),
+[]|[][]\T1/phv/b/n/9 (+20) CU-03[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) E
+X-01\T1/phv/m/n/9 (+20) ),
  []
 
 
 Underfull \hbox (badness 4543) in paragraph at lines 2162--2163
-\T1/phv/b/n/9 (+20) 04[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) EV-12a[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) EV-
+\T1/phv/b/n/9 (+20) 04[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) EV-12a[
+][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) EV-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2164--2165
-[]|[][]\T1/phv/b/n/9 (+20) CU-05[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) EX-01\T1/phv/m/n/9 (+20) ),
+[]|[][]\T1/phv/b/n/9 (+20) CU-05[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) E
+X-01\T1/phv/m/n/9 (+20) ),
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2164--2165
-[][]\T1/phv/b/n/9 (+20) CU-08[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) EX-01\T1/phv/m/n/9 (+20) ),
+[][]\T1/phv/b/n/9 (+20) CU-08[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) EX-0
+1\T1/phv/m/n/9 (+20) ),
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2166--2167
-[]|[][]\T1/phv/b/n/9 (+20) CU-05[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) EX-01\T1/phv/m/n/9 (+20) ),
+[]|[][]\T1/phv/b/n/9 (+20) CU-05[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) E
+X-01\T1/phv/m/n/9 (+20) ),
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2166--2167
-[][]\T1/phv/b/n/9 (+20) CU-09[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) EV-08[][]\T1/phv/m/n/9 (+20) ,
+[][]\T1/phv/b/n/9 (+20) CU-09[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) 
+EV-08[][]\T1/phv/m/n/9 (+20) ,
  []
 
 
@@ -4522,12 +4780,14 @@ Underfull \hbox (badness 10000) in paragraph at lines 2168--2168
 
 
 Underfull \hbox (badness 1082) in paragraph at lines 2170--2170
-\T1/phv/b/n/9 (+20) 01\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-10\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-
+\T1/phv/b/n/9 (+20) 01\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) E-10\T1/phv/m/n
+/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2170--2171
-[]|[][]\T1/phv/b/n/9 (+20) CU-07[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) EV-10[][]\T1/phv/m/n/9 (+20) ,
+[]|[][]\T1/phv/b/n/9 (+20) CU-07[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+2
+0) EV-10[][]\T1/phv/m/n/9 (+20) ,
  []
 
 
@@ -4537,7 +4797,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2172--2172
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2172--2173
-[]|[][]\T1/phv/b/n/9 (+20) CU-01[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) EX-01\T1/phv/m/n/9 (+20) ),
+[]|[][]\T1/phv/b/n/9 (+20) CU-01[][] \T1/phv/m/n/9 (+20) (\T1/phv/b/n/9 (+20) E
+X-01\T1/phv/m/n/9 (+20) ),
  []
 
 
@@ -4547,12 +4808,14 @@ Underfull \hbox (badness 10000) in paragraph at lines 2174--2174
 
 
 Underfull \hbox (badness 2073) in paragraph at lines 2174--2174
-\T1/phv/b/n/9 (+20) 06\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-46[][] \T1/phv/m/n/9 (+20) (p.
+\T1/phv/b/n/9 (+20) 06\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) DOC-46[][] 
+\T1/phv/m/n/9 (+20) (p.
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2176--2177
-[]|[][]\T1/phv/b/n/9 (+20) CU-08[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+20) EV-06[][]\T1/phv/m/n/9 (+20) ,
+[]|[][]\T1/phv/b/n/9 (+20) CU-08[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+2
+0) EV-06[][]\T1/phv/m/n/9 (+20) ,
  []
 
 
@@ -4560,7 +4823,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 2178--2178
 []|[][]\T1/phv/b/n/9 (+20) DOC-47[][] \T1/phv/m/n/9 (+20) (Sec-
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:2179: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 2179.
 LaTeX Info: Redefining \% on input line 2179.
  [47]
@@ -4726,7 +4989,8 @@ Underfull \hbox (badness 1735) in paragraph at lines 2297--2297
 
 
 Underfull \hbox (badness 1735) in paragraph at lines 2297--2297
-\T1/phv/m/n/9 (+20) 2) Con [][]\T1/phv/b/n/9 (+20) ROL-05[][] \T1/phv/m/n/9 (+20) en
+\T1/phv/m/n/9 (+20) 2) Con [][]\T1/phv/b/n/9 (+20) ROL-05[][] \T1/phv/m/n/9 (+2
+0) en
  []
 
 
@@ -4881,7 +5145,8 @@ LaTeX Info: Redefining \. on input line 2307.
 LaTeX Info: Redefining \% on input line 2307.
  [50]
 Underfull \hbox (badness 10000) in paragraph at lines 2345--2345
-[]|\T1/phv/m/n/9 (+20) Desbloqueo de [][]\T1/phv/b/n/9 (+20) EV-09[][] \T1/phv/m/n/9 (+20) (Ta-
+[]|\T1/phv/m/n/9 (+20) Desbloqueo de [][]\T1/phv/b/n/9 (+20) EV-09[][] \T1/phv/
+m/n/9 (+20) (Ta-
  []
 
 
@@ -4894,7 +5159,7 @@ Underfull \hbox (badness 1931) in paragraph at lines 2369--2369
 []|\T1/phv/m/n/9 (+20) Administración de
  []
 
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:2376: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 2376.
 LaTeX Info: Redefining \% on input line 2376.
  [51]
@@ -4904,7 +5169,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2419--2419
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2419--2419
-\T1/phv/b/n/8 (+20) 02 \T1/phv/m/n/8 (+20) (\T1/phv/b/n/8 (+20) FA-01\T1/phv/m/n/8 (+20) ),
+\T1/phv/b/n/8 (+20) 02 \T1/phv/m/n/8 (+20) (\T1/phv/b/n/8 (+20) FA-01\T1/phv/m/
+n/8 (+20) ),
  []
 
 
@@ -4924,7 +5190,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2419--2419
 
 
 Underfull \hbox (badness 2698) in paragraph at lines 2419--2420
-\T1/phv/b/n/8 (+20) 04[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) AA-07[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) AA-12[][]\T1/phv/m/n/8 (+20) ,
+\T1/phv/b/n/8 (+20) 04[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) AA-07[]
+[]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) AA-12[][]\T1/phv/m/n/8 (+20) ,
  []
 
 
@@ -4944,7 +5211,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2423--2423
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2423--2423
-\T1/phv/b/n/8 (+20) 02\T1/phv/m/n/8 (+20) ), \T1/phv/b/n/8 (+20) IN-02\T1/phv/m/n/8 (+20) ,
+\T1/phv/b/n/8 (+20) 02\T1/phv/m/n/8 (+20) ), \T1/phv/b/n/8 (+20) IN-02\T1/phv/m
+/n/8 (+20) ,
  []
 
 
@@ -4954,7 +5222,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2423--2423
 
 
 Underfull \hbox (badness 5637) in paragraph at lines 2423--2423
-[]|[][]\T1/phv/b/n/8 (+20) ROL-03[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) ROL-
+[]|[][]\T1/phv/b/n/8 (+20) ROL-03[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+
+20) ROL-
  []
 
 
@@ -4969,17 +5238,20 @@ Underfull \hbox (badness 10000) in paragraph at lines 2427--2427
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2427--2427
-[]|[][]\T1/phv/b/n/8 (+20) NU-02[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) NU-
+[]|[][]\T1/phv/b/n/8 (+20) NU-02[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+2
+0) NU-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2427--2427
-\T1/phv/b/n/8 (+20) 04[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) NU-07[][]
+\T1/phv/b/n/8 (+20) 04[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) NU-07[]
+[]
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2427--2427
-[]|[][]\T1/phv/b/n/8 (+20) EV-03[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) EV-
+[]|[][]\T1/phv/b/n/8 (+20) EV-03[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+2
+0) EV-
  []
 
 
@@ -4994,17 +5266,20 @@ Underfull \hbox (badness 10000) in paragraph at lines 2431--2431
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2431--2431
-[]|[][]\T1/phv/b/n/8 (+20) NU-02[][] \T1/phv/m/n/8 (+20) (\T1/phv/b/n/8 (+20) FA-
+[]|[][]\T1/phv/b/n/8 (+20) NU-02[][] \T1/phv/m/n/8 (+20) (\T1/phv/b/n/8 (+20) F
+A-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2431--2431
-\T1/phv/b/n/8 (+20) 02\T1/phv/m/n/8 (+20) ), [][]\T1/phv/b/n/8 (+20) NU-05[][]\T1/phv/m/n/8 (+20) ,
+\T1/phv/b/n/8 (+20) 02\T1/phv/m/n/8 (+20) ), [][]\T1/phv/b/n/8 (+20) NU-05[][]\
+T1/phv/m/n/8 (+20) ,
  []
 
 
 Underfull \hbox (badness 5637) in paragraph at lines 2431--2431
-[]|[][]\T1/phv/b/n/8 (+20) ROL-03[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) ROL-
+[]|[][]\T1/phv/b/n/8 (+20) ROL-03[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+
+20) ROL-
  []
 
 
@@ -5024,17 +5299,20 @@ Underfull \hbox (badness 10000) in paragraph at lines 2433--2433
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2433--2433
-[]|[][]\T1/phv/b/n/8 (+20) NU-07[][] \T1/phv/m/n/8 (+20) (\T1/phv/b/n/8 (+20) EX-
+[]|[][]\T1/phv/b/n/8 (+20) NU-07[][] \T1/phv/m/n/8 (+20) (\T1/phv/b/n/8 (+20) E
+X-
  []
 
 
 Underfull \hbox (badness 5637) in paragraph at lines 2433--2433
-[]|[][]\T1/phv/b/n/8 (+20) ROL-04[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) ROL-
+[]|[][]\T1/phv/b/n/8 (+20) ROL-04[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+
+20) ROL-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2433--2433
-[]|[][]\T1/phv/b/n/8 (+20) EV-06[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) EV-
+[]|[][]\T1/phv/b/n/8 (+20) EV-06[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+2
+0) EV-
  []
 
 
@@ -5044,12 +5322,14 @@ Underfull \hbox (badness 10000) in paragraph at lines 2435--2435
 
 
 Underfull \hbox (badness 5637) in paragraph at lines 2435--2435
-[]|[][]\T1/phv/b/n/8 (+20) ROL-05[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) ROL-
+[]|[][]\T1/phv/b/n/8 (+20) ROL-05[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+
+20) ROL-
  []
 
 
 Underfull \hbox (badness 5637) in paragraph at lines 2437--2437
-[]|[][]\T1/phv/b/n/8 (+20) ROL-04[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) ROL-
+[]|[][]\T1/phv/b/n/8 (+20) ROL-04[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+
+20) ROL-
  []
 
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <8> not available
@@ -5061,7 +5341,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 2482--2483
 
 
 Underfull \hbox (badness 3260) in paragraph at lines 2488--2489
-[][]\T1/phv/b/n/9 (+20) DOC-49[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) S2-P01\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) S2-
+[][]\T1/phv/b/n/9 (+20) DOC-49[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) S2-
+P01\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) S2-
  []
 
 
@@ -5086,12 +5367,14 @@ Underfull \hbox (badness 1360) in paragraph at lines 2500--2500
 
 
 Underfull \hbox (badness 6641) in paragraph at lines 2510--2511
-[]|[][]\T1/phv/b/n/9 (+20) DOC-46[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) DE-02\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) RC-
+[]|[][]\T1/phv/b/n/9 (+20) DOC-46[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) 
+DE-02\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) RC-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2522--2523
-[]|[][]\T1/phv/b/n/9 (+20) DOC-47[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) RC-P10-01\T1/phv/m/n/9 (+20) ;
+[]|[][]\T1/phv/b/n/9 (+20) DOC-47[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) 
+RC-P10-01\T1/phv/m/n/9 (+20) ;
  []
 
 
@@ -5106,22 +5389,26 @@ Underfull \hbox (badness 10000) in paragraph at lines 2532--2533
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2532--2533
-\T1/phv/b/n/9 (+20) RC-R01-02\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) S2-P01\T1/phv/m/n/9 (+20) ,
+\T1/phv/b/n/9 (+20) RC-R01-02\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) S2-P01\T
+1/phv/m/n/9 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2534--2535
-[]|[][]\T1/phv/b/n/9 (+20) DOC-47[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) RC-P03-01\T1/phv/m/n/9 (+20) ;
+[]|[][]\T1/phv/b/n/9 (+20) DOC-47[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) 
+RC-P03-01\T1/phv/m/n/9 (+20) ;
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2536--2537
-[]|[][]\T1/phv/b/n/9 (+20) DOC-47[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) RC-P08-01\T1/phv/m/n/9 (+20) ,
+[]|[][]\T1/phv/b/n/9 (+20) DOC-47[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) 
+RC-P08-01\T1/phv/m/n/9 (+20) ,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2540--2541
-[]|[][]\T1/phv/b/n/9 (+20) DOC-46[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) RC-P05-02\T1/phv/m/n/9 (+20) ;
+[]|[][]\T1/phv/b/n/9 (+20) DOC-46[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) 
+RC-P05-02\T1/phv/m/n/9 (+20) ;
  []
 
 
@@ -5146,43 +5433,49 @@ Underfull \hbox (badness 10000) in paragraph at lines 2550--2551
 
 
 Underfull \hbox (badness 1540) in paragraph at lines 2552--2552
-[]|\T1/phv/m/n/9 (+20) Registro de fa-lla o man-te-ni-mien-to de un Equi-po Es-pe-cia-li-za-do con
+[]|\T1/phv/m/n/9 (+20) Registro de fa-lla o man-te-ni-mien-to de un Equi-po Es-
+pe-cia-li-za-do con
  []
 
 
 Underfull \hbox (badness 2573) in paragraph at lines 2552--2552
-\T1/phv/m/n/9 (+20) mar-cas tem-po-ra-les de de-tec-ción y aten-ción (\T1/phv/b/n/9 (+20) ME-04\T1/phv/m/n/9 (+20) ), ges-tión an-te
+\T1/phv/m/n/9 (+20) mar-cas tem-po-ra-les de de-tec-ción y aten-ción (\T1/phv/b
+/n/9 (+20) ME-04\T1/phv/m/n/9 (+20) ), ges-tión an-te
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2556--2557
-[]|[][]\T1/phv/b/n/9 (+20) DOC-47[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) RC-P03-01\T1/phv/m/n/9 (+20) ;
+[]|[][]\T1/phv/b/n/9 (+20) DOC-47[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) 
+RC-P03-01\T1/phv/m/n/9 (+20) ;
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2560--2561
-[]|[][]\T1/phv/b/n/9 (+20) DOC-47[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) RC-P10-
+[]|[][]\T1/phv/b/n/9 (+20) DOC-47[][]\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) 
+RC-P10-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 2560--2561
-\T1/phv/b/n/9 (+20) 02\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) S2-P07\T1/phv/m/n/9 (+20) , \T1/phv/b/n/9 (+20) S2-P08\T1/phv/m/n/9 (+20) ;
+\T1/phv/b/n/9 (+20) 02\T1/phv/m/n/9 (+20) ; \T1/phv/b/n/9 (+20) S2-P07\T1/phv/m
+/n/9 (+20) , \T1/phv/b/n/9 (+20) S2-P08\T1/phv/m/n/9 (+20) ;
  []
 
 LaTeX Info: Redefining \. on input line 2565.
 LaTeX Info: Redefining \% on input line 2565.
 [52]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:2565: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 2565.
 LaTeX Info: Redefining \% on input line 2565.
  [53]
-c:/Users/ibane/TercerSemestre/Requisitos/Pro/ProyectoRequisitos/versionStuart/dru/DRUversionStuart.tex:2565: ignored error: Infinite glue shrinkage found in box being split
+ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 2565.
 LaTeX Info: Redefining \% on input line 2565.
  [54]
 LaTeX Info: Redefining \. on input line 2567.
 LaTeX Info: Redefining \% on input line 2567.
- [55] (DRUversionStuart.aux
+ [55]
+(DRUversionStuart.aux
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
 )
@@ -5194,15 +5487,28 @@ Package rerunfilecheck Info: File `DRUversionStuart.out' has not changed.
 (rerunfilecheck)             Checksum: 2AA993FC56F3C6CAF932FE7C6EE5D3E8;5666.
  ) 
 Here is how much of TeX's memory you used:
- 20397 strings out of 467871
- 327919 string characters out of 5418376
- 1096077 words of memory out of 5000000
+ 20395 strings out of 467871
+ 327673 string characters out of 5418376
+ 1096041 words of memory out of 5000000
  47762 multiletter control sequences out of 15000+600000
  749084 words of font info for 771 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 76i,13n,83p,2532b,820s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrro8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRUversionStuart.pdf (56 pages, 1500128 bytes).
+ 76i,13n,83p,2452b,820s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmmi7.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsf
+onts/cm/cmr7.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/amsfonts/cm/cmr9.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/ibane/AppData/Local/Programs
+/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/ibane/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/ibane/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/ibane/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrro8a.pfb><C:/Users/ibane/A
+ppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/iban
+e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/
+ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Use
+rs/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on DRUversionStuart.pdf (56 pages, 1499374 bytes).
 PDF statistics:
  2304 PDF objects out of 2487 (max. 8388607)
  216 named destinations out of 1000 (max. 500000)

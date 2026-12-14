@@ -37,10 +37,10 @@
 \contentsline {subsection}{\numberline {7.2}Validación}{21}{subsection.7.2}%
 \contentsline {subsubsection}{\numberline {7.2.1}Prototipo de Baja Fidelidad y Guion de Evaluación}{21}{subsubsection.7.2.1}%
 \contentsline {subsubsection}{\numberline {7.2.2}Recorrido Paso a Paso de CU-01 frente a los Requisitos de Software}{24}{subsubsection.7.2.2}%
-\contentsline {subsubsection}{\numberline {7.2.3}Registro de Observaciones de Validación con Interesados}{24}{subsubsection.7.2.3}%
-\contentsline {section}{\numberline {8}Asuntos Abiertos y Gestión de Cambios}{25}{section.8}%
-\contentsline {subsection}{\numberline {8.1}Asuntos Abiertos}{25}{subsection.8.1}%
+\contentsline {subsubsection}{\numberline {7.2.3}Registro de Observaciones de Validación con Interesados}{25}{subsubsection.7.2.3}%
+\contentsline {section}{\numberline {8}Asuntos Abiertos y Gestión de Cambios}{26}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Asuntos Abiertos}{26}{subsection.8.1}%
 \contentsline {subsection}{\numberline {8.2}Gobierno de Línea Base y Control de Cambios}{27}{subsection.8.2}%
-\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{27}{appendix.Alph1}%
-\contentsline {section}{\numberline {B}Catálogo Maestro de Reglas de Negocio y Tablas de Decisión}{29}{appendix.Alph2}%
-\contentsline {section}{\numberline {C}Matriz de Trazabilidad Bidireccional Completa}{32}{appendix.Alph3}%
+\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{28}{appendix.Alph1}%
+\contentsline {section}{\numberline {B}Catálogo Maestro de Reglas de Negocio y Tablas de Decisión}{30}{appendix.Alph2}%
+\contentsline {section}{\numberline {C}Matriz de Trazabilidad Bidireccional Completa}{33}{appendix.Alph3}%
