@@ -4,16 +4,26 @@
 \contentsline {subsection}{\numberline {1.1}Propósito y Relación con el DRN}{4}{subsection.1.1}%
 \contentsline {subsection}{\numberline {1.2}Convenciones}{4}{subsection.1.2}%
 \contentsline {subsection}{\numberline {1.3}Referencias}{5}{subsection.1.3}%
-\contentsline {section}{\numberline {2}Modelo de Casos de Uso}{5}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Clases de usuario}{5}{subsection.2.1}%
+\contentsline {section}{\numberline {2}Modelo de Casos de Uso}{6}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Clases de usuario}{6}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Diagrama de casos de uso}{11}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Descripción de cada caso}{13}{subsection.2.3}%
-\contentsline {section}{\numberline {3}Eventos y Tabla Evento-Respuesta}{29}{section.3}%
-\contentsline {section}{\numberline {4}Información y Reglas de Negocio}{32}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Datos que usan los casos de uso}{32}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Catálogo de reglas}{43}{subsection.4.2}%
-\contentsline {section}{\numberline {5}Necesidades de calidad observables}{46}{section.5}%
-\contentsline {section}{\numberline {6}Asuntos abiertos y trazabilidad}{48}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Asuntos abiertos}{48}{subsection.6.1}%
-\contentsline {subsection}{\numberline {6.2}Matriz de trazabilidad del DRU}{49}{subsection.6.2}%
-\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{49}{appendix.Alph1}%
+\contentsline {subsection}{\numberline {2.3}Descripción de cada caso}{14}{subsection.2.3}%
+\contentsline {subsubsection}{\numberline {2.3.1}CU-01: Solicitar ajuste razonable}{14}{subsubsection.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.3.2}CU-02: Solicitar apoyo docente}{16}{subsubsection.2.3.2}%
+\contentsline {subsubsection}{\numberline {2.3.3}CU-03: Validar solicitud}{18}{subsubsection.2.3.3}%
+\contentsline {subsubsection}{\numberline {2.3.4}CU-04: Delegar solicitud}{20}{subsubsection.2.3.4}%
+\contentsline {subsubsection}{\numberline {2.3.5}CU-05: Elaborar material adaptado}{22}{subsubsection.2.3.5}%
+\contentsline {subsubsection}{\numberline {2.3.6}CU-06: Revisar material adaptado}{24}{subsubsection.2.3.6}%
+\contentsline {subsubsection}{\numberline {2.3.7}CU-07: Dar continuidad intersemestral}{26}{subsubsection.2.3.7}%
+\contentsline {subsubsection}{\numberline {2.3.8}CU-08: Registrar uso presencial}{28}{subsubsection.2.3.8}%
+\contentsline {subsubsection}{\numberline {2.3.9}CU-09: Gestionar contingencia técnica}{30}{subsubsection.2.3.9}%
+\contentsline {subsubsection}{\numberline {2.3.10}CU-10: Generar concentrado estadístico}{32}{subsubsection.2.3.10}%
+\contentsline {section}{\numberline {3}Eventos y Tabla Evento-Respuesta}{34}{section.3}%
+\contentsline {section}{\numberline {4}Información y Reglas de Negocio}{37}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Datos que usan los casos de uso}{37}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Catálogo de reglas}{47}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Necesidades de calidad observables}{49}{section.5}%
+\contentsline {section}{\numberline {6}Asuntos abiertos y trazabilidad}{51}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Asuntos abiertos}{51}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Matriz de trazabilidad del DRU}{52}{subsection.6.2}%
+\contentsline {section}{\numberline {A}Glosario de Términos del Dominio}{52}{appendix.Alph1}%

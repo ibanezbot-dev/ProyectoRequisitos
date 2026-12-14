@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  11 DEC 2026 00:48
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.3.25)  13 DEC 2026 17:59
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1001,12 +1001,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 526--527
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 528--528
-\T1/phv/m/n/8 (+20) FA-02, FA-
+\T1/phv/m/n/8 (+20) EX-02, FA-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 528--528
-\T1/phv/m/n/8 (+20) 04; [][]\T1/phv/b/n/8 (+20) RN-04[][]\T1/phv/m/n/8 (+20) ,
+\T1/phv/m/n/8 (+20) 02; [][]\T1/phv/b/n/8 (+20) RN-04[][]\T1/phv/m/n/8 (+20) ,
  []
 
 
@@ -1041,7 +1041,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 530--530
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 530--530
-\T1/phv/m/n/8 (+20) 03 (EV-11);
+\T1/phv/m/n/8 (+20) 01 (EV-11);
  []
 
 
@@ -1096,12 +1096,12 @@ Underfull \hbox (badness 8000) in paragraph at lines 536--536
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 538--538
-[]|\T1/phv/m/n/8 (+20) CU-01 FA-
+[]|\T1/phv/m/n/8 (+20) CU-01 EX-
  []
 
 
 Underfull \hbox (badness 5578) in paragraph at lines 538--538
-\T1/phv/m/n/8 (+20) 05; [][]\T1/phv/b/n/8 (+20) RN-02a[][]\T1/phv/m/n/8 (+20) ;
+\T1/phv/m/n/8 (+20) 03; [][]\T1/phv/b/n/8 (+20) RN-02a[][]\T1/phv/m/n/8 (+20) ;
 
  []
 
@@ -1149,6 +1149,17 @@ Underfull \hbox (badness 1194) in paragraph at lines 579--579
  []
 
 
+Underfull \hbox (badness 10000) in paragraph at lines 581--581
+\T1/phv/m/n/8 (+20) EX-01; [][]\T1/phv/b/n/8 (+20) RN-
+ []
+
+
+Underfull \hbox (badness 5592) in paragraph at lines 581--581
+\T1/phv/b/n/8 (+20) 04[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) RN-09a[
+][]\T1/phv/m/n/8 (+20) ;
+ []
+
+
 Underfull \hbox (badness 10000) in paragraph at lines 581--582
 []|\T1/phv/m/n/8 (+20) Con des-
  []
@@ -1175,7 +1186,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 581--582
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 583--583
-\T1/phv/m/n/8 (+20) FA-03; [][]\T1/phv/b/n/8 (+20) RN-
+\T1/phv/m/n/8 (+20) EX-02; [][]\T1/phv/b/n/8 (+20) RN-
  []
 
 
@@ -1189,9 +1200,18 @@ Underfull \hbox (badness 10000) in paragraph at lines 583--583
  []
 
 
-Underfull \hbox (badness 1430) in paragraph at lines 622--622
-[][]\T1/phv/b/n/8 (+20) RN-06[][]\T1/phv/m/n/8 (+20) ; [][]\T1/phv/b/n/8 (+20) 
-VAL-
+Underfull \hbox (badness 10000) in paragraph at lines 622--622
+[]|\T1/phv/m/n/8 (+20) CU-03 EX-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 622--622
+\T1/phv/m/n/8 (+20) 01; [][]\T1/phv/b/n/8 (+20) RN-06[][]\T1/phv/m/n/8 (+20) ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 622--622
+[][]\T1/phv/b/n/8 (+20) RN-09a[][]\T1/phv/m/n/8 (+20) ;
  []
 
 
@@ -1313,6 +1333,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 630--631
 LaTeX Info: Redefining \. on input line 631.
 LaTeX Info: Redefining \% on input line 631.
 [7]
+Underfull \hbox (badness 1430) in paragraph at lines 669--669
+[][]\T1/phv/b/n/8 (+20) RN-05[][]\T1/phv/m/n/8 (+20) ; [][]\T1/phv/b/n/8 (+20) 
+VAL-
+ []
+
+
 Underfull \hbox (badness 10000) in paragraph at lines 669--670
 []|\T1/phv/m/n/8 (+20) Validado
  []
@@ -1355,6 +1381,11 @@ Underfull \hbox (badness 10000) in paragraph at lines 671--672
  []
 
 
+Underfull \hbox (badness 4193) in paragraph at lines 673--673
+\T1/phv/m/n/8 (+20) 02, POS-01,
+ []
+
+
 Underfull \hbox (badness 4518) in paragraph at lines 673--673
 \T1/phv/m/n/8 (+20) De-ci-de: ROL-
  []
@@ -1367,8 +1398,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 673--674
 LaTeX Info: Redefining \. on input line 674.
 LaTeX Info: Redefining \% on input line 674.
 [8]
-Underfull \hbox (badness 1412) in paragraph at lines 712--712
-\T1/phv/m/n/8 (+20) POS-01; EV-
+Underfull \hbox (badness 3088) in paragraph at lines 712--712
+\T1/phv/m/n/8 (+20) 03, POS-01;
  []
 
 
@@ -1429,9 +1460,30 @@ Underfull \hbox (badness 10000) in paragraph at lines 755--756
  []
 
 
-Underfull \hbox (badness 4242) in paragraph at lines 757--757
-\T1/phv/b/n/8 (+20) 01b[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) RN-07[
-][]\T1/phv/m/n/8 (+20) ;
+Underfull \hbox (badness 2111) in paragraph at lines 757--757
+\T1/phv/m/n/8 (+20) FA-01, POS-
+ []
+
+
+Underfull \hbox (badness 3088) in paragraph at lines 757--757
+\T1/phv/m/n/8 (+20) 01, POS-02;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 757--757
+[][]\T1/phv/b/n/8 (+20) RN-01b[][]\T1/phv/m/n/8 (+20) ,
+ []
+
+
+Underfull \hbox (badness 1430) in paragraph at lines 757--757
+[][]\T1/phv/b/n/8 (+20) RN-07[][]\T1/phv/m/n/8 (+20) ; [][]\T1/phv/b/n/8 (+20) 
+VAL-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 757--757
+\T1/phv/b/n/8 (+20) 05[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) VAL-06[
+][]\T1/phv/m/n/8 (+20) ,
  []
 
 
@@ -1509,7 +1561,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 798--799
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 800--800
-\T1/phv/m/n/8 (+20) 7, POS-01,
+\T1/phv/m/n/8 (+20) 8, POS-01,
  []
 
 
@@ -1559,13 +1611,13 @@ Underfull \hbox (badness 10000) in paragraph at lines 802--802
  []
 
 
-Underfull \hbox (badness 1019) in paragraph at lines 802--802
-\T1/phv/m/n/8 (+20) (ext. CU-01);
+Underfull \hbox (badness 1571) in paragraph at lines 802--802
+\T1/phv/m/n/8 (+20) (ext. CU-01),
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 802--802
-[][]\T1/phv/b/n/8 (+20) RN-01a[][]\T1/phv/m/n/8 (+20) ,
+\T1/phv/m/n/8 (+20) EX-01; [][]\T1/phv/b/n/8 (+20) RN-
  []
 
 
@@ -1593,11 +1645,18 @@ Underfull \hbox (badness 10000) in paragraph at lines 802--803
 \T1/phv/m/n/8 (+20) ([][]\T1/phv/b/n/8 (+20) VAL-08[][]\T1/phv/m/n/8 (+20) ;
  []
 
-LaTeX Info: Redefining \. on input line 806.
-LaTeX Info: Redefining \% on input line 806.
-[10]
+ignored error: Infinite glue shrinkage found in box being split
+LaTeX Info: Redefining \. on input line 803.
+LaTeX Info: Redefining \% on input line 803.
+ [10]
 Underfull \hbox (badness 3646) in paragraph at lines 841--841
 []|\T1/phv/m/n/8 (+20) CU-08 PRE-
+ []
+
+
+Underfull \hbox (badness 7186) in paragraph at lines 841--841
+\T1/phv/m/n/8 (+20) 02; [][]\T1/phv/b/n/8 (+20) RN-10a[][]\T1/phv/m/n/8 (+20) ,
+
  []
 
 
@@ -1636,14 +1695,21 @@ Underfull \hbox (badness 1019) in paragraph at lines 847--847
 \T1/phv/m/n/8 (+20) (ext. CU-09);
  []
 
-
+LaTeX Info: Redefining \. on input line 851.
+LaTeX Info: Redefining \% on input line 851.
+[11]
 Underfull \hbox (badness 3646) in paragraph at lines 886--886
 []|\T1/phv/m/n/8 (+20) CU-09 PRE-
  []
 
 
-Underfull \hbox (badness 6775) in paragraph at lines 886--886
-\T1/phv/m/n/8 (+20) 02, p. 1--3;
+Underfull \hbox (badness 7649) in paragraph at lines 886--886
+\T1/phv/m/n/8 (+20) 01, p. 1--3,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 886--886
+\T1/phv/m/n/8 (+20) EX-01; [][]\T1/phv/b/n/8 (+20) RN-
  []
 
 
@@ -1662,8 +1728,8 @@ Underfull \hbox (badness 4518) in paragraph at lines 888--888
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 890--890
-\T1/phv/m/n/8 (+20) 7, POS-01,
+Underfull \hbox (badness 3088) in paragraph at lines 890--890
+\T1/phv/m/n/8 (+20) 01, POS-02;
  []
 
 
@@ -1689,11 +1755,6 @@ Underfull \hbox (badness 10000) in paragraph at lines 890--891
 
 Underfull \hbox (badness 10000) in paragraph at lines 890--891
 \T1/phv/m/n/8 (+20) ([][]\T1/phv/b/n/8 (+20) VAL-09[][]\T1/phv/m/n/8 (+20) ;
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 892--892
-\T1/phv/m/n/8 (+20) POS-01,
  []
 
 
@@ -1726,10 +1787,17 @@ Underfull \hbox (badness 10000) in paragraph at lines 892--893
 \T1/phv/m/n/8 (+20) ([][]\T1/phv/b/n/8 (+20) AA-03[][]\T1/phv/m/n/8 (+20) ,
  []
 
-ignored error: Infinite glue shrinkage found in box being split
-LaTeX Info: Redefining \. on input line 893.
-LaTeX Info: Redefining \% on input line 893.
- [11]
+
+Underfull \hbox (badness 10000) in paragraph at lines 931--931
+\T1/phv/m/n/8 (+20) 6, EX-01,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 931--931
+\T1/phv/m/n/8 (+20) POS-01;
+ []
+
+
 Underfull \hbox (badness 10000) in paragraph at lines 931--931
 \T1/phv/b/n/8 (+20) 07[][]\T1/phv/m/n/8 (+20) ; [][]\T1/phv/b/n/8 (+20) PC-01[]
 []\T1/phv/m/n/8 (+20) ;
@@ -1822,11 +1890,10 @@ Underfull \hbox (badness 10000) in paragraph at lines 935--936
 \T1/phv/m/n/8 (+20) ([][]\T1/phv/b/n/8 (+20) VAL-10[][]\T1/phv/m/n/8 (+20) ;
  []
 
-ignored error: Infinite glue shrinkage found in box being split
 LaTeX Info: Redefining \. on input line 936.
 LaTeX Info: Redefining \% on input line 936.
- [12]
-<../imagenes/modelo_conceptual_dominio.png, id=598, 3276.24pt x 2634.84375pt>
+[12]
+<../imagenes/modelo_conceptual_dominio.png, id=596, 3276.24pt x 2634.84375pt>
 File: ../imagenes/modelo_conceptual_dominio.png Graphic file (type png)
 <use ../imagenes/modelo_conceptual_dominio.png>
 Package pdftex.def Info: ../imagenes/modelo_conceptual_dominio.png  used on inp
@@ -1846,7 +1913,7 @@ Underfull \hbox (badness 1137) in paragraph at lines 984--984
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 984--984
-[]|\T1/phv/m/n/10 (+20) CU-01 (FA-03),
+[]|\T1/phv/m/n/10 (+20) CU-01 (FA-01),
  []
 
 LaTeX Info: Redefining \. on input line 988.
@@ -1859,11 +1926,6 @@ Underfull \hbox (badness 2717) in paragraph at lines 1025--1026
 
 Underfull \hbox (badness 10000) in paragraph at lines 1027--1027
 []|\T1/phv/b/n/8 (+20) Aceptación de
- []
-
-
-Underfull \hbox (badness 2418) in paragraph at lines 1027--1028
-[]|\T1/phv/m/n/8 (+20) CU-01 p. 1; [][]\T1/phv/b/n/8 (+20) RN-
  []
 
 
@@ -2016,7 +2078,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
-\T1/phv/m/n/8 (+20) (FA-03), CU-07;
+\T1/phv/m/n/8 (+20) (FA-01), CU-07;
  []
 
 
@@ -2148,11 +2210,6 @@ Underfull \hbox (badness 8000) in paragraph at lines 1095--1096
  []
 
 
-Underfull \hbox (badness 2418) in paragraph at lines 1097--1098
-[]|\T1/phv/m/n/8 (+20) CU-05 p. 3; CU-
- []
-
-
 Underfull \hbox (badness 1394) in paragraph at lines 1097--1098
 \T1/phv/m/n/8 (+20) 09 FA-01; [][]\T1/phv/b/n/8 (+20) RS-05-
  []
@@ -2212,6 +2269,12 @@ Underfull \hbox (badness 3525) in paragraph at lines 1109--1110
 
 Underfull \hbox (badness 1389) in paragraph at lines 1111--1111
 \T1/phv/m/n/8 (+20) ^^P  Cor-te se-mes-tral acu-mu-la-do (EV-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1111--1112
+\T1/phv/b/n/8 (+20) 10-01[][]\T1/phv/m/n/8 (+20) , [][]\T1/phv/b/n/8 (+20) RS-1
+0-03[][]\T1/phv/m/n/8 (+20) ;
  []
 
 
@@ -2312,16 +2375,6 @@ Underfull \hbox (badness 7099) in paragraph at lines 1204--1205
 
 Underfull \hbox (badness 2689) in paragraph at lines 1206--1206
 \T1/phv/m/n/8 (+20) y um-bral de aler-ta pre-
- []
-
-
-Underfull \hbox (badness 1048) in paragraph at lines 1206--1206
-\T1/phv/m/n/8 (+20) ce-na-mien-to ---p.ej., 80$ $%
- []
-
-
-Underfull \hbox (badness 1122) in paragraph at lines 1206--1206
-\T1/phv/m/n/8 (+20) de ca-pa-ci-dad asignada---
  []
 
 
@@ -2741,7 +2794,7 @@ LaTeX Info: Redefining \. on input line 1368.
 LaTeX Info: Redefining \% on input line 1368.
  [23 <../imagenes/PantallaCU-05.png> <../imagenes/PantallaCU-07CU-03.png>]
 Underfull \hbox (badness 1515) in paragraph at lines 1405--1405
-[][]\T1/phv/b/n/8 (+20) RS-01-02[][]\T1/phv/m/n/8 (+20) ; FA-03:
+[][]\T1/phv/b/n/8 (+20) RS-01-02[][]\T1/phv/m/n/8 (+20) ; FA-01:
  []
 
 
@@ -3217,13 +3270,9 @@ Underfull \hbox (badness 2903) in paragraph at lines 1758--1758
  []
 
 
-Underfull \hbox (badness 1708) in paragraph at lines 1758--1759
-[]|\T1/phv/m/n/9 (+20) CU-05, CU-08 (FA-
- []
-
-
-Underfull \hbox (badness 1005) in paragraph at lines 1758--1759
-\T1/phv/m/n/9 (+20) 02), CU-09; [][]\T1/phv/b/n/9 (+20) RS-05-
+Underfull \hbox (badness 1264) in paragraph at lines 1758--1759
+[][]\T1/phv/b/n/9 (+20) RS-09-01[][] \T1/phv/m/n/9 (+20) a [][]\T1/phv/b/n/9 (+
+20) RS-09-
  []
 
 
@@ -3232,8 +3281,32 @@ Underfull \hbox (badness 2903) in paragraph at lines 1760--1760
  []
 
 
-Underfull \hbox (badness 1009) in paragraph at lines 1760--1761
-[]|\T1/phv/m/n/9 (+20) CU-05, CU-09; [][]\T1/phv/b/n/9 (+20) RS-
+Underfull \hbox (badness 10000) in paragraph at lines 1760--1761
+[]|\T1/phv/m/n/9 (+20) CU-05 (EX-01),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1760--1761
+\T1/phv/m/n/9 (+20) CU-09; [][]\T1/phv/b/n/9 (+20) RS-05-02[][]\T1/phv/m/n/9 (+
+20) ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1760--1761
+[][]\T1/phv/b/n/9 (+20) RS-09-03[][]\T1/phv/m/n/9 (+20) , [][]\T1/phv/b/n/9 (+2
+0) RS-09-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1760--1761
+\T1/phv/b/n/9 (+20) 04[][]\T1/phv/m/n/9 (+20) ; [][]\T1/phv/b/n/9 (+20) RNF-MAN
+-01[][]\T1/phv/m/n/9 (+20) ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1760--1761
+[][]\T1/phv/b/n/9 (+20) VAL-09[][] \T1/phv/m/n/9 (+20) ([][]\T1/phv/b/n/9 (+20)
+ AA-03[][]\T1/phv/m/n/9 (+20) ,
  []
 
 
@@ -3252,8 +3325,14 @@ Underfull \hbox (badness 10000) in paragraph at lines 1762--1762
  []
 
 
-Underfull \hbox (badness 1546) in paragraph at lines 1762--1763
-\T1/phv/m/n/9 (+20) 03 (FA-04), CU-07;
+Underfull \hbox (badness 2698) in paragraph at lines 1762--1763
+\T1/phv/m/n/9 (+20) 03 (FA-03, EX-01),
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1762--1763
+\T1/phv/m/n/9 (+20) CU-07; [][]\T1/phv/b/n/9 (+20) RS-01-04[][]\T1/phv/m/n/9 (+
+20) ,
  []
 
 
@@ -3374,7 +3453,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 1889--1889
 
 
 Underfull \hbox (badness 1968) in paragraph at lines 1893--1893
-[]|\T1/phv/m/n/8 (+20) CU-01 FA-03 (EV-
+[]|\T1/phv/m/n/8 (+20) CU-01 FA-01 (EV-
  []
 
 
@@ -3446,8 +3525,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 1916--1916
  []
 
 
-Underfull \hbox (badness 1968) in paragraph at lines 1918--1918
-[]|\T1/phv/m/n/8 (+20) CU-06 FA-01 (EV-
+Underfull \hbox (badness 1199) in paragraph at lines 1918--1918
+[]|\T1/phv/m/n/8 (+20) CU-06 EX-01 (EV-
  []
 
 
@@ -3509,7 +3588,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 1929--1929
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 1929--1929
-[]|\T1/phv/m/n/8 (+20) CU-08 FA-02
+[]|\T1/phv/m/n/8 (+20) CU-08 EX-01
  []
 
 
@@ -3668,13 +3747,13 @@ Package rerunfilecheck Info: File `DRSversionStuart.out' has not changed.
 (rerunfilecheck)             Checksum: 37F038162D489B7AA04BDE80C564DB72;9327.
  ) 
 Here is how much of TeX's memory you used:
- 20355 strings out of 467871
- 327127 string characters out of 5418376
- 953467 words of memory out of 5000000
+ 20358 strings out of 467871
+ 327154 string characters out of 5418376
+ 953280 words of memory out of 5000000
  47789 multiletter control sequences out of 15000+600000
- 743462 words of font info for 777 fonts, out of 8000000 for 9000
+ 743587 words of font info for 779 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 76i,13n,83p,1721b,793s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 76i,13n,83p,1705b,793s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
 cmmi8.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsf
 onts/cm/cmr8.pfb><C:/Users/ibane/AppData/Local/Programs/MiKTeX/fonts/type1/publ
@@ -3685,9 +3764,9 @@ eX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/ibane/AppData/Local/Programs/M
 iKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/ibane/AppData/Local/Progra
 ms/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/ibane/AppData/Local/Pro
 grams/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on DRSversionStuart.pdf (34 pages, 1316010 bytes).
+Output written on DRSversionStuart.pdf (34 pages, 1311825 bytes).
 PDF statistics:
- 1847 PDF objects out of 2073 (max. 8388607)
+ 1846 PDF objects out of 2073 (max. 8388607)
  129 named destinations out of 1000 (max. 500000)
  106375 words of extra memory for PDF output out of 106986 (max. 10000000)
 

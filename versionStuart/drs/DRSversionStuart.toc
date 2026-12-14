@@ -20,7 +20,7 @@
 \contentsline {subsection}{\numberline {3.6}CU-06: Revisar material adaptado}{9}{subsection.3.6}%
 \contentsline {subsection}{\numberline {3.7}CU-07: Dar continuidad intersemestral}{10}{subsection.3.7}%
 \contentsline {subsection}{\numberline {3.8}CU-08: Registrar uso presencial}{11}{subsection.3.8}%
-\contentsline {subsection}{\numberline {3.9}CU-09: Gestionar contingencia técnica}{11}{subsection.3.9}%
+\contentsline {subsection}{\numberline {3.9}CU-09: Gestionar contingencia técnica}{12}{subsection.3.9}%
 \contentsline {subsection}{\numberline {3.10}CU-10: Generar concentrado estadístico}{12}{subsection.3.10}%
 \contentsline {section}{\numberline {4}Requisitos de Datos}{13}{section.4}%
 \contentsline {subsection}{\numberline {4.1}Modelo de Datos}{13}{subsection.4.1}%

@@ -1,0 +1,466 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- PREÁMBULO HOMOLOGADO CON LA LÍNEA BASE STUART (DRN, DRU, DRS, SC-01) ---
+\usepackage[a4paper, margin=1.5cm, headheight=24pt]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish, es-nodecimaldot]{babel}
+\usepackage{helvet}
+\usepackage{courier}
+\renewcommand{\familydefault}{\sfdefault}
+\AtBeginDocument{\renewcommand{\tablename}{Tabla}}
+
+\usepackage{enumitem}
+\setlist[itemize]{label=-, noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
+\setlist[enumerate]{noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
+
+% --- PAQUETES DE TIPOGRAFÍA, TABLAS Y FORMATO ---
+\usepackage[spanish=mexican]{csquotes}
+\usepackage{microtype}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage[table]{xcolor}
+\usepackage{ragged2e}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{longtable}
+\setlength{\LTleft}{0pt plus 1fill}
+\setlength{\LTright}{0pt plus 1fill}
+\setlength{\LTcapwidth}{\textwidth}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{mdframed}
+\usepackage{caption}
+\usepackage{float}
+\setlength{\emergencystretch}{3em}
+
+% --- COLORES CORPORATIVOS (HOMOLOGADOS CON DRN, DRU, DRS Y SC-01) ---
+\definecolor{primary}{RGB}{31, 78, 121}       % Azul Corporativo Principal
+\definecolor{secondary}{RGB}{89, 89, 89}      % Gris Oscuro
+\definecolor{accent}{RGB}{192, 0, 0}          % Rojo Énfasis / Rechazado
+\definecolor{rejectbg}{RGB}{253, 242, 242}    % Fondo Suave de Rechazo
+\definecolor{rejectborder}{RGB}{192, 0, 0}    % Borde Caja Rechazado
+\definecolor{approved}{RGB}{27, 94, 32}       % Verde Aprobado
+\definecolor{lightbg}{RGB}{245, 247, 250}     % Fondo Claro
+\definecolor{boxborder}{RGB}{180, 200, 220}   % Borde Caja
+\definecolor{tablebg}{RGB}{235, 242, 250}     % Fondo Encabezados Tablas
+
+% --- ENCABEZADOS Y PIES DE PÁGINA ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\parbox[b]{0.54\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Solicitud de Cambio SC-02 (Rechazada) --- Línea Base Versión Stuart}}}
+\fancyhead[R]{\parbox[b]{0.42\textwidth}{\raggedleft\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% --- ESTILO DE TÍTULOS ---
+\titleformat{\section}
+  {\color{primary}\normalfont\Large\bfseries}
+  {\thesection}{1em}{}
+  [\color{primary}\titlerule]
+
+\titleformat{\subsection}
+  {\color{primary}\normalfont\large\bfseries}
+  {\thesubsection}{1em}{}
+
+\titleformat{\subsubsection}
+  {\color{secondary}\normalfont\bfseries}
+  {\thesubsubsection}{1em}{}
+
+% --- CAJAS DE DICTAMEN / NOTA METODOLÓGICA ---
+\newmdenv[
+    backgroundcolor=lightbg,
+    linecolor=boxborder,
+    linewidth=0.8pt,
+    roundcorner=4pt,
+    innerleftmargin=12pt,
+    innerrightmargin=12pt,
+    innertopmargin=8pt,
+    innerbottommargin=8pt
+]{nota}
+
+\newmdenv[
+    backgroundcolor=rejectbg,
+    linecolor=rejectborder,
+    linewidth=1.0pt,
+    roundcorner=4pt,
+    innerleftmargin=12pt,
+    innerrightmargin=12pt,
+    innertopmargin=8pt,
+    innerbottommargin=8pt
+]{dictamenrechazo}
+
+% --- ENLACES Y METADATOS (SIEMPRE AL FINAL DEL PREÁMBULO) ---
+\usepackage[
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    citecolor=primary,
+    pdftitle={SC-02 Petición de Cambios (Rechazada) - División de CU-08 y CU-09},
+    pdfauthor={Equipo 7 - Requisitos de Software UV FEI}
+]{hyperref}
+\urlstyle{tt}
+\makeatletter
+\g@addto@macro{\UrlBreaks}{\UrlOrds\do\_\do\/\do\-\do\.}
+\makeatother
+
+% --- OPTIMIZACIÓN DE PAGINACIÓN Y FLOTANTES ---
+\setlength{\LTpre}{4pt plus 1pt minus 1pt}
+\setlength{\LTpost}{4pt plus 1pt minus 1pt}
+\setlength{\defaultaddspace}{0.22em}
+\titlespacing*{\section}{0pt}{8pt plus 2pt minus 2pt}{4pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 2pt}{4pt plus 1pt}
+\titlespacing*{\subsubsection}{0pt}{6pt plus 2pt minus 1pt}{3pt plus 1pt}
+\captionsetup{skip=4pt, belowskip=2pt}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.70}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\makeatletter
+\newcommand{\flushfloats}{\ifx\@deferlist\@empty\else\clearpage\fi}
+\makeatother
+
+\begin{document}
+\hypersetup{pageanchor=false}
+
+% =========================================================================
+% PORTADA DEL DOCUMENTO
+% =========================================================================
+\begin{titlepage}
+    \centering
+    \vspace*{0.5cm}
+    {\huge \bfseries \color{primary} Solicitud de Cambio sobre Línea Base (SC-02)}\\[0.4cm]
+    \rule{\linewidth}{1.8pt}\\[0.8cm]
+
+    {\LARGE \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}}\\[0.4cm]
+    {\large \textit{Propuesta de Descomposición de CU-08 y CU-09 por Prueba de Sesión Continua}}\\[1.0cm]
+
+    \begin{dictamenrechazo}
+        \centering
+        {\large \bfseries \color{accent} DICTAMEN DEL COMITÉ DE CONTROL DE CAMBIOS (CCB): RECHAZADO}\\[4pt]
+        \small\textit{Estado en ciclo de vida (DRS Sec.~8.2):} \\
+        \textbf{Propuesto} $\rightarrow$ \textbf{Evaluado} $\rightarrow$ \textbf{\textcolor{accent}{Rechazado y Cerrado sin Implementación (13/12/2026)}}\\[4pt]
+        \footnotesize\textit{Motivo principal: Alto riesgo de regresión documental y visual (209 referencias directas y 5--6 diagramas afectados) frente a un beneficio funcional nulo sobre la Línea Base Versión Stuart vigente.}
+    \end{dictamenrechazo}
+
+    \vfill
+
+    \begin{tabular}{ll}
+        \textbf{Identificador de Cambio:} & \textbf{SC-02} \\
+        \textbf{Línea Base Evaluada (Inalterada):} & \textbf{Versión Stuart (vigente desde 04/12/2026)} \\
+        \textbf{Solicitud Previa de Referencia:} & SC-01 (Aprobada y Verificada el 07/12/2026) \\
+        \textbf{Integrantes del Equipo:} & Emilio Brito Zeferino \\
+                                         & Ahmed Yamil García Ibáñez \\
+                                         & Germán Uriel Marcial Carrasco \\
+        \textbf{Equipo / Experiencia Educativa:} & Equipo 7 --- Requisitos de Software (NRC 30998, FEI -- UV) \\
+        \textbf{Catedrático:} & Dr. Jorge Octavio Ocharán Hernández \\
+        \textbf{Fecha de Solicitud:} & 13 de Diciembre de 2026 \\
+        \textbf{Fecha de Dictamen CCB:} & 13 de Diciembre de 2026 \\
+        \textbf{Analista de Impacto:} & Ahmed Yamil García Ibáñez \\
+        \textbf{Revisor de Configuración:} & Germán Uriel Marcial Carrasco \\
+    \end{tabular}
+
+    \vspace*{0.5cm}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+
+\tableofcontents
+\vspace{6pt}
+
+% =========================================================================
+% 1. FICHA DE CONTROL Y MARCO NORMATIVO
+% =========================================================================
+\flushfloats
+\Needspace{5\baselineskip}
+\section{Ficha de Control de la Solicitud de Cambio}
+
+Esta solicitud documenta, somete a análisis de impacto bidireccional y registra el \textbf{dictamen formal de rechazo} emitido por el Comité de Control de Cambios (CCB) sobre la propuesta de dividir los casos de uso \textbf{CU-08} (\textit{Registrar uso presencial}) y \textbf{CU-09} (\textit{Gestionar contingencia técnica}) en cuatro casos de uso independientes dentro de la \textbf{Línea Base Versión Stuart}. Conforme a las prácticas de gestión de configuración y control de cambios, todo rechazo debe quedar fundamentado y archivado para conservar trazabilidad de las decisiones arquitectónicas del proyecto:
+\begin{itemize}
+    \item \textbf{IREB CPRE (\textit{Foundation Level Syllabus}, Sec.~6.3):} Evaluación formal de impacto y balance costo-riesgo-beneficio antes de alterar una línea base estable.
+    \item \textbf{ISO/IEC/IEEE 29148:2018 (Secs.~5.2.6 y~6.4.4) e IEEE Std~828:} Control formal de cambios, protección de la integridad de los elementos de configuración (CI) y registro de resoluciones de rechazo.
+    \item \textbf{Gobierno interno del proyecto:} Procedimiento de cinco pasos del \textbf{DRS Sección~8.2} (paso~5: \textit{registrando también el fundamento de los rechazos}) y \textbf{Matriz de Tomadores de Decisiones (CCB)} del \textbf{DRN Tabla~12}.
+\end{itemize}
+
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{
+    @{}
+    >{\leavevmode\bfseries\color{primary}\raggedright\arraybackslash}p{4.3cm}
+    >{\raggedright\arraybackslash}p{\dimexpr\textwidth-4.3cm-2\tabcolsep\relax}
+    @{}
+}
+\caption{Atributos formales de la Solicitud de Cambio SC-02}\label{tab:ficha_sc02} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{\textbf{Campo de Control}} & \textbf{Especificación Formal} \\
+\midrule
+\endfirsthead
+\caption[]{Atributos formales de la Solicitud de Cambio SC-02 (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{\textbf{Campo de Control}} & \textbf{Especificación Formal} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\footnotesize\textit{Continúa en la siguiente página}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+
+ID de Solicitud & \textbf{SC-02} (integrada por dos subpaquetes propuestos: \textbf{SC-02.1} y \textbf{SC-02.2}). \\
+\addlinespace
+Título del Cambio Propuesto & Descomposición estructural de \textbf{CU-08} (\textit{Registrar uso presencial}) y \textbf{CU-09} (\textit{Gestionar contingencia técnica}) en cuatro casos de uso independientes para cumplimiento estricto de la prueba de sesión continua (\textit{coffee-break test}). \\
+\addlinespace
+Originador y Fecha & Equipo 7 (revisión interna de refactorización de casos de uso bajo criterios de Wiegers, Beatty y Hokanson) --- Solicitado el \textbf{13/12/2026}. \\
+\addlinespace
+Categoría y Tipo & Mejora estructural/metodológica opcional (granularidad de casos de uso), \textbf{sin} adición de alcance funcional (\textbf{IN-01}--\textbf{IN-06}) ni resolución de asuntos abiertos (\textbf{AA-01}--\textbf{AA-16}). \\
+\addlinespace
+Prioridad Evaluada & \textbf{Baja} --- Propuesta de refinamiento puramente metodológico sin defectos funcionales ni brechas de trazabilidad en la línea base vigente. \\
+\addlinespace
+Línea Base Evaluada & \textbf{Versión Stuart} (\nolinkurl{versionStuart/drn/}, \nolinkurl{versionStuart/dru/}, \nolinkurl{versionStuart/drs/} y \nolinkurl{versionStuart/imagenes/}), consolidada por \textbf{SC-01} y refinada en su especificación de casos de uso el 12--13/12/2026. \\
+\addlinespace
+Elementos de Configuración (CI) Potencialmente Afectados & \nolinkurl{DRNversionStuart.tex/.pdf}, \nolinkurl{DRUversionStuart.tex/.pdf}, \nolinkurl{DRSversionStuart.tex/.pdf} y \textbf{6 diagramas} de Enterprise Architect 15.0.1514 en \nolinkurl{versionStuart/imagenes/}. \\
+\addlinespace
+Autoridad de Decisión (CCB) & Comité de Control de Cambios conforme a \textbf{DRN Tabla~12} y \textbf{DRS Sec.~8.2}: Coordinación UAT (\textbf{ROL-03}), Administración UAT (\textbf{ROL-04}), Propietario de Producto y revisión de configuración del Equipo 7. \\
+\addlinespace
+Estado Final & \textbf{\textcolor{accent}{Rechazado y Cerrado sin Implementación (13/12/2026)}} --- Desestimado por el CCB debido al alto riesgo de regresión documental, ruptura de trazabilidad y retrabajo visual frente a un beneficio funcional nulo sobre la Entrega Inicial. \\
+\end{longtable}
+\normalsize
+
+% =========================================================================
+% 2. ORIGEN Y MOTIVACIÓN DE LA PROPUESTA
+% =========================================================================
+\flushfloats
+\Needspace{5\baselineskip}
+\section{Origen y Motivación Metodológica de la Propuesta}
+
+Tras completar la refactorización sincronizada de los diez casos de uso (\textbf{CU-01} a \textbf{CU-10}) conforme a las buenas prácticas de Wiegers, Beatty y Hokanson (separación rigurosa entre flujos alternos \textbf{FA} y excepciones \textbf{EX}, eliminación de dependencias procedimentales entre casos de uso, supuesto global de autenticación, diálogo \textit{Disparador} $\rightarrow$ \textit{Paso~1 del sistema} y cobertura del 100\% en el DRS), el equipo evaluó una recomendación arquitectónica opcional derivada de la \textbf{prueba de la pausa para el café} (\textit{coffee-break test}):
+\begin{enumerate}
+    \item \textbf{Observación sobre CU-08 (\textit{Registrar uso presencial}):} La apertura de la sesión presencial (pasos~1--3, cambio del equipo a \enquote{En uso en sitio}) y el cierre con verificación física de devolución (pasos~4--5, retorno a \enquote{Disponible} o activación de falla en \textbf{EX-01}) ocurren en dos momentos separados por la duración del uso del equipo dentro de la ventana operativa de 8:00 a 16:00 horas.
+    \item \textbf{Observación sobre CU-09 (\textit{Gestionar contingencia técnica}):} El reporte inicial de falla o reparación interna (flujo normal y \textbf{FA-01}) y el cierre de contingencia tras mantenimiento correctivo mayor ante el CENDHIU o recuperación de equipo en otra facultad (\textbf{FA-02}) pueden estar separados por días o semanas; además, en \textbf{FA-02} solo intervienen \textbf{ROL-03} y \textbf{ROL-04}, excluyendo a \textbf{ROL-05}.
+\end{enumerate}
+
+Con el fin de decidir de manera objetiva si convenía ampliar el catálogo de \textbf{10 a 12 casos de uso}, la propuesta fue sometida al análisis de impacto bidireccional y de riesgos exigido por el \textbf{DRS Sección~8.2}.
+
+% =========================================================================
+% 3. DESCRIPCIÓN DETALLADA DEL CAMBIO PROPUESTO (NO IMPLEMENTADO)
+% =========================================================================
+\flushfloats
+\Needspace{5\baselineskip}
+\section{Descripción Detallada de los Cambios Propuestos (No Implementados)}
+
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\RaggedRight\arraybackslash}p{1.45cm}
+    >{\RaggedRight\arraybackslash}p{3.0cm}
+    >{\RaggedRight\arraybackslash}p{\dimexpr\textwidth-10.15cm-8\tabcolsep\relax}
+    >{\RaggedRight\arraybackslash}p{2.4cm}
+    >{\RaggedRight\arraybackslash}p{3.3cm}
+    @{}
+}
+\caption{Desglose de los subpaquetes de cambio propuestos en SC-02 (desestimados)}\label{tab:desglose_sc02} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Sub-ID} & \textbf{Paquete Propuesto} & \textbf{Modificación Estructural Planteada} & \textbf{Criterio Origen} & \textbf{Activos que Habrían Cambiado} \\
+\midrule
+\endfirsthead
+\caption[]{Desglose de los subpaquetes de cambio propuestos en SC-02 (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Sub-ID} & \textbf{Paquete Propuesto} & \textbf{Modificación Estructural Planteada} & \textbf{Criterio Origen} & \textbf{Activos que Habrían Cambiado} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\textit{Continúa en la siguiente página}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+
+SC-02.1 & División de \textbf{CU-08} en apertura y cierre de uso presencial & Separar \textbf{CU-08} en dos casos de uso independientes: \textit{Registrar entrada de uso presencial} (pasos~1--3, \textbf{FA-01}, \textbf{EX-02}, \textbf{RN-10a}--\textbf{10c}) y \textit{Registrar devolución y cierre de uso presencial} (pasos~4--6, \textbf{EX-01} extendido por contingencia, \textbf{RN-10d}). Exigiría dividir el evento \textbf{EV-06} en \textbf{EV-06a} y \textbf{EV-06b}, reubicar \textbf{RS-08-02} y \textbf{RS-08-04}, y redibujar las relaciones \texttt{«extend»} en el Paquete~3. & Prueba de sesión continua (\textit{coffee-break test}) & DRN (Tablas~4, 8, 14), DRU (Tablas~5, 13, 16--19, 21, 25, Glosario), DRS (Sec.~3.8, 4, 6, Apéndices B--C) y 4 diagramas EA~15. \\
+\addlinespace
+SC-02.2 & División de \textbf{CU-09} en reporte inicial y cierre de contingencia & Separar \textbf{CU-09} en dos casos de uso independientes: \textit{Reportar contingencia técnica de equipo} (flujo normal, \textbf{FA-01} reparación interna, \textbf{EX-01}) y \textit{Cerrar contingencia y reactivar solicitudes} (actual \textbf{FA-02}, exclusivo de \textbf{ROL-03} y \textbf{ROL-04}). Exigiría dividir \textbf{EV-08} en \textbf{EV-08a} y \textbf{EV-08b}, reubicar \textbf{RS-09-04}, ajustar la Tabla de Decisión~2 y redibujar Paquete~2, Paquete~3, Paquetes de CU y Estados. & Prueba de sesión continua y separación de roles (\textbf{ROL-05} vs.~\textbf{ROL-03}/\textbf{04}) & DRN (Tablas~4, 8, 14), DRU (Tablas~5, 10, 14, 16--19, 21, Decisión~2, 25, Glosario), DRS (Sec.~3.9, 4, 6, Apéndices B--C) y 6 diagramas EA~15. \\
+\end{longtable}
+\normalsize
+
+% =========================================================================
+% 4. ANÁLISIS DE IMPACTO BIDIRECCIONAL (CUANTITATIVO)
+% =========================================================================
+\flushfloats
+\Needspace{5\baselineskip}
+\section{Análisis de Impacto Bidireccional (Cuantitativo)}
+
+En cumplimiento del paso~3 del \textbf{DRS Sección~8.2}, se midió el radio de impacto exacto de \textbf{SC-02} sobre los archivos fuente \LaTeX{} y los activos gráficos vigentes de la \textbf{Versión Stuart}. El análisis demostró que un cambio puramente estructural sin incremento de valor funcional propagaría modificaciones masivas en toda la cadena de configuración:
+
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\raggedright\arraybackslash}p{3.2cm}
+    >{\RaggedRight\arraybackslash}p{3.3cm}
+    >{\RaggedRight\arraybackslash}p{\dimexpr\textwidth-9.4cm-6\tabcolsep\relax}
+    >{\RaggedRight\arraybackslash}p{2.9cm}
+    @{}
+}
+\caption{Evaluación cuantitativa de impacto bidireccional de la Solicitud de Cambio SC-02}\label{tab:impacto_sc02} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Dimensión / CI} & \textbf{Conteo Medido en Línea Base} & \textbf{Propagación Requerida si se Aprobara} & \textbf{Nivel de Impacto} \\
+\midrule
+\endfirsthead
+\caption[]{Evaluación cuantitativa de impacto bidireccional de SC-02 (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Dimensión / CI} & \textbf{Conteo Medido en Línea Base} & \textbf{Propagación Requerida si se Aprobara} & \textbf{Nivel de Impacto} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize\textit{Continúa en la siguiente página}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+
+DRN (\nolinkurl{DRNversionStuart}) & \textbf{21 menciones directas} (\textbf{CU-08}: 11; \textbf{CU-09}: 10) + 8 menciones a \textbf{CU-10}. & Modificación de Tabla~4 (\textbf{OB-01}, \textbf{OB-04}), Tabla~8 (\textbf{IN-06}) y Tabla~14 (\textbf{AA-03}, \textbf{AA-09}, \textbf{AA-11}). Si se renumerara \textbf{CU-10}, se alterarían 8 referencias adicionales. & \textbf{Medio} \\
+\addlinespace
+DRU (\nolinkurl{DRUversionStuart}) & \textbf{83 menciones directas} (\textbf{CU-08}: 41; \textbf{CU-09}: 42) + 38 a \textbf{CU-10} + 4 totales de \enquote{10 casos de uso}. & Creación de 2 tablas completas de casos de uso y 2 subsecciones en índice; división de \textbf{EV-06} y \textbf{EV-08}; edición de Tabla~5, Tabla~17 (5 estados), Tablas~18--19 (\texttt{DD-065}--\texttt{DD-078}), 7 reglas atómicas (\textbf{RN-03c}, \textbf{RN-08a/b}, \textbf{RN-10a--d}), Tabla de Decisión~2, \textbf{PC-01}, \textbf{AA-03/09/11}, Matriz Tabla~25 y Glosario. Incremento estimado de 4 a 6 páginas. & \textbf{\textcolor{accent}{Alto}} \\
+\addlinespace
+DRS (\nolinkurl{DRSversionStuart}) & \textbf{105 menciones directas} (\textbf{CU-08}: 49; \textbf{CU-09}: 56) + \textbf{84 menciones} a \textbf{RS-08-*} / \textbf{RS-09-*} + 6 totales (\enquote{10 CU / 41 RS}). & Creación de 2 nuevas subsecciones en Sec.~3; reasignación de \textbf{RS-08-02}, \textbf{RS-08-04} y \textbf{RS-09-04} (con dilema de renombrar 84 citas o mantener IDs no alineados al prefijo del CU); edición de Sec.~4 (Entidades, aprox.~12 entradas del Diccionario Primitivo y Reportes), Sec.~5.3, Sec.~6 (\textbf{PC-01}, \textbf{RNF-DIS-01}, \textbf{RNF-MAN-01}), Sec.~7.2.1, Apéndices A, B y C. & \textbf{\textcolor{accent}{Alto}} \\
+\addlinespace
+Solicitud Histórica (\nolinkurl{SC-01}) & \textbf{14 menciones históricas} (\textbf{CU-08}: 6; \textbf{CU-09}: 8; \textbf{RS-08/09}: 11). & Al ser un registro inmutable cerrado el 07/12/2026, cualquier renumeración de \textbf{CU} o \textbf{RS} volvería divergente la lectura histórica de \textbf{SC-01}, \textbf{VAL-09}, \textbf{VAL-10} y \textbf{DEF-02}. & \textbf{\textcolor{accent}{Alto (Riesgo histórico)}} \\
+\addlinespace
+Diagramas en Enterprise Architect~15 (\nolinkurl{versionStuart/imagenes/}) & \textbf{6 de 16 imágenes PNG} directamente afectadas (\textbf{5 obligatorias} + 1 recomendada). & Rediseño completo de \nolinkurl{paquete3_sitio_reportes.png} (de 3 a 5 elipses y traslado de \texttt{«extend»}); actualización de \nolinkurl{diagrama_paquetes_cu.png} (5 CU en Paquete~3), \nolinkurl{paquete2_produccion_validacion.png} (renombre de extensión), \nolinkurl{diagrama_estados_dominio.png} (+9 transiciones adicionales), \nolinkurl{modelo_conceptual_dominio.png} (4 etiquetas de asociación) y \nolinkurl{diagrama_ecosistema_drn.png}. & \textbf{\textcolor{accent}{Muy Alto}} \\
+\addlinespace
+Alcance (\textbf{IN-01}--\textbf{IN-06}) y Asuntos Abiertos (\textbf{AA-01}--\textbf{AA-16}) & 0 requisitos funcionales nuevos necesarios; 0 asuntos abiertos resueltos. & \textbf{Cero incremento de valor para la UAT:} la funcionalidad operativa ya se encuentra 100\% especificada y comprobable mediante \textbf{RS-08-01}--\textbf{RS-08-04} y \textbf{RS-09-01}--\textbf{RS-09-04}. & \textbf{Beneficio funcional nulo} \\
+\end{longtable}
+\normalsize
+
+% =========================================================================
+% 5. EVALUACIÓN DE RIESGOS ALTOS (FUNDAMENTO DEL RECHAZO)
+% =========================================================================
+\flushfloats
+\Needspace{5\baselineskip}
+\section{Evaluación de Riesgos Altos que Motivan el Rechazo}
+
+La evaluación técnica identificó \textbf{cinco riesgos relevantes} (tres de severidad \textbf{Alta/Crítica}) cuyo costo de exposición supera ampliamente el beneficio puramente teórico de dividir \textbf{CU-08} y \textbf{CU-09} en esta etapa:
+
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\RaggedRight\arraybackslash}p{1.55cm}
+    >{\RaggedRight\arraybackslash}p{2.9cm}
+    >{\centering\arraybackslash}p{1.3cm}
+    >{\centering\arraybackslash}p{1.3cm}
+    >{\RaggedRight\arraybackslash}p{\dimexpr\textwidth-7.05cm-8\tabcolsep\relax}
+    @{}
+}
+\caption{Matriz de riesgos asociados a la implementación de SC-02}\label{tab:riesgos_sc02} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID Riesgo} & \textbf{Riesgo Identificado} & \textbf{Prob.} & \textbf{Impacto} & \textbf{Descripción de la Exposición y Justificación del Rechazo} \\
+\midrule
+\endfirsthead
+\caption[]{Matriz de riesgos asociados a SC-02 (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{ID Riesgo} & \textbf{Riesgo Identificado} & \textbf{Prob.} & \textbf{Impacto} & \textbf{Descripción de la Exposición y Justificación del Rechazo} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\textit{Continúa en la siguiente página}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+
+R-SC02-01 & Ruptura de trazabilidad bidireccional e histórica & \textbf{Alta} & \textbf{\textcolor{accent}{Alto}} & Al propagar cambios sobre \textbf{209 menciones directas} de \textbf{CU-08}/\textbf{CU-09} (y potencialmente 84 de \textbf{RS-08}/\textbf{RS-09} y 96 de \textbf{CU-10}), aumenta severamente la probabilidad de dejar referencias huérfanas o desalinear el historial de \textbf{SC-01}, \textbf{VAL-09}, \textbf{VAL-10} y \textbf{DEF-*}. \\
+\addlinespace
+R-SC02-02 & Desincronización entre especificación textual y modelos EA~15 & \textbf{Alta} & \textbf{\textcolor{accent}{Alto}} & Frente al estado vigente (donde solo \nolinkurl{diagrama_estados_dominio.png} requiere ajustar 7 etiquetas), \textbf{SC-02} exige rediseñar y reexportar \textbf{5 a 6 diagramas} en Enterprise Architect~15. Cualquier omisión de actor, elipse o etiqueta de transición introduciría contradicciones visuales graves en los tres PDF. \\
+\addlinespace
+R-SC02-03 & Conflicto estructural entre prefijos de \textbf{CU} y \textbf{RS} & \textbf{Media} & \textbf{\textcolor{accent}{Alto}} & Reubicar \textbf{RS-08-02}, \textbf{RS-08-04} y \textbf{RS-09-04} en nuevos casos de uso obliga a elegir entre dos escenarios indeseables: tolerar requisitos cuyo prefijo no coincide con el CU contenedor (\textbf{RS-08-02} dentro de \textbf{CU-11}) o renombrar 84 referencias de requisitos en todo el DRS rompiendo estabilidad de IDs. \\
+\addlinespace
+R-SC02-04 & Alto esfuerzo de retrabajo con retorno funcional nulo & \textbf{Alta} & \textbf{Medio} & La división añade de~4 a~6 páginas al DRU y dos subsecciones al DRS sin agregar una sola capacidad para la UAT ni resolver ninguno de los 16 asuntos abiertos (\textbf{AA-01}--\textbf{AA-16}), desviando esfuerzo de actividades de mayor valor (validación con interesados y cierre de \texttt{[TBD]}). \\
+\addlinespace
+R-SC02-05 & Pérdida de estabilidad de una línea base recién verificada & \textbf{Media} & \textbf{Medio} & La \textbf{Línea Base Versión Stuart} se encuentra actualmente compilada con \textbf{0 advertencias \LaTeX{}}, \textbf{0 Overfull \textbackslash hbox}, \textbf{0 referencias obsoletas activas} y \textbf{100\% de cobertura verificada}. Introducir una reestructuración mayor a pocos días del cierre introduce riesgo innecesario de regresión. \\
+\end{longtable}
+\normalsize
+
+% =========================================================================
+% 6. DICTAMEN DEL COMITÉ DE CONTROL DE CAMBIOS (CCB)
+% =========================================================================
+\flushfloats
+\Needspace{5\baselineskip}
+\section{Dictamen Formal del Comité de Control de Cambios (CCB)}
+\sectionmark{Dictamen Formal del CCB}
+
+Conforme a la \textbf{Matriz de Tomadores de Decisiones del DRN Versión Stuart (Tabla~12)} y al paso~4 del \textbf{DRS Sección~8.2}, el Comité de Control de Cambios evaluó la evidencia cuantitativa de las Secciones~4 y~5 y resolvió \textbf{\textcolor{accent}{RECHAZAR}} por unanimidad la Solicitud de Cambio \textbf{SC-02}:
+
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{
+    @{}
+    >{\bfseries\RaggedRight\arraybackslash}p{3.4cm}
+    >{\RaggedRight\arraybackslash}p{3.3cm}
+    >{\RaggedRight\arraybackslash}p{\dimexpr\textwidth-10.7cm-8\tabcolsep\relax}
+    >{\centering\arraybackslash}p{2.2cm}
+    >{\centering\arraybackslash}p{1.8cm}
+    @{}
+}
+\caption{Resolución formal de rechazo de la Solicitud de Cambio SC-02 por ámbito de autoridad (CCB)}\label{tab:dictamen_ccb_sc02} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Ámbito de Decisión (DRN Tabla~12)} & \textbf{Autoridad / Rol CCB} & \textbf{Fundamento del Dictamen} & \textbf{Dictamen} & \textbf{Fecha} \\
+\midrule
+\endfirsthead
+\caption[]{Resolución formal de rechazo de SC-02 (continuación)} \\
+\toprule
+\rowcolor{tablebg}
+\textbf{Ámbito de Decisión (DRN Tabla~12)} & \textbf{Autoridad / Rol CCB} & \textbf{Fundamento del Dictamen} & \textbf{Dictamen} & \textbf{Fecha} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\textit{Continúa en la siguiente página}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+
+Alcance y frontera de Entrega Inicial & Coordinación UAT (\textbf{ROL-03}) / Equipo 7 & Los 10 casos de uso actuales cubren el 100\% del alcance (\textbf{IN-01}--\textbf{IN-06}) sin ambigüedad operativa; dividir \textbf{CU-08} y \textbf{CU-09} no aporta valor de negocio adicional. & \textbf{\textcolor{accent}{Rechazado}} & 13/12/2026 \\
+\addlinespace
+Privacidad y control de acceso por rol & Administración UAT (\textbf{ROL-04}) y \textbf{ROL-03} & La restricción de \textbf{ROL-05} en bitácora (\textbf{CU-08}) y la reserva de cierre de mantenimiento mayor para \textbf{ROL-03}/\textbf{ROL-04} en \textbf{CU-09 FA-02} ya están garantizadas de forma verificable en \textbf{RS-08-03}, \textbf{RS-09-04}, \textbf{RN-03c} y \textbf{PC-01}. & \textbf{\textcolor{accent}{Rechazado}} & 13/12/2026 \\
+\addlinespace
+Prioridades y continuidad operativa & \textbf{ROL-03} y \textbf{ROL-04} & La separación temporal en \textbf{CU-08} (paso~4: \enquote{Al concluir el uso presencial}) y \textbf{CU-09} (\textbf{FA-02}) es explícita y suficiente para la operación diaria y para el cálculo de \textbf{ME-04}. & \textbf{\textcolor{accent}{Rechazado}} & 13/12/2026 \\
+\addlinespace
+Aceptación e integridad de Línea Base Stuart & Propietario de Producto / Equipo 7 & Los riesgos altos de desincronización en 6 diagramas EA~15 (\textbf{R-SC02-02}) y ruptura de trazabilidad (\textbf{R-SC02-01}) hacen inconveniente alterar la estructura de 10 casos de uso congelada por \textbf{SC-01}. & \textbf{\textcolor{accent}{Rechazado}} & 13/12/2026 \\
+\addlinespace
+Revisión de Configuración y QA & Germán Uriel Marcial Carrasco (Revisor) & La línea base vigente compila con 0 advertencias y 100\% de consistencia cruzada; la relación riesgo/beneficio no justifica la reestructuración de IDs ni el retrabajo de diagramas. & \textbf{\textcolor{accent}{Rechazado}} & 13/12/2026 \\
+\end{longtable}
+\normalsize
+
+% =========================================================================
+% 7. DISPOSICIÓN FINAL Y CONDICIONES DE REAPERTURA FUTURA
+% =========================================================================
+\flushfloats
+\Needspace{5\baselineskip}
+\section{Disposición Final y Condiciones de Reapertura Futura}
+
+En apego al paso~5 del \textbf{DRS Sección~8.2}, se cierra formalmente la Solicitud de Cambio \textbf{SC-02} en estado \textbf{\textcolor{accent}{Rechazado}} bajo las siguientes disposiciones:
+
+\begin{itemize}
+    \item \textbf{Inalterabilidad de la Línea Base Versión Stuart:} No se aplican modificaciones a los documentos vigentes (\nolinkurl{DRNversionStuart.tex} y \nolinkurl{.pdf}, 26~págs.; \nolinkurl{DRUversionStuart.tex} y \nolinkurl{.pdf}, 56~págs.; \nolinkurl{DRSversionStuart.tex} y \nolinkurl{.pdf}, 34~págs.) ni a \textbf{SC-01}. Se conservan inalterados el catálogo de \textbf{10 casos de uso (CU-01 a CU-10)}, los \textbf{41 requisitos funcionales (RS-01-01 a RS-10-03)}, las \textbf{19 reglas atómicas}, los \textbf{16 asuntos abiertos} y el \textbf{Glosario Maestro de 42 términos}.
+    \item \textbf{Acción gráfica vigente fuera de SC-02:} Únicamente subsiste la actualización puntual ya documentada de las 7 etiquetas de transición en \nolinkurl{diagrama_estados_dominio.png} (derivada de la reclasificación \textbf{FA}/\textbf{EX} de los casos de uso existentes), sin rediseño estructural de paquetes ni elipses.
+    \item \textbf{Resguardo de evidencia de evaluación:} El presente documento (\texttt{SC-02\_\allowbreak Peticion\_\allowbreak de\_\allowbreak Cambios\_\allowbreak Division\_\allowbreak CU08\_\allowbreak CU09.tex} y su versión en PDF) junto con el análisis técnico complementario (\texttt{analisis\_\allowbreak impacto\_\allowbreak division\_\allowbreak cu08\_\allowbreak cu09.md}) se archivan en \nolinkurl{versionStuart/} como evidencia formal de evaluación y rechazo ante auditorías de gestión de configuración.
+    \item \textbf{Condiciones objetivas para una eventual reapertura post-Stuart:} Una futura solicitud equivalente (\textbf{SC-03}) solo se considerará procedente si el proyecto transita a la fase de diseño arquitectónico y construcción de software o si existe un requerimiento explícito de evaluación que exija cumplimiento estricto del \textit{coffee-break test} sobre \textbf{CU-09} (prioritario por su salto temporal de días/semanas y restricción de roles) o sobre ambos casos de uso.
+    \item \textbf{Restricción técnica obligatoria en caso de futura reapertura:} Para mitigar \textbf{R-SC02-01} y \textbf{R-SC02-03}, queda prohibido renumerar \textbf{CU-10} o alterar los prefijos históricos \textbf{RS-08-*}/\textbf{RS-09-*}; toda eventual descomposición deberá adoptar nomenclatura con sufijos (\textbf{CU-08a}/\textbf{CU-08b} y \textbf{CU-09a}/\textbf{CU-09b}) y actualizar de forma atómica los 6 diagramas de Enterprise Architect~15 junto con el DRN, DRU y DRS.
+\end{itemize}
+
+\end{document}

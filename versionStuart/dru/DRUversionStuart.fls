@@ -324,6 +324,7 @@ INPUT ..\imagenes\paquete2_produccion_validacion.png
 INPUT ..\imagenes\paquete2_produccion_validacion.png
 INPUT ..\imagenes\paquete2_produccion_validacion.png
 INPUT ..\imagenes\paquete2_produccion_validacion.png
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8t.tfm
 INPUT ..\imagenes\paquete3_sitio_reportes.png
 INPUT ..\imagenes\paquete3_sitio_reportes.png
 INPUT ..\imagenes\paquete3_sitio_reportes.png
@@ -336,9 +337,8 @@ INPUT ..\imagenes\diagrama_paquetes_cu.png
 INPUT ..\imagenes\diagrama_paquetes_cu.png
 INPUT ..\imagenes\diagrama_paquetes_cu.png
 INPUT ..\imagenes\diagrama_paquetes_cu.png
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\courier\pcrb8t.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\courier\pcrb8t.vf
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\courier\pcrb8r.tfm
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvro8t.vf
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8r.tfm
 INPUT ..\imagenes\diagrama_estados_dominio.png
 INPUT ..\imagenes\diagrama_estados_dominio.png
 INPUT ..\imagenes\diagrama_estados_dominio.png
@@ -347,7 +347,6 @@ INPUT ..\imagenes\diagrama_estados_dominio.png
 INPUT ..\imagenes\diagrama_estados_dominio.png
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvr8t.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\courier\pcrr8t.tfm
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8t.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8t.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr7.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
@@ -368,8 +367,6 @@ INPUT ..\imagenes\modelo_conceptual_dominio.png
 INPUT ..\imagenes\modelo_conceptual_dominio.png
 INPUT ..\imagenes\modelo_conceptual_dominio.png
 INPUT ..\imagenes\modelo_conceptual_dominio.png
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvb8t.vf
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8r.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8t.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvb8t.vf
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8r.tfm
@@ -387,7 +384,10 @@ INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvbo
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvbo8r.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\courier\pcrr8t.vf
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\courier\pcrr8r.tfm
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8t.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8t.tfm
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvb8t.vf
+INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvb8r.tfm
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\helvetic\phvro8t.vf
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\helvetic\phvro8r.tfm
 INPUT DRUversionStuart.aux
@@ -407,8 +407,6 @@ INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\c
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy8.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy9.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy9.pfb
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\courier\ucrb8a.pfb
-INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\courier\ucrb8a.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\courier\ucrr8a.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\courier\ucrr8a.pfb
 INPUT C:\Users\ibane\AppData\Local\Programs\MiKTeX\fonts\type1\urw\courier\ucrro8a.pfb
