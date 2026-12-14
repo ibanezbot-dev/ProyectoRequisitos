@@ -1,0 +1,35 @@
+# Archivos auxiliares y temporales de LaTeX / MiKTeX / TeX Live
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.idx
+*.ilg
+*.ind
+*.nav
+*.snm
+*.vrb
+*.dvi
+*.xdv
+missfont.log
+
+# Archivos de conflicto y temporales
+*.conflict*
+*.bak
+*.tmp
+~$*
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store

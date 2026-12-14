@@ -1,8 +1,0 @@
-\babel@toc {spanish}{}\relax 
-\contentsline {section}{\numberline {1}Ficha de Control de la Solicitud de Cambio}{1}{section.1}%
-\contentsline {section}{\numberline {2}Origen y Motivación Metodológica de la Propuesta}{2}{section.2}%
-\contentsline {section}{\numberline {3}Descripción Detallada de los Cambios Propuestos (No Implementados)}{2}{section.3}%
-\contentsline {section}{\numberline {4}Análisis de Impacto Bidireccional (Cuantitativo)}{2}{section.4}%
-\contentsline {section}{\numberline {5}Evaluación de Riesgos Altos que Motivan el Rechazo}{3}{section.5}%
-\contentsline {section}{\numberline {6}Dictamen Formal del Comité de Control de Cambios (CCB)}{3}{section.6}%
-\contentsline {section}{\numberline {7}Disposición Final y Condiciones de Reapertura Futura}{4}{section.7}%
