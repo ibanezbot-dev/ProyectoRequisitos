@@ -329,7 +329,7 @@ El propósito del presente Documento de Requisitos de Usuario (DRU) es definir y
 Este documento constituye el segundo nivel de especificación en la jerarquía de requisitos del proyecto y mantiene una relación directa y bidireccional con el \textbf{DRN}:
 
 \begin{itemize}
-    \item Aterriza los cuatro \textbf{Objetivos de Negocio (\ID{OB}{01} a \ID{OB}{04})} y las seis características dentro del \textbf{Alcance (\ID{IN}{01} a \ID{IN}{06})} en \textbf{Necesidades de Usuario (\ID{NU}{01} a \ID{NU}{08})} y \textbf{Casos de Uso esenciales (\ID{CU}{01} a \ID{CU}{10})}.
+    \item Aterriza los cuatro \textbf{Objetivos de Negocio (\ID{OB}{01} a \ID{OB}{04})} y las seis características dentro del \textbf{Alcance (\ID{IN}{01} a \ID{IN}{06})} en \textbf{Necesidades de Usuario (\ID{NU}{01} a \ID{NU}{08})} y diez \textbf{Casos de Uso esenciales}.
     \item Respeta estrictamente las fronteras y exclusiones definidas en el DRN (\ID{OUT}{01} a \ID{OUT}{07}, incluyendo la frontera estrictamente tecnológica de la UAT, la exclusión de un repositorio LMS propio y la administración de cursos del ProFA), absteniéndose de describir arquitectura interna, diseño de pantallas o procesos fuera del alcance curricular.
 \end{itemize}
 
@@ -599,7 +599,7 @@ La Tabla~\ref{tab:necesidades_usuario} concentra las ocho necesidades de usuario
 \Needspace{8\baselineskip}
 \subsubsection*{Casos de uso consolidados y trazabilidad al DRN}
 
-La Tabla~\ref{tab:casos_consolidados} consolida los diez casos de uso del sistema (\ID{CU}{01} a \ID{CU}{10}) que materializan las necesidades anteriores, especificando para cada uno sus actores principales, la cadena completa de trazabilidad simétrica hacia el DRN (\ID{OB}{01}--\ID{OB}{04} $\rightarrow$ \ID{IN}{01}--\ID{IN}{06} $\rightarrow$ \ID{NU}{01}--\ID{NU}{08}) y la evidencia de elicitación correspondiente.
+La Tabla~\ref{tab:casos_consolidados} consolida los diez casos de uso del sistema que materializan las necesidades anteriores, especificando para cada uno sus actores principales, la cadena completa de trazabilidad simétrica hacia el DRN (\ID{OB}{01}--\ID{OB}{04} $\rightarrow$ \ID{IN}{01}--\ID{IN}{06} $\rightarrow$ \ID{NU}{01}--\ID{NU}{08}) y la evidencia de elicitación correspondiente.
 
 \small
 \begin{longtable}{
@@ -642,11 +642,11 @@ La Tabla~\ref{tab:casos_consolidados} consolida los diez casos de uso del sistem
 \addlinespace
 \textbf{\ID{CU}{05}} \label{id:CU-05} & Elaborar material adaptado & Prestador de servicio social & \ID{OB}{01}, \ID{OB}{04} (\ID{EX}{01}) $\rightarrow$ \ID{IN}{02}, \ID{IN}{06} (\ID{EX}{01}) $\rightarrow$ \ID{NU}{02}, \ID{NU}{04}, \ID{NU}{07} (\ID{EX}{01}) & \ID{RC}{P03-01}, \ID{RC}{P05-01}, \ID{RC}{P08-01}, \ID{RC}{P09-01}, \ID{RC}{P10-02}, \ID{E}{02}, \ID{E}{05}, \ID{E}{09}, \ID{E}{11}, \ID{S2}{P03} \\
 \addlinespace
-\textbf{\ID{CU}{06}} \label{id:CU-06} & Revisar material adaptado & Estudiante en situación de discapacidad & \ID{OB}{01}, \ID{OB}{04} $\rightarrow$ \ID{IN}{02}, \ID{IN}{05} $\rightarrow$ \ID{NU}{03}, \ID{NU}{08} & \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{RC}{P05-01}, \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{RC}{R01-01}, \ID{E}{03}, \ID{DOC}{47}, \ID{S2}{P09}, \ID{S2}{P10} \\
+\textbf{\ID{CU}{06}} \label{id:CU-06} & Revisar material adaptado & Estudiante en situación de discapacidad & \ID{OB}{01}, \ID{OB}{02}, \ID{OB}{04} $\rightarrow$ \ID{IN}{02}, \ID{IN}{03}, \ID{IN}{05} $\rightarrow$ \ID{NU}{03}, \ID{NU}{05}, \ID{NU}{08} & \ID{RC}{P03-01}, \ID{RC}{P03-02}, \ID{RC}{P05-01}, \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{RC}{R01-01}, \ID{E}{03}, \ID{DOC}{47}, \ID{S2}{P09}, \ID{S2}{P10} \\
 \addlinespace
 \textbf{\ID{CU}{07}} \label{id:CU-07} & Dar continuidad intersemestral & Coordinación de la UAT & \ID{OB}{02}, \ID{OB}{03} $\rightarrow$ \ID{IN}{03}, \ID{IN}{04} $\rightarrow$ \ID{NU}{02} (\ID{FA}{02}), \ID{NU}{05}, \ID{NU}{06} & \ID{RC}{P05-02}, \ID{RC}{P07-02}, \ID{RC}{R01-01}, \ID{RC}{R03-01}, \ID{RC}{R03-02}, \ID{RC}{CIE-01}, \ID{E}{10}, \ID{I}{02}, \ID{NC}{01}, \ID{DOC}{46}, \ID{S2}{P12}, \ID{S2}{P16} \\
 \addlinespace
-\textbf{\ID{CU}{08}} \label{id:CU-08} & Registrar uso presencial & Administración de la UAT o Prestador de servicio social & \ID{OB}{01} (\ID{EX}{01}), \ID{OB}{04} $\rightarrow$ \ID{IN}{04} (\ID{FA}{01}), \ID{IN}{06} $\rightarrow$ \ID{NU}{07} (\ID{EX}{01}), \ID{NU}{08} & \ID{RC}{R02-01}, \ID{RC}{R04-01}, \ID{RC}{R07-01}, \ID{RC}{R07-02}, \ID{RC}{R07-03}, \ID{E}{11}, \ID{DOC}{47}, \ID{DOC}{50}, \ID{S2}{P06} \\
+\textbf{\ID{CU}{08}} \label{id:CU-08} & Registrar uso presencial & Administración de la UAT o Prestador de servicio social & \ID{OB}{01} (\ID{EX}{01}), \ID{OB}{04} $\rightarrow$ \ID{IN}{04} (\ID{FA}{01}), \ID{IN}{06} $\rightarrow$ \ID{NU}{02}, \ID{NU}{07} (\ID{EX}{01}), \ID{NU}{08} & \ID{RC}{R02-01}, \ID{RC}{R04-01}, \ID{RC}{R07-01}, \ID{RC}{R07-02}, \ID{RC}{R07-03}, \ID{E}{11}, \ID{DOC}{47}, \ID{DOC}{50}, \ID{S2}{P06} \\
 \addlinespace
 \textbf{\ID{CU}{09}} \label{id:CU-09} & Gestionar contingencia técnica & Prestador de servicio social, Administración de la UAT o Coordinación de la UAT & \ID{OB}{01}, \ID{OB}{04} $\rightarrow$ \ID{IN}{06} $\rightarrow$ \ID{NU}{07}, \ID{NU}{08} & \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-02}, \ID{RC}{R02-02}, \ID{E}{06}, \ID{E}{11}, \ID{I}{01}, \ID{DOC}{47}, \ID{DOC}{50}, \ID{S2}{P07}, \ID{S2}{P08} \\
 \addlinespace
@@ -662,7 +662,7 @@ Para facilitar su lectura, las funciones del \textbf{Sistema de Apoyo al Procedi
 \begin{center}
 \begin{minipage}{\textwidth}
     \captionsetup{hypcap=false}
-    La Figura~\ref{fig:paquete1} muestra el ingreso de solicitudes por parte de estudiantes y docentes (\ID{CU}{01}, \ID{CU}{02}) y la renovación semestral de apoyos dirigida por la Coordinación de la UAT (\ID{CU}{07}), en la que también participan el estudiante y los docentes autorizados; si durante dicha revisión se detecta una necesidad nueva, el proceso se enlaza con el registro de una nueva solicitud del estudiante.\par\vspace{6pt}
+    La Figura~\ref{fig:paquete1} muestra el ingreso de solicitudes por parte de estudiantes y docentes y la renovación semestral de apoyos dirigida por la Coordinación de la UAT, en la que también participan el estudiante y los docentes autorizados; si durante dicha revisión se detecta una necesidad nueva, el proceso se enlaza con el registro de una nueva solicitud del estudiante.\par\vspace{6pt}
     \centering
     \incluirFigura[width=0.94\textwidth,height=0.33\textheight,keepaspectratio]{paquete1_recepcion_continuidad}{Paquete 1: Recepción y Continuidad (\ID{CU}{01}, \ID{CU}{02}, \ID{CU}{07})}{Ingreso de solicitudes de estudiantes y docentes y seguimiento intersemestral.}
     \captionof{figure}{Paquete 1: Recepción y continuidad (\ID{CU}{01}, \ID{CU}{02}, \ID{CU}{07}).}
@@ -673,7 +673,7 @@ Para facilitar su lectura, las funciones del \textbf{Sistema de Apoyo al Procedi
 \begin{center}
 \begin{minipage}{\textwidth}
     \captionsetup{hypcap=false}
-    La Figura~\ref{fig:paquete2} representa el ciclo principal de atención una vez recibida una solicitud: la Coordinación de la UAT evalúa la viabilidad y acuerda el formato directamente con el estudiante o atiende talleres con el docente (\ID{CU}{03}), la Administración prioriza y asigna el trabajo (\ID{CU}{04}), el Prestador de servicio social elabora el material (\ID{CU}{05}) y el estudiante revisa el resultado final (\ID{CU}{06}). Si ocurre una falla de equipo durante la elaboración, el flujo se enlaza con la atención de contingencias técnicas (\ID{CU}{09}).\par\vspace{6pt}
+    La Figura~\ref{fig:paquete2} representa el ciclo principal de atención una vez recibida una solicitud: la Coordinación de la UAT evalúa la viabilidad y acuerda el formato directamente con el estudiante o atiende talleres con el docente, la Administración prioriza y asigna el trabajo, el Prestador de servicio social elabora el material y el estudiante revisa el resultado final. Si ocurre una falla de equipo durante la elaboración, el flujo se enlaza con la atención de contingencias técnicas.\par\vspace{6pt}
     \centering
     \incluirFigura[width=0.94\textwidth,height=0.33\textheight,keepaspectratio]{paquete2_produccion_validacion}{Paquete 2: Producción y Validación (\ID{CU}{03} a \ID{CU}{06})}{Validación directa, delegación, elaboración de material adaptado y revisión de conformidad.}
     \captionof{figure}{Paquete 2: Producción y validación de materiales (\ID{CU}{03} a \ID{CU}{06}).}
@@ -684,7 +684,7 @@ Para facilitar su lectura, las funciones del \textbf{Sistema de Apoyo al Procedi
 \begin{center}
 \begin{minipage}{\textwidth}
     \captionsetup{hypcap=false}
-    La Figura~\ref{fig:paquete3} reúne la operación presencial en la UAT y la generación de reportes. La Administración y el Prestador de servicio social (agrupados en el diagrama como \textit{Personal Operativo UAT} por compartir estas tareas) registran el uso presencial de equipos por parte del estudiante (\ID{CU}{08}) y atienden fallas técnicas (\ID{CU}{09}, que también puede activarse si se detecta una anomalía al devolver un equipo, informando a la Coordinación). Además, la Administración y la Coordinación emiten el concentrado estadístico (\ID{CU}{10}).\par\vspace{6pt}
+    La Figura~\ref{fig:paquete3} reúne la operación presencial en la UAT y la generación de reportes. La Administración y el Prestador de servicio social (agrupados en el diagrama como \textit{Personal Operativo UAT} por compartir estas tareas) registran el uso presencial de equipos por parte del estudiante y atienden fallas técnicas (flujo que también puede activarse si se detecta una anomalía al devolver un equipo, informando a la Coordinación). Además, la Administración y la Coordinación emiten el concentrado estadístico.\par\vspace{6pt}
     \centering
     \incluirFigura[width=0.94\textwidth,height=0.33\textheight,keepaspectratio]{paquete3_sitio_reportes}{Paquete 3: Operación en Sitio y Reportes (\ID{CU}{08}, \ID{CU}{09}, \ID{CU}{10})}{Registro de uso presencial, gestión de contingencias técnicas y generación del concentrado estadístico.}
     \captionof{figure}{Paquete 3: Operación en sitio y reportes (\ID{CU}{08} a \ID{CU}{10}).}
@@ -695,7 +695,7 @@ Para facilitar su lectura, las funciones del \textbf{Sistema de Apoyo al Procedi
 \begin{center}
 \begin{minipage}{\textwidth}
     \captionsetup{hypcap=false}
-    Por último, la Figura~\ref{fig:paquetes_cu} ofrece una vista general de cómo se organizan los diez casos de uso en los tres bloques anteriores y destaca la relación operativa entre la atención de fallas de equipamiento (\ID{CU}{09}) y la elaboración de materiales adaptados (\ID{CU}{05}).\par\vspace{6pt}
+    Por último, la Figura~\ref{fig:paquetes_cu} ofrece una vista general de cómo se organizan los diez casos de uso en los tres bloques anteriores y destaca la relación operativa entre la atención de fallas de equipamiento y la elaboración de materiales adaptados.\par\vspace{6pt}
     \centering
     \incluirFigura[width=0.94\textwidth,height=0.33\textheight,keepaspectratio]{diagrama_paquetes_cu}{Arquitectura de Paquetes del Modelo de Casos de Uso (\ID{CU}{01} a \ID{CU}{10})}{Vista general de los tres bloques funcionales y la relación entre contingencias técnicas y elaboración de materiales.}
     \captionof{figure}{Arquitectura de paquetes del modelo de casos de uso (\ID{CU}{01} a \ID{CU}{10}).}
@@ -995,7 +995,7 @@ Excepciones & \textbf{\ID{EX}{01}:} El apoyo solicitado no es técnicamente real
     \item Termina el caso de uso sin cumplir POS-01.
 \end{enumerate} \\
 \addlinespace
-Reglas de negocio & \RN{01a} (pasos 3, 4), \RN{02a} (\ID{FA}{02}), \RN{06} (paso 2, \ID{EX}{01}), \RN{09a} (\ID{FA}{03}, \ID{EX}{01}). \\
+Reglas de negocio & \RN{01a} (pasos 3, 4), \RN{02a} (\ID{FA}{02}), \RN{06} (paso 2, \ID{EX}{01}), \RN{09a} (\ID{FA}{03}, \ID{EX}{01}), \RN{10a} (\ID{FA}{02}). \\
 \addlinespace
 Incluye y extiende & Ninguno. \\
 \addlinespace
@@ -1771,7 +1771,7 @@ Equipo Especializado & \enquote{En revisión / mantenimiento} & Estado de indisp
 \Needspace{4\baselineskip}
 \subsubsection*{Diccionario de Datos de Interacción (Resumen de los 12 Objetos de Datos de Negocio)}
 
-El \textbf{Diccionario de Datos de Interacción} se mantiene estrictamente separado del \textbf{Glosario de Términos del Dominio} (ubicado en el Apéndice~A, Tabla~\ref{tab:glosario_dru}). La Tabla~\ref{tab:diccionario_datos} resume los \textbf{12 Objetos de Datos de Negocio} intercambiados en los casos de uso (\ID{CU}{01} a \ID{CU}{10}), mientras que la Tabla~\ref{tab:diccionario_campos} detalla su especificación atómica a nivel de campo individual.
+El \textbf{Diccionario de Datos de Interacción} se mantiene estrictamente separado del \textbf{Glosario de Términos del Dominio} (ubicado en el Apéndice~A, Tabla~\ref{tab:glosario_dru}). La Tabla~\ref{tab:diccionario_datos} resume los \textbf{12 Objetos de Datos de Negocio} intercambiados en los diez casos de uso, mientras que la Tabla~\ref{tab:diccionario_campos} detalla su especificación atómica a nivel de campo individual.
 
 \small
 \setlength{\tabcolsep}{4pt}
@@ -1915,7 +1915,7 @@ DD-020 & Material\allowbreak De\allowbreak Origen & Especificaciones\allowbreak 
 \midrule
 DD-021 & Acuerdo\allowbreak De\allowbreak Ajuste\allowbreak Validado & Id\allowbreak Acuerdo & Solicitud\allowbreak De\allowbreak Apoyo, Expediente\allowbreak De\allowbreak Continuidad & Alfanumérico & [TBD: formato interno $\rightarrow$ DGTI] & Clave única irrepetible asociada a la solicitud (\texttt{0..1}) y al historial del expediente. & Sí & \RN{01a} & Lectura \\
 \addlinespace[2pt]
-DD-022 & Acuerdo\allowbreak De\allowbreak Ajuste\allowbreak Validado & Dictamen\allowbreak Viabilidad & --- & Alfabético & Catálogo cerrado & \enquote{Viable técnicamente en UAT} o \enquote{No viable técnicamente por capacidad física} (\ID{CU}{03} \ID{EX}{01}). & Sí & \RN{06} & Ninguno \\
+DD-022 & Acuerdo\allowbreak De\allowbreak Ajuste\allowbreak Validado & Dictamen\allowbreak Viabilidad & --- & Alfabético & Catálogo cerrado & \enquote{Viable técnicamente en la UAT} o \enquote{No viable técnicamente por capacidad física del equipo} (\ID{CU}{03} \ID{EX}{01}). & Sí & \RN{06} & Ninguno \\
 \addlinespace[2pt]
 DD-023 & Acuerdo\allowbreak De\allowbreak Ajuste\allowbreak Validado & Motivo\allowbreak Inviabilidad\allowbreak Y\allowbreak Orientacion & --- & Alfanumérico & [TBD: longitud máx.\ $\rightarrow$ Coord.\ UAT] & Explicación técnica y alternativas; obligatorio solo si \texttt{Dictamen\allowbreak Viabilidad} es no viable (\ID{CU}{03} \ID{EX}{01}). & Cond. & \RN{06} & Ninguno \\
 \addlinespace[2pt]
@@ -1985,7 +1985,7 @@ DD-055 & Equipo\allowbreak Especializado & Id\allowbreak Equipo\allowbreak Espec
 \addlinespace[2pt]
 DD-056 & Equipo\allowbreak Especializado & Nombre\allowbreak O\allowbreak Tipo\allowbreak Equipo & --- & Alfanumérico & [TBD: software Braille exacto $\rightarrow$ Adm.\ UAT] (\ID{AA}{06}) & Impresora Braille, 3D, Línea Braille, PC accesible, JAWS PRO, NVDA, ZoomText, Dragon, regleta/punzón. & Sí & \RN{10b} & Lectura \\
 \addlinespace[2pt]
-DD-057 & Equipo\allowbreak Especializado & Categoria\allowbreak Recurso & --- & Alfabético & Catálogo cerrado & \enquote{Hardware especializado}, \enquote{Software de asistencia} o \enquote{Mobiliario y apoyo accesible}. & Sí & \RN{10b} & Lectura \\
+DD-057 & Equipo\allowbreak Especializado & Categoria\allowbreak Recurso & --- & Alfabético & Catálogo cerrado & \enquote{Hardware especializado}, \enquote{Software de asistencia} o \enquote{Mobiliario y apoyo físico accesible}. & Sí & \RN{10b} & Lectura \\
 \addlinespace[2pt]
 DD-058 & Equipo\allowbreak Especializado & Region\allowbreak Adscripcion & --- & Alfabético & Catálogo cerrado (5 regiones UV) & \enquote{Xalapa (FEI)}, \enquote{Veracruz}, \enquote{Orizaba-Córdoba}, \enquote{Poza Rica-Tuxpan} o \enquote{Coatzacoalcos-Minatitlán}. & Sí & \RN{08b} & Lectura \\
 \addlinespace[2pt]
@@ -2005,7 +2005,7 @@ DD-065 & Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak 
 \addlinespace[2pt]
 DD-066 & Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak Equipo & Observaciones\allowbreak Falla & --- & Alfanumérico & [TBD: longitud y campos técnicos $\rightarrow$ Coord.\ UAT y CENDHIU] (\ID{AA}{11}) & Descripción técnica del desperfecto, diagnóstico y reparación interna aplicada. & Sí & \RN{08a} & Edición* \\
 \addlinespace[2pt]
-DD-067 & Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak Equipo & Via\allowbreak Atencion\allowbreak Tecnica & --- & Alfabético & Catálogo cerrado & \enquote{Reparación interna (servicio social con manuales)}, \enquote{Mantenimiento correctivo mayor ante CENDHIU} o \enquote{Aplicación de garantía} (\ID{AA}{11}). & Sí & \RN{08a}, \RN{08b} & Edición* \\
+DD-067 & Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak Equipo & Via\allowbreak Atencion\allowbreak Tecnica & --- & Alfabético & Catálogo cerrado & \enquote{Reparación interna por servicio social con manuales}, \enquote{Mantenimiento correctivo mayor ante CENDHIU} o \enquote{Aplicación de garantía} (\ID{AA}{11}). & Sí & \RN{08a}, \RN{08b} & Edición* \\
 \addlinespace[2pt]
 DD-068 & Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak Equipo & Solicitudes\allowbreak Afectadas & Solicitud\allowbreak De\allowbreak Apoyo & Alfanumérico & Ref.\ a \texttt{Folio\allowbreak Solicitud} (\texttt{0..*}) & Folios de solicitudes puestas en contingencia y reactivadas en \ID{CU}{09} \ID{FA}{02} (\ID{ROL}{05} solo ve folios asignados, sin datos personales ni sensibles). & Cond. & \RN{08a}, \RN{03c}, \ID{PC}{01} & Lectura \\
 \addlinespace[2pt]
@@ -2027,7 +2027,7 @@ DD-076 & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sit
 \addlinespace[2pt]
 DD-077 & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sitio & Hora\allowbreak Salida & --- & Hora & 5 car.\ (\texttt{HH:MM}, 24~h) & Hora de término independiente con restricción \texttt{HoraSalida} $>$ \texttt{HoraEntrada} dentro de \texttt{08:00}--\texttt{16:00}; obligatoria al cerrar sesión (\ID{CU}{08}). & Cond. & \RN{10a}, \RN{10d} & Edición* \\
 \addlinespace[2pt]
-DD-078 & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sitio & Modalidad\allowbreak Acompanamiento & --- & Alfabético & Catálogo cerrado & \enquote{Con acompañamiento de personal/servicio social} o \enquote{Préstamo directo autónomo con manuales/tutoriales} (criterio en [TBD $\rightarrow$ Adm.\ UAT] \ID{AA}{09}). & Sí & \RN{10c} & Edición* \\
+DD-078 & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sitio & Modalidad\allowbreak Acompanamiento & --- & Alfabético & Catálogo cerrado & \enquote{Con acompañamiento del personal/servicio social} o \enquote{Préstamo directo autónomo con manuales/tutoriales} (criterio en [TBD $\rightarrow$ Adm.\ UAT] \ID{AA}{09}). & Sí & \RN{10c} & Edición* \\
 \addlinespace[2pt]
 DD-079 & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sitio & Verificacion\allowbreak Devolucion & --- & Booleano & Sí / No & \enquote{Sí} (devuelto en mismas condiciones, cierra sesión) o \enquote{No} (anomalía física, activa \ID{CU}{09}). & Cond. & \RN{10d}, \RN{08a} & Edición* \\
 \midrule
@@ -2173,7 +2173,7 @@ RN-09a\label{rn:09a} & La atención y el seguimiento de la UAT se circunscriben 
 \addlinespace
 RN-09b\label{rn:09b} & Si el estudiante confirma su continuidad intersemestral y ratifica su consentimiento sin reserva ante docentes, entonces se emite la \textbf{Notificación Preventiva a Docente} con las especificaciones técnicas y la invitación a talleres de la UAT antes del inicio del periodo escolar (días de anticipación sujetos a \ID{AA}{05}). & Habilitador de acción & Dinámica & \ID{RC}{P05-02}, \ID{RC}{R03-02}, \ID{RC}{CIE-01}, \ID{E}{10}, \ID{DOC}{46}, \ID{S2}{P16} & \ID{CU}{07}, \ID{EV}{10}, (\ID{AA}{05}) \\
 \addlinespace
-RN-10a\label{rn:10a} & El uso presencial de equipos y software especializado en las instalaciones de la UAT opera únicamente dentro del horario de atención de 8:00 a 16:00 horas. & Restricción & Dinámica & \ID{RC}{R07-01}, \ID{DOC}{47} & \ID{CU}{01} (\ID{EX}{01}), \ID{CU}{08}, \ID{EV}{06} \\
+RN-10a\label{rn:10a} & El uso presencial de equipos y software especializado en las instalaciones de la UAT opera únicamente dentro del horario de atención de 8:00 a 16:00 horas. & Restricción & Dinámica & \ID{RC}{R07-01}, \ID{DOC}{47} & \ID{CU}{01} (\ID{EX}{01}), \ID{CU}{03} (\ID{FA}{02}), \ID{CU}{08}, \ID{EV}{06} \\
 \addlinespace
 RN-10b\label{rn:10b} & El acceso y uso del equipamiento especializado en la UAT es gratuito para el alumnado en situación de discapacidad de la UV. & Hecho & Estática & \ID{RC}{P06-01}, \ID{E}{06}, \ID{DOC}{46} (p. 67) & \ID{CU}{08}, (\ID{AA}{10}) \\
 \addlinespace
@@ -2374,15 +2374,15 @@ Las medidas sobre los días de entrega de un material, la cantidad de estudiante
 \addlinespace
 \ID{AA}{14}\label{id:AA-14} & ¿El sistema debe admitir solicitudes de egresados (sin cuenta UV vigente) y contemplar estados de suspensión/reactivación del expediente ante bajas o reingresos? & Coordinación UAT, Administración UAT y DGTI & Alcance de \ID{ROL}{01}, autenticación (\ID{SU}{01}) y estados del expediente en \ID{CU}{01} y \ID{CU}{07}. & No elicitado \\
 \addlinespace
-\ID{AA}{15}\label{id:AA-15} & ¿Solo el estudiante confirma el cierre definitivo en \ID{CU}{06} o también el docente, cómo se tratan solicitudes sin respuesta y cómo se registra un reajuste posterior? & Coordinación de la UAT y Administración de la UAT & Reglas de cierre, inactividad y reajuste en \ID{CU}{06} (\RN{01b}) y cómputo de \ID{ME}{01}. & No elicitado \\
+\ID{AA}{15}\label{id:AA-15} & ¿Solo el estudiante confirma el cierre definitivo del material adaptado o también el docente, cómo se tratan solicitudes sin respuesta y cómo se registra un reajuste posterior? & Coordinación de la UAT y Administración de la UAT & Reglas de cierre, inactividad y reajuste en \ID{CU}{06} (\RN{01b}) y cómputo de \ID{ME}{01}. & No elicitado \\
 \addlinespace
-\ID{AA}{16}\label{id:AA-16} & ¿Debe \ID{CU}{02} (\ID{FA}{01}) distinguir talleres UAT de recomendaciones al ProFA e incluir orientación hacia instancias normativas ante barreras no tecnológicas? & Coordinación de la UAT y CENDHIU / PUEI & Catálogo de solicitudes docentes (\ID{IN}{04}, \ID{CU}{02} \ID{FA}{01}, \RN{09a}) y frontera con \ID{OUT}{07}. & No elicitado \\
+\ID{AA}{16}\label{id:AA-16} & ¿Debe el registro de solicitudes docentes distinguir talleres UAT de recomendaciones al ProFA e incluir orientación hacia instancias normativas ante barreras no tecnológicas? & Coordinación de la UAT y CENDHIU / PUEI & Catálogo de solicitudes docentes (\ID{IN}{04}, \ID{CU}{02} \ID{FA}{01}, \RN{09a}) y frontera con \ID{OUT}{07}. & No elicitado \\
 \end{longtable}
 
 \Needspace{4\baselineskip}
 \subsection{Matriz de trazabilidad del DRU}
 
-Para garantizar la trazabilidad bidireccional completa, la Tabla~\ref{tab:matriz_trazabilidad_dru} consolida los enlaces completos entre los objetivos y características del \textbf{DRN Versión Stuart}, las necesidades de usuario, los roles, los casos de uso (\ID{CU}{01} a \ID{CU}{10}), los eventos del dominio, las reglas de negocio atómicas, las necesidades de calidad observables y los asuntos abiertos que los condicionan.
+Para garantizar la trazabilidad bidireccional completa, la Tabla~\ref{tab:matriz_trazabilidad_dru} consolida los enlaces completos entre los objetivos y características del \textbf{DRN Versión Stuart}, las necesidades de usuario, los roles, los diez casos de uso, los eventos del dominio, las reglas de negocio atómicas, las necesidades de calidad observables y los asuntos abiertos que los condicionan.
 
 \scriptsize
 \setlength{\tabcolsep}{3pt}
@@ -2424,17 +2424,17 @@ Para garantizar la trazabilidad bidireccional completa, la Tabla~\ref{tab:matriz
 \addlinespace
 \ID{CU}{02} & \ID{OB}{01}, \ID{OB}{03} & \ID{IN}{01}, \ID{IN}{04} & \ID{NU}{01}, \ID{NU}{02}, \ID{NU}{06} & \ID{ROL}{02} & \ID{EV}{01b}, \ID{EV}{05} & \RN{01a}, \RN{02a}, \RN{03a}, \RN{03b}, \RN{04}, \RN{09a} & \ID{PC}{01} & \ID{AA}{01}, \ID{AA}{04}, \ID{AA}{08}, \ID{AA}{16} \\
 \addlinespace
-\ID{CU}{03} & \ID{OB}{01}, \ID{OB}{03} (\ID{FA}{03}) & \ID{IN}{01} (\ID{FA}{02}), \ID{IN}{02}, \ID{IN}{04} (\ID{FA}{03}) & \ID{NU}{02}, \ID{NU}{03}, \ID{NU}{04}, \ID{NU}{06} (\ID{FA}{03}) & \ID{ROL}{03}, \ID{ROL}{01}, \ID{ROL}{02} (\ID{FA}{03}) & \ID{EV}{02a} & \RN{01a}, \RN{02a}, \RN{06}, \RN{09a} & \ID{PC}{01}, \ID{PC}{04} & \ID{AA}{01}, \ID{AA}{04}, \ID{AA}{16} \\
+\ID{CU}{03} & \ID{OB}{01}, \ID{OB}{03} (\ID{FA}{03}) & \ID{IN}{01} (\ID{FA}{02}), \ID{IN}{02}, \ID{IN}{04} (\ID{FA}{03}) & \ID{NU}{02}, \ID{NU}{03}, \ID{NU}{04}, \ID{NU}{06} (\ID{FA}{03}) & \ID{ROL}{03}, \ID{ROL}{01}, \ID{ROL}{02} (\ID{FA}{03}) & \ID{EV}{02a}, \ID{EV}{05} (\ID{FA}{03}) & \RN{01a}, \RN{02a}, \RN{06}, \RN{09a}, \RN{10a} (\ID{FA}{02}) & \ID{PC}{01}, \ID{PC}{04} & \ID{AA}{01}, \ID{AA}{04}, \ID{AA}{16} \\
 \addlinespace
 \ID{CU}{04} & \ID{OB}{01} & \ID{IN}{02} & \ID{NU}{02}, \ID{NU}{04} & \ID{ROL}{04} & \ID{EV}{02b} & \RN{03c}, \RN{05} & \ID{PC}{01} & \ID{AA}{04}, \ID{AA}{06} \\
 \addlinespace
 \ID{CU}{05} & \ID{OB}{01}, \ID{OB}{04} (\ID{EX}{01}) & \ID{IN}{02}, \ID{IN}{06} (\ID{EX}{01}) & \ID{NU}{02}, \ID{NU}{04}, \ID{NU}{07} (\ID{EX}{01}) & \ID{ROL}{05} & \ID{EV}{03}, \ID{EV}{08} & \RN{01b}, \RN{03c}, \RN{08a}, \RN{08b} & \ID{PC}{01} & \ID{AA}{03}, \ID{AA}{04}, \ID{AA}{13}, \ID{AA}{15} \\
 \addlinespace
-\ID{CU}{06} & \ID{OB}{01}, \ID{OB}{04} & \ID{IN}{02}, \ID{IN}{05} & \ID{NU}{03}, \ID{NU}{08} & \ID{ROL}{01} & \ID{EV}{04} & \RN{01b}, \RN{07} & \ID{PC}{04} & \ID{AA}{07}, \ID{AA}{15} \\
+\ID{CU}{06} & \ID{OB}{01}, \ID{OB}{02}, \ID{OB}{04} & \ID{IN}{02}, \ID{IN}{03}, \ID{IN}{05} & \ID{NU}{03}, \ID{NU}{05}, \ID{NU}{08} & \ID{ROL}{01} & \ID{EV}{04} & \RN{01b}, \RN{07} & \ID{PC}{04} & \ID{AA}{07}, \ID{AA}{15} \\
 \addlinespace
 \ID{CU}{07} & \ID{OB}{02}, \ID{OB}{03} & \ID{IN}{03}, \ID{IN}{04} & \ID{NU}{02} (\ID{FA}{02}), \ID{NU}{05}, \ID{NU}{06} & \ID{ROL}{03}, \ID{ROL}{01}, \ID{ROL}{02} & \ID{EV}{10} & \RN{01a}, \RN{02b}, \RN{03c}, \RN{09a}, \RN{09b} & \ID{PC}{01}, \ID{PC}{04} & \ID{AA}{01}, \ID{AA}{05}, \ID{AA}{14} \\
 \addlinespace
-\ID{CU}{08} & \ID{OB}{01} (\ID{EX}{01}), \ID{OB}{04} & \ID{IN}{04} (\ID{FA}{01}), \ID{IN}{06} & \ID{NU}{07} (\ID{EX}{01}), \ID{NU}{08} & \ID{ROL}{04}, \ID{ROL}{05}, \ID{ROL}{01} & \ID{EV}{06}, \ID{EV}{08} & \RN{03c}, \RN{08a}, \RN{10a}, \RN{10b}, \RN{10c}, \RN{10d} & \ID{PC}{01} & \ID{AA}{03}, \ID{AA}{09}, \ID{AA}{10} \\
+\ID{CU}{08} & \ID{OB}{01} (\ID{EX}{01}), \ID{OB}{04} & \ID{IN}{04} (\ID{FA}{01}), \ID{IN}{06} & \ID{NU}{02}, \ID{NU}{07} (\ID{EX}{01}), \ID{NU}{08} & \ID{ROL}{04}, \ID{ROL}{05}, \ID{ROL}{01} & \ID{EV}{06}, \ID{EV}{08} & \RN{03c}, \RN{08a}, \RN{10a}, \RN{10b}, \RN{10c}, \RN{10d} & \ID{PC}{01} & \ID{AA}{03}, \ID{AA}{09}, \ID{AA}{10} \\
 \addlinespace
 \ID{CU}{09} & \ID{OB}{01}, \ID{OB}{04} & \ID{IN}{06} & \ID{NU}{07}, \ID{NU}{08} & \ID{ROL}{05}, \ID{ROL}{04}, \ID{ROL}{03} & \ID{EV}{08} & \RN{08a}, \RN{08b} & --- & \ID{AA}{03}, \ID{AA}{11} \\
 \addlinespace
