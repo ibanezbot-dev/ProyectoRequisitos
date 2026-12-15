@@ -220,7 +220,7 @@
                                          & Germán Uriel Marcial Carrasco \\
         \textbf{Equipo:} & 7 \\
         \textbf{Catedrático:} & Dr. Jorge Octavio Ocharán Hernández \\
-        \textbf{Fecha de Emisión:} & 04 de Diciembre de 2026 \\
+        \textbf{Fecha de Emisión:} & 14 de Diciembre de 2026 \\
         \textbf{Estado del Documento:} & Línea Base (Versión Stuart) \\
         \textbf{Responsable:} & Ahmed Yamil García Ibáñez \\
         \textbf{Revisor:} & Germán Uriel Marcial Carrasco \\
@@ -306,6 +306,8 @@ Bob & 29/11/2026 & Homologación entre DRN, DRU y DRS: alta de \ID{CU}{03} \ID{F
 Stuart & 04/12/2026 & Apertura de \textbf{Línea Base Stuart} (\textbf{SC-01}): actualización de paquetes y casos de uso (Figuras~1--4), alta del Diagrama de Estados del Dominio (Figura~5) y Modelo Conceptual de 12 entidades (Figura~6). & SC-01 & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
 \addlinespace
 Stuart & 06/12/2026 & Estandarización del Diccionario de Datos (Sección~4.1): separación respecto del Glosario, alta de 86 campos atómicos (\texttt{DD-001}--\texttt{DD-086}) con matriz de acceso \ID{ROL}{05} y correspondencia 1 a 1 con las 12 entidades del modelo conceptual. & SC-01-DD & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
+\addlinespace
+Stuart & 14/12/2026 & Cierre editorial de \textbf{Línea Base Stuart}: refactorización integral de \ID{CU}{01}--\ID{CU}{10} (separación \textbf{FA}/\textbf{EX}, diálogo inicial del sistema y supuesto global de autenticación), actualización de Diagrama de Estados, Modelo Conceptual y Paquete~3, adopción de \enquote{datos personales sensibles} (LGPDPPSO) y salto de página por caso de uso. & LB-Cierre & Ahmed Yamil García Ibáñez & Germán Uriel Marcial Carrasco \\
 \end{longtable}
 
 \newpage
@@ -417,12 +419,12 @@ Para garantizar la trazabilidad y el manejo riguroso de la incertidumbre a lo la
 
 \bibitem[DRN Stuart]{DRN}
 Equipo 7 [Brito Zeferino, E., García Ibáñez, A. Y. y Marcial Carrasco, G. U.] (2026).
-\textit{Documento de Requisitos de Negocio (DRN): Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares, Versión Stuart (Línea Base)} (04/12/2026).
+\textit{Documento de Requisitos de Negocio (DRN): Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares, Versión Stuart (Línea Base)} (14/12/2026).
 Experiencia Educativa Requisitos de Software (NRC 30998), Facultad de Estadística e Informática, Universidad Veracruzana.
 
 \bibitem[DRS Stuart]{DRS}
 Equipo 7 [Brito Zeferino, E., García Ibáñez, A. Y. y Marcial Carrasco, G. U.] (2026).
-\textit{Documento de Requisitos de Software (DRS): Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares, Versión Stuart (Línea Base)} (04/12/2026).
+\textit{Documento de Requisitos de Software (DRS): Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares, Versión Stuart (Línea Base)} (14/12/2026).
 Experiencia Educativa Requisitos de Software (NRC 30998), Facultad de Estadística e Informática, Universidad Veracruzana.
 
 \bibitem[S2]{S2}
@@ -532,7 +534,7 @@ La Tabla~\ref{tab:clases_usuario} identifica y clasifica a los perfiles que inte
 \addlinespace
 \textbf{\ID{ROL}{04}} \label{id:ROL-04} & Administración de la UAT & Usuario Directo & Persona encargada de administrar, supervisar, resguardar y vigilar la operación diaria de la UAT. Recibe solicitudes por los medios institucionales, presenta el aviso de privacidad, resguarda el consentimiento escrito y promueve la encuesta al cierre. Asigna prioridades, registra el tiempo estimado y delega responsabilidades operativas a los Prestadores de servicio social (\ID{CU}{04}), registra el uso presencial de equipos en la \textbf{Bitácora de Uso en Sitio} de 8:00 a 16:00 h (\ID{CU}{08}), reporta fallas de equipamiento (\ID{CU}{09}) y solicita el \textbf{Concentrado Estadístico de Servicios} periódico (\ID{CU}{10}; periodicidad sujeta a \ID{AA}{08}). & \ID{RC}{P01-01}, \ID{RC}{P03-01}, \ID{RC}{P09-01}, \ID{RC}{P09-02}, \ID{RC}{P10-01}, \ID{RC}{R02-01}, \ID{RC}{R02-03}, \ID{RC}{R07-01}, \ID{E}{03}, \ID{E}{09}, \ID{DOC}{47}, \ID{S2}{P04}, \ID{S2}{P05}, \ID{S2}{P10}, \ID{S2}{R2}, \ID{S2}{R7} \\
 \addlinespace
-\textbf{\ID{ROL}{05}} \label{id:ROL-05} & Prestador de servicio social & Usuario Directo & Estudiante universitario que realiza su servicio social en la UAT apoyando las tareas técnicas y operativas bajo la supervisión de la Coordinación y la Administración. Consulta las tareas asignadas viendo únicamente las especificaciones técnicas y el \textbf{Material de Origen} sin acceder a los datos personales sensibles reservados [Supuesto de control de acceso por rol $\rightarrow$ Véase \ID{AA}{04}], elabora y registra el \textbf{Material Adaptado} (impresión Braille, impresión 3D, adaptación de documentos/videos o pruebas WCAG) (\ID{CU}{05}), apoya en el acompañamiento en sitio (\ID{CU}{08}) y registra o atiende fallas básicas de equipos con apoyo de manuales (\ID{CU}{09}). & \ID{RC}{P01-03}, \ID{RC}{P01-04}, \ID{RC}{P05-01}, \ID{RC}{P08-01}, \ID{RC}{R02-02}, \ID{RC}{R02-03}, \ID{RC}{R04-01}, \ID{RC}{R07-02}, \ID{E}{02}, \ID{E}{05}, \ID{E}{08}, \ID{E}{11}, \ID{DOC}{49} \\
+\textbf{\ID{ROL}{05}} \label{id:ROL-05} & Prestador de servicio social & Usuario Directo & Estudiante universitario que realiza su servicio social en la UAT apoyando las tareas técnicas y operativas bajo la supervisión de la Coordinación y la Administración. Consulta las tareas asignadas viendo únicamente las especificaciones técnicas y el \textbf{Material de Origen} sin acceder a datos personales ni sensibles reservados [Supuesto de control de acceso por rol $\rightarrow$ Véase \ID{AA}{04}], elabora y registra el \textbf{Material Adaptado} (impresión Braille, impresión 3D, adaptación de documentos/videos o pruebas WCAG) (\ID{CU}{05}), apoya en el acompañamiento y registro en sitio con permiso limitado al alta y cierre de la sesión activa sin consulta histórica ni exportación (\ID{CU}{08}) y registra o atiende fallas básicas de equipos con apoyo de manuales (\ID{CU}{09}). & \ID{RC}{P01-03}, \ID{RC}{P01-04}, \ID{RC}{P05-01}, \ID{RC}{P08-01}, \ID{RC}{R02-02}, \ID{RC}{R02-03}, \ID{RC}{R04-01}, \ID{RC}{R07-02}, \ID{E}{02}, \ID{E}{05}, \ID{E}{08}, \ID{E}{11}, \ID{DOC}{49} \\
 \addlinespace
 \textbf{\ID{ROL}{06}} \label{id:ROL-06} & Dependencias universitarias vinculadas & Interesados Indirectos & \textbf{CENDHIU/PUEI y DGAE:} Registran aspirantes admitidos con discapacidad, realizan valoraciones psicopedagógicas y gestionan recursos para mantenimiento mayor. \textbf{USBI / DGB:} Cuenta con impresora Braille propia y opera de forma independiente; la UAT únicamente recomienda al solicitante acudir a ella ante fallas o límites de capacidad, sin seguimiento articulado. \textbf{DGTI, Dirección FEI y ProFA:} Emiten lineamientos W3C/WCAG, reciben insumos para informe anual y gestionan cursos docentes con constancia. (\textit{También existe enlace consultivo con la Sala Braille de la Escuela Normal. No son actores de casos de uso porque no intercambian información directamente con el sistema.}) & \ID{RC}{P04-03}, \ID{RC}{P05-02}, \ID{RC}{P06-01}, \ID{RC}{P10-02}, \ID{RC}{R03-01}, \ID{E}{04}, \ID{E}{06}, \ID{DOC}{46}, \ID{DOC}{49}, \ID{S2}{P04}, \ID{S2}{P07}, \ID{S2}{P08}, \ID{S2}{P14}, \ID{S2}{R1}, \ID{S2}{R4}, \ID{AA}{01}, \ID{AA}{03} \\
 \addlinespace
@@ -646,7 +648,7 @@ La Tabla~\ref{tab:casos_consolidados} consolida los diez casos de uso del sistem
 \addlinespace
 \textbf{\ID{CU}{08}} \label{id:CU-08} & Registrar uso presencial & Administración de la UAT o Prestador de servicio social & \ID{OB}{01} (\ID{EX}{01}), \ID{OB}{04} $\rightarrow$ \ID{IN}{04} (\ID{FA}{01}), \ID{IN}{06} $\rightarrow$ \ID{NU}{07} (\ID{EX}{01}), \ID{NU}{08} & \ID{RC}{R02-01}, \ID{RC}{R04-01}, \ID{RC}{R07-01}, \ID{RC}{R07-02}, \ID{RC}{R07-03}, \ID{E}{11}, \ID{DOC}{47}, \ID{DOC}{50}, \ID{S2}{P06} \\
 \addlinespace
-\textbf{\ID{CU}{09}} \label{id:CU-09} & Gestionar contingencia técnica & Prestador de servicio social o Administración de la UAT & \ID{OB}{01}, \ID{OB}{04} $\rightarrow$ \ID{IN}{06} $\rightarrow$ \ID{NU}{07}, \ID{NU}{08} & \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-02}, \ID{RC}{R02-02}, \ID{E}{06}, \ID{E}{11}, \ID{I}{01}, \ID{DOC}{47}, \ID{DOC}{50}, \ID{S2}{P07}, \ID{S2}{P08} \\
+\textbf{\ID{CU}{09}} \label{id:CU-09} & Gestionar contingencia técnica & Prestador de servicio social, Administración de la UAT o Coordinación de la UAT & \ID{OB}{01}, \ID{OB}{04} $\rightarrow$ \ID{IN}{06} $\rightarrow$ \ID{NU}{07}, \ID{NU}{08} & \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-02}, \ID{RC}{R02-02}, \ID{E}{06}, \ID{E}{11}, \ID{I}{01}, \ID{DOC}{47}, \ID{DOC}{50}, \ID{S2}{P07}, \ID{S2}{P08} \\
 \addlinespace
 \textbf{\ID{CU}{10}} \label{id:CU-10} & Generar concentrado estadístico & Administración de la UAT o Coordinación de la UAT & \ID{OB}{04} $\rightarrow$ \ID{IN}{05}, \ID{IN}{06} $\rightarrow$ \ID{NU}{08} & \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{RC}{R01-02}, \ID{RC}{CIE-02}, \ID{RC}{CIE-03}, \ID{DOC}{47}, \ID{S2}{P04}, \ID{S2}{P05} \\
 \end{longtable}
@@ -703,6 +705,8 @@ Para facilitar su lectura, las funciones del \textbf{Sistema de Apoyo al Procedi
 
 \clearpage
 \subsection{Descripción de cada caso}
+
+\noindent\textit{Supuesto global de autenticación institucional (\textbf{SU-01}):} En los diez casos de uso se asume que el actor directo (\ID{ROL}{01} a \ID{ROL}{05}) ha iniciado sesión previamente con su cuenta institucional vigente de la Universidad Veracruzana (el acceso para personas egresadas está sujeto a \ID{AA}{14} y para aspirantes recién admitidos sin matrícula activa aún, a \ID{AA}{01}).
 
 % =========================================================================
 % CASO DE USO CU-01
@@ -854,22 +858,22 @@ Disparador & Un DOCENTE requiere adaptar o imprimir un material de clase o exame
 \addlinespace
 Precondiciones & Ninguna (aplica el supuesto global de autenticación institucional). \\
 \addlinespace
-Postcondiciones & \textbf{POS-01:} Queda registrada una \textbf{Solicitud de Apoyo} con identificador único en estado \enquote{Pendiente de consentimiento del estudiante}, con los datos del DOCENTE, la Experiencia Educativa, el \textbf{Material de Origen} entregado y el medio de contacto institucional del estudiante para su consentimiento y validación directa. \\
+Postcondiciones & \textbf{POS-01:} Queda registrada una \textbf{Solicitud de Apoyo} con identificador único en estado \enquote{Pendiente de consentimiento del estudiante}, con los datos del DOCENTE, la Experiencia Educativa, el \textbf{Material de Origen} entregado y el medio de contacto institucional temporal del estudiante (sin capturar ni almacenar datos sensibles de su condición de discapacidad) para recabar su consentimiento y validación directa. \\
 \addlinespace
 Garantía de éxito & El DOCENTE obtiene un folio institucional de su petición; la COORDINACIÓN DE LA UAT y el ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD (cuando se trata de adaptación para un alumno) reciben la notificación correspondiente para continuar la atención. \\
 \addlinespace
-Garantía mínima & Ninguna petición docente de adaptación de material se libera a producción sin quedar en estado \enquote{Pendiente de consentimiento del estudiante}, ni se almacena una solicitud incompleta o cancelada. \\
+Garantía mínima & Ninguna petición docente de adaptación de material almacena datos sensibles del estudiante ni se libera a evaluación o producción sin quedar retenida en estado \enquote{Pendiente de consentimiento del estudiante}, ni se guarda una solicitud incompleta o cancelada. \\
 \addlinespace
 Flujo normal & 1. El SISTEMA presenta el aviso de privacidad institucional para el registro de solicitudes académicas y solicita seleccionar la modalidad de solicitud docente (adaptación tecnológica de material para un estudiante o taller/asesoría específica de la UAT) (aplica \RN{09a}). \\
 & 2. El DOCENTE acepta el aviso de privacidad institucional y selecciona la modalidad de adaptación de material o examen para un estudiante (ver \ID{FA}{01}). \\
-& 3. El SISTEMA solicita los datos de contacto del DOCENTE, la Experiencia Educativa, el tipo de servicio o adaptación solicitada, la descripción de la actividad y el medio de contacto institucional del ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD para su validación directa (aplica \RN{01a}, \RN{04}). \\
+& 3. El SISTEMA solicita los datos de contacto del DOCENTE, la Experiencia Educativa, el tipo de servicio o adaptación solicitada, la descripción académica de la actividad y el medio de contacto institucional temporal del ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD (sin recabar datos sensibles de su condición de discapacidad) para gestionar su consentimiento y validación directa (aplica \RN{01a}, \RN{02a}, \RN{04}). \\
 & 4. El DOCENTE proporciona sus datos de contacto, la Experiencia Educativa, el tipo de servicio, la descripción del apoyo requerido y el medio de contacto del estudiante. \\
 & 5. El SISTEMA valida que el DOCENTE haya proporcionado los datos obligatorios de contacto y descripción sin exigir diagnósticos médicos ni fotografías del alumno (aplica \RN{03a}, \RN{03b}, \RN{04}) (ver \ID{EX}{01}). \\
 & 6. El SISTEMA solicita al DOCENTE adjuntar el \textbf{Material de Origen} (examen, lectura, presentación o video) y las especificaciones académicas del recurso. \\
 & 7. El DOCENTE entrega el \textbf{Material de Origen} y sus especificaciones académicas. \\
 & 8. El SISTEMA presenta al DOCENTE el resumen de la \textbf{Solicitud de Apoyo} para su confirmación. \\
 & 9. El DOCENTE confirma el registro de la \textbf{Solicitud de Apoyo} (ver \ID{EX}{02}). \\
-& 10. El SISTEMA registra la \textbf{Solicitud de Apoyo} con el \textbf{Material de Origen} asociado en estado \enquote{Pendiente de consentimiento del estudiante} y le asigna un identificador único de seguimiento (aplica \RN{01a}, \RN{02a}) (cumple POS-01). \\
+& 10. El SISTEMA registra únicamente la petición académica del DOCENTE, el \textbf{Material de Origen} asociado y el contacto temporal del estudiante (sin datos sensibles de discapacidad) en estado \enquote{Pendiente de consentimiento del estudiante} y le asigna un identificador único de seguimiento (aplica \RN{01a}, \RN{02a}) (cumple POS-01). \\
 & 11. El SISTEMA informa al DOCENTE el identificador único de la \textbf{Solicitud de Apoyo} y notifica a la COORDINACIÓN DE LA UAT y al ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD la disponibilidad de la solicitud para recabar consentimiento y validar el formato. \\
 & 12. Termina el caso de uso. \\
 \addlinespace
@@ -955,7 +959,7 @@ Postcondiciones & \textbf{POS-01:} La \textbf{Solicitud de Apoyo} queda en estad
 \addlinespace
 Garantía de éxito & El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD acuerda el formato que realmente le funciona sin suposiciones; la COORDINACIÓN DE LA UAT deja documentado el dictamen técnico (o el cierre del taller docente en \ID{FA}{03}) y la ADMINISTRACIÓN DE LA UAT recibe la notificación de que la solicitud validada está disponible para su priorización y asignación operativa. \\
 \addlinespace
-Garantía mínima & Ninguna solicitud de adaptación para un estudiante pasa al estado \enquote{Validada por el estudiante} sin contar con \textbf{Autorización de Consentimiento} vigente, dictamen de viabilidad técnica y validación directa del estudiante. \\
+Garantía mínima & Ninguna solicitud para un estudiante avanza a dictamen ni a \enquote{Validada por el estudiante} sin \textbf{Autorización de Consentimiento}, dictamen técnico y validación directa; si se rechaza en \ID{FA}{02}, la petición pendiente se descarta sin guardar datos sensibles. \\
 \addlinespace
 Flujo normal & 1. El SISTEMA presenta a la COORDINACIÓN DE LA UAT los detalles de la \textbf{Solicitud de Apoyo} seleccionada y el estado de su \textbf{Autorización de Consentimiento} (ver \ID{FA}{02}). \\
 & 2. La COORDINACIÓN DE LA UAT evalúa la viabilidad técnica del apoyo respecto a las capacidades físicas del equipamiento de la unidad y registra una sugerencia inicial de formato o línea de acción (aplica \RN{06}) (ver \ID{FA}{01}, \ID{FA}{03} y \ID{EX}{01}). \\
@@ -973,7 +977,7 @@ Flujos alternos & \textbf{\ID{FA}{01}:} El caso requiere contacto con otra depen
 & \textbf{\ID{FA}{02}:} La solicitud fue iniciada por un DOCENTE y se encuentra en estado \enquote{Pendiente de consentimiento del estudiante}. \textbf{Paso de origen:} 1. \textbf{Condición:} La \textbf{Solicitud de Apoyo} seleccionada corresponde a una petición docente para un alumno que aún requiere la \textbf{Autorización de Consentimiento} del estudiante.
 \begin{enumerate}
     \item El SISTEMA presenta el aviso de privacidad institucional al ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD y solicita su \textbf{Autorización de Consentimiento} por escrito (aplica \RN{02a}).
-    \item El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD otorga su \textbf{Autorización de Consentimiento} por escrito.
+    \item El ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD otorga su \textbf{Autorización de Consentimiento} por escrito. \textit{(Si lo rechaza, el SISTEMA no guarda datos sensibles, descarta la petición pendiente, notifica a la COORDINACIÓN DE LA UAT y al DOCENTE e informa los canales presenciales de 8:00 a 16:00 horas, terminando sin cumplir POS-01.)}
     \item El SISTEMA vincula la \textbf{Autorización de Consentimiento} a la solicitud, cambia su estado a \enquote{En espera de evaluación y validación} (\textit{postcondición parcial:} queda registrada la \textbf{Autorización de Consentimiento} del estudiante) y continúa en el paso 2.
 \end{enumerate} \\
 & \textbf{\ID{FA}{03}:} Evaluación y cierre de una solicitud de taller o asesoría docente. \textbf{Paso de origen:} 2. \textbf{Condición:} La \textbf{Solicitud de Apoyo} corresponde a un taller específico (4--5 horas) o asesoría docente impartida por la UAT sin estudiante asociado (aplica \RN{09a}).
@@ -1399,7 +1403,7 @@ Garantía de éxito & La ADMINISTRACIÓN DE LA UAT deja trazabilidad completa de
 \addlinespace
 Garantía mínima & Ningún registro de bitácora se abre fuera del horario permitido o con datos incompletos, ni se cierra sin constancia de la hora de salida y de la verificación de devolución del equipo utilizado, ni se habilita al PRESTADOR DE SERVICIO SOCIAL la consulta histórica, exportación del Anexo~1 o cruce con expedientes de continuidad (\RN{03c}, \ID{PC}{01}). \\
 \addlinespace
-Flujo normal & 1. El SISTEMA solicita los datos de entrada para el \textbf{Registro de Bitácora en Sitio}: nombre del usuario, matrícula o número de personal (o identificación oficial), entidad académica o dependencia, \textbf{Equipo Especializado} o software a utilizar (JAWS, NVDA, ZoomText, Dragon, línea Braille, regletas o impresora 3D/Braille) y modalidad de acompañamiento (aplica \RN{10a}, \RN{10b}, \RN{10c}). \\
+Flujo normal & 1. El SISTEMA solicita los datos de entrada para el \textbf{Registro de Bitácora en Sitio}: nombre del usuario, matrícula estudiantil o número de personal UV (la identificación oficial para usuarios externos queda condicionada a \ID{OUT}{06} y \ID{AA}{10}), entidad académica o dependencia, \textbf{Equipo Especializado} o software a utilizar (JAWS, NVDA, ZoomText, Dragon, línea Braille, regletas o impresora 3D/Braille) y modalidad de acompañamiento (aplica \RN{10a}, \RN{10b}, \RN{10c}). \\
 & 2. La ADMINISTRACIÓN DE LA UAT o el PRESTADOR DE SERVICIO SOCIAL (limitado al alta y cierre de la sesión activa) captura los datos proporcionados por el usuario y selecciona la modalidad con acompañamiento del personal (aplica \RN{03c}, \RN{10c}) (ver \ID{FA}{01}). \\
 & 3. El SISTEMA valida que los datos obligatorios estén completos, que la hora se encuentre dentro de la ventana de 8:00 a 16:00 horas y que el equipo esté disponible; registra la hora de entrada y actualiza el estado del \textbf{Equipo Especializado} a \enquote{En uso en sitio} (aplica \RN{10a}) (ver \ID{EX}{02}). \\
 & 4. Al concluir el uso presencial, la ADMINISTRACIÓN DE LA UAT o el PRESTADOR DE SERVICIO SOCIAL selecciona la sesión activa en la bitácora, registra la conformidad de devolución del equipo sin anomalías y solicita cerrar la sesión (aplica \RN{10d}) (ver \ID{EX}{01}). \\
@@ -1472,7 +1476,7 @@ Responsable y fecha & \textbf{Responsable:} Ahmed Yamil García Ibáñez (actual
 \addlinespace
 Descripción & El PRESTADOR DE SERVICIO SOCIAL, la ADMINISTRACIÓN DE LA UAT o la COORDINACIÓN DE LA UAT registra un desperfecto o requerimiento de mantenimiento en un \textbf{Equipo Especializado} de la UAT (impresora Braille, impresora 3D o línea Braille), actualiza su estado a \enquote{En revisión / mantenimiento} y documenta la vía de atención técnica (revisión interna por servicio social con manuales o gestión ante el CENDHIU), las marcas temporales de diagnóstico/resolución y la medida de contingencia para las solicitudes afectadas (recuperación de impresoras prestadas en otras facultades o constancia de recomendación hacia la USBI como instancia independiente). \\
 \addlinespace
-Actores & \textbf{Principal:} PRESTADOR DE SERVICIO SOCIAL, ADMINISTRACIÓN DE LA UAT o COORDINACIÓN DE LA UAT. \newline \textbf{Secundarios:} COORDINACIÓN DE LA UAT (interviene cuando se escala mantenimiento correctivo mayor ante el CENDHIU) y ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD (recibe notificación oportuna de la contingencia y sus alternativas). \textit{(La USBI y el CENDHIU no son actores porque operan fuera del sistema.)} \\
+Actores & \textbf{Principal:} PRESTADOR DE SERVICIO SOCIAL, ADMINISTRACIÓN DE LA UAT o COORDINACIÓN DE LA UAT (esta última cuando escala mantenimiento correctivo mayor ante el CENDHIU o cierra la contingencia en \ID{FA}{02}). \newline \textbf{Secundarios:} ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD (recibe notificación oportuna de la contingencia y sus alternativas). \textit{(La USBI y el CENDHIU no son actores porque operan fuera del sistema.)} \\
 \addlinespace
 Disparador & El personal operativo o la Coordinación de la UAT detecta una falla o requerimiento de mantenimiento en un equipo especializado y solicita registrarlo (\ID{EV}{08}), solicita cerrar una contingencia abierta (\ID{FA}{02}), o bien el caso de uso se activa por extensión desde una falla en elaboración o devolución de equipo. \\
 \addlinespace
@@ -1501,7 +1505,7 @@ Flujos alternos & \textbf{\ID{FA}{01}:} La falla es resuelta internamente por el
 \end{enumerate} \\
 & \textbf{\ID{FA}{02}:} Cierre de contingencia y reactivación de solicitudes tras conclusión del mantenimiento o disponibilidad de equipo alterno. \textbf{Paso de origen:} 1. \textbf{Condición:} Concluye el mantenimiento mayor gestionado ante el CENDHIU o se recupera una impresora prestada en otra facultad (\RN{08b}), existiendo un \textbf{Reporte de Contingencia de Equipo} abierto y \textbf{Solicitudes de Apoyo} en estado \enquote{En contingencia por falla de equipo}.
 \begin{enumerate}
-    \item La COORDINACIÓN DE LA UAT o la ADMINISTRACIÓN DE LA UAT selecciona el \textbf{Reporte de Contingencia de Equipo} abierto, registra las notas y la fecha y hora de resolución junto con el equipo operativo habilitado, e indica el estado resultante de cada solicitud afectada (\enquote{En elaboración} para reanudar su producción o \enquote{No viable técnicamente / Orientada} cuando el estudiante optó por acudir de forma independiente a la USBI).
+    \item La COORDINACIÓN DE LA UAT o la ADMINISTRACIÓN DE LA UAT selecciona el \textbf{Reporte de Contingencia de Equipo} abierto, registra las notas y la fecha y hora de resolución junto con el equipo operativo habilitado, e indica el estado resultante de cada solicitud afectada (\enquote{En elaboración} para reanudar su producción o \enquote{No viable técnicamente / Orientada} cuando el equipo resulta irreparable en el periodo o el estudiante opta por atención independiente en la USBI).
     \item El SISTEMA restablece el \textbf{Equipo Especializado} reparado al estado \enquote{Disponible}, actualiza el estado indicado en las \textbf{Solicitudes de Apoyo} afectadas y notifica al PRESTADOR DE SERVICIO SOCIAL y al ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD que la contingencia concluyó y las solicitudes se encuentran reactivadas para continuar su elaboración (\textit{postcondición alterna:} equipo en estado \enquote{Disponible} y solicitudes reactivadas o cerradas por orientación).
     \item Termina el caso de uso.
 \end{enumerate} \\
@@ -1725,7 +1729,7 @@ Para preservar la integridad referencial y la consistencia terminológica a lo l
 \bottomrule
 \endlastfoot
 
-Solicitud de Apoyo & \enquote{Pendiente de consentimiento del estudiante} & Se asigna cuando un Docente registra una solicitud de adaptación curricular para un alumno (\ID{CU}{02}, POS-01) y permanece activo hasta recabar la autorización expresa del estudiante (\RN{01a}, \RN{02a}). \\
+Solicitud de Apoyo & \enquote{Pendiente de consentimiento del estudiante} & Se asigna cuando un Docente registra una solicitud de adaptación curricular para un alumno (\ID{CU}{02}, POS-01, sin almacenar datos sensibles) y permanece activo hasta recabar la autorización expresa del estudiante (o descartarse si el estudiante rechaza el consentimiento en \ID{CU}{03} \ID{FA}{02}; \RN{01a}, \RN{02a}). \\
 \addlinespace
 Solicitud de Apoyo & \enquote{En espera de evaluación y validación} & Se establece cuando la solicitud cuenta con datos completos y consentimiento vigente (\ID{CU}{01} POS-01, \ID{CU}{02} \ID{FA}{01} y \ID{CU}{03} \ID{FA}{02}), quedando disponible para dictamen técnico. \\
 \addlinespace
@@ -1822,7 +1826,7 @@ El \textbf{Diccionario de Datos de Interacción} se mantiene estrictamente separ
 \addlinespace
 \textbf{Reporte de Contingencia de Equipo} & Formato de bitácora Anexo 2, Desperfecto a media impresión. & Registro de una falla técnica, mantenimiento preventivo/correctivo o indisponibilidad de un \textbf{Equipo Especializado} de la UAT. \textbf{Contiene:} Identificador, referencia al objeto asociado \textbf{Equipo Especializado} afectado (sin duplicar su estado operativo), región, responsable, fecha y hora de detección, fecha y hora de diagnóstico/resolución independientes (para \ID{ME}{04}, \ID{AA}{11}), observaciones de la falla, vía de atención técnica, referencia a \textbf{Solicitudes de Apoyo} afectadas y acción de contingencia tomada (recuperación en otra facultad o constancia de recomendación independiente hacia la USBI). & \ID{ROL}{05}, \ID{ROL}{04}, \ID{ROL}{03} & \ID{ROL}{03}, \ID{ROL}{04}, \ID{ROL}{01} & \ID{RC}{P06-01}, \ID{RC}{P06-02}, \ID{RC}{P10-02}, \ID{RC}{R02-01}, \ID{RC}{R02-02}, \ID{E}{06}, \ID{E}{11}, \ID{I}{01}, \ID{DOC}{47}, \ID{S2}{P07}, \ID{S2}{P08} \\
 \addlinespace
-\textbf{Concentrado Estadístico de Servicios} & Vaciado en un archivo de Word, Resumen de actividades, Bitácora electrónica de uso para estadísticas. & Reporte consolidado y estrictamente anonimizado (\textbf{0 campos PII}, \RN{03c}, \ID{PC}{01}) de la operación de la UAT en corte operativo periódico (\ID{EV}{12a}) o semestral acumulado (\ID{EV}{12b}; periodicidad e insumo anual de Dirección FEI sujetos a \ID{AA}{08}). \textbf{Contiene:} Identificador, tipo de corte periódico, periodo reportado, totales de usuarios por entidad/dependencia, frecuencia de servicios y tiempos de respuesta, totales de sesiones en sitio e incidencias de equipo y resumen disociado de \textbf{Encuestas de Satisfacción}. & \ID{ROL}{04}, \ID{ROL}{03} & \ID{ROL}{03}, \ID{ROL}{04}, \ID{ROL}{06} & \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{RC}{R01-02}, \ID{RC}{CIE-02}, \ID{RC}{CIE-03}, \ID{DOC}{47}, \ID{S2}{P04}, \ID{S2}{P05} \\
+\textbf{Concentrado Estadístico de Servicios} & Vaciado en un archivo de Word, Resumen de actividades, Bitácora electrónica de uso para estadísticas. & Reporte consolidado y estrictamente anonimizado (\textbf{sin datos personales ni sensibles}, \RN{03c}, \ID{PC}{01}) de la operación de la UAT en corte operativo periódico (\ID{EV}{12a}) o semestral acumulado (\ID{EV}{12b}; periodicidad e insumo anual de Dirección FEI sujetos a \ID{AA}{08}). \textbf{Contiene:} Identificador, tipo de corte periódico, periodo reportado, totales de usuarios por entidad/dependencia, frecuencia de servicios y tiempos de respuesta, totales de sesiones en sitio e incidencias de equipo y resumen disociado de \textbf{Encuestas de Satisfacción}. & \ID{ROL}{04}, \ID{ROL}{03} & \ID{ROL}{03}, \ID{ROL}{04}, \ID{ROL}{06} & \ID{RC}{P09-01}, \ID{RC}{P10-01}, \ID{RC}{R01-02}, \ID{RC}{CIE-02}, \ID{RC}{CIE-03}, \ID{DOC}{47}, \ID{S2}{P04}, \ID{S2}{P05} \\
 \addlinespace
 \textbf{Registro de Bitácora en Sitio} & Formato de registro de usuarios Anexo 1, Solamente se anota. & Asiento de asistencia presencial de un usuario a las instalaciones de la UAT en horario de 8:00 a 16:00 h para utilizar hardware o software especializado (\RN{10a}--\RN{10d}). \textbf{Contiene:} Número consecutivo, fecha de uso, nombre del usuario, identificación institucional/oficial, entidad o dependencia, referencia al objeto asociado \textbf{Equipo Especializado}, hora de entrada y hora de salida como campos independientes (\texttt{08:00}--\texttt{16:00}), modalidad de acompañamiento y verificación física de devolución íntegra (\RN{10d}). & \ID{ROL}{04}, \ID{ROL}{05}, \ID{ROL}{01} & \ID{ROL}{04}, \ID{ROL}{03} & \ID{RC}{R02-01}, \ID{RC}{R04-01}, \ID{RC}{R07-01}, \ID{RC}{R07-02}, \ID{RC}{R07-03}, \ID{E}{11}, \ID{DOC}{47}, \ID{DOC}{50}, \ID{S2}{P06} \\
 \end{longtable}
@@ -1937,11 +1941,11 @@ DD-033 & Material\allowbreak Adaptado & Fecha\allowbreak Conclusion & --- & Fech
 \addlinespace[2pt]
 DD-034 & Material\allowbreak Adaptado & Equipo\allowbreak Utilizado & Equipo\allowbreak Especializado & Alfanumérico & Ref.\ a \texttt{Id\allowbreak Equipo\allowbreak Especializado} & Equipo del inventario asociado en \ID{CU}{05} (sin duplicar \texttt{EstadoEquipo}); obligatoriedad en [TBD $\rightarrow$ Adm.\ UAT] (\ID{AA}{13}). & Cond. & \RN{08a} & Edición \\
 \addlinespace[2pt]
-DD-035 & Material\allowbreak Adaptado & Notas\allowbreak Tecnicas & --- & Alfanumérico & [TBD: longitud máx.\ $\rightarrow$ Adm.\ UAT] (\ID{AA}{13}) & Parámetros técnicos de elaboración sin PII; obligatoriedad sujeta a [TBD $\rightarrow$ Adm.\ UAT] (\ID{AA}{13}). & Cond. & \RN{03c} & Edición \\
+DD-035 & Material\allowbreak Adaptado & Notas\allowbreak Tecnicas & --- & Alfanumérico & [TBD: longitud máx.\ $\rightarrow$ Adm.\ UAT] (\ID{AA}{13}) & Parámetros técnicos de elaboración sin datos personales ni sensibles; obligatoriedad sujeta a [TBD $\rightarrow$ Adm.\ UAT] (\ID{AA}{13}). & Cond. & \RN{03c} & Edición \\
 \addlinespace[2pt]
 DD-036 & Material\allowbreak Adaptado & Conformidad\allowbreak Estudiante & --- & Booleano & Sí / No & \enquote{Sí} (conforme en \ID{CU}{06}) o \enquote{No} (solicita reajuste en \ID{CU}{06} \ID{EX}{01}; cierre/reapertura en \ID{AA}{15}). & Cond. & \RN{01b} & Lectura \\
 \addlinespace[2pt]
-DD-037 & Material\allowbreak Adaptado & Observaciones\allowbreak Retroalimentacion & --- & Alfanumérico & [TBD: longitud máx.\ $\rightarrow$ Coord.\ UAT] & Correcciones técnicas solicitadas por \ID{ROL}{01}; obligatorio si \texttt{Conformidad\allowbreak Estudiante} es \enquote{No} (sin PII). & Cond. & \RN{01b}, \RN{03c} & Lectura \\
+DD-037 & Material\allowbreak Adaptado & Observaciones\allowbreak Retroalimentacion & --- & Alfanumérico & [TBD: longitud máx.\ $\rightarrow$ Coord.\ UAT] & Correcciones técnicas solicitadas por \ID{ROL}{01}; obligatorio si \texttt{Conformidad\allowbreak Estudiante} es \enquote{No} (sin datos personales ni sensibles). & Cond. & \RN{01b}, \RN{03c} & Lectura \\
 \midrule
 DD-038 & Encuesta\allowbreak De\allowbreak Satisfaccion & Id\allowbreak Encuesta & Solicitud\allowbreak De\allowbreak Apoyo & Alfanumérico & [TBD: formato interno $\rightarrow$ DGTI] & Clave única irrepetible disociada de datos identificables para estadística (\ID{CU}{06}, \ID{CU}{10}). & Sí & \RN{07}, \RN{03c} & Ninguno \\
 \addlinespace[2pt]
@@ -1949,7 +1953,7 @@ DD-039 & Encuesta\allowbreak De\allowbreak Satisfaccion & Servicio\allowbreak Ut
 \addlinespace[2pt]
 DD-040 & Encuesta\allowbreak De\allowbreak Satisfaccion & Valoracion\allowbreak Satisfaccion & --- & Numérico & [TBD: escala y reactivos $\rightarrow$ Coord.\ y Adm.\ UAT] (\ID{AA}{07}) & Calificación numérica conforme a reactivos oficiales de la encuesta institucional. & Sí & \RN{07} & Ninguno \\
 \addlinespace[2pt]
-DD-041 & Encuesta\allowbreak De\allowbreak Satisfaccion & Comentarios\allowbreak Mejora & --- & Alfanumérico & [TBD: longitud máx.\ $\rightarrow$ Coord.\ UAT] (\ID{AA}{07}) & Comentarios libres de mejora continua disociados de PII (opcional). & No & \RN{07}, \RN{03c} & Ninguno \\
+DD-041 & Encuesta\allowbreak De\allowbreak Satisfaccion & Comentarios\allowbreak Mejora & --- & Alfanumérico & [TBD: longitud máx.\ $\rightarrow$ Coord.\ UAT] (\ID{AA}{07}) & Comentarios libres de mejora continua disociados de datos personales y sensibles (opcional). & No & \RN{07}, \RN{03c} & Ninguno \\
 \addlinespace[2pt]
 DD-042 & Encuesta\allowbreak De\allowbreak Satisfaccion & Aceptacion\allowbreak Uso\allowbreak Estadistico & --- & Booleano & Sí / No & \enquote{Sí} (acepta uso exclusivamente estadístico bajo aviso de privacidad) o \enquote{No} (encuesta omitida). & Sí & \RN{07}, \RN{03c} & Ninguno \\
 \midrule
@@ -2003,7 +2007,7 @@ DD-066 & Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak 
 \addlinespace[2pt]
 DD-067 & Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak Equipo & Via\allowbreak Atencion\allowbreak Tecnica & --- & Alfabético & Catálogo cerrado & \enquote{Reparación interna (servicio social con manuales)}, \enquote{Mantenimiento correctivo mayor ante CENDHIU} o \enquote{Aplicación de garantía} (\ID{AA}{11}). & Sí & \RN{08a}, \RN{08b} & Edición* \\
 \addlinespace[2pt]
-DD-068 & Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak Equipo & Solicitudes\allowbreak Afectadas & Solicitud\allowbreak De\allowbreak Apoyo & Alfanumérico & Ref.\ a \texttt{Folio\allowbreak Solicitud} (\texttt{0..*}) & Folios de solicitudes puestas en contingencia y reactivadas en \ID{CU}{09} \ID{FA}{02} (\ID{ROL}{05} solo ve folios asignados, sin PII). & Cond. & \RN{08a}, \RN{03c}, \ID{PC}{01} & Lectura \\
+DD-068 & Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak Equipo & Solicitudes\allowbreak Afectadas & Solicitud\allowbreak De\allowbreak Apoyo & Alfanumérico & Ref.\ a \texttt{Folio\allowbreak Solicitud} (\texttt{0..*}) & Folios de solicitudes puestas en contingencia y reactivadas en \ID{CU}{09} \ID{FA}{02} (\ID{ROL}{05} solo ve folios asignados, sin datos personales ni sensibles). & Cond. & \RN{08a}, \RN{03c}, \ID{PC}{01} & Lectura \\
 \addlinespace[2pt]
 DD-069 & Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak Equipo & Accion\allowbreak Contingencia & --- & Alfanumérico & [TBD: rastreo préstamos $\rightarrow$ Coord.\ UAT] (\ID{AA}{03}) & Recuperación de equipo prestado en facultades, constancia de recomendación independiente a USBI (sin seguimiento articulado), reasignación interna o N/A. & Cond. & \RN{08b} & Ninguno \\
 \midrule
@@ -2013,7 +2017,7 @@ DD-071 & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sit
 \addlinespace[2pt]
 DD-072 & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sitio & Nombre\allowbreak Usuario & --- & Alfabético & [TBD: longitud máx.\ $\rightarrow$ Adm.\ UAT] (\ID{AA}{04}, \ID{AA}{07}) & Nombre completo del usuario presencial; \ID{ROL}{05} no consulta histórico ni exporta. & Sí & \RN{10c}, \RN{03c}, \ID{PC}{01} & Edición* \\
 \addlinespace[2pt]
-DD-073 & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sitio & Identificacion\allowbreak Usuario & --- & Alfanumérico & 9 car.\ UV o ID oficial; [TBD: externos $\rightarrow$ Coord.\ UAT] (\ID{AA}{10}) & Matrícula estudiantil, número de personal o identificación oficial (servicio gratuito al alumnado UV). & Sí & \RN{10b}, \RN{10c}, \RN{03c}, \ID{PC}{01} & Edición* \\
+DD-073 & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sitio & Identificacion\allowbreak Usuario & --- & Alfanumérico & 9 car.\ UV; [TBD: ID oficial externos $\rightarrow$ Coord.\ UAT] (\ID{OUT}{06}, \ID{AA}{10}) & Matrícula estudiantil o número de personal UV (servicio gratuito al alumnado UV); el registro con identificación oficial de externos queda condicionado a \ID{OUT}{06} y \ID{AA}{10}. & Sí & \RN{10b}, \RN{10c}, \RN{03c}, \ID{PC}{01} & Edición* \\
 \addlinespace[2pt]
 DD-074 & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sitio & Entidad\allowbreak O\allowbreak Dependencia & --- & Alfabético & [TBD: catálogo UV $\rightarrow$ DGTI] & Facultad o dependencia UV de adscripción del usuario presencial. & Sí & \RN{10c} & Edición* \\
 \addlinespace[2pt]
@@ -2033,13 +2037,13 @@ DD-081 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios &
 \addlinespace[2pt]
 DD-082 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios & Periodo\allowbreak Reportado & --- & Alfanumérico & [TBD: formato rango/corte $\rightarrow$ Coord.\ y Adm.\ UAT] (\ID{AA}{08}) & Intervalo de fechas o periodo escolar cubierto por el concentrado (insumo anual FEI sujeto a \ID{AA}{08}). & Sí & \RN{03c} & Ninguno \\
 \addlinespace[2pt]
-DD-083 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios & Total\allowbreak Usuarios\allowbreak Por\allowbreak Entidad & Solicitud\allowbreak De\allowbreak Apoyo & Numérico & Entero $\ge 0$ (1--5 díg.); [TBD: columnas exactas $\rightarrow$ Coord./Adm.\ UAT] (\ID{AA}{07}) & Conteos agregados por entidad/dependencia estrictamente anonimizados (\textbf{0 campos PII}). & Sí & \RN{03c}, \ID{PC}{01} & Ninguno \\
+DD-083 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios & Total\allowbreak Usuarios\allowbreak Por\allowbreak Entidad & Solicitud\allowbreak De\allowbreak Apoyo & Numérico & Entero $\ge 0$ (1--5 díg.); [TBD: columnas exactas $\rightarrow$ Coord./Adm.\ UAT] (\ID{AA}{07}) & Conteos agregados por entidad/dependencia estrictamente anonimizados (\textbf{sin datos personales ni sensibles}). & Sí & \RN{03c}, \ID{PC}{01} & Ninguno \\
 \addlinespace[2pt]
-DD-084 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios & Frecuencia\allowbreak Servicios\allowbreak Y\allowbreak Tiempos & Solicitud\allowbreak De\allowbreak Apoyo & Alfanumérico & [TBD: columnas exactas $\rightarrow$ Coord./Adm.\ UAT] (\ID{AA}{07}, \ID{AA}{08}) & Conteos por categoría (incluyendo ceros), promedios de entrega (\ID{ME}{01}), continuidad (\ID{ME}{02}) y talleres (\ID{ME}{03}); \textbf{0 PII}. & Sí & \RN{03c}, \ID{PC}{01} & Ninguno \\
+DD-084 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios & Frecuencia\allowbreak Servicios\allowbreak Y\allowbreak Tiempos & Solicitud\allowbreak De\allowbreak Apoyo & Alfanumérico & [TBD: columnas exactas $\rightarrow$ Coord./Adm.\ UAT] (\ID{AA}{07}, \ID{AA}{08}) & Conteos por categoría (incluyendo ceros), promedios de entrega (\ID{ME}{01}), continuidad (\ID{ME}{02}) y talleres (\ID{ME}{03}); \textbf{sin datos personales ni sensibles}. & Sí & \RN{03c}, \ID{PC}{01} & Ninguno \\
 \addlinespace[2pt]
-DD-085 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios & Total\allowbreak Sesiones\allowbreak Sitio\allowbreak E\allowbreak Incidencias & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sitio, Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak Equipo & Alfanumérico & [TBD: columnas exactas $\rightarrow$ Coord./Adm.\ UAT] (\ID{AA}{07}, \ID{AA}{08}) & Totales agregados de uso presencial (\ID{CU}{08}), fallas de equipo y tiempos de atención (\ID{ME}{04}); \textbf{0 PII}. & Sí & \RN{03c}, \ID{PC}{01} & Ninguno \\
+DD-085 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios & Total\allowbreak Sesiones\allowbreak Sitio\allowbreak E\allowbreak Incidencias & Registro\allowbreak De\allowbreak Bitacora\allowbreak En\allowbreak Sitio, Reporte\allowbreak De\allowbreak Contingencia\allowbreak De\allowbreak Equipo & Alfanumérico & [TBD: columnas exactas $\rightarrow$ Coord./Adm.\ UAT] (\ID{AA}{07}, \ID{AA}{08}) & Totales agregados de uso presencial (\ID{CU}{08}), fallas de equipo y tiempos de atención (\ID{ME}{04}); \textbf{sin datos personales ni sensibles}. & Sí & \RN{03c}, \ID{PC}{01} & Ninguno \\
 \addlinespace[2pt]
-DD-086 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios & Resumen\allowbreak Encuestas\allowbreak Satisfaccion & Encuesta\allowbreak De\allowbreak Satisfaccion & Alfanumérico & [TBD: estructura resumen $\rightarrow$ Coord./Adm.\ UAT] (\ID{AA}{07}) & Promedios de satisfacción y comentarios disociados sin identificadores personales (\textbf{0 PII}). & Sí & \RN{03c}, \RN{07}, \ID{PC}{01} & Ninguno \\
+DD-086 & Concentrado\allowbreak Estadistico\allowbreak De\allowbreak Servicios & Resumen\allowbreak Encuestas\allowbreak Satisfaccion & Encuesta\allowbreak De\allowbreak Satisfaccion & Alfanumérico & [TBD: estructura resumen $\rightarrow$ Coord./Adm.\ UAT] (\ID{AA}{07}) & Promedios de satisfacción y comentarios disociados sin datos personales ni sensibles. & Sí & \RN{03c}, \RN{07}, \ID{PC}{01} & Ninguno \\
 \end{longtable}
 }
 
@@ -2143,7 +2147,7 @@ RN-01a\label{rn:01a} & Todo formato de adaptación o línea de acción debe ser 
 \addlinespace
 RN-01b\label{rn:01b} & Todo \textbf{Material Adaptado} producido debe ser revisado y validado por el ESTUDIANTE EN SITUACIÓN DE DISCAPACIDAD al momento de su entrega, permitiendo solicitar reajustes cuando no responda a su necesidad. & Restricción & Estática & \ID{RC}{P05-01}, \ID{RC}{R01-01}, \ID{E}{08}, \ID{S2}{P09} & \ID{CU}{05} (\ID{FA}{01}), \ID{CU}{06}, \ID{EV}{04}, (\ID{AA}{15}) \\
 \addlinespace
-RN-02a\label{rn:02a} & El registro y tratamiento de datos personales o relativos a la situación de discapacidad de un estudiante requieren obligatoriamente su \textbf{Autorización de Consentimiento} expresa y por escrito bajo el aviso de privacidad institucional. & Restricción & Estática & \ID{RC}{P09-01}, \ID{RC}{P09-02}, \ID{E}{09}, \ID{DOC}{46}, \ID{DOC}{47}, \ID{DOC}{48}, \ID{S2}{P11} & \ID{CU}{01}, \ID{CU}{02}, \ID{CU}{03} (\ID{FA}{02}), \ID{EV}{01a}, \ID{EV}{01b} \\
+RN-02a\label{rn:02a} & El registro y tratamiento de datos personales sensibles o relativos a la situación de discapacidad de un estudiante requieren obligatoriamente su \textbf{Autorización de Consentimiento} expresa y por escrito bajo el aviso de privacidad institucional (en solicitudes iniciadas por docentes únicamente se resguarda la petición académica y el contacto temporal del alumno sin registrar datos sensibles hasta obtenerla). & Restricción & Estática & \ID{RC}{P09-01}, \ID{RC}{P09-02}, \ID{E}{09}, \ID{DOC}{46}, \ID{DOC}{47}, \ID{DOC}{48}, \ID{S2}{P11} & \ID{CU}{01}, \ID{CU}{02}, \ID{CU}{03} (\ID{FA}{02}), \ID{EV}{01a}, \ID{EV}{01b} \\
 \addlinespace
 RN-02b\label{rn:02b} & La transferencia de información sobre los ajustes razonables de un estudiante hacia sus docentes requiere la autorización expresa del estudiante, garantizando su derecho a reservar dicha notificación. & Restricción & Estática & \ID{RC}{P09-02}, \ID{DOC}{46} (Anexo 6), \ID{DOC}{48} & \ID{CU}{01}, \ID{CU}{07} (paso 5, \ID{FA}{02}), \ID{EV}{10} \\
 \addlinespace
@@ -2503,7 +2507,7 @@ CENDHIU & Centro para el Desarrollo Humano e Integral de los Universitarios. Dep
 \addlinespace
 Concentrado Estadístico de Servicios & Reporte consolidado y anonimizado de la operación de la UAT generado en corte operativo periódico (\ID{EV}{12a}) o semestral (\ID{EV}{12b}), reemplazando el vaciado manual en documentos de Word. & \ID{DOC}{47} (Sec.~8.2); \ID{S2}{P04}, \ID{S2}{P05}; \ID{CU}{10}. \\
 \addlinespace
-Datos personales sensibles (PII) & Información personal concerniente a la esfera más íntima, salud, condición de discapacidad o necesidades funcionales de una persona identificable, cuya protección exige consentimiento escrito y control de acceso por rol. & \ID{DOC}{48} (Art.~3 frac.~IX--X); \ID{DOC}{46} (Anexo~6); \ID{PC}{01}. \\
+Datos personales sensibles & Información personal concerniente a la esfera más íntima, salud, condición de discapacidad o necesidades funcionales de una persona identificable, cuya protección exige consentimiento escrito y control de acceso por rol. & \ID{DOC}{48} (Art.~3 frac.~IX--X); \ID{DOC}{46} (Anexo~6); \ID{PC}{01}. \\
 \addlinespace
 Derechos ARCO & Derechos de Acceso, Rectificación, Cancelación y Oposición al tratamiento de datos personales que asisten a toda persona titular. & \ID{DOC}{48} (Art.~3 frac.~XI). \\
 \addlinespace
@@ -2541,7 +2545,7 @@ Notificación Preventiva a Docente & Aviso institucional emitido al inicio del s
 \addlinespace
 Personas con discapacidad & Aquellas que tienen una deficiencia o limitación que, en interacción con las barreras que impone el entorno social o universitario, puede impedir su inclusión plena y efectiva en igualdad de condiciones. & \ID{DOC}{46} (Art.~2 frac.~III). \\
 \addlinespace
-Prestador de servicio social (\ID{ROL}{05}) & Estudiante universitario que realiza su servicio social en la UAT apoyando producción técnica, acompañamiento en sitio y mantenimiento básico operando exclusivamente bajo vista técnica restringida sin datos sensibles. & \ID{DOC}{46} (Art.~7 frac.~III-d); \ID{DOC}{50} (Arts.~64--65); \RN{03c}. \\
+Prestador de servicio social (\ID{ROL}{05}) & Estudiante universitario que realiza su servicio social en la UAT apoyando producción técnica, acompañamiento en sitio y mantenimiento básico; opera bajo vista técnica restringida sin datos personales ni sensibles en producción de materiales y limitado al alta y cierre de la sesión activa (sin consulta histórica ni exportación) en la bitácora en sitio. & \ID{DOC}{46} (Art.~7 frac.~III-d); \ID{DOC}{50} (Arts.~64--65); \RN{03c}. \\
 \addlinespace
 ProFA (Programa de Formación de Académicos) & Programa institucional UV que oferta cursos formales docentes con temporalidad, cupo y constancia oficial, distinto a los talleres puntuales (4--5 h) impartidos directamente por la UAT (\ID{OUT}{07}). & \ID{S2}{R1}; \ID{OUT}{07}; \ID{AA}{16}. \\
 \addlinespace
