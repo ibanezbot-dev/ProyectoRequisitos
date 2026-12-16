@@ -1,7 +1,6 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[10pt,a4paper]{article}
 
-% --- PREÁMBULO HOMOLOGADO CON LA LÍNEA BASE STUART (DRN, DRU, DRS) ---
-\usepackage[a4paper, margin=1.5cm, headheight=24pt]{geometry}
+\usepackage[a4paper, margin=1.6cm, headheight=20pt]{geometry}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[spanish, es-nodecimaldot]{babel}
@@ -10,457 +9,202 @@
 \renewcommand{\familydefault}{\sfdefault}
 \AtBeginDocument{\renewcommand{\tablename}{Tabla}}
 
-\usepackage{enumitem}
-\setlist[itemize]{label=-, noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
-\setlist[enumerate]{noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
-
-% --- PAQUETES DE TIPOGRAFÍA, TABLAS Y FORMATO ---
 \usepackage[spanish=mexican]{csquotes}
 \usepackage{microtype}
-\usepackage{amssymb}
-\usepackage{amsmath}
-\usepackage{needspace}
 \usepackage[table]{xcolor}
-\usepackage{ragged2e}
 \usepackage{booktabs}
-\usepackage{multirow}
 \usepackage{tabularx}
-\usepackage{longtable}
-\setlength{\LTleft}{0pt plus 1fill}
-\setlength{\LTright}{0pt plus 1fill}
-\setlength{\LTcapwidth}{\textwidth}
 \usepackage{array}
+\usepackage{enumitem}
 \usepackage{fancyhdr}
 \usepackage{titlesec}
 \usepackage{mdframed}
-\usepackage{caption}
-\usepackage{float}
+\usepackage{ragged2e}
+
+\setlist[itemize]{label=-, noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
+\setlist[enumerate]{noitemsep, topsep=3pt, parsep=2pt, partopsep=0pt}
 \setlength{\emergencystretch}{3em}
 
-% --- COLORES CORPORATIVOS (HOMOLOGADOS CON DRN, DRU Y DRS VERSIÓN STUART) ---
-\definecolor{primary}{RGB}{31, 78, 121}      % Azul Corporativo Principal
-\definecolor{secondary}{RGB}{89, 89, 89}     % Gris Oscuro
-\definecolor{accent}{RGB}{192, 0, 0}         % Rojo Énfasis
-\definecolor{approved}{RGB}{27, 94, 32}      % Verde Aprobado
-\definecolor{lightbg}{RGB}{245, 247, 250}    % Fondo Claro
-\definecolor{boxborder}{RGB}{180, 200, 220}  % Borde Caja
-\definecolor{tablebg}{RGB}{235, 242, 250}    % Fondo Encabezados Tablas
+% --- COLORES ---
+\definecolor{primary}{RGB}{31, 78, 121}
+\definecolor{secondary}{RGB}{89, 89, 89}
+\definecolor{approved}{RGB}{27, 94, 32}
+\definecolor{approvedbg}{RGB}{240, 249, 241}
+\definecolor{lightbg}{RGB}{245, 247, 250}
+\definecolor{boxborder}{RGB}{180, 200, 220}
+\definecolor{tablebg}{RGB}{235, 242, 250}
 
-% --- ENCABEZADOS Y PIES DE PÁGINA ---
+% --- ENCABEZADO Y PIE ---
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\parbox[b]{0.52\textwidth}{\raggedright\scriptsize\textcolor{secondary}{Solicitud de Cambio SC-01 --- Línea Base Versión Stuart}}}
-\fancyhead[R]{\parbox[b]{0.44\textwidth}{\raggedleft\scriptsize\textcolor{secondary}{\nouppercase{\leftmark}}}}
-\fancyfoot[C]{\thepage}
+\fancyhead[L]{\scriptsize\textcolor{secondary}{Solicitud de Cambio SC-01 --- Equipo 7 (UV -- FEI)}}
+\fancyhead[R]{\scriptsize\textcolor{secondary}{Línea Base Versión Stuart}}
+\fancyfoot[C]{\scriptsize\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\footrulewidth}{0.4pt}
 
-% --- ESTILO DE TÍTULOS ---
+% --- SECCIONES ---
 \titleformat{\section}
-  {\color{primary}\normalfont\Large\bfseries}
-  {\thesection}{1em}{}
-  [\color{primary}\titlerule]
-
-\titleformat{\subsection}
   {\color{primary}\normalfont\large\bfseries}
-  {\thesubsection}{1em}{}
+  {\thesection.}{0.6em}{}
+  [\color{primary}\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
 
-\titleformat{\subsubsection}
-  {\color{secondary}\normalfont\bfseries}
-  {\thesubsubsection}{1em}{}
-
-% --- CAJA DE DICTAMEN / NOTA METODOLÓGICA ---
+% --- CAJAS ---
 \newmdenv[
-    backgroundcolor=lightbg,
-    linecolor=boxborder,
-    linewidth=0.8pt,
+    backgroundcolor=approvedbg,
+    linecolor=approved,
+    linewidth=0.9pt,
     roundcorner=4pt,
-    innerleftmargin=12pt,
-    innerrightmargin=12pt,
-    innertopmargin=8pt,
-    innerbottommargin=8pt
-]{nota}
+    innerleftmargin=10pt,
+    innerrightmargin=10pt,
+    innertopmargin=6pt,
+    innerbottommargin=6pt
+]{dictamen}
 
-% --- ENLACES Y METADATOS (SIEMPRE AL FINAL DEL PREÁMBULO) ---
 \usepackage[
     colorlinks=true,
     linkcolor=primary,
     urlcolor=primary,
-    citecolor=primary,
-    pdftitle={SC-01 Petición de Cambios - Línea Base Versión Bob a Versión Stuart},
+    pdftitle={SC-01 Solicitud de Cambio - Línea Base Versión Stuart},
     pdfauthor={Equipo 7 - Requisitos de Software UV FEI}
 ]{hyperref}
-\urlstyle{tt}
-\makeatletter
-\g@addto@macro{\UrlBreaks}{\UrlOrds\do\_\do\/\do\-\do\.}
-\makeatother
-
-% --- OPTIMIZACIÓN DE PAGINACIÓN Y FLOTANTES ---
-\setlength{\LTpre}{4pt plus 1pt minus 1pt}
-\setlength{\LTpost}{4pt plus 1pt minus 1pt}
-\setlength{\defaultaddspace}{0.22em}
-\titlespacing*{\section}{0pt}{8pt plus 2pt minus 2pt}{4pt plus 1pt}
-\titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 2pt}{4pt plus 1pt}
-\titlespacing*{\subsubsection}{0pt}{6pt plus 2pt minus 1pt}{3pt plus 1pt}
-\captionsetup{skip=4pt, belowskip=2pt}
-\renewcommand{\topfraction}{0.92}
-\renewcommand{\bottomfraction}{0.85}
-\renewcommand{\textfraction}{0.08}
-\renewcommand{\floatpagefraction}{0.70}
-\setcounter{topnumber}{3}
-\setcounter{bottomnumber}{2}
-\setcounter{totalnumber}{4}
-\setlength{\floatsep}{8pt plus 2pt minus 2pt}
-\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
-\setlength{\intextsep}{8pt plus 2pt minus 2pt}
-\makeatletter
-\newcommand{\flushfloats}{\ifx\@deferlist\@empty\else\clearpage\fi}
-\makeatother
 
 \begin{document}
-\hypersetup{pageanchor=false}
+
+% --- ENCABEZADO COMPACTO ---
+\noindent
+{\Large\bfseries\color{primary} Solicitud de Cambio SC-01}\hfill{\small\color{secondary} Equipo 7 --- Requisitos de Software (FEI -- UV)}\\[2pt]
+{\normalsize\textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}}\\
+{\small\textit{Evolución de Línea Base: Versión Bob $\rightarrow$ Versión Stuart}}\par\vspace{6pt}
+
+\begin{dictamen}
+\small
+\textbf{\color{approved}DICTAMEN: APROBADA Y VERIFICADA} \quad|\quad
+\textbf{Ciclo de vida (DRS Sec.~8.2):} Propuesta $\rightarrow$ Evaluada $\rightarrow$ Aprobada (04/12/2026) $\rightarrow$ Implementada $\rightarrow$ \textbf{\textcolor{approved}{Verificada y Cerrada (07/12/2026)}}
+\end{dictamen}
+
+\vspace{4pt}
 
 % =========================================================================
-% PORTADA DEL DOCUMENTO
+% 1. FICHA DE CONTROL
 % =========================================================================
-\begin{titlepage}
-    \centering
-    \vspace*{0.5cm}
-    {\huge \bfseries \color{primary} Solicitud de Cambio sobre Línea Base (SC-01)}\\[0.4cm]
-    \rule{\linewidth}{1.8pt}\\[0.8cm]
+\section{Datos Generales y Roles de Control}
 
-    {\LARGE \textbf{Sistema de Apoyo al Procedimiento de Ajustes Razonables Curriculares}}\\[0.4cm]
-    {\large \textit{Evolución de Línea Base: Versión Bob $\rightarrow$ Versión Stuart}}\\[1.0cm]
+\small
+\renewcommand{\arraystretch}{1.22}
+\noindent\begin{tabularx}{\textwidth}{@{} >{\leavevmode\bfseries\color{primary}\RaggedRight\arraybackslash}p{4.1cm} >{\RaggedRight\arraybackslash}X @{}}
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{Campo} & \textbf{Información} \\
+\midrule
+Identificador y Título & \textbf{SC-01} --- Consolidación de la Línea Base Versión Stuart (consistencia DRN--DRU--DRS, cierre de flujos alternos, privacidad y actualización de diagramas). \\
+Línea Base Previa / Nueva & Versión Bob (24/11/2026, archivada) $\rightarrow$ \textbf{Versión Stuart (04/12/2026)}. \\
+Fechas clave & Solicitud: 29/11/2026 \quad|\quad Aprobación: 04/12/2026 \quad|\quad Cierre verificado: 07/12/2026. \\
+Prioridad y Tipo & \textbf{Alta} --- Corrección de inconsistencias entre documentos, cierre de flujos operativos y renovación de diagramas. \\
+\textbf{Propositor} & \textbf{Emilio Brito Zeferino} (detección de hallazgos durante la revisión interna de Versión Bob). \\
+\textbf{Evaluador} & \textbf{Germán Uriel Marcial Carrasco} (análisis de impacto, revisión de consistencia y verificación de cierre). \\
+\textbf{Ejecutor} & \textbf{Ahmed Yamil García Ibáñez} (aplicación de cambios en DRN, DRU, DRS e integración de figuras). \\
+Autoridad de Decisión & Comité de Control de Cambios (DRN Tabla~12 y DRS Sec.~8.2): Coordinación UAT (\textbf{ROL-03}), Administración UAT (\textbf{ROL-04}) y Equipo 7. \\
+Documentos Afectados & \texttt{DRNversionStuart}, \texttt{DRUversionStuart}, \texttt{DRSversionStuart} y 16 diagramas en \texttt{versionStuart/imagenes/}. \\
+\bottomrule
+\end{tabularx}
 
-    \begin{nota}
-        \centering
-        {\large \bfseries \color{approved} DICTAMEN DEL COMITÉ DE CONTROL DE CAMBIOS (CCB): APROBADO Y VERIFICADO}\\[4pt]
-        \small\textit{Estado en ciclo de vida (DRS Sec.~8.2):} \\
-        \textbf{Propuesto} $\rightarrow$ \textbf{Evaluado} $\rightarrow$ \textbf{Aprobado} $\rightarrow$ \textbf{Implementado} $\rightarrow$ \textbf{\textcolor{approved}{Verificado y Cerrado (16/16 figuras integradas --- 07/12/2026)}}
-    \end{nota}
+% =========================================================================
+% 2. MOTIVO Y CAMBIOS REALIZADOS
+% =========================================================================
+\section{Motivo y Resumen de Cambios}
 
-    \vfill
+Al revisar la \textbf{Versión Bob} antes del cierre del proyecto se detectaron cuatro grupos de problemas que afectaban la consistencia entre el DRN, el DRU y el DRS: flujos sin salida clara para talleres docentes y contingencias de equipo, permisos poco acotados para servicio social en la bitácora presencial, referencias cruzadas y glosarios desalineados, y diagramas con flechas o relaciones desactualizadas.
 
-    \begin{tabular}{ll}
-        \textbf{Identificador de Cambio:} & \textbf{SC-01} \\
-        \textbf{Línea Base Previa (Archivada):} & Versión Bob (24/11/2026) \\
-        \textbf{Nueva Línea Base Aprobada:} & \textbf{Versión Stuart (04/12/2026)} \\
-        \textbf{Integrantes del Equipo:} & Emilio Brito Zeferino \\
-                                         & Ahmed Yamil García Ibáñez \\
-                                         & Germán Uriel Marcial Carrasco \\
-        \textbf{Equipo / Experiencia Educativa:} & Equipo 7 --- Requisitos de Software (NRC 30998, FEI -- UV) \\
-        \textbf{Catedrático:} & Dr. Jorge Octavio Ocharán Hernández \\
-        \textbf{Fecha de Solicitud:} & 29 de Noviembre de 2026 \\
-        \textbf{Fecha de Aprobación CCB:} & 04 de Diciembre de 2026 \\
-        \textbf{Fecha de Cierre y Verificación:} & 07 de Diciembre de 2026 \\
-        \textbf{Responsable de Implementación:} & Ahmed Yamil García Ibáñez \\
-        \textbf{Revisor de Configuración:} & Germán Uriel Marcial Carrasco \\
-    \end{tabular}
+\vspace{4pt}
+\footnotesize
+\renewcommand{\arraystretch}{1.22}
+\noindent\begin{tabularx}{\textwidth}{@{} >{\bfseries\RaggedRight\arraybackslash}p{1.3cm} >{\RaggedRight\arraybackslash}p{3.0cm} >{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}p{2.4cm} @{}}
+\toprule
+\rowcolor{tablebg}
+Sub-ID & Paquete & Cambios aplicados & Documentos \\
+\midrule
+SC-01.1 & Flujos de ciclo de vida y privacidad &
+Se agregó el cierre de talleres docentes sin exigir consentimiento estudiantil (\textbf{CU-03}, \textbf{RS-03-05}) y la reactivación de solicitudes tras concluir el mantenimiento de equipos (\textbf{CU-09 FA-02}, \textbf{RS-09-04}). Se formalizó el tercer estado de equipo (\enquote{En uso en sitio}), el estado inicial del Expediente de Continuidad (\textbf{RS-01-05}) y el límite de permisos de \textbf{ROL-05} en bitácora (\textbf{CU-08}, \textbf{RN-03c}, \textbf{PC-01}). &
+DRN, DRU, DRS \\
+\addlinespace[3pt]
+SC-01.2 & Consistencia documental y trazabilidad &
+Se unificó el glosario en \textbf{42 términos idénticos} en los tres documentos, se corrigieron citas de tablas rotas (\textbf{DRN Tabla~12}, \textbf{DRU Tabla~17}), se limpió el formato tipográfico (comillas uniformes y tablas sin desbordes) y se sincronizó la trazabilidad bidireccional al 100\%. &
+DRN, DRU, DRS \\
+\addlinespace[3pt]
+SC-01.3 & Renovación de modelos visuales &
+Se retiraron las 12 imágenes previas con inconsistencias y se integraron \textbf{16 figuras nuevas} en Enterprise Architect~15: Ishikawa, Objetivos de Negocio, Contexto, Ecosistema, Árbol de Características, Paquetes de Casos de Uso (4), Estados del Dominio, Modelo Conceptual de 12 entidades (compartido entre DRU y DRS) y las 5 pantallas de prototipo corregidas. &
+DRN, DRU, DRS y EA~15 \\
+\addlinespace[3pt]
+SC-01.4 & Gestión de configuración &
+Se archivó sin cambios la carpeta de \texttt{versionBob/} como respaldo histórico y se consolidó la nueva línea base dentro de \texttt{versionStuart/} registrando \textbf{SC-01} en el control de cambios de los tres documentos. &
+Repositorio\newline {\scriptsize\texttt{versionStuart/}} \\
+\bottomrule
+\end{tabularx}
 
-    \vspace*{0.5cm}
-\end{titlepage}
-\hypersetup{pageanchor=true}
+\newpage
 
-\tableofcontents
+% =========================================================================
+% 3. ANÁLISIS DE IMPACTO
+% =========================================================================
+\section{Análisis de Impacto}
+
+El evaluador (\textbf{Germán Uriel Marcial Carrasco}) revisó el efecto en cascada sobre los objetivos, el alcance, los requisitos, los asuntos abiertos y los riesgos, confirmando que no se rompió la trazabilidad ni se introdujeron requisitos huérfanos:
+
+\vspace{4pt}
+\footnotesize
+\renewcommand{\arraystretch}{1.22}
+\noindent\begin{tabularx}{\textwidth}{@{} >{\bfseries\RaggedRight\arraybackslash}p{3.2cm} >{\RaggedRight\arraybackslash}X >{\RaggedRight\arraybackslash}p{4.3cm} @{}}
+\toprule
+\rowcolor{tablebg}
+Elemento & Impacto evaluado & Riesgo / Resultado \\
+\midrule
+DRN\newline {\scriptsize\texttt{DRNversionStuart}} &
+Se incorporaron los diagramas de Ishikawa, Objetivos y Árbol de Características; se corrigieron flujos en Contexto y Ecosistema (DGTI en \textbf{ROL-06} y USBI independiente) y se actualizaron referencias en \textbf{ME-02}, \textbf{IN-01}, \textbf{IN-03}, \textbf{IN-04} y Glosario. &
+\textbf{Bajo.} Sin cambios al alcance acordado (\textbf{IN-01}--\textbf{IN-06}, \textbf{OUT-01}--\textbf{OUT-07}). \\
+\addlinespace[3pt]
+DRU\newline {\scriptsize\texttt{DRUversionStuart}} &
+Se cerraron los flujos alternos de \textbf{CU-03} y \textbf{CU-09}, se incorporó el Diagrama de Estados del Dominio, se actualizó el Modelo Conceptual a 12 entidades con \textbf{Equipo Especializado} y se consolidó el Diccionario de Datos (86 campos atómicos). &
+\textbf{Bajo.} Trazabilidad simétrica verificada entre casos de uso, reglas (\textbf{RN-01a}--\textbf{RN-10d}) y matriz. \\
+\addlinespace[3pt]
+DRS\newline {\scriptsize\texttt{DRSversionStuart}} &
+Se incorporaron los requisitos de cierre de talleres (\textbf{RS-03-05}) y reactivación de contingencias (\textbf{RS-09-04}), se acotó \textbf{ROL-05} en \textbf{CU-08} y \textbf{PC-01}, se conectó la Figura~1 al modelo conceptual unificado y se actualizaron las 5 pantallas del prototipo. &
+\textbf{Bajo.} Compilación limpia, enlaces internos válidos y criterios \textit{Dado-Cuando-Entonces} completos. \\
+\addlinespace[3pt]
+Asuntos Abiertos y Riesgos &
+Se actualizaron referencias en \textbf{AA-03}, \textbf{AA-04}, \textbf{AA-11}, \textbf{AA-12} y \textbf{AA-16} sin cerrar ninguno arbitrariamente. Se redujo la exposición de \textbf{RI-01} (privacidad en bitácora), \textbf{RI-02} (salida de contingencia) y \textbf{RI-04} (pantallas corregidas). &
+\textbf{Positivo.} Se conserva intacta la gestión de incertidumbre (\texttt{[TBD]}). \\
+\bottomrule
+\end{tabularx}
+
+% =========================================================================
+% 4. DICTAMEN Y VERIFICACIÓN DE CIERRE
+% =========================================================================
+\section{Dictamen y Verificación de Cierre}
+
+\small
+\noindent Con base en el análisis de impacto y en el procedimiento de la \textbf{Sección~8.2 del DRS}, el \textbf{04/12/2026} se aprobó la ejecución de \textbf{SC-01} por unanimidad y el \textbf{07/12/2026} se verificó su cierre completo.
+
 \vspace{6pt}
+\renewcommand{\arraystretch}{1.22}
+\noindent\begin{tabularx}{\textwidth}{@{} >{\leavevmode\bfseries\color{primary}\RaggedRight\arraybackslash}p{2.3cm} >{\RaggedRight\arraybackslash}p{4.5cm} >{\RaggedRight\arraybackslash}X >{\centering\arraybackslash}p{2.2cm} @{}}
+\toprule
+\rowcolor{tablebg}
+\textcolor{black}{Rol} & \textbf{Responsable} & \textbf{Actividad verificada} & \textbf{Estado} \\
+\midrule
+Propositor & Emilio Brito Zeferino & Documentó los defectos de consistencia, flujos pendientes y diagramas desactualizados de Versión Bob. & \textbf{\textcolor{approved}{Completado}} \\
+Evaluador & Germán Uriel Marcial Carrasco & Evaluó el impacto en DRN, DRU, DRS y EA~15; comprobó 0 errores de compilación, 42 términos homologados y 16/16 figuras integradas. & \textbf{\textcolor{approved}{Verificado}} \\
+Ejecutor & Ahmed Yamil García Ibáñez & Archivó \texttt{versionBob/}, aplicó las modificaciones en \texttt{versionStuart/}, integró las 16 figuras y compiló los PDF de línea base. & \textbf{\textcolor{approved}{Ejecutado}} \\
+\bottomrule
+\end{tabularx}
 
-% =========================================================================
-% 1. FICHA DE CONTROL Y MARCO NORMATIVO
-% =========================================================================
-\flushfloats
-\Needspace{5\baselineskip}
-\section{Ficha de Control de la Solicitud de Cambio}
-
-Esta solicitud formaliza, evalúa y aprueba los cambios aplicados sobre la \textbf{Línea Base Versión Bob} para consolidar la nueva \textbf{Línea Base Versión Stuart} del conjunto sincronizado de productos de trabajo (\textbf{DRN}, \textbf{DRU} y \textbf{DRS}). Su estructura cumple los elementos obligatorios de gestión de cambios y configuración definidos en:
+\vspace{8pt}
+\noindent\textbf{Evidencias de cierre comprobadas (07/12/2026):}
 \begin{itemize}
-    \item \textbf{IREB CPRE (\textit{Foundation Level Syllabus}, Sec.~6.3):} Administración de líneas base (\textit{durable work products}), preservación inmutable de versiones previas y propagación sincronizada de cambios.
-    \item \textbf{ISO/IEC/IEEE 29148:2018 (Secs.~5.2.6 y~6.4.4) e IEEE Std~828:} Consistencia documental, identificación de elementos de configuración (CI), control formal de cambios y contabilidad de estado.
-    \item \textbf{Gobierno interno del proyecto:} Procedimiento de cinco pasos del \textbf{DRS Sección~8.2} y \textbf{Matriz de Tomadores de Decisiones (CCB)} del \textbf{DRN Tabla~12}.
-\end{itemize}
-
-\small
-\setlength{\tabcolsep}{4pt}
-\begin{longtable}{
-    @{}
-    >{\leavevmode\bfseries\color{primary}\arraybackslash}p{4.3cm}
-    >{\arraybackslash}p{\dimexpr\textwidth-4.3cm-2\tabcolsep\relax}
-    @{}
-}
-\caption{Atributos formales de la Solicitud de Cambio SC-01}\label{tab:ficha_sc01} \\
-\toprule
-\rowcolor{tablebg}
-\textcolor{black}{\textbf{Campo de Control}} & \textbf{Especificación Formal} \\
-\midrule
-\endfirsthead
-\caption[]{Atributos formales de la Solicitud de Cambio SC-01 (continuación)} \\
-\toprule
-\rowcolor{tablebg}
-\textcolor{black}{\textbf{Campo de Control}} & \textbf{Especificación Formal} \\
-\midrule
-\endhead
-\midrule
-\multicolumn{2}{r}{\footnotesize\textit{Continúa en la siguiente página}} \\
-\endfoot
-\bottomrule
-\endlastfoot
-
-ID de Solicitud & \textbf{SC-01} (con cuatro subpaquetes atómicos: \textbf{SC-01.1} a \textbf{SC-01.4}). \\
-\addlinespace
-Título del Cambio & Consolidación de la \textbf{Línea Base Versión Stuart}: homologación técnica/editorial, cierre de brechas de ciclo de vida y privacidad, simetría total de trazabilidad, renovación del catálogo de diagramas con carga automática y apertura de carpeta unificada \texttt{versionStuart/}. \\
-\addlinespace
-Originador y Fecha & Equipo 7 (auditoría interna integral de línea base sobre Versión Bob) --- Solicitado el \textbf{29/11/2026}. \\
-\addlinespace
-Categoría y Tipo & Corrección de defectos de consistencia entre documentos (DRN--DRU--DRS), adición funcional menor (cierre de flujos alternos ya implicados por \textbf{CU-02}/\textbf{CU-09}) y estandarización de configuración y modelos visuales. \\
-\addlinespace
-Prioridad & \textbf{Alta} --- Necesaria para garantizar 0 contradicciones antes del diseño arquitectónico y entrega formal. \\
-\addlinespace
-Línea Base Previa & \textbf{Versión Bob (24/11/2026)} --- Preservada inmutablemente en \texttt{DRN/versionBob/}, \texttt{DRU/versionBob/} y \texttt{DRS/versionBob/}. \\
-\addlinespace
-Nueva Línea Base & \textbf{Versión Stuart (04/12/2026)} --- Consolidada en la carpeta unificada \texttt{versionStuart/}. \\
-\addlinespace
-Elementos de Configuración (CI) Afectados & \nolinkurl{versionStuart/drn/DRNversionStuart.tex/.pdf}, \nolinkurl{versionStuart/dru/DRUversionStuart.tex/.pdf}, \nolinkurl{versionStuart/drs/DRSversionStuart.tex/.pdf}, \nolinkurl{versionStuart/solicitudCambios/SC-01_Peticion_de_Cambios_LineaBase_Stuart.tex/.pdf}, carpeta \nolinkurl{versionStuart/imagenes/} (16 activos gráficos estandarizados) y guías técnicas en \nolinkurl{diagramasPorHacer/}. \\
-\addlinespace
-Autoridad de Aprobación (CCB) & Comité de Control de Cambios conforme a \textbf{DRN Tabla~12} y \textbf{DRS Sec.~8.2}: Coordinación UAT (\textbf{ROL-03}), Administración UAT (\textbf{ROL-04}), representación estudiantil (\textbf{ROL-01}) y revisión técnica de configuración del Equipo 7. \\
-\addlinespace
-Estado Actual & \textbf{\textcolor{approved}{Verificado y Cerrado (07/12/2026)}} --- Aprobado por el CCB (04/12/2026), implementado en fuentes \LaTeX{} (DRN, DRU y DRS con depuración editorial final) y verificado con las \textbf{16/16 imágenes finales} generadas en Enterprise Architect 15.0.1514 integradas en \texttt{versionStuart/imagenes/} y compiladas sin errores. \\
-\end{longtable}
-\normalsize
-
-% =========================================================================
-% 2. JUSTIFICACIÓN DE NEGOCIO Y ORIGEN DEL CAMBIO
-% =========================================================================
-\flushfloats
-\Needspace{5\baselineskip}
-\section{Justificación de Negocio y Fundamentación}
-
-Durante la auditoría de calidad aplicada a la \textbf{Línea Base Versión Bob}, se detectaron cuatro grupos de hallazgos que comprometían los atributos de calidad exigidos por \textbf{ISO/IEC/IEEE 29148:2018} (\textit{Completo}, \textit{Consistente}, \textit{No ambiguo}, \textit{Verificable} y \textit{Trazable}):
-\begin{enumerate}
-    \item \textbf{Afectación a \textbf{OB-01} y \textbf{OB-03} (operación completa sin callejones sin salida):} Las solicitudes de talleres/asesorías docentes (\textbf{CU-02 FA-01}) entraban en \enquote{En espera de evaluación y validación} sin un flujo explícito de cierre que evitara exigir consentimiento estudiantil; de forma análoga, las solicitudes colocadas en \enquote{En contingencia por falla de equipo} (\textbf{CU-09}) carecían de un flujo atómico de salida y reactivación tras concluir el mantenimiento mayor o sustituir el equipo.
-    \item \textbf{Afectación a \textbf{OB-04} y \textbf{PC-01} (privacidad \textbf{DOC-48} e integridad del inventario):} El catálogo formal de \textbf{Equipo Especializado} declaraba 2 estados mientras el flujo operativo usaba 3 (\enquote{En uso en sitio}), y la participación de \textbf{ROL-05} en la bitácora presencial (\textbf{CU-08}) requería acotarse explícitamente en \textbf{RS-08-03}, \textbf{RN-03c} y \textbf{PC-01} para impedir consulta histórica o exportación del Anexo~1.
-    \item \textbf{Riesgo de desincronización documental (trazabilidad y citas rotas):} Existían referencias cruzadas desactualizadas en el DRS (\enquote{Tabla~15} en vez de \enquote{Tabla~17} del DRU; \enquote{Tabla~8} en vez de \enquote{Tabla~12} del DRN), asimetrías menores en matrices de trazabilidad, glosarios desiguales (34 vs.~35 vs.~36 términos), advertencias \texttt{Overfull \textbackslash hbox (512pt)} en \texttt{longtable} y comillas francesas \texttt{«»} en lugar de comillas inglesas \enquote{} conforme al uso mexicano.
-    \item \textbf{Inconsistencias críticas en modelos visuales y prototipos:} Los 12 archivos gráficos previos presentaban flechas invertidas en el Diagrama de Contexto, etiqueta errónea \textbf{ROL-07} para DGTI en el Mapa de Ecosistema, relaciones UML \texttt{«include»} invertidas en vez de \texttt{«extend»}, un Modelo Conceptual de 11 entidades con tipos de C\# (sin \textbf{EquipoEspecializado} y con espacio reservado estático en el DRS) y discrepancias de permisos/estados en las 5 pantallas de baja fidelidad; además se requirió incorporar el \textbf{Diagrama de Ishikawa a 3 niveles}, el \textbf{Diagrama de Objetivos} y el \textbf{Diagrama de Estados del Dominio}.
-\end{enumerate}
-
-Dado que los cambios modifican requisitos de línea base, añaden dos requisitos funcionales atómicos (\textbf{RS-03-05} y \textbf{RS-09-04}), reestructuran las figuras de los tres documentos y abren una nueva iteración controlada, el procedimiento de \textbf{DRS Sec.~8.2} exige archivar inmutablemente la \textbf{Versión Bob}, emitir esta \textbf{Solicitud de Cambio SC-01} y abrir la nueva \textbf{Línea Base Versión Stuart}.
-
-% =========================================================================
-% 3. DESCRIPCIÓN DETALLADA DE LOS CAMBIOS APROBADOS
-% =========================================================================
-\flushfloats
-\Needspace{5\baselineskip}
-\section{Descripción Detallada de los Cambios (SC-01.1 a SC-01.4)}
-
-\scriptsize
-\setlength{\tabcolsep}{3.5pt}
-\begin{longtable}{
-    @{}
-    >{\bfseries\arraybackslash}p{1.4cm}
-    >{\arraybackslash}p{2.9cm}
-    >{\arraybackslash}p{\dimexpr\textwidth-9.95cm-8\tabcolsep\relax}
-    >{\arraybackslash}p{2.5cm}
-    >{\arraybackslash}p{3.15cm}
-    @{}
-}
-\caption{Desglose atómico de los paquetes de cambio incluidos en SC-01}\label{tab:desglose_sc01} \\
-\toprule
-\rowcolor{tablebg}
-\textbf{Sub-ID} & \textbf{Paquete de Cambio} & \textbf{Descripción Precisa de la Modificación} & \textbf{Estándar / Evidencia} & \textbf{Documentos Impactados} \\
-\midrule
-\endfirsthead
-\caption[]{Desglose atómico de los paquetes de cambio incluidos en SC-01 (continuación)} \\
-\toprule
-\rowcolor{tablebg}
-\textbf{Sub-ID} & \textbf{Paquete de Cambio} & \textbf{Descripción Precisa de la Modificación} & \textbf{Estándar / Evidencia} & \textbf{Documentos Impactados} \\
-\midrule
-\endhead
-\midrule
-\multicolumn{5}{r}{\footnotesize\textit{Continúa en la siguiente página}} \\
-\endfoot
-\bottomrule
-\endlastfoot
-
-SC-01.1 & Homologación técnica, tipográfica y editorial & Sustitución de guillemets por comillas inglesas altas (\texttt{csquotes[spanish=mexican]}, conservando \texttt{\textbackslash enquote\{\}} por \textbf{DEF-17}); eliminación de todos los \texttt{Overfull}/\texttt{Underfull \textbackslash hbox} con configuración global de \texttt{longtable}; fuentes vectoriales Type~1 (\texttt{courier}, 0 fuentes \texttt{.pk}); adición de \texttt{microtype} al DRS y retiro de \texttt{tikz} sin uso en DRU; portadas, historiales, pies de continuación y tablas de decisión unificadas; \textbf{Glosario Maestro idéntico de 42 términos} en Apéndice~A de los 3 documentos; macros navegables \texttt{\textbackslash ID} y \texttt{\textbackslash RN} con 125 anclas internas en el DRS; depuración de citas redundantes de trazabilidad en prosa (conservando columnas y matrices formales) y retiro de referencias bibliográficas de manuales metodológicos. & ISO/IEC/IEEE 29148; RAE; DEF-17 & DRN, DRU, DRS \\
-\addlinespace
-SC-01.2 & Coherencia de diseño, ciclo de vida, privacidad y trazabilidad & Alta de \textbf{CU-03 FA-04} (actor secundario \textbf{ROL-02}) y \textbf{RS-03-05} para cierre de talleres docentes; alta de \textbf{CU-09 FA-02} y \textbf{RS-09-04} para reactivación tras contingencia (consolidando \textbf{41 RS funcionales}); formalización del 3.\textsuperscript{er} estado de \textbf{Equipo Especializado} (\enquote{En uso en sitio}); definición del estado inicial de \textbf{Expediente de Continuidad} en \textbf{CU-01 FA-03}/\textbf{RS-01-05}/\textbf{ME-02}; restricción de \textbf{ROL-05} en bitácora (\textbf{CU-08}, \textbf{RS-08-03}, \textbf{RN-03c}, \textbf{PC-01} con 5 pruebas por rol); corrección de citas (\textbf{DRU Tabla~17}, \textbf{DRN Tabla~12}); homologación de tipo \textit{Habilitador de acción} y prioridad \textit{Media/Baja}; aclaración de folios sin asignar \textbf{DEF-18}/\textbf{DEF-19}; simetría bidireccional al 100\% (0 diferencias DRN--DRU--DRS). & ISO/IEC/IEEE 29148 Sec.~5.2.6; DOC-46, DOC-47, DOC-48, S2 & DRN, DRU, DRS \\
-\addlinespace
-SC-01.3 & Renovación integral de modelos visuales y carga automática & Retiro de las 12 imágenes obsoletas/inconsistentes en la nueva versión; incorporación de la macro \texttt{\textbackslash incluirFigura} con búsqueda automática sobre \nolinkurl{versionStuart/imagenes/} y la carpeta de cada documento para insertar archivos \texttt{.pdf/.png/.jpg} sin editar \LaTeX{}; incorporación de 4 nuevos diagramas: \textbf{Ishikawa a 3 niveles} (DRN Fig.~1), \textbf{Objetivos de Negocio} (DRN Fig.~2), \textbf{Árbol de Características (\textit{Feature Tree})} (DRN Fig.~5) y \textbf{Estados del Dominio} (DRU Fig.~5); sustitución del cuadro estático en DRS Fig.~1 para compartir \texttt{modelo\_conceptual\_dominio} con DRU Fig.~6; actualización de citas cruzadas (\textbf{DRN Figs.~3 y~4}, \textbf{DRU Fig.~6}); elaboración de guías detalladas en \texttt{diagramasPorHacer/} (ASD-STE100 y paso a paso en Enterprise Architect 15.0.1514). & OMG UML~2.5.1; W3C WCAG~2.1/2.2 & DRN, DRU, DRS y \texttt{diagramasPorHacer/} \\
-\addlinespace
-SC-01.4 & Gestión de configuración y apertura de \texttt{versionStuart/} & Archivado inmutable de \texttt{DRN/versionBob/}, \texttt{DRU/versionBob/} y \texttt{DRS/versionBob/} como línea base histórica previa; creación de la estructura modular \nolinkurl{versionStuart/} (\nolinkurl{drn/}, \nolinkurl{dru/}, \nolinkurl{drs/}, \nolinkurl{solicitudCambios/} e \nolinkurl{imagenes/} limpia con guía de nombres), promoción de versiones, portadas, encabezados y bibliografías a \textbf{Versión Stuart (04/12/2026)} y registro de trazabilidad \textbf{SC-01} en el Control de Revisiones de los 3 documentos. & IREB CPRE Sec.~6.3; IEEE~828; DRS Sec.~8.2 & Repositorio completo (\texttt{versionStuart/}) \\
-\end{longtable}
-\normalsize
-
-% =========================================================================
-% 4. ANÁLISIS DE IMPACTO BIDIRECCIONAL
-% =========================================================================
-\flushfloats
-\Needspace{5\baselineskip}
-\section{Análisis de Impacto Bidireccional}
-
-Conforme al paso~3 del procedimiento del \textbf{DRS Sección~8.2}, se evaluó el impacto en cascada sobre toda la jerarquía de requisitos, concluyendo \textbf{cero regresiones} y \textbf{cero requisitos huérfanos}:
-
-\scriptsize
-\setlength{\tabcolsep}{3.5pt}
-\begin{longtable}{
-    @{}
-    >{\bfseries\arraybackslash}p{3.0cm}
-    >{\arraybackslash}p{4.3cm}
-    >{\arraybackslash}p{4.3cm}
-    >{\arraybackslash}p{\dimexpr\textwidth-11.6cm-6\tabcolsep\relax}
-    @{}
-}
-\caption{Matriz de análisis de impacto bidireccional de la Solicitud de Cambio SC-01}\label{tab:impacto_sc01} \\
-\toprule
-\rowcolor{tablebg}
-\textbf{Dimensión / CI} & \textbf{Elementos Impactados} & \textbf{Efecto / Propagación Controlada} & \textbf{Riesgo y Mitigación} \\
-\midrule
-\endfirsthead
-\caption[]{Matriz de análisis de impacto bidireccional de SC-01 (continuación)} \\
-\toprule
-\rowcolor{tablebg}
-\textbf{Dimensión / CI} & \textbf{Elementos Impactados} & \textbf{Efecto / Propagación Controlada} & \textbf{Riesgo y Mitigación} \\
-\midrule
-\endhead
-\midrule
-\multicolumn{4}{r}{\footnotesize\textit{Continúa en la siguiente página}} \\
-\endfoot
-\bottomrule
-\endlastfoot
-
-DRN (\texttt{DRNversionStuart}) & Secs.~1.2, 1.3, 1.4 (\textbf{ME-02}), 2.1 (\textbf{IN-01}, \textbf{IN-03}, \textbf{IN-04}), 2.2 (Figs.~1--5), 2.3, Tablas~4, 8, 11, 12 y Apéndice~A (Tabla~13). & Añade Fig.~1 (Ishikawa 3 niveles), Fig.~2 (Objetivos) y Fig.~5 (\textit{Feature Tree}); desplaza Contexto/Ecosistema a Figs.~3 y~4 (propagado a DRS Sec.~2.1). Mantiene intacta la numeración de \textbf{Tabla~12} (CCB). & \textbf{Bajo.} Referencias cruzadas verificadas automáticamente en \texttt{.aux}. \\
-\addlinespace
-DRU (\texttt{DRUversionStuart}) & Tablas~5, 6 (\textbf{CU-01}), 8 (\textbf{CU-03} +\textbf{FA-04}), 10 (\textbf{CU-05}), 13 (\textbf{CU-08}), 14 (\textbf{CU-09} +\textbf{FA-02}), 17 (Estados), 18--19 (Diccionario de Datos), 21 (Reglas), 22--24 (Tablas de decisión), 25 (\textbf{PC-01}), 27 (Trazabilidad), 28 (Glosario) y Figs.~1--6. & Añade Fig.~5 (Estados del Dominio), desplazando Modelo Conceptual a Fig.~6 (propagado a DRS Sec.~4.1), y agrega Tabla~19 (86 campos atómicos). Mantiene intactas \textbf{Tabla~3} y \textbf{Tabla~17}. & \textbf{Bajo.} 0 diferencias entre Tabla~5, Tabla~21, Tabla~27 y DRS Apéndice~C. \\
-\addlinespace
-DRS (\texttt{DRSversionStuart}) & Sec.~2.1, Sec.~3 (de 39 a \textbf{41 RS}: alta de \textbf{RS-03-05} y \textbf{RS-09-04}; ajustes en \textbf{RS-01-01/05}, \textbf{RS-02-01/04}, \textbf{RS-08-01/03}), Sec.~4 (Figs.~1, Tablas~13--14, Sec.~4.3), Sec.~6 (\textbf{PC-01}), Sec.~7 (Tabla~16 \textbf{DEF-18/19}, Figs.~2--6), Sec.~8 (Tabla~12), Apéndices~A, B y~C. & Incorpora 125 anclas clicables; elimina espacio estático en Fig.~1 conectándolo a \texttt{modelo\_conceptual\_dominio}; sincroniza 100\% con DRN y DRU. & \textbf{Bajo.} 0 advertencias \LaTeX{}, 0 enlaces rotos y 41 RS verificables en patrón \textit{Dado-Cuando-Entonces}. \\
-\addlinespace
-Asuntos Abiertos (\textbf{AA-01} a \textbf{AA-16}) & Referencias actualizadas en \textbf{AA-03}, \textbf{AA-04}, \textbf{AA-11}, \textbf{AA-12}, \textbf{AA-16} hacia \textbf{RS-03-05}, \textbf{RS-08-03} y \textbf{RS-09-04}. & Ningún asunto abierto se cierra arbitrariamente sin respuesta de los interesados (\textbf{ROL-03}, \textbf{ROL-04}, CENDHIU, DGAE, DGTI). & \textbf{Nulo.} Se preserva íntegra la gestión de incertidumbre (\texttt{[TBD]}). \\
-\addlinespace
-Riesgos (\textbf{RI-01} a \textbf{RI-05}) y Esfuerzo & \textbf{RI-01} (privacidad), \textbf{RI-02} (fallas de equipo), \textbf{RI-04} (validación directa). & \textbf{Reduce exposición} de \textbf{RI-01} (acotando \textbf{ROL-05} en \textbf{CU-08}), \textbf{RI-02} (cerrando reactivación en \textbf{RS-09-04}) y \textbf{RI-04} (corrigiendo Pantalla~2 y Pantalla~5). Esfuerzo completado al 100\%: textos homologados y 16/16 figuras finales diseñadas en EA~15.0.1514 e integradas en los tres PDF. & \textbf{Positivo.} Sin impacto adverso al cronograma ni al alcance de la Entrega Inicial (\textbf{IN-01}--\textbf{IN-06}). \\
-\end{longtable}
-\normalsize
-
-% =========================================================================
-% 5. CATÁLOGO DE FIGURAS DE CARGA AUTOMÁTICA EN versionStuart/
-% =========================================================================
-\flushfloats
-\Needspace{5\baselineskip}
-\section{Catálogo de Figuras Preparadas para Carga Automática}
-
-Como parte de \textbf{SC-01.3}, se retiraron todas las imágenes antiguas y obsoletas de la carpeta \nolinkurl{versionStuart/}. Cada figura en \nolinkurl{drn/DRNversionStuart.tex}, \nolinkurl{dru/DRUversionStuart.tex} y \nolinkurl{drs/DRSversionStuart.tex} emplea la macro \texttt{\textbackslash incluirFigura}, que busca cada gráfico en \nolinkurl{versionStuart/imagenes/} (o dentro de la subcarpeta del documento) con prioridad \texttt{.pdf > .png > .jpg > .jpeg}. A la fecha de cierre (07/12/2026), los \textbf{16 archivos gráficos finales (\texttt{.png})} se encuentran depositados en \nolinkurl{versionStuart/imagenes/} e incrustados automáticamente en los PDF oficiales.
-
-\scriptsize
-\setlength{\tabcolsep}{3.5pt}
-\begin{longtable}{
-    @{}
-    >{\centering\arraybackslash}p{0.6cm}
-    >{\ttfamily\arraybackslash}p{5.3cm}
-    >{\arraybackslash}p{3.0cm}
-    >{\arraybackslash}p{\dimexpr\textwidth-8.9cm-6\tabcolsep\relax}
-    @{}
-}
-\caption{Inventario exacto de los 16 archivos gráficos esperados en \texttt{versionStuart/imagenes/}}\label{tab:catalogo_imagenes_stuart} \\
-\toprule
-\rowcolor{tablebg}
-\textbf{\#} & \textnormal{\textbf{Nombre base exacto (sin ext.)}} & \textbf{Destino automático} & \textbf{Descripción del activo (ver guía EA 15.0.1514)} \\
-\midrule
-\endfirsthead
-\caption[]{Inventario exacto de los 16 archivos gráficos (continuación)} \\
-\toprule
-\rowcolor{tablebg}
-\textbf{\#} & \textnormal{\textbf{Nombre base exacto (sin ext.)}} & \textbf{Destino automático} & \textbf{Descripción del activo (ver guía EA 15.0.1514)} \\
-\midrule
-\endhead
-\midrule
-\multicolumn{4}{r}{\footnotesize\textit{Continúa en la siguiente página}} \\
-\endfoot
-\bottomrule
-\endlastfoot
-
-1 & diagrama\_ishikawa\_drn & DRN Fig.~1 (Sec.~1.2) & Diagrama de Ishikawa a 3 niveles (6 categorías, 18 causas, 36 subcausas raíz). \\
-2 & diagrama\_objetivos\_drn & DRN Fig.~2 (Sec.~1.3) & Diagrama de Objetivos de Negocio en 4 capas (Problema $\rightarrow$ \textbf{OB} $\leftarrow$ \textbf{ME} $\leftarrow$ \textbf{IN}). \\
-3 & diagrama\_contexto\_drn & DRN Fig.~3 (Sec.~2.2) & Diagrama de Contexto (flechas sólidas corregidas en \textbf{ROL-02}/\textbf{ROL-04}, reporte periódico). \\
-4 & diagrama\_ecosistema\_drn & DRN Fig.~4 (Sec.~2.2) & Mapa de Ecosistema (DGTI en \textbf{ROL-06}, USBI independiente, Sala Braille, \textbf{ROL-07}). \\
-5 & diagrama\_feature\_tree\_drn & DRN Fig.~5 (Sec.~2.2) & Árbol de Características (\textit{Feature Tree}) de \textbf{IN-01} a \textbf{IN-06} (53 nodos L1/L2/L3 con distinción \texttt{[R2]}). \\
-\addlinespace
-6 & paquete1\_recepcion\_continuidad & DRU Fig.~1 (Sec.~2.4) & Paquete~1 UML 2.5.1 (\textbf{CU-02} corregido; \texttt{«extend»} \textbf{CU-01} $\rightarrow$ \textbf{CU-07}). \\
-7 & paquete2\_produccion\_validacion & DRU Fig.~2 (Sec.~2.4) & Paquete~2 UML 2.5.1 (\textbf{ROL-02} en \textbf{CU-03 FA-04}; \texttt{«extend»} \textbf{CU-09} $\rightarrow$ \textbf{CU-05}). \\
-8 & paquete3\_sitio\_reportes & DRU Fig.~3 (Sec.~2.4) & Paquete~3 UML 2.5.1 (\textbf{CU-09} corregido; \texttt{«extend»} \textbf{CU-09} $\rightarrow$ \textbf{CU-08}). \\
-9 & diagrama\_paquetes\_cu & DRU Fig.~4 (Sec.~2.4) & Arquitectura de Paquetes sin elementos residuales; dependencia Paq.~3 $\rightarrow$ Paq.~2. \\
-10 & diagrama\_estados\_dominio & DRU Fig.~5 (Sec.~4.1) & Máquinas de estado UML (9 estados Solicitud, 3 Equipo Especializado, 2 Expediente). \\
-11 & modelo\_conceptual\_dominio & \textbf{DRU Fig.~6 y DRS Fig.~1} & Modelo Conceptual de 12 entidades (con \textbf{EquipoEspecializado}, sin tipos C\#, 15 asociaciones). \\
-\addlinespace
-12 & PantallaCU-01 & DRS Fig.~2 (Sec.~7.2.1) & Wireframe \textbf{CU-01} en español con consentimiento previo, \textbf{FA-04} y confirmación/cancelación. \\
-13 & PantallaCU-03 & DRS Fig.~3 (Sec.~7.2.1) & Wireframe \textbf{CU-03} (\textbf{ROL-03}) sin validación estudiantil; incluye \textbf{FA-01}, \textbf{FA-02} y \textbf{FA-04}. \\
-14 & PantallaCU-04 & DRS Fig.~4 (Sec.~7.2.1) & Wireframe \textbf{CU-04} sin plantillas en inglés, en días hábiles y con carga activa de \textbf{ROL-05}. \\
-15 & PantallaCU-05 & DRS Fig.~5 (Sec.~7.2.1) & Wireframe \textbf{CU-05} sin PII, con descarga de origen, \textbf{FA-01} y botón \textit{Reportar falla de equipo}. \\
-16 & PantallaCU-07CU-03 & DRS Fig.~6 (Sec.~7.2.1) & Wireframe \textbf{ROL-01} con columnas corregidas, 5 estados Tabla~17, botón \textbf{CU-03} y diálogo español. \\
-\end{longtable}
-\normalsize
-
-% =========================================================================
-% 6. DICTAMEN Y APROBACIÓN DEL COMITÉ DE CONTROL DE CAMBIOS (CCB)
-% =========================================================================
-\flushfloats
-\Needspace{5\baselineskip}
-\section{Dictamen del Comité de Control de Cambios (CCB)}
-
-Conforme a la \textbf{Matriz de Tomadores de Decisiones del DRN Versión Stuart (Tabla~12)} y al paso~4 del \textbf{DRS Sección~8.2}, se somete la Solicitud de Cambio \textbf{SC-01} a resolución formal del Comité de Control de Cambios y del equipo de ingeniería de requisitos:
-
-\small
-\setlength{\tabcolsep}{4pt}
-\begin{longtable}{
-    @{}
-    >{\bfseries\arraybackslash}p{3.5cm}
-    >{\arraybackslash}p{3.6cm}
-    >{\arraybackslash}p{4.3cm}
-    >{\arraybackslash}p{2.2cm}
-    >{\arraybackslash}p{\dimexpr\textwidth-13.6cm-8\tabcolsep\relax}
-    @{}
-}
-\caption{Resolución y aprobación formal de la Solicitud de Cambio SC-01 por ámbito de autoridad (CCB)}\label{tab:aprobacion_ccb} \\
-\toprule
-\rowcolor{tablebg}
-\textbf{Ámbito de Decisión (DRN Tabla~12)} & \textbf{Autoridad / Rol CCB} & \textbf{Alcance Evaluado en SC-01} & \textbf{Dictamen} & \textbf{Fecha} \\
-\midrule
-\endfirsthead
-\caption[]{Resolución y aprobación formal de SC-01 (continuación)} \\
-\toprule
-\rowcolor{tablebg}
-\textbf{Ámbito de Decisión (DRN Tabla~12)} & \textbf{Autoridad / Rol CCB} & \textbf{Alcance Evaluado en SC-01} & \textbf{Dictamen} & \textbf{Fecha} \\
-\midrule
-\endhead
-\midrule
-\multicolumn{5}{r}{\footnotesize\textit{Continúa en la siguiente página}} \\
-\endfoot
-\bottomrule
-\endlastfoot
-
-Alcance y frontera de Entrega Inicial & Coordinación UAT (\textbf{ROL-03}) / Equipo 7 & Incorporación de \textbf{CU-03 FA-04}/\textbf{RS-03-05} y \textbf{CU-09 FA-02}/\textbf{RS-09-04} sin expandir frontera \textbf{OUT-01}--\textbf{OUT-07}. & \textbf{\textcolor{approved}{Aprobado}} & 04/12/2026 \\
-\addlinespace
-Privacidad y control de acceso por rol & Administración UAT (\textbf{ROL-04}) y \textbf{ROL-03} & Acotamiento de \textbf{ROL-05} en \textbf{CU-08} (\textbf{RS-08-03}, \textbf{RN-03c}, \textbf{PC-01}) y 0 PII en Pantalla~4. & \textbf{\textcolor{approved}{Aprobado}} & 04/12/2026 \\
-\addlinespace
-Prioridades y continuidad operativa & \textbf{ROL-03} y \textbf{ROL-04} & Formalización de \enquote{En uso en sitio} (3.\textsuperscript{er} estado de equipo) y alineación de prioridades \textit{Media/Baja}. & \textbf{\textcolor{approved}{Aprobado}} & 04/12/2026 \\
-\addlinespace
-Aceptación e integridad de Línea Base Stuart & Propietario de Producto / Equipo 7 & Aprobación explícita de migración a \texttt{versionStuart/}, retiro de imágenes obsoletas y archivado de Versión Bob. & \textbf{\textcolor{approved}{Aprobado}} & 04/12/2026 \\
-\addlinespace
-Revisión de Configuración y QA & Germán Uriel Marcial Carrasco (Revisor) & Verificación de 0 errores \LaTeX{}, 0 diferencias de trazabilidad, 42 términos en glosario y 41 RS verificables. & \textbf{\textcolor{approved}{Aprobado}} & 04/12/2026 \\
-\end{longtable}
-\normalsize
-
-% =========================================================================
-% 7. REGISTRO DE VERIFICACIÓN Y CRITERIOS DE CIERRE
-% =========================================================================
-\flushfloats
-\Needspace{5\baselineskip}
-\section{Registro de Verificación y Plan de Cierre}
-
-Para formalizar el cierre definitivo de \textbf{SC-01} en estado \textbf{\textcolor{approved}{Verificado}} (paso~5 de \textbf{DRS Sec.~8.2}), se documenta la comprobación completa de todos los entregables:
-
-\begin{itemize}
-    \item \textbf{[Cumplido --- 04/12/2026]} Archivo inmutable de la línea base previa (\nolinkurl{DRN/versionBob/}, \nolinkurl{DRU/versionBob/} y \nolinkurl{DRS/versionBob/}) sin alteración.
-    \item \textbf{[Cumplido --- 04/12/2026]} Organización modular dentro de \nolinkurl{versionStuart/} en subcarpetas por documento (\nolinkurl{drn/}, \nolinkurl{dru/}, \nolinkurl{drs/} y \nolinkurl{solicitudCambios/}) junto con la carpeta compartida \nolinkurl{imagenes/}.
-    \item \textbf{[Cumplido --- 04/12/2026]} Retiro total de imágenes antiguas y configuración de carga automática \texttt{\textbackslash incluirFigura} sobre \nolinkurl{versionStuart/imagenes/}.
-    \item \textbf{[Cumplido --- 04/12/2026]} Compilación limpia con \texttt{pdflatex} (0 advertencias, 0 errores tipográficos de caja \texttt{Overfull}/\allowbreak\texttt{Underfull}, 0 enlaces rotos y fuentes 100\% Type~1), 42 términos idénticos en Apéndice~A y 0 diferencias de trazabilidad bidireccional entre DRN, DRU y DRS (41 RS).
-    \item \textbf{[Cumplido --- 07/12/2026]} Depósito y auditoría visual de los \textbf{16/16 archivos gráficos finales} generados en Enterprise Architect 15.0.1514 dentro de \nolinkurl{versionStuart/imagenes/}, depuración editorial final (retiro de citas redundantes en prosa, referencias a manuales metodológicos y saltos de página innecesarios) y recompilación limpia de los PDF definitivos: \textbf{DRN} (27~págs., 5/5 figuras), \textbf{DRU} (54~págs., 6/6 figuras) y \textbf{DRS} (37~págs., 6/6 figuras), con 0 errores y 0 advertencias.
+    \item Respaldo íntegro de \texttt{DRN/versionBob/}, \texttt{DRU/versionBob/} y \texttt{DRS/versionBob/} sin modificaciones.
+    \item Consolidación de fuentes y PDF oficiales dentro de \texttt{versionStuart/} con las \textbf{16/16 figuras finales} de Enterprise Architect~15 incrustadas.
+    \item Trazabilidad bidireccional y glosario maestro de 42 términos sincronizados entre DRN, DRU y DRS, con registro de \textbf{SC-01} en el Control de Revisiones de los tres documentos.
 \end{itemize}
 
 \end{document}
